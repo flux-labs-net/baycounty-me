@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T05:10:43-06:00",
+  "generated": "2026-11-29T05:10:42-06:00",
   "window": {
-    "from": "2026-11-28",
-    "to": "2027-01-27"
+    "from": "2026-11-29",
+    "to": "2027-01-28"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -120,7 +120,7 @@
       "coverage": {
         "agenda_feed": 0,
         "calendar": 0,
-        "expected": 2
+        "expected": 3
       }
     },
     {
@@ -1280,6 +1280,18 @@
       "packet_url": null,
       "minutes_url": null,
       "source": "schedule:published schedule (mexicobeachfl.gov council-meetings page)",
+      "status": "expected",
+      "expected": true
+    },
+    {
+      "board": "pcb",
+      "title": "Regular Meeting (expected)",
+      "start": "2027-01-28T09:00:00-06:00",
+      "location": "City Council Chambers, City Hall, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "schedule:published schedule (pcbfl.gov/185/City-Council); Nov/Dec from the Granicus archive",
       "status": "expected",
       "expected": true
     }

@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8963,7 +8963,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 156,
+   "rows": 157,
    "columns": [
     {
      "name": "place_id",
@@ -9647,7 +9647,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -9670,16 +9670,17 @@
       "2026-10-27T16:01:00+00:00",
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
-      "2026-11-28T07:27:00+00:00"
+      "2026-11-29T08:02:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
+      "High Surf Advisory",
       "Monday",
       "Rip Current Statement",
-      "Sunday",
+      "Thursday",
       "Today",
       "Tuesday",
       "Wednesday"
@@ -9719,9 +9720,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 2 feet",
+      "Around 4 feet",
       "Around 5 feet",
-      "around 4 feet"
+      "around 2 feet"
      ]
     },
     {
@@ -9735,23 +9736,23 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "63 degrees"
+      "65 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Cloudy. Showers likely and a slight",
-      "Mostly cloudy"
+      "Mostly cloudy until 5 PM, then mostly",
+      "Mostly cloudy. Showers and a slight"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 70s",
-      "In the mid 60s"
+      "Around 60",
+      "In the lower 70s"
      ]
     },
     {
@@ -9759,14 +9760,13 @@
      "type": "string",
      "values": [
       "Breezy. South winds around 15 mph,",
-      "North winds around 5 mph, becoming"
+      "North winds 10 to 15 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:18 AM",
       "7:19 AM"
      ]
     },
@@ -9774,6 +9774,7 @@
      "name": "sunset",
      "type": "string",
      "values": [
+      "5:42 PM",
       "5:43 PM"
      ]
     },
@@ -9782,15 +9783,16 @@
      "type": "string",
      "values": [
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High pressure will move across the northern Gulf today, switching winds from westerly to southwesterly while wind speeds gradually decreasing. Residual swell and elevated surf heights will maintain the high risk of rip currents at Bay and Gulf county beaches. Southwesterly winds increase Sunday ahead of a low pressure system leading to a high risk of rip currents at all beaches into early next week.",
-      "High rip current risk*. Sunny. Highs in the mid 60s. Northeast winds around 10 mph.",
-      "High rip current risk*. Surf height around 4 feet. Partly sunny. Cooler. Highs in the lower 60s. North winds around 15 mph.",
+      "High Surf Advisory issued November 29 at 2:03AM EST until November 30 at 2:00AM EST by NWS Tallahassee FL",
+      "High rip current risk*. Surf height around 2 feet. Sunny. Highs in the lower 60s. Northeast winds around 5 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. East winds around 10 mph.",
+      "Moderate rip current risk*. Mostly cloudy. Highs in the lower 70s. East winds around 15 mph.",
+      "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. East winds around 5 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued November 28 at 2:23AM EST until November 29 at 3:00AM EST by NWS Tallahassee FL",
-      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
+      "Rip Current Statement issued November 29 at 2:03AM EST until December 1 at 1:00AM EST by NWS Tallahassee FL",
+      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County).",
+      "There is a high risk of rip currents along all area beaches today. Southerly winds will strengthen today ahead of an approaching cold front, leading to building surf and dangerous rip currents. Surf heights along the Walton, Bay, and Gulf County beaches will be around 4 to 7 feet with 2 foot surf along the Franklin County beaches. Winds will become more northerly on Monday, but surf will still be rough. The risk for rip currents will slowly drop off through the course of the week."
      ]
     },
     {
@@ -9800,14 +9802,16 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-28T02:23:00-05:00"
+      "2026-11-29T11:00:00-05:00",
+      "2026-11-29T16:00:00-05:00"
      ]
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-11-29T03:00:00-05:00"
+      "2026-11-30T02:00:00-05:00",
+      "2026-12-01T01:00:00-05:00"
      ]
     },
     {
@@ -9818,11 +9822,12 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e0c7f2888d5be4f7e1c13cc48a46ae03258e925.002.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
-      "https://api.weather.gov/products/a4714a6e-fa7f-4ef3-a511-07ea20f724b4",
+      "https://api.weather.gov/products/cc6d3347-3295-4883-a5df-d23eff0e8b12",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12489,7 +12494,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-28"
+      "2026-11-29"
      ]
     },
     {
@@ -12638,7 +12643,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 89,
+   "rows": 95,
    "columns": [
     {
      "name": "notice_id",
@@ -12720,6 +12725,7 @@
       "If driving, slow down, use your headlights, and leave plenty of distance ahead of you.",
       "If outdoors, consider seeking shelter inside a building.",
       "If you have any information on the whereabouts of this child please contact the New Smyrna Beach Police Department at 386-424-2000 or 911. #FLAMBER.",
+      "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "Take steps now to protect tender plants from the cold.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
@@ -12746,6 +12752,7 @@
       "Flash Flood Warning",
       "Flood Advisory",
       "Frost Advisory",
+      "High Surf Advisory",
       "Incident",
       "Rip Current Statement",
       "Special Weather Statement"
@@ -12858,6 +12865,7 @@
       "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
       "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
       "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
+      "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
       "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system",
       "https://www.panamacity.gov/AlertCenter.aspx",
       "https://www.pcbfl.gov/AlertCenter.aspx",
@@ -14227,9 +14235,11 @@
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
+      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-28"
      ]
     },
     {
@@ -14365,7 +14375,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-28"
+      "2026-11-29"
      ]
     }
    ],
@@ -15743,7 +15753,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 8,
+   "rows": 7,
    "columns": [
     {
      "name": "place_id",
@@ -15801,7 +15811,6 @@
      "values": [
       "2026-10-13",
       "2026-10-27",
-      "2026-11-28",
       "2026-11-29"
      ]
     },
@@ -15809,7 +15818,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-11-28T08:00:00",
       "2026-11-29T00:00:00"
      ]
     },
@@ -15817,7 +15825,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-11-28T12:00:00",
       "2026-11-29T00:00:00"
      ]
     },
@@ -15825,7 +15832,6 @@
      "name": "all_day",
      "type": "boolean",
      "values": [
-      false,
       true
      ]
     },
@@ -15862,8 +15868,7 @@
      "name": "venue",
      "type": "string",
      "values": [
-      "Gulf of America",
-      "Parker Park"
+      "Gulf of America"
      ]
     },
     {
@@ -15881,8 +15886,7 @@
      "name": "recurring",
      "type": "boolean",
      "values": [
-      false,
-      true
+      false
      ]
     },
     {
@@ -15951,7 +15955,6 @@
       "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20Ordinance%201192R%20#all",
       "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20Resolution%202026-#all",
       "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20the%20consent%20agen#all",
-      "https://mexicobeach.com/event/farmers-market/2026-11-28/",
       "https://mexicobeach.com/event/license-free-saltwater-fishing-day/"
      ]
     },
@@ -17532,7 +17535,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-11-28"
+      "2026-11-29"
      ]
     },
     {
@@ -20513,7 +20516,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-28"
+      "2026-11-29"
      ]
     },
     {
@@ -20747,7 +20750,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-28"
+      "2026-11-29"
      ]
     },
     {
@@ -20785,7 +20788,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 49,
+   "rows": 50,
    "columns": [
     {
      "name": "board",
