@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8963,7 +8963,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 157,
+   "rows": 163,
    "columns": [
     {
      "name": "place_id",
@@ -9055,7 +9055,7 @@
       "Capt. Anderson’s Marina",
       "Captain Anderson’s Event Center",
       "Dave & Buster’s",
-      "Gulf of America",
+      "Historic St. Andrews",
       "McGuire’s Irish Pub",
       "Panama City Beach Public Library",
       "Panama City Center for the Arts",
@@ -9647,7 +9647,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 15,
+   "rows": 14,
    "columns": [
     {
      "name": "place_id",
@@ -9670,15 +9670,14 @@
       "2026-10-27T16:01:00+00:00",
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
-      "2026-11-29T08:02:00+00:00"
+      "2026-11-30T07:13:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
-      "High Surf Advisory",
-      "Monday",
+      "Friday",
       "Rip Current Statement",
       "Thursday",
       "Today",
@@ -9720,9 +9719,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 2 feet",
       "Around 4 feet",
-      "Around 5 feet",
-      "around 2 feet"
+      "around 1 foot"
      ]
     },
     {
@@ -9736,63 +9735,62 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "65 degrees"
+      "66 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 5 PM, then mostly",
-      "Mostly cloudy. Showers and a slight"
+      "Mostly cloudy",
+      "Sunny"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "Around 60",
-      "In the lower 70s"
+      "In the lower 60s",
+      "In the mid 60s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. South winds around 15 mph,",
-      "North winds 10 to 15 mph"
+      "North winds 10 to 15 mph",
+      "Northeast winds 5 to 10 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:19 AM"
+      "7:19 AM",
+      "7:21 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:42 PM",
-      "5:43 PM"
+      "5:42 PM"
      ]
     },
     {
      "name": "summary",
      "type": "string",
      "values": [
+      "A high risk of rip currents continues today and Tuesday as surf heights will remain elevated at 3-5 feet today and around 2 feet Tuesday. Mostly cloudy and cool today with more sun Tuesday with a warming trend commencing mid to late week. Surf conditions will improve mid week ahead of the next low pressure system and a return to high risk conditions late week as winds strengthen in the Gulf waters and surf heights build as a result.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High Surf Advisory issued November 29 at 2:03AM EST until November 30 at 2:00AM EST by NWS Tallahassee FL",
-      "High rip current risk*. Surf height around 2 feet. Sunny. Highs in the lower 60s. Northeast winds around 5 mph.",
+      "High rip current risk*. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph.",
+      "High rip current risk*. Partly sunny. Highs in the lower 70s. East winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Mostly cloudy. Highs in the lower 70s. East winds around 15 mph.",
-      "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. East winds around 5 mph.",
+      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 60s. East winds around 5 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued November 29 at 2:03AM EST until December 1 at 1:00AM EST by NWS Tallahassee FL",
-      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County).",
-      "There is a high risk of rip currents along all area beaches today. Southerly winds will strengthen today ahead of an approaching cold front, leading to building surf and dangerous rip currents. Surf heights along the Walton, Bay, and Gulf County beaches will be around 4 to 7 feet with 2 foot surf along the Franklin County beaches. Winds will become more northerly on Monday, but surf will still be rough. The risk for rip currents will slowly drop off through the course of the week."
+      "Rip Current Statement issued November 30 at 2:05AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
     {
@@ -9802,16 +9800,14 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-29T11:00:00-05:00",
-      "2026-11-29T16:00:00-05:00"
+      "2026-11-30T02:05:00-05:00"
      ]
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-11-30T02:00:00-05:00",
-      "2026-12-01T01:00:00-05:00"
+      "2026-12-02T02:00:00-05:00"
      ]
     },
     {
@@ -9822,12 +9818,11 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.1",
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.2",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
-      "https://api.weather.gov/products/cc6d3347-3295-4883-a5df-d23eff0e8b12",
+      "https://api.weather.gov/products/cfeac81b-d340-45d6-9f5c-a7203813b280",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12494,7 +12489,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-29"
+      "2026-11-30"
      ]
     },
     {
@@ -12643,7 +12638,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 95,
+   "rows": 106,
    "columns": [
     {
      "name": "notice_id",
@@ -12727,9 +12722,11 @@
       "If you have any information on the whereabouts of this child please contact the New Smyrna Beach Police Department at 386-424-2000 or 911. #FLAMBER.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+      "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
       "Take steps now to protect tender plants from the cold.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely."
+      "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
+      "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
      ]
     },
     {
@@ -12755,7 +12752,9 @@
       "High Surf Advisory",
       "Incident",
       "Rip Current Statement",
-      "Special Weather Statement"
+      "Special Weather Statement",
+      "Tornado Warning",
+      "Wind Advisory"
      ]
     },
     {
@@ -12772,12 +12771,15 @@
       "Coastal Bay; Coastal Gulf",
       "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; South Walton; Coastal Bay; Coastal Gulf; Quitman; Clay; Randolph; Calhoun; Terrell; Dougherty; Lee; Early; Miller; Baker; Seminole",
       "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; South Walton; Coastal Bay; Quitman; Clay; Randolph; Calhoun; Early; Miller; Seminole",
+      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; South Walton; Coastal Bay",
       "FLORIDA-ALL",
       "Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Northern Liberty; Southern Liberty; Worth; Turner; Tift; Ben Hill; Irwin; Colquitt; Cook; Berrien; Seminole; Decatur; Grady; Thomas; Brooks; Lowndes; Lanier",
       "Geneva; North Walton; Central Walton; Holmes; Washington; Inland Bay; South Walton; Coastal Bay",
       "Left lane blocked",
+      "Left shoulder blocked",
       "Lynn Haven",
       "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; South Walton; Coastal Bay; Coastal Gulf",
+      "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; South Walton; Coastal Bay",
       "Right lane blocked",
       "Right shoulder blocked",
       "South Walton; Coastal Bay",
@@ -13840,7 +13842,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 156,
+   "rows": 158,
    "columns": [
     {
      "name": "place_id",
@@ -13986,6 +13988,7 @@
       "pn:9c26a1d21bf3",
       "pn:a46ae64b5f4f",
       "pn:accece2b1ab5",
+      "pn:d5679ca35528",
       "pn:d91e9775060f",
       "pn:e06a9499b3a6",
       "pn:e0c7203abc5c",
@@ -14009,7 +14012,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-18",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-23"
      ]
     },
     {
@@ -14044,6 +14048,7 @@
       "purchasing@pcbfl.gov",
       "purchasing@pcbfl.gov; cityclerk@pcbfl.gov",
       "ryan.fowler@atkinsrealis.com",
+      "sbs@panhandleengineering.com",
       "smoneyham@portpcfl.com",
       "t.brunson@mexicobeachfl.gov",
       "vab@baycoclerk.com",
@@ -14121,7 +14126,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 100,
+   "rows": 104,
    "columns": [
     {
      "name": "place_id",
@@ -14209,38 +14214,7 @@
     },
     {
      "name": "posted",
-     "type": "string",
-     "values": [
-      "2026-06-13",
-      "2026-06-18",
-      "2026-07-13",
-      "2026-07-17",
-      "2026-09-14",
-      "2026-09-17",
-      "2026-09-28",
-      "2026-09-29",
-      "2026-09-30",
-      "2026-10-08",
-      "2026-10-19",
-      "2026-10-28",
-      "2026-10-29",
-      "2026-10-30",
-      "2026-11-03",
-      "2026-11-07",
-      "2026-11-09",
-      "2026-11-12",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-28"
-     ]
+     "type": "string"
     },
     {
      "name": "closes",
@@ -14249,6 +14223,7 @@
       "2026-11-30",
       "2026-12-03",
       "2026-12-04",
+      "2026-12-07",
       "2027-04-30"
      ]
     },
@@ -14283,7 +14258,8 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-30"
      ]
     },
     {
@@ -14375,7 +14351,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-29"
+      "2026-11-30"
      ]
     }
    ],
@@ -15753,7 +15729,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 7,
+   "rows": 36,
    "columns": [
     {
      "name": "place_id",
@@ -15766,7 +15742,7 @@
      "name": "week_of",
      "type": "string",
      "values": [
-      "2026-11-23"
+      "2026-11-30"
      ]
     },
     {
@@ -15774,7 +15750,7 @@
      "type": "string",
      "values": [
       "event",
-      "vote"
+      "meeting"
      ]
     },
     {
@@ -15785,6 +15761,7 @@
      "name": "featured",
      "type": "boolean",
      "values": [
+      false,
       true
      ]
     },
@@ -15798,40 +15775,64 @@
     },
     {
      "name": "summary",
-     "type": "string",
-     "values": [
-      "I move to Approve",
-      "I move to Approve Ordinance 1191",
-      "I move to Approve the Consent Agenda."
-     ]
+     "type": "string"
     },
     {
      "name": "date",
      "type": "string",
      "values": [
-      "2026-10-13",
-      "2026-10-27",
-      "2026-11-29"
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
      ]
     },
     {
      "name": "starts",
-     "type": "string",
-     "values": [
-      "2026-11-29T00:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-11-29T00:00:00"
+      "2026-11-30T17:00:00",
+      "2026-11-30T18:30:00",
+      "2026-12-01T10:30:00",
+      "2026-12-01T11:00:00",
+      "2026-12-01T15:00:00",
+      "2026-12-01T15:30:00",
+      "2026-12-01T17:00:00",
+      "2026-12-01T19:00:00",
+      "2026-12-01T20:00:00",
+      "2026-12-02T11:30:00",
+      "2026-12-02T17:00:00",
+      "2026-12-02T21:00:00",
+      "2026-12-03T10:30:00",
+      "2026-12-03T11:00:00",
+      "2026-12-03T13:00:00",
+      "2026-12-03T21:00:00",
+      "2026-12-03T22:00:00",
+      "2026-12-04T12:00:00",
+      "2026-12-04T14:00:00",
+      "2026-12-04T17:00:00",
+      "2026-12-04T18:00:00",
+      "2026-12-05T10:00:00",
+      "2026-12-05T11:30:00",
+      "2026-12-05T13:30:00",
+      "2026-12-05T21:00:00",
+      "2026-12-05T23:59:59",
+      "2026-12-06T11:00:00",
+      "2026-12-06T19:30:00"
      ]
     },
     {
      "name": "all_day",
      "type": "boolean",
      "values": [
+      false,
       true
      ]
     },
@@ -15839,59 +15840,87 @@
      "name": "gov_id",
      "type": "string",
      "values": [
-      "lh"
+      "county",
+      "cw",
+      "lh",
+      "parker",
+      "pc"
      ]
     },
     {
      "name": "government",
      "type": "string",
      "values": [
-      "Lynn Haven"
+      "Bay County",
+      "Callaway",
+      "Lynn Haven",
+      "Panama City",
+      "Parker"
      ]
     },
     {
      "name": "board",
      "type": "string",
      "values": [
-      "Lynn Haven City Commission",
-      "Lynn Haven Community Redevelopment Agency Board (City Commission sitting as CRA)"
+      "Bay County Board of County Commissioners",
+      "Callaway Planning Board",
+      "Lynn Haven Planning Commission",
+      "Panama City Community Redevelopment Agency (CRA) Board",
+      "Parker City Council"
      ]
     },
     {
      "name": "town",
      "type": "string",
      "values": [
-      "Mexico Beach"
+      "Mexico Beach",
+      "Panama City",
+      "Panama City Beach",
+      "Parker"
      ]
     },
     {
      "name": "venue",
      "type": "string",
      "values": [
-      "Gulf of America"
+      "825 Ohio Ave, Lynn Haven",
+      "Bay County Govt. Center - 840 W. 11th St Panama City FL 32401",
+      "Bay County Public Library",
+      "Callaway Arts & Conference Center, 500 Callaway Pkwy, Callaway, FL 32404 (typical; confirm on agenda)",
+      "Dave & Buster’s",
+      "Government Center - 840 W. 11th st. Panama City FL 32401",
+      "Panama City Beach Public Library",
+      "Panama City Center for the Arts",
+      "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
+      "Parker Park",
+      "Parker Public Library",
+      "Start/Finish Line located at Pier Park"
      ]
     },
     {
      "name": "category",
      "type": "string",
      "values": [
+      "Chamber",
       "Community",
-      "consent agenda",
-      "ordinance",
-      "other",
-      "resolution"
+      "Library"
      ]
     },
     {
      "name": "recurring",
      "type": "boolean",
      "values": [
-      false
+      false,
+      true
      ]
     },
     {
      "name": "agenda_posted",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
     },
     {
      "name": "amount",
@@ -15907,24 +15936,15 @@
     },
     {
      "name": "outcome",
-     "type": "string",
-     "values": [
-      "passed"
-     ]
+     "type": "string"
     },
     {
      "name": "tally",
-     "type": "string",
-     "values": [
-      "5-0"
-     ]
+     "type": "string"
     },
     {
      "name": "split",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "voted_no",
@@ -15948,46 +15968,44 @@
     },
     {
      "name": "url",
-     "type": "string",
-     "values": [
-      "https://baycounty.me/public-money/votes?q=The%20board%20approved%20a%20new%20drive-through%20f#all",
-      "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20Ordinance%201191%20o#all",
-      "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20Ordinance%201192R%20#all",
-      "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20Resolution%202026-#all",
-      "https://baycounty.me/public-money/votes?q=The%20commission%20approved%20the%20consent%20agen#all",
-      "https://mexicobeach.com/event/license-free-saltwater-fishing-day/"
-     ]
+     "type": "string"
     },
     {
      "name": "page_url",
      "type": "string",
      "values": [
       "https://baycounty.me/events",
-      "https://baycounty.me/public-money/votes"
+      "https://baycounty.me/meetings"
      ]
     },
     {
      "name": "source",
      "type": "string",
      "values": [
-      "Mexico Beach (visitor events)"
+      "City of Panama City",
+      "Mexico Beach (visitor events)",
+      "Northwest Regional Library System",
+      "Panama City Beach Chamber"
      ]
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2181,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2182,plainText=false)",
-      "https://www.mexicobeach.com/events/"
+      "https://baycountyfl.primegov.com/public/portal",
+      "https://cityofparker.com/government/agendas-minutes/",
+      "https://lynnhavenfl.portal.civicclerk.com/",
+      "https://pcbeach.org/local-events/",
+      "https://www.cityofcallaway.com/AgendaCenter",
+      "https://www.mexicobeach.com/events/",
+      "https://www.nwrls.com/events",
+      "https://www.panamacity.gov/AgendaCenter",
+      "https://www.panamacity.gov/Calendar.aspx"
      ]
     },
     {
      "name": "first_seen",
-     "type": "string",
-     "values": [
-      "2026-11-19"
-     ]
+     "type": "string"
     }
    ],
    "json": "/downloads/weekly-roundup.json",
@@ -17535,7 +17553,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-11-29"
+      "2026-11-30"
      ]
     },
     {
@@ -20516,7 +20534,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-29"
+      "2026-11-30"
      ]
     },
     {
@@ -20750,7 +20768,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-29"
+      "2026-11-30"
      ]
     },
     {

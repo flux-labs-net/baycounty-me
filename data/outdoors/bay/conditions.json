@@ -1,34 +1,21 @@
 {
- "fetched_at": "2026-11-29T11:17:13+00:00",
- "issued": "2026-11-29T08:02:00+00:00",
- "product_url": "https://api.weather.gov/products/cc6d3347-3295-4883-a5df-d23eff0e8b12",
+ "fetched_at": "2026-11-30T11:17:15+00:00",
+ "issued": "2026-11-30T07:13:00+00:00",
+ "product_url": "https://api.weather.gov/products/cfeac81b-d340-45d6-9f5c-a7203813b280",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "There is a high risk of rip currents along all area beaches today. Southerly winds will strengthen today ahead of an approaching cold front, leading to building surf and dangerous rip currents. Surf heights along the Walton, Bay, and Gulf County beaches will be around 4 to 7 feet with 2 foot surf along the Franklin County beaches. Winds will become more northerly on Monday, but surf will still be rough. The risk for rip currents will slowly drop off through the course of the week.",
+ "outlook": "A high risk of rip currents continues today and Tuesday as surf heights will remain elevated at 3-5 feet today and around 2 feet Tuesday. Mostly cloudy and cool today with more sun Tuesday with a warming trend commencing mid to late week. Surf conditions will improve mid week ahead of the next low pressure system and a return to high risk conditions late week as winds strengthen in the Gulf waters and surf heights build as a result.",
  "periods": [
   {
    "period": "Today",
    "rip_current_risk": "High",
-   "surf_height": "Around 5 feet",
-   "uv_index": "Moderate",
-   "water_temperature": "65 degrees",
-   "weather": "Mostly cloudy. Showers and a slight",
-   "high_temperature": "In the lower 70s",
-   "winds": "Breezy. South winds around 15 mph,",
-   "sunrise": "7:19 AM",
-   "sunset": "5:43 PM",
-   "summary": null
-  },
-  {
-   "period": "Monday",
-   "rip_current_risk": "High",
    "surf_height": "Around 4 feet",
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": "Mostly cloudy until 5 PM, then mostly",
-   "high_temperature": "Around 60",
+   "uv_index": "Moderate",
+   "water_temperature": "66 degrees",
+   "weather": "Mostly cloudy",
+   "high_temperature": "In the lower 60s",
    "winds": "North winds 10 to 15 mph",
    "sunrise": "7:19 AM",
    "sunset": "5:42 PM",
@@ -37,20 +24,20 @@
   {
    "period": "Tuesday",
    "rip_current_risk": "High",
-   "surf_height": "around 2 feet",
+   "surf_height": "Around 2 feet",
    "uv_index": null,
    "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "High rip current risk*. Surf height around 2 feet. Sunny. Highs in the lower 60s. Northeast winds around 5 mph."
+   "weather": "Sunny",
+   "high_temperature": "In the mid 60s",
+   "winds": "Northeast winds 5 to 10 mph",
+   "sunrise": "7:21 AM",
+   "sunset": "5:42 PM",
+   "summary": null
   },
   {
    "period": "Wednesday",
    "rip_current_risk": "Moderate",
-   "surf_height": null,
+   "surf_height": "around 1 foot",
    "uv_index": null,
    "water_temperature": null,
    "weather": null,
@@ -58,11 +45,11 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. East winds around 5 mph."
+   "summary": "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 60s. East winds around 5 mph."
   },
   {
    "period": "Thursday",
-   "rip_current_risk": "Moderate",
+   "rip_current_risk": "High",
    "surf_height": null,
    "uv_index": null,
    "water_temperature": null,
@@ -71,23 +58,29 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly cloudy. Highs in the lower 70s. East winds around 15 mph."
+   "summary": "High rip current risk*. Partly sunny. Highs in the lower 70s. East winds around 15 mph."
+  },
+  {
+   "period": "Friday",
+   "rip_current_risk": "High",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "High rip current risk*. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph."
   }
  ],
  "alerts": [
   {
    "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued November 29 at 2:03AM EST until December 1 at 1:00AM EST by NWS Tallahassee FL",
-   "starts": "2026-11-29T11:00:00-05:00",
-   "ends": "2026-12-01T01:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.2"
-  },
-  {
-   "event": "High Surf Advisory",
-   "headline": "High Surf Advisory issued November 29 at 2:03AM EST until November 30 at 2:00AM EST by NWS Tallahassee FL",
-   "starts": "2026-11-29T16:00:00-05:00",
-   "ends": "2026-11-30T02:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b1a823025de714fd9afd6337168ad418ce0dfc.001.1"
+   "headline": "Rip Current Statement issued November 30 at 2:05AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+   "starts": "2026-11-30T02:05:00-05:00",
+   "ends": "2026-12-02T02:00:00-05:00",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2"
   }
  ],
  "flag_history": [
