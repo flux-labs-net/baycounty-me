@@ -78,16 +78,37 @@ function notice(o) {
     url: o.url || null, source_url: o.source_url || o.url || null, geometry: o.geometry || null,
     // NWS updates, continuations and extensions list the alerts they follow (not stored; used so a push isn't repeated).
     ...(o.refs && o.refs.length ? {refs: o.refs} : {}),
+    // How dangerous NWS says it is (nwsThreat); an update that raises it, or a later end time, is pushed again.
+    ...(o.threat ? {threat: o.threat, threat_why: o.threat_why || ''} : {}),
   };
 }
 
 // ---------- National Weather Service ----------
 // Push-worthy events: warnings that call for action now, plus hurricane and tropical storm watches.
 const NWS_PUSH = /^(Hurricane|Tropical Storm|Storm Surge|Extreme Wind|Tornado|Flash Flood|Tsunami) (Warning|Watch)$|^(Evacuation Immediate|Civil Emergency Message|Shelter In Place Warning|Law Enforcement Warning|Severe Thunderstorm Warning|Hurricane Local Statement)$/;
+// How dangerous a warning is, from the tags NWS puts on it, so an update that gets worse (a tornado confirmed on the
+// ground, a higher damage threat, a tornado emergency) can be told apart from a routine "still in effect" update.
+// 1 ordinary, 2 considerable storm damage, 3 tornado observed or destructive storm, 4 considerable (PDS), 5 emergency or catastrophic.
+const THREAT_NAMES = {1: '', 2: 'Damage threat raised', 3: 'Tornado confirmed', 4: 'Particularly dangerous', 5: 'Emergency'};
+function nwsThreat(p) {
+  const prm = p.parameters || {}, one = k => String((prm[k] || [])[0] || '').toUpperCase();
+  const text = `${p.headline || ''} ${(prm.NWSheadline || []).join(' ')} ${p.description || ''}`.toUpperCase();
+  let t = 1, why = '';
+  const up = (v, w) => { if (v > t) { t = v; why = w; } };
+  if (one('thunderstormDamageThreat') === 'CONSIDERABLE') up(2, 'Damage threat raised');
+  if (one('thunderstormDamageThreat') === 'DESTRUCTIVE') up(3, 'Destructive storm');
+  if (/OBSERVED/.test(one('tornadoDetection'))) up(3, 'Tornado confirmed');
+  if (one('tornadoDamageThreat') === 'CONSIDERABLE') up(4, 'Particularly dangerous tornado');
+  if (one('flashFloodDamageThreat') === 'CONSIDERABLE') up(4, 'Considerable flash flooding');
+  if (one('tornadoDamageThreat') === 'CATASTROPHIC' || /TORNADO EMERGENCY/.test(text)) up(5, 'Tornado emergency');
+  if (one('flashFloodDamageThreat') === 'CATASTROPHIC' || /FLASH FLOOD EMERGENCY/.test(text)) up(5, 'Flash flood emergency');
+  return {threat: t, why: why || THREAT_NAMES[t]};
+}
 const NWS_SEV = {Extreme: 'extreme', Severe: 'severe', Moderate: 'moderate', Minor: 'minor', Unknown: 'info'};
 function nwsNotice(f, place, cfg) {
   const p = f.properties || {};
   const text = `${p.headline || ''} ${p.description || ''} ${p.instruction || ''}`;
+  const th = nwsThreat(p);
   const evac = p.event === 'Evacuation Immediate' || (/Hurricane Local Statement|Civil Emergency/.test(p.event) && /\bevacuat/i.test(text) && zonesIn(text).length);
   return notice({
     notice_id: 'nws:' + String(p.id || f.id || '').replace(/^.*\//, ''), place_id: place, kind: evac ? 'evacuation' : 'weather',
@@ -97,6 +118,7 @@ function nwsNotice(f, place, cfg) {
     updated: iso(p.sent), status: p.messageType === 'Cancel' ? 'lifted' : 'active',
     url: `https://alerts.weather.gov/search?id=${encodeURIComponent(String(p.id || '').replace(/^.*\//, ''))}`, source_url: cfg.nws.url,
     refs: (p.references || []).map(r => r && r.identifier ? 'nws:' + String(r.identifier).replace(/^.*\//, '') : null).filter(Boolean),
+    threat: th.threat, threat_why: th.why,
   });
 }
 async function nws(place = 'fl-bay') {
@@ -505,6 +527,6 @@ function quietNow(now = Date.now(), tz = 'America/Chicago') {
 const SEV_RANK = {extreme: 0, severe: 1, moderate: 2, minor: 3, info: 4};
 const byUrgency = (a, b) => (SEV_RANK[a.severity] ?? 5) - (SEV_RANK[b.severity] ?? 5) || String(b.updated || b.issued || '').localeCompare(String(a.updated || a.issued || ''));
 
-module.exports = {SOURCES, placeConfig, plain, decode, clip, classify, zonesIn, parseRss, rssNotices, nwsNotice, nws, nwsRecent, alertCenters, newsFeeds,
+module.exports = {nwsThreat, SOURCES, placeConfig, plain, decode, clip, classify, zonesIn, parseRss, rssNotices, nwsNotice, nws, nwsRecent, alertCenters, newsFeeds,
   localTime, statusPages, statusPageText, statusPageNotice, fl511, fl511Notices, fl511Time, parseShelters, shelters, shelterNotices, zoneAt, geocode, zoneGeometry, parseCap, ipawsNotice, ipaws, readAll, staffAlerts, pushTopic, topicsFor, TOPICS, ALERT_TYPES, AREAS, LOCAL_KINDS, reaches, isUrgent, quietNow, DEFAULT_TOPICS,
   byUrgency, NWS_PUSH, NEWS_DAYS, slug, notice, get};
