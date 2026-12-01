@@ -1,7 +1,93 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "notices": [
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.6dc53fed68384a57a140ef25e380363197bafd4e.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Rip Current Statement issued December 1 at 1:39AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Dangerous rip currents. * WHERE...Walton, Bay, Gulf, and Franklin County Beaches. * WHEN...Through late tonight. * IMPACTS...Rip currents can sweep even the best swimmers away from shore into deeper water.",
+   "instruction": "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+   "severity": "moderate",
+   "event": "Rip Current Statement",
+   "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin",
+   "zones": null,
+   "issued": "2026-12-01T06:39:00.000Z",
+   "starts": "2026-12-01T06:39:00.000Z",
+   "ends": "2026-12-02T07:00:00.000Z",
+   "updated": "2026-12-01T06:39:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.6dc53fed68384a57a140ef25e380363197bafd4e.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-01T06:45:01.317561+00:00",
+   "last_seen": "2026-12-01T11:18:23.885Z",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
+    "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
+    "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.002.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "ipaws:2863542206207794",
+   "place_id": "fl-bay",
+   "kind": "safety",
+   "source": "200575,FDLE Alerts,FLDeptofLawEnforcement",
+   "source_type": "ipaws",
+   "gov_id": null,
+   "title": "Florida AMBER Alert Activation for Irene Rodriguez",
+   "summary": "A Florida AMBER Alert has been issued for Irene Rodriguez, a white-hispanic female, 13 years old, 5 feet 1 inch tall, 120 pounds, brown hair and brown eyes, last seen in the area of the 2000th block of Holmes Street in Tallahassee, Florida, who was last seen wearing a red t-shirt and black pants. Irene may go by the name \"Ava.\" She may be in the company of an adult male. They may be traveling in a silver Nissan SUV. They were last seen traveling northbound at the intersection of North Lake Bradford Road and Stuckey Avenue in the Tallahassee, Florida area.",
+   "instruction": "If you have any information on the whereabouts of this child please contact the Tallahassee Police Department at 850-606-5800 or 911. #FLAMBER.",
+   "severity": "extreme",
+   "event": "Child Abduction Emergency",
+   "area": "FLORIDA-ALL",
+   "zones": null,
+   "issued": "2026-12-01T03:06:06.000Z",
+   "starts": null,
+   "ends": "2026-12-01T05:06:06.000Z",
+   "updated": "2026-12-01T03:06:06.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://mepic.fdle.state.fl.us/Flyers/FlyerCust1pic.asp%3FID=531038",
+   "source_url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system",
+   "first_seen": "2026-12-01T03:10:01.30891+00:00",
+   "last_seen": "2026-12-01T05:05:09.408052+00:00"
+  },
+  {
+   "notice_id": "fl511:991324",
+   "place_id": "fl-bay",
+   "kind": "road",
+   "source": "FL511 (Florida Department of Transportation)",
+   "source_type": "fl511",
+   "gov_id": null,
+   "title": "US-98: incident (Eastbound)",
+   "summary": "Crash in Bay County on US-98 East, at Hathaway Bridge. Right shoulder blocked. Last updated at 10:35 PM.",
+   "instruction": null,
+   "severity": "minor",
+   "event": "Incident",
+   "area": "Right shoulder blocked",
+   "zones": null,
+   "issued": "2026-11-30T22:30",
+   "starts": "2026-11-30T22:30",
+   "ends": null,
+   "updated": "2026-11-30T22:35",
+   "status": "ended",
+   "full_closure": false,
+   "roadway": "US-98",
+   "url": "https://fl511.com/",
+   "source_url": "https://fl511.com/",
+   "first_seen": "2026-12-01T03:40:01.520953+00:00",
+   "last_seen": "2026-12-01T04:00:09.409275+00:00"
+  },
   {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
    "place_id": "fl-bay",
@@ -20,13 +106,13 @@
    "starts": "2026-11-30T16:40:00.000Z",
    "ends": "2026-12-02T07:00:00.000Z",
    "updated": "2026-11-30T16:40:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-11-30T16:45:01.343295+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T06:40:01.213734+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
@@ -539,7 +625,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "first_seen": "2026-11-28T19:30:01.194526+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -715,7 +801,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -1270,7 +1356,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -1351,7 +1437,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=704",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-10-30T16:50:03.082394+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -1378,7 +1464,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -2928,7 +3014,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -2955,7 +3041,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   },
   {
@@ -2982,7 +3068,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T01:49:25.287Z",
+   "last_seen": "2026-12-01T11:18:23.885Z",
    "geometry": null
   }
  ]

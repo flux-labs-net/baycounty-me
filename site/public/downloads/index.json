@@ -8961,7 +8961,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 163,
+   "rows": 170,
    "columns": [
     {
      "name": "place_id",
@@ -9668,7 +9668,8 @@
       "2026-10-27T16:01:00+00:00",
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
-      "2026-11-30T16:39:00+00:00"
+      "2026-11-30T16:39:00+00:00",
+      "2026-12-01T06:24:00+00:00"
      ]
     },
     {
@@ -9676,10 +9677,10 @@
      "type": "string",
      "values": [
       "Friday",
-      "Rest Of Today",
       "Rip Current Statement",
+      "Saturday",
       "Thursday",
-      "Tuesday",
+      "Today",
       "Wednesday"
      ]
     },
@@ -9717,8 +9718,8 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 1 foot",
       "Around 2 feet",
-      "Around 3 feet",
       "around 1 foot"
      ]
     },
@@ -9733,14 +9734,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "65 degrees"
+      "66 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Partly sunny",
+      "Mostly sunny",
       "Sunny"
      ]
     },
@@ -9748,15 +9749,15 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 60s",
-      "In the mid 60s"
+      "In the mid 60s",
+      "In the upper 60s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds 10 to 15 mph",
+      "East winds 5 to 10 mph",
       "Northeast winds 5 to 10 mph"
      ]
     },
@@ -9764,7 +9765,6 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:19 AM",
       "7:21 AM"
      ]
     },
@@ -9779,15 +9779,15 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A high risk of rip currents continues today and Tuesday as surf heights will remain elevated at 3-5 feet today and around 2 feet Tuesday. Mostly cloudy and cool today with more sun Tuesday with a warming trend commencing mid to late week. Surf conditions will improve mid week ahead of the next low pressure system and a return to high risk conditions late week as winds strengthen in the Gulf waters and surf heights build as a result.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph.",
-      "High rip current risk*. Partly sunny. Highs in the lower 70s. East winds around 15 mph.",
+      "Despite sunny skies and northeast winds, a high risk of rip currents will continue today. Surf conditions improve for Wednesday and Thursday before increasing onshore winds develop with a high risk of rip currents towards the weekend.",
+      "High rip current risk*. Partly sunny. Highs in the lower 70s. South winds around 5 mph.",
+      "High rip current risk*. Partly sunny. Showers likely and a chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 60s. East winds around 5 mph.",
+      "Moderate rip current risk*. Surf height around 1 foot. Mostly cloudy. Highs around 70. East winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued November 30 at 11:40AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 1 at 1:39AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9799,7 +9799,7 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-11-30T11:40:00-05:00"
+      "2026-12-01T01:39:00-05:00"
      ]
     },
     {
@@ -9817,11 +9817,12 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dc53fed68384a57a140ef25e380363197bafd4e.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
+      "https://api.weather.gov/products/c368b8de-3427-41b9-ae97-4516eb13a1c2",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12488,7 +12489,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-30"
+      "2026-12-01"
      ]
     },
     {
@@ -12637,7 +12638,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 107,
+   "rows": 110,
    "columns": [
     {
      "name": "notice_id",
@@ -12719,6 +12720,7 @@
       "If driving, slow down, use your headlights, and leave plenty of distance ahead of you.",
       "If outdoors, consider seeking shelter inside a building.",
       "If you have any information on the whereabouts of this child please contact the New Smyrna Beach Police Department at 386-424-2000 or 911. #FLAMBER.",
+      "If you have any information on the whereabouts of this child please contact the Tallahassee Police Department at 850-606-5800 or 911. #FLAMBER.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
@@ -14127,7 +14129,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 70,
+   "rows": 83,
    "columns": [
     {
      "name": "place_id",
@@ -14178,36 +14180,7 @@
     },
     {
      "name": "department",
-     "type": "string",
-     "values": [
-      "A Gary Walsingham Academy",
-      "Bay District Schools",
-      "Cedar Grove Elem School",
-      "Deane Bozeman School",
-      "Deer Point Elem School",
-      "Development Services",
-      "District Safety & Security",
-      "ESE & Pre-K Services",
-      "Emergency Services",
-      "Government Center",
-      "Hutchison Beach Elem School",
-      "Logistics",
-      "Lynn Haven Elem School",
-      "Maintenance-Redmon Warehouse",
-      "Northside Elem School",
-      "Oscar Patterson Academy",
-      "Parks, Culture & Recreation",
-      "Personnel & Risk",
-      "Police",
-      "Police - Non-Sworn",
-      "Public Utilities",
-      "Public Works",
-      "Star Ave - FIRE/EMS- Sta.15",
-      "Steelfield Road Landfill",
-      "Substitute Employees",
-      "Surfside Middle School",
-      "Thomas Dr-FIRE/EMS"
-     ]
+     "type": "string"
     },
     {
      "name": "job_type",
@@ -14259,11 +14232,12 @@
       "2026-11-09",
       "2026-11-12",
       "2026-11-17",
+      "2026-11-18",
       "2026-11-20",
       "2026-11-21",
+      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30"
@@ -14296,15 +14270,18 @@
       "2026-10-30",
       "2026-11-03",
       "2026-11-09",
+      "2026-11-12",
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
+      "2026-11-18",
       "2026-11-19",
       "2026-11-21",
       "2026-11-22",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
      ]
     },
     {
