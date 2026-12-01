@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:19:19+00:00",
+ "generated": "2026-12-01T01:53:13+00:00",
  "note": "Agenda items read from posted agendas by a Claude model (data/agendas/extract_agendas.py). Amounts are the largest dollar figure printed on the item, not necessarily spending. Check the agenda itself before relying on an item.",
  "items": [
   {
@@ -160,6 +160,60 @@
    "parties": [],
    "addresses": [],
    "url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3189,plainText=false)"
+  },
+  {
+   "board": "lh-planning",
+   "body": "Lynn Haven Planning Commission",
+   "gov": "lh",
+   "date": "2026-12-01",
+   "meeting": "Planning Commission",
+   "number": "2a",
+   "section": "MINUTES OF PREVIOUS MEETING",
+   "title": "Approve minutes of previous meeting dated 11/3/26",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)"
+  },
+  {
+   "board": "lh-planning",
+   "body": "Lynn Haven Planning Commission",
+   "gov": "lh",
+   "date": "2026-12-01",
+   "meeting": "Planning Commission",
+   "number": "3a",
+   "section": "CONTINUATION OF PUBLIC HEARING",
+   "title": "Nature Walk Large Scale Future Land Use Map Amendment",
+   "summary": "Owners First Links Ink and Greenfield Village, LLC request changing the Future Land Use Map from Recreation/Open Space to Low Density Residential on two parcels.",
+   "kind": "rezoning_land_use",
+   "amount": null,
+   "parties": [
+    "Greenfield Village, LLC"
+   ],
+   "addresses": [
+    "11281-000-000",
+    "11281-010-000",
+    "Lakeview Terrace and Highway 390"
+   ],
+   "url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)"
+  },
+  {
+   "board": "lh-planning",
+   "body": "Lynn Haven Planning Commission",
+   "gov": "lh",
+   "date": "2026-12-01",
+   "meeting": "Planning Commission",
+   "number": "4a",
+   "section": "REVIEW OF ULDC SECTIONS 10.00.00 AND 4.00.00 AMENDMENTS",
+   "title": "5th Draft ORD Admin Plat approval 11.02.26",
+   "summary": null,
+   "kind": "ordinance",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)"
   },
   {
    "board": "lh",
@@ -18750,9 +18804,7 @@
    "summary": null,
    "kind": "other",
    "amount": null,
-   "parties": [
-    "Panama City Community Redevelopment Agency"
-   ],
+   "parties": [],
    "addresses": [],
    "url": "https://www.panamacity.gov/AgendaCenter/ViewFile/Agenda/_12012026-927"
   },
@@ -18768,9 +18820,7 @@
    "summary": null,
    "kind": "other",
    "amount": null,
-   "parties": [
-    "Panama City Community Redevelopment Agency"
-   ],
+   "parties": [],
    "addresses": [],
    "url": "https://www.panamacity.gov/AgendaCenter/ViewFile/Agenda/_12012026-927"
   },
@@ -18783,7 +18833,7 @@
    "number": "9",
    "section": null,
    "title": "Approval Of An Amendment To The Redevelopment Site Preparation (RSP) Grant Program",
-   "summary": "The agenda lists documents on modifying the individual project award cap language in the RSP grant program.",
+   "summary": null,
    "kind": "grant",
    "amount": null,
    "parties": [],
@@ -18820,7 +18870,7 @@
    "number": "11",
    "section": null,
    "title": "Approval And Authorization To Execute A Redevelopment Site Preparation (RSP) Grant Agreement With Chautauqua Charter School, Inc.",
-   "summary": "Grant for eligible site preparation costs at Magnolia Avenue within the Downtown North CRA District, in an amount to be determined by the CRA Board up to the requested amount.",
+   "summary": "Grant in an amount to be determined by the CRA Board, up to the requested amount, for eligible site preparation costs at Magnolia Avenue within the Downtown North CRA District.",
    "kind": "grant",
    "amount": 30875.0,
    "parties": [
@@ -18845,8 +18895,7 @@
    "kind": "contract",
    "amount": null,
    "parties": [
-    "World Changers Organization (WCO)",
-    "Panama City Community Redevelopment Agency"
+    "World Changers Organization (WCO)"
    ],
    "addresses": [],
    "url": "https://www.panamacity.gov/AgendaCenter/ViewFile/Agenda/_12012026-927"
