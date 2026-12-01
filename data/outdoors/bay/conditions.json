@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-11-30T11:17:15+00:00",
- "issued": "2026-11-30T07:13:00+00:00",
- "product_url": "https://api.weather.gov/products/cfeac81b-d340-45d6-9f5c-a7203813b280",
+ "fetched_at": "2026-12-01T00:15:03+00:00",
+ "issued": "2026-11-30T16:39:00+00:00",
+ "product_url": "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
- "flag": null,
+ "flag": "Red",
  "outlook": "A high risk of rip currents continues today and Tuesday as surf heights will remain elevated at 3-5 feet today and around 2 feet Tuesday. Mostly cloudy and cool today with more sun Tuesday with a warming trend commencing mid to late week. Surf conditions will improve mid week ahead of the next low pressure system and a return to high risk conditions late week as winds strengthen in the Gulf waters and surf heights build as a result.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "High",
-   "surf_height": "Around 4 feet",
+   "surf_height": "Around 3 feet",
    "uv_index": "Moderate",
-   "water_temperature": "66 degrees",
-   "weather": "Mostly cloudy",
+   "water_temperature": "65 degrees",
+   "weather": "Partly sunny",
    "high_temperature": "In the lower 60s",
    "winds": "North winds 10 to 15 mph",
    "sunrise": "7:19 AM",
@@ -77,10 +77,10 @@
  "alerts": [
   {
    "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued November 30 at 2:05AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
-   "starts": "2026-11-30T02:05:00-05:00",
+   "headline": "Rip Current Statement issued November 30 at 11:40AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+   "starts": "2026-11-30T11:40:00-05:00",
    "ends": "2026-12-02T02:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2"
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1"
   }
  ],
  "flag_history": [
@@ -101,6 +101,12 @@
    "flag": "Yellow",
    "issued": "2026-11-24T16:19:00+00:00",
    "source_url": "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab"
+  },
+  {
+   "date": "2026-11-30",
+   "flag": "Red",
+   "issued": "2026-11-30T16:39:00+00:00",
+   "source_url": "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc"
   }
  ]
 }

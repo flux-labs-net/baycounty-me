@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "source": "Bay County Supervisor of Elections campaign finance system (VoterFocus), https://www.voterfocus.com/ws/WScand/candidate_pr.php?c=Bay, embedded at https://www.bayvotesfl.gov/candidates/candidate-committee-finances/. Reporting groups: 2026 Primary/General Election (el=35), 2026 Municipal Super Tuesday (el=36), Lynn Haven Recall 1/20/2026 (el=34). Per-candidate itemized CSV export: https://www.voterfocus.com/CampaignFinance/export.php?op=CFINANCE&cand_id={id}&dhc=0&county=bay",
  "field_notes": {
   "total_raised": "SOE monetary contributions plus SOE in-kind contributions. Monetary includes candidate loans and bank interest as filed.",
@@ -1411,19 +1411,19 @@
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "election_id": 35,
    "party": "Nonpartisan",
-   "soe_status": "Active - Elected",
+   "soe_status": "Inactive - Elected",
    "soe_campaign_name": "Jamie Kirkland (NON)",
    "cand_id": 732,
    "report_url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?op=cv&e=35&c=bay&ca=732&rellevel=4&committee=N",
    "export_url": "https://www.voterfocus.com/CampaignFinance/export.php?op=CFINANCE&cand_id=732&dhc=0&county=bay",
-   "latest_report": "G6 / period 2026-10-17 to 2026-10-29 / due 2026-10-30",
-   "through": "2026-10-29",
+   "latest_report": "TRG / period 2026-10-30 to 2027-02-01 / due 2027-02-01",
+   "through": "2027-02-01",
    "total_raised": 302.23,
    "monetary": 0.0,
    "in_kind": 302.23,
    "loans": 0.0,
    "total_spent": 0.0,
-   "cash_on_hand_estimate": 0.0,
+   "cash_on_hand_estimate": null,
    "n_contributions": 2,
    "from_individuals": {
     "count": 1,
@@ -1480,7 +1480,9 @@
    ],
    "top_expenditures": [],
    "reconciliation": "itemized matches summary",
-   "notes": []
+   "notes": [
+    "Campaign filed a termination report (TRG); account is closed."
+   ]
   },
   {
    "name": "Shannon Aufdencamp",
@@ -1720,7 +1722,7 @@
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "election_id": 35,
    "party": "Nonpartisan",
-   "soe_status": "Active - Elected",
+   "soe_status": "Inactive - Elected",
    "soe_campaign_name": "Alyssa Finneyfrock (NON)",
    "cand_id": 746,
    "report_url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?op=cv&e=35&c=bay&ca=746&rellevel=4&committee=N",
@@ -1791,7 +1793,7 @@
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "election_id": 35,
    "party": "Nonpartisan",
-   "soe_status": "Active - Defeated",
+   "soe_status": "Inactive - Defeated",
    "soe_campaign_name": "Greg Porta (NON)",
    "cand_id": 744,
    "report_url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?op=cv&e=35&c=bay&ca=744&rellevel=4&committee=N",
@@ -1862,7 +1864,7 @@
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "election_id": 35,
    "party": "Nonpartisan",
-   "soe_status": "Active - Defeated",
+   "soe_status": "Inactive - Defeated",
    "soe_campaign_name": "Kenneth Black (NON)",
    "cand_id": 741,
    "report_url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?op=cv&e=35&c=bay&ca=741&rellevel=4&committee=N",
@@ -2004,7 +2006,7 @@
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "election_id": 35,
    "party": "Nonpartisan",
-   "soe_status": "Active - Elected",
+   "soe_status": "Inactive - Elected",
    "soe_campaign_name": "Tim Rosson (NON)",
    "cand_id": 747,
    "report_url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?op=cv&e=35&c=bay&ca=747&rellevel=4&committee=N",

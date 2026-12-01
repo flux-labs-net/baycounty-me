@@ -3,6 +3,39 @@
  "checked": "2026-11-30",
  "notices": [
   {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Rip Current Statement issued November 30 at 11:40AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Dangerous rip currents. * WHERE...Walton, Bay, and Gulf County Beaches. * WHEN...Through late Tuesday night. * IMPACTS...Rip currents can sweep even the best swimmers away from shore into deeper water.",
+   "instruction": "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+   "severity": "moderate",
+   "event": "Rip Current Statement",
+   "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin",
+   "zones": null,
+   "issued": "2026-11-30T16:40:00.000Z",
+   "starts": "2026-11-30T16:40:00.000Z",
+   "ends": "2026-12-02T07:00:00.000Z",
+   "updated": "2026-11-30T16:40:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-11-30T16:45:01.343295+00:00",
+   "last_seen": "2026-12-01T00:15:20.563Z",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
+    "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.002.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -20,13 +53,13 @@
    "starts": "2026-11-30T07:05:00.000Z",
    "ends": "2026-12-02T07:00:00.000Z",
    "updated": "2026-11-30T07:05:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-11-30T07:10:01.232234+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-11-30T16:40:01.373151+00:00",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -506,7 +539,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "first_seen": "2026-11-28T19:30:01.194526+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -682,7 +715,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -1237,7 +1270,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -1318,7 +1351,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=704",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-10-30T16:50:03.082394+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -1345,7 +1378,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -2895,7 +2928,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -2922,7 +2955,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   },
   {
@@ -2949,7 +2982,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-11-30T11:17:29.380Z",
+   "last_seen": "2026-12-01T00:15:20.563Z",
    "geometry": null
   }
  ]

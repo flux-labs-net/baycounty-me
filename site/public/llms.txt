@@ -62,9 +62,6 @@ Run by Flux Labs (https://fluxlabs.net/), a managed IT services company in Panam
 - [Shared owners](https://baycounty.me/connections/shared-owners): Companies with a shared owner giving to one candidate
 - [Nonprofits](https://baycounty.me/connections/nonprofits): Public money, and officials on their boards
 - [Chambers of commerce](https://baycounty.me/chambers): Boards, events and public money
-
-## Elections
-
 - [2026 Elections](https://baycounty.me/elections): Who's running, their platforms and money
 - [Where and when to vote](https://baycounty.me/elections/voting): Dates, polling places and your ballot
 - [Election results](https://baycounty.me/elections/results): Every contest since 2016

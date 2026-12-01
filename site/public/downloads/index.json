@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -6454,7 +6454,7 @@
    "id": "business-officers",
    "title": "Business officers",
    "description": "Officers, managers, members and the registered agent of each registered business that has a profile on BayCounty.me (a company paid by a local government, a campaign donor, a federal contractor, a restaurant license holder and others), as filed with the Florida Division of Corporations (Sunbiz). One row per person or company and title; names and titles only, never addresses. officer_entity_id links an officer who already has a profile tied to that business (a nonprofit board member or a business owner who gave to a campaign); entity_id is the business's profile.",
-   "rows": 13566,
+   "rows": 13569,
    "columns": [
     {
      "name": "place_id",
@@ -7687,7 +7687,6 @@
      "values": [
       "About & data",
       "Dinero público",
-      "Elections",
       "Get involved",
       "Glosario",
       "Inicio",
@@ -7707,7 +7706,6 @@
      "type": "string",
      "values": [
       "Day-to-day in the county",
-      "Nov 3: who's running and where to vote",
       "Show up, ask, help",
       "Sources, downloads and help",
       "What you pay, where it goes",
@@ -8963,7 +8961,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 163,
+   "rows": 164,
    "columns": [
     {
      "name": "place_id",
@@ -9647,7 +9645,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -9670,7 +9668,7 @@
       "2026-10-27T16:01:00+00:00",
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
-      "2026-11-30T07:13:00+00:00"
+      "2026-11-30T16:39:00+00:00"
      ]
     },
     {
@@ -9678,9 +9676,9 @@
      "type": "string",
      "values": [
       "Friday",
+      "Rest Of Today",
       "Rip Current Statement",
       "Thursday",
-      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9720,7 +9718,7 @@
      "type": "string",
      "values": [
       "Around 2 feet",
-      "Around 4 feet",
+      "Around 3 feet",
       "around 1 foot"
      ]
     },
@@ -9735,14 +9733,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "66 degrees"
+      "65 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy",
+      "Partly sunny",
       "Sunny"
      ]
     },
@@ -9789,7 +9787,7 @@
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 60s. East winds around 5 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued November 30 at 2:05AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued November 30 at 11:40AM EST until December 2 at 2:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9800,7 +9798,8 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30T02:05:00-05:00"
+      "2026-11-30",
+      "2026-11-30T11:40:00-05:00"
      ]
     },
     {
@@ -9818,11 +9817,11 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.481d5c64e5ba88e9c193e42d02faedd889effee7.001.2",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
-      "https://api.weather.gov/products/cfeac81b-d340-45d6-9f5c-a7203813b280",
+      "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12638,7 +12637,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 106,
+   "rows": 107,
    "columns": [
     {
      "name": "notice_id",
@@ -13842,7 +13841,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 158,
+   "rows": 164,
    "columns": [
     {
      "name": "place_id",
@@ -14050,6 +14049,7 @@
       "ryan.fowler@atkinsrealis.com",
       "sbs@panhandleengineering.com",
       "smoneyham@portpcfl.com",
+      "sware@panamacity.gov",
       "t.brunson@mexicobeachfl.gov",
       "vab@baycoclerk.com",
       "ward@pcbfl.gov; allison.marshall@pcbfl.gov"
@@ -14086,7 +14086,8 @@
       "(850) 872-3000; (850) 872-3010",
       "(850) 872-3020",
       "(850) 872-3021",
-      "(850) 872-3070"
+      "(850) 872-3070",
+      "(850) 872-7230"
      ]
     },
     {
@@ -14126,7 +14127,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 104,
+   "rows": 68,
    "columns": [
     {
      "name": "place_id",
@@ -14177,7 +14178,35 @@
     },
     {
      "name": "department",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "A Gary Walsingham Academy",
+      "Bay District Schools",
+      "Cedar Grove Elem School",
+      "Deane Bozeman School",
+      "Deer Point Elem School",
+      "Development Services",
+      "ESE & Pre-K Services",
+      "Emergency Services",
+      "Government Center",
+      "Hutchison Beach Elem School",
+      "Logistics",
+      "Lynn Haven Elem School",
+      "Maintenance-Redmon Warehouse",
+      "Northside Elem School",
+      "Oscar Patterson Academy",
+      "Parks, Culture & Recreation",
+      "Personnel & Risk",
+      "Police",
+      "Police - Non-Sworn",
+      "Public Utilities",
+      "Public Works",
+      "Star Ave - FIRE/EMS- Sta.15",
+      "Steelfield Road Landfill",
+      "Substitute Employees",
+      "Surfside Middle School",
+      "Thomas Dr-FIRE/EMS"
+     ]
     },
     {
      "name": "job_type",
@@ -14190,7 +14219,6 @@
       "Licensed",
       "Part time",
       "Part-Time",
-      "Safety officers",
       "Substitutes",
       "Support"
      ]
@@ -14214,13 +14242,34 @@
     },
     {
      "name": "posted",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-06-13",
+      "2026-06-18",
+      "2026-07-13",
+      "2026-07-17",
+      "2026-09-14",
+      "2026-09-28",
+      "2026-09-29",
+      "2026-09-30",
+      "2026-10-28",
+      "2026-11-01",
+      "2026-11-09",
+      "2026-11-17",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+     ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-11-30",
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
@@ -14240,21 +14289,12 @@
      "type": "string",
      "values": [
       "2026-10-27",
-      "2026-10-28",
       "2026-10-30",
       "2026-11-03",
-      "2026-11-04",
-      "2026-11-08",
       "2026-11-09",
-      "2026-11-10",
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
-      "2026-11-18",
       "2026-11-19",
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-24",
@@ -14351,7 +14391,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-11-30"
+      "2026-12-01"
      ]
     }
    ],
@@ -15729,7 +15769,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 36,
+   "rows": 35,
    "columns": [
     {
      "name": "place_id",
@@ -15798,7 +15838,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-11-30T17:00:00",
       "2026-11-30T18:30:00",
       "2026-12-01T10:30:00",
       "2026-12-01T11:00:00",
@@ -17212,8 +17251,8 @@
       "FY2025 for most governments; FY2024 for Bay County, City of Panama City",
       "FY2026 through July 2026 (10 months)",
       "FY2027 (Oct 1, 2026 to Sept 30, 2027)",
-      "Jan to Aug 2026 for every agency; some through Nov",
       "Jan to Sep 2026",
+      "Jan to Sep 2026 for every agency; some through Nov",
       "Oct 31, 2025",
       "State FY2025 (July 2024 to June 2025)",
       "Updated every day"
@@ -17553,7 +17592,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-11-30"
+      "2026-12-01"
      ]
     },
     {
@@ -18360,7 +18399,7 @@
    "id": "bid-trail",
    "title": "Bids from notice to award",
    "description": "Each bid or proposal request in the public notices, followed by its bid number to the recorded votes and contract records (awards, change orders, emergency purchases) at the same government that carry the same number: one row per step (stage notice, vote, award, change order), oldest notice last.",
-   "rows": 23,
+   "rows": 24,
    "columns": [
     {
      "name": "place_id",
@@ -18435,7 +18474,8 @@
       "2026-11-12",
       "2026-11-16",
       "2026-11-17",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-30"
      ]
     },
     {
@@ -18458,7 +18498,8 @@
       "2026-12-07",
       "2026-12-09",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2027-01-04"
      ]
     },
     {
@@ -18486,7 +18527,8 @@
       "RFQ 27-07: Design of (2) Booster Stations and (2) 5MG Prestressed Concrete Ground Storage Tanks",
       "RFQ PCB27-09: EMERGENCY UTILITY REPAIR PROGRAM on the package",
       "Request for Proposal Number: PC27-018",
-      "Request for Proposal PC27-016: Residential Lot Disposition Program"
+      "Request for Proposal PC27-016: Residential Lot Disposition Program",
+      "SECTION 00 11 13 – ADVERTISEMENT OF INVITATION TO BID PC27-001 4399-019-R & M0145 Generator…"
      ]
     },
     {
@@ -18520,7 +18562,8 @@
       "2026-11-12",
       "2026-11-16",
       "2026-11-17",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-30"
      ]
     },
     {
@@ -20534,7 +20577,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-30"
+      "2026-12-01"
      ]
     },
     {
@@ -20609,7 +20652,7 @@
      "name": "next_agenda_url",
      "type": "string",
      "values": [
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3189,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232",
       "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12012026-432"
      ]
@@ -20768,7 +20811,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-11-30"
+      "2026-12-01"
      ]
     },
     {
@@ -20901,7 +20944,7 @@
       "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1957",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1151,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1160,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3189,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/November-17-2026-City-Council-Meeting-Agenda.pdf",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=422",
@@ -20925,7 +20968,7 @@
       "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1957&compileOutputType=1",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1152,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1161,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3190,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3192,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/November-17-2026-City-Council-Agenda-Packet.pdf",
       "https://www.panamacity.gov/AgendaCenter/ViewFile/Agenda/_10132026-912?packet=true",
