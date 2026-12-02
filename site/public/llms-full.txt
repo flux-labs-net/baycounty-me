@@ -2440,7 +2440,7 @@ CSV: https://baycounty.me/downloads/charity-registrations.csv · JSON: https://b
 
 ### Business officers (business-officers)
 Officers, managers, members and the registered agent of each registered business that has a profile on BayCounty.me (a company paid by a local government, a campaign donor, a federal contractor, a restaurant license holder and others), as filed with the Florida Division of Corporations (Sunbiz). One row per person or company and title; names and titles only, never addresses. officer_entity_id links an officer who already has a profile tied to that business (a nonprofit board member or a business owner who gave to a campaign); entity_id is the business's profile.
-Rows: 13,569. Columns: place_id, entity_id, sunbiz_doc_number, business, business_status, officer, title, officer_kind, officer_entity_id, source_url, gov_id
+Rows: 13,573. Columns: place_id, entity_id, sunbiz_doc_number, business, business_status, officer, title, officer_kind, officer_entity_id, source_url, gov_id
 CSV: https://baycounty.me/downloads/business-officers.csv · JSON: https://baycounty.me/downloads/business-officers.json
 
 ### Campaign gifts from business owners (owner-gifts)
@@ -2450,12 +2450,12 @@ CSV: https://baycounty.me/downloads/owner-gifts.csv · JSON: https://baycounty.m
 
 ### Profiles: people, companies and organizations (entity-profiles)
 Every company, elected official, candidate, nonprofit, nonprofit board member, registered business, committee and government named in BayCounty.me records, one row each, with its profile page and how many documented connections it has. entity_id (kind:key) joins entity-connections. Board members are named as their nonprofits' public filings list them; individual campaign donors are included only when they run a registered business (owner-gifts).
-Rows: 16,720. Columns: entity_id, kind, kind_label, name, subtitle, page_url, aliases, connections, amount_received, amount_given, gov_id, county, source_url
+Rows: 16,721. Columns: entity_id, kind, kind_label, name, subtitle, page_url, aliases, connections, amount_received, amount_given, gov_id, county, source_url
 CSV: https://baycounty.me/downloads/entity-profiles.csv · JSON: https://baycounty.me/downloads/entity-profiles.json
 
 ### Connections between people, companies and organizations (entity-connections)
 Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.
-Rows: 22,849. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
+Rows: 22,850. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
 CSV: https://baycounty.me/downloads/entity-connections.csv · JSON: https://baycounty.me/downloads/entity-connections.json
 
 ### Officeholders by year (officeholder-terms)
@@ -2628,11 +2628,6 @@ The school district's calendar as posted on its website: first and last day, hol
 Rows: 25. Columns: place_id, event_id, title, kind, starts, ends, all_day, venue, school_year, source_url, gov_id
 CSV: https://baycounty.me/downloads/school-calendar.csv · JSON: https://baycounty.me/downloads/school-calendar.json
 
-### School attendance zones (school-zones)
-The school district's attendance zones (which elementary, middle and high school serves each part of the county), from the county GIS server, one row per zone with the school it feeds (school_id), area in square miles, the county's last edit date and the zone's shape as GeoJSON (geometry, longitude/latitude, simplified to about 40 meters). mou_area marks zones the county map labels MOU (covered by a separate agreement). Choice, magnet and charter schools take students from outside their zone.
-Rows: 36. Columns: place_id, zone_id, level, zone_name, school_id, school, mou_area, pieces, area_sq_mi, last_edited, geometry, source_url, gov_id
-CSV: https://baycounty.me/downloads/school-zones.csv · JSON: https://baycounty.me/downloads/school-zones.json
-
 ### Hurricane evacuation zones (evacuation-zones)
 Bay County's hurricane evacuation zones A to D, in the order they are usually called: where each zone is, when it is ordered and what to do, with each zone's shape (geometry, GeoJSON in WGS84, simplified to about 300 m; the county map is the authority). Look up the zone for an address at /api/v1/evacuation-zone.
 Rows: 4. Columns: place_id, zone, sort_order, color, where_it_is, when_ordered, plain, zone_edited, geometry, map_url, layer_url, as_of, source_url, gov_id
@@ -2755,12 +2750,12 @@ CSV: https://baycounty.me/downloads/military-news.csv · JSON: https://baycounty
 
 ### Federal contracts to local companies (federal-contracts)
 Every federal contract with money obligated since 2016 to a company whose business address is in the county, from USAspending.gov: recipient (as registered in SAM.gov, with its city, never its street address), the agency and branch that signed it, what it buys (description, industry and product codes), start and end dates, and obligated, the money obligated from 2016 on (modifications and cuts included, so it can be negative). award_amount is USAspending's lifetime total, which can include earlier years. defense is true for Department of Defense contracts. recipient_entity_id links to the company's profile; recipient_match says how it was joined to other records (blank: by its own name only).
-Rows: 6,427. Columns: place_id, award_key, award_id, recipient, recipient_uei, recipient_city, recipient_entity_id, recipient_url, recipient_match, agency, sub_agency, agency_entity_id, defense, award_type, description, naics, naics_description, psc, psc_description, start_date, end_date, first_action_date, last_action_date, actions, obligated, award_amount, performance_city, performance_county, performance_state, source_url, gov_id
+Rows: 6,465. Columns: place_id, award_key, award_id, recipient, recipient_uei, recipient_city, recipient_entity_id, recipient_url, recipient_match, agency, sub_agency, agency_entity_id, defense, award_type, description, naics, naics_description, psc, psc_description, start_date, end_date, first_action_date, last_action_date, actions, obligated, award_amount, performance_city, performance_county, performance_state, source_url, gov_id
 CSV: https://baycounty.me/downloads/federal-contracts.csv · JSON: https://baycounty.me/downloads/federal-contracts.json
 
 ### Federal contracts to local companies by year (federal-contract-years)
 Money obligated each calendar year since 2016 on federal contracts to companies based in the county, per company and signing agency, from USAspending.gov contract transactions: obligated dollars, number of contract actions and number of contracts.
-Rows: 1,431. Columns: place_id, year, recipient, recipient_entity_id, recipient_url, agency, sub_agency, agency_entity_id, defense, obligated, actions, awards, source_url, gov_id
+Rows: 1,437. Columns: place_id, year, recipient, recipient_entity_id, recipient_url, agency, sub_agency, agency_entity_id, defense, obligated, actions, awards, source_url, gov_id
 CSV: https://baycounty.me/downloads/federal-contract-years.csv · JSON: https://baycounty.me/downloads/federal-contract-years.json
 
 ### Tax districts (tax-districts)

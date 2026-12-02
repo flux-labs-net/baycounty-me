@@ -1353,7 +1353,6 @@
       "Pending Insurance Closeout Review",
       "Pending Large Project Review",
       "Pending Project Closeout Initial Review",
-      "Pending Recipient Closeout Review",
       "Pending Recipient Final Review",
       "Pending Scope and Cost Development",
       "Project Closed Out"
@@ -6454,7 +6453,7 @@
    "id": "business-officers",
    "title": "Business officers",
    "description": "Officers, managers, members and the registered agent of each registered business that has a profile on BayCounty.me (a company paid by a local government, a campaign donor, a federal contractor, a restaurant license holder and others), as filed with the Florida Division of Corporations (Sunbiz). One row per person or company and title; names and titles only, never addresses. officer_entity_id links an officer who already has a profile tied to that business (a nonprofit board member or a business owner who gave to a campaign); entity_id is the business's profile.",
-   "rows": 13569,
+   "rows": 13573,
    "columns": [
     {
      "name": "place_id",
@@ -6642,7 +6641,7 @@
    "id": "entity-profiles",
    "title": "Profiles: people, companies and organizations",
    "description": "Every company, elected official, candidate, nonprofit, nonprofit board member, registered business, committee and government named in BayCounty.me records, one row each, with its profile page and how many documented connections it has. entity_id (kind:key) joins entity-connections. Board members are named as their nonprofits' public filings list them; individual campaign donors are included only when they run a registered business (owner-gifts).",
-   "rows": 16720,
+   "rows": 16721,
    "columns": [
     {
      "name": "entity_id",
@@ -6760,7 +6759,7 @@
    "id": "entity-connections",
    "title": "Connections between people, companies and organizations",
    "description": "Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.",
-   "rows": 22849,
+   "rows": 22850,
    "columns": [
     {
      "name": "link_id",
@@ -10719,7 +10718,7 @@
       "2023",
       "2024",
       "2025",
-      "Jan to Sep 2026"
+      "Jan to Oct 2026"
      ]
     },
     {
@@ -10800,7 +10799,7 @@
       "https://www2.census.gov/econ/bps/County/co2023a.txt",
       "https://www2.census.gov/econ/bps/County/co2024a.txt",
       "https://www2.census.gov/econ/bps/County/co2025a.txt",
-      "https://www2.census.gov/econ/bps/County/co2609y.txt",
+      "https://www2.census.gov/econ/bps/County/co2610y.txt",
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2016a.txt",
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2017a.txt",
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2018a.txt",
@@ -10811,7 +10810,7 @@
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2023a.txt",
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2024a.txt",
       "https://www2.census.gov/econ/bps/Place/South%20Region/so2025a.txt",
-      "https://www2.census.gov/econ/bps/Place/South%20Region/so2609y.txt"
+      "https://www2.census.gov/econ/bps/Place/South%20Region/so2610y.txt"
      ]
     },
     {
@@ -11398,15 +11397,7 @@
     },
     {
      "name": "zoned_levels",
-     "type": "string",
-     "values": [
-      "Elementary",
-      "Elementary, Middle",
-      "Elementary, Middle, High",
-      "High",
-      "Middle",
-      "Middle, High"
-     ]
+     "type": "string"
     },
     {
      "name": "district",
@@ -12143,144 +12134,8 @@
    "id": "school-zones",
    "title": "School attendance zones",
    "description": "The school district's attendance zones (which elementary, middle and high school serves each part of the county), from the county GIS server, one row per zone with the school it feeds (school_id), area in square miles, the county's last edit date and the zone's shape as GeoJSON (geometry, longitude/latitude, simplified to about 40 meters). mou_area marks zones the county map labels MOU (covered by a separate agreement). Choice, magnet and charter schools take students from outside their zone.",
-   "rows": 36,
-   "columns": [
-    {
-     "name": "place_id",
-     "type": "string",
-     "values": [
-      "fl-bay"
-     ]
-    },
-    {
-     "name": "zone_id",
-     "type": "string"
-    },
-    {
-     "name": "level",
-     "type": "string",
-     "values": [
-      "Elementary",
-      "High",
-      "Middle"
-     ]
-    },
-    {
-     "name": "zone_name",
-     "type": "string"
-    },
-    {
-     "name": "school_id",
-     "type": "string",
-     "values": [
-      "03-0061",
-      "03-0071",
-      "03-0081",
-      "03-0091",
-      "03-0101",
-      "03-0111",
-      "03-0131",
-      "03-0151",
-      "03-0161",
-      "03-0171",
-      "03-0201",
-      "03-0211",
-      "03-0221",
-      "03-0251",
-      "03-0262",
-      "03-0331",
-      "03-0341",
-      "03-0391",
-      "03-0461",
-      "03-0471",
-      "03-0491",
-      "03-0501",
-      "03-0511",
-      "03-0521",
-      "03-0541",
-      "03-0551",
-      "03-0571",
-      "03-0611"
-     ]
-    },
-    {
-     "name": "school",
-     "type": "string",
-     "values": [
-      "A. Crawford Mosley High School",
-      "A. Gary Walsingham Academy",
-      "Bay High School",
-      "Breakfast Point Academy",
-      "Callaway Elementary School",
-      "Cedar Grove Elementary School",
-      "Deane Bozeman School",
-      "Deer Point Elementary School",
-      "Hiland Park Elementary School",
-      "Hutchison Beach Elementary School",
-      "J.R. Arnold High School",
-      "Jinks Middle School",
-      "Lucille Moore Elementary School",
-      "Lynn Haven Elementary School",
-      "Merriam Cherry Street Elementary",
-      "Merritt Brown Middle School",
-      "Mowat Middle School",
-      "Northside Elementary School",
-      "Oscar Patterson Academy",
-      "Parker Elementary School",
-      "Patronis Elementary School",
-      "Rutherford High School",
-      "Southport Elementary School",
-      "Surfside Middle School",
-      "Tommy Smith Elementary School",
-      "Tyndall Academy",
-      "Waller Elementary School",
-      "West Bay Elementary School"
-     ]
-    },
-    {
-     "name": "mou_area",
-     "type": "boolean",
-     "values": [
-      false,
-      true
-     ]
-    },
-    {
-     "name": "pieces",
-     "type": "number"
-    },
-    {
-     "name": "area_sq_mi",
-     "type": "number"
-    },
-    {
-     "name": "last_edited",
-     "type": "string",
-     "values": [
-      "2026-09-23"
-     ]
-    },
-    {
-     "name": "geometry",
-     "type": "string"
-    },
-    {
-     "name": "source_url",
-     "type": "string",
-     "values": [
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/0",
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/1",
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/2"
-     ]
-    },
-    {
-     "name": "gov_id",
-     "type": "string",
-     "values": [
-      "schools"
-     ]
-    }
-   ],
+   "rows": 0,
+   "columns": [],
    "json": "/downloads/school-zones.json",
    "csv": "/downloads/school-zones.csv",
    "api": "/api/v1/datasets/school-zones"
@@ -16248,7 +16103,7 @@
    "id": "federal-contracts",
    "title": "Federal contracts to local companies",
    "description": "Every federal contract with money obligated since 2016 to a company whose business address is in the county, from USAspending.gov: recipient (as registered in SAM.gov, with its city, never its street address), the agency and branch that signed it, what it buys (description, industry and product codes), start and end dates, and obligated, the money obligated from 2016 on (modifications and cuts included, so it can be negative). award_amount is USAspending's lifetime total, which can include earlier years. defense is true for Department of Defense contracts. recipient_entity_id links to the company's profile; recipient_match says how it was joined to other records (blank: by its own name only).",
-   "rows": 6427,
+   "rows": 6465,
    "columns": [
     {
      "name": "place_id",
@@ -16431,7 +16286,7 @@
    "id": "federal-contract-years",
    "title": "Federal contracts to local companies by year",
    "description": "Money obligated each calendar year since 2016 on federal contracts to companies based in the county, per company and signing agency, from USAspending.gov contract transactions: obligated dollars, number of contract actions and number of contracts.",
-   "rows": 1431,
+   "rows": 1437,
    "columns": [
     {
      "name": "place_id",
@@ -17207,7 +17062,7 @@
       "FY2025 for most governments; FY2024 for Bay County, City of Panama City",
       "FY2026 through July 2026 (10 months)",
       "FY2027 (Oct 1, 2026 to Sept 30, 2027)",
-      "Jan to Sep 2026",
+      "Jan to Oct 2026",
       "Jan to Sep 2026 for every agency; some through Nov",
       "Oct 31, 2025",
       "State FY2025 (July 2024 to June 2025)",
