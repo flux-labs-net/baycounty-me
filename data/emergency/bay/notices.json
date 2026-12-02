@@ -1,7 +1,61 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "notices": [
+  {
+   "notice_id": "alert:pcb:28",
+   "place_id": "fl-bay",
+   "kind": "boil-water",
+   "source": "City of Panama City Beach",
+   "source_type": "alert-center",
+   "gov_id": "pcb",
+   "title": "Upcoming Water Outage & PBWN for Seagrass, Waterfall, & The Landing",
+   "summary": "PLANNED WATER OUTAGE & PRECAUTIONARY BOIL WATER NOTICE ON 12/3/26 FOR: All of Seagrass Drive, The Landing of Panama City Beach, and The Waterfall subdivision.",
+   "instruction": null,
+   "severity": "moderate",
+   "event": null,
+   "area": null,
+   "zones": null,
+   "issued": "2026-12-01T20:34:06.000Z",
+   "starts": null,
+   "ends": null,
+   "updated": "2026-12-01T20:34:06.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=28",
+   "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
+   "first_seen": "2026-12-01T20:35:01.216389+00:00",
+   "last_seen": "2026-12-02T09:12:40.053Z",
+   "geometry": null
+  },
+  {
+   "notice_id": "alert:pcb:27",
+   "place_id": "fl-bay",
+   "kind": "boil-water",
+   "source": "City of Panama City Beach",
+   "source_type": "alert-center",
+   "gov_id": "pcb",
+   "title": "Precautionary Boil Notice for Escanaba Dr, Christopher Dr, Half-Acre Lane",
+   "summary": "Due to a contractor break on a water main earlier today, a precautionary boil water notice has been issued for residents at 154 – 212 Escanaba Dr, 106 – 173 Christopher Dr, and 144 Half Acre Lane.",
+   "instruction": null,
+   "severity": "moderate",
+   "event": null,
+   "area": null,
+   "zones": null,
+   "issued": "2026-12-01T19:12:30.000Z",
+   "starts": null,
+   "ends": null,
+   "updated": "2026-12-01T19:12:30.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=27",
+   "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
+   "first_seen": "2026-12-01T19:15:01.171387+00:00",
+   "last_seen": "2026-12-02T09:12:40.053Z",
+   "geometry": null
+  },
   {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.6dc53fed68384a57a140ef25e380363197bafd4e.001.1",
    "place_id": "fl-bay",
@@ -20,13 +74,13 @@
    "starts": "2026-12-01T06:39:00.000Z",
    "ends": "2026-12-02T07:00:00.000Z",
    "updated": "2026-12-01T06:39:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.6dc53fed68384a57a140ef25e380363197bafd4e.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-01T06:45:01.317561+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T06:55:09.368456+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.ada4aac930bd5b5c0a74670a2e68d87cf9cb9dba.001.1",
@@ -625,7 +679,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
    "first_seen": "2026-11-28T19:30:01.194526+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -801,7 +855,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -1356,7 +1410,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -1437,7 +1491,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=704",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-10-30T16:50:03.082394+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -1464,7 +1518,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -3014,7 +3068,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -3041,7 +3095,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   },
   {
@@ -3068,7 +3122,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-01T11:18:23.885Z",
+   "last_seen": "2026-12-02T09:12:40.053Z",
    "geometry": null
   }
  ]
