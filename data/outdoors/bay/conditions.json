@@ -1,32 +1,19 @@
 {
- "fetched_at": "2026-12-02T11:17:18+00:00",
- "issued": "2026-12-02T07:04:00+00:00",
- "product_url": "https://api.weather.gov/products/136ec618-c1a8-4300-8d88-c66d97763428",
+ "fetched_at": "2026-12-03T11:17:30+00:00",
+ "issued": "2026-12-03T06:27:00+00:00",
+ "product_url": "https://api.weather.gov/products/779582a2-d627-4beb-98de-fd90350beaa2",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "A moderate risk of rip currents at all local beaches today under sunny skies. A moderate risk will continue Thursday before stronger onshore flow results in a return to high rip current risk this weekend.",
+ "outlook": "Cloudy skies much of the day today with east winds becoming southeasterly later this afternoon. Surf heights will be around 1-2 feet yielding a moderate risk for rip currents today. Surf heights increase into the weekend with the increase southeasterly winds will drive the rip current risk to high on panhandle beaches and as well as the beaches of Franklin county.",
  "periods": [
   {
    "period": "Today",
    "rip_current_risk": "Moderate",
-   "surf_height": "Around 1 foot",
+   "surf_height": "Around 2 feet",
    "uv_index": "Moderate",
    "water_temperature": "66 degrees",
-   "weather": "Sunny",
-   "high_temperature": "In the upper 60s",
-   "winds": "East winds 5 to 10 mph",
-   "sunrise": "7:21 AM",
-   "sunset": "5:42 PM",
-   "summary": null
-  },
-  {
-   "period": "Thursday",
-   "rip_current_risk": "Moderate",
-   "surf_height": "Around 2 feet",
-   "uv_index": null,
-   "water_temperature": null,
    "weather": "Mostly cloudy",
    "high_temperature": "In the lower 70s",
    "winds": "East winds around 15 mph",
@@ -36,7 +23,20 @@
   },
   {
    "period": "Friday",
-   "rip_current_risk": "Moderate",
+   "rip_current_risk": "High",
+   "surf_height": "Around 2 feet",
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": "Partly sunny. Patchy fog. A chance of",
+   "high_temperature": "In the mid 70s",
+   "winds": "Southeast winds around 15 mph",
+   "sunrise": "7:23 AM",
+   "sunset": "5:42 PM",
+   "summary": null
+  },
+  {
+   "period": "Saturday",
+   "rip_current_risk": "High",
    "surf_height": "around 2 feet",
    "uv_index": null,
    "water_temperature": null,
@@ -45,20 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Surf height around 2 feet. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph."
-  },
-  {
-   "period": "Saturday",
-   "rip_current_risk": "High",
-   "surf_height": null,
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "High rip current risk*. Partly sunny. Highs in the lower 70s. Southeast winds around 5 mph."
+   "summary": "High rip current risk*. Surf height around 2 feet. Partly sunny. A chance of showers. Highs in the mid 70s. Southeast winds around 5 mph."
   },
   {
    "period": "Sunday",
@@ -71,7 +58,20 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Partly sunny. A slight chance of showers and thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph."
+   "summary": "High rip current risk*. Partly sunny. A slight chance of showers and thunderstorms. Highs in the mid 70s. Southeast winds around 20 mph."
+  },
+  {
+   "period": "Monday",
+   "rip_current_risk": "High",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "High rip current risk*. Partly sunny. A chance of showers and a slight chance of thunderstorms. Highs in the lower 70s. West winds around 15 mph."
   }
  ],
  "alerts": [],

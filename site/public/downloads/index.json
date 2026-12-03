@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8713,7 +8713,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 39,
+   "rows": 40,
    "columns": [
     {
      "name": "place_id",
@@ -8812,6 +8812,7 @@
       "2027-01-15T07:30:00",
       "2027-01-23T19:00:00",
       "2027-01-29T00:00:00",
+      "2027-02-20T16:00:00",
       "2027-02-20T19:00:00",
       "2027-02-25T17:30:00",
       "2027-02-26T12:00:00",
@@ -8840,6 +8841,7 @@
       "2027-01-15T09:00:00",
       "2027-01-23T21:00:00",
       "2027-01-30T23:59:59",
+      "2027-02-20T20:00:00",
       "2027-02-20T21:00:00",
       "2027-02-25T21:00:00",
       "2027-02-28T18:00:00",
@@ -8874,6 +8876,7 @@
       "Frank Brown Park",
       "Gulf Coast State College",
       "Historic St. Andrews",
+      "Lyndell Conference Center",
       "McGuire’s Irish Pub",
       "McKenize Park",
       "National Peanut Festival",
@@ -8960,7 +8963,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 161,
+   "rows": 162,
    "columns": [
     {
      "name": "place_id",
@@ -9668,7 +9671,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-02T07:04:00+00:00"
+      "2026-12-03T06:27:00+00:00"
      ]
     },
     {
@@ -9676,9 +9679,9 @@
      "type": "string",
      "values": [
       "Friday",
+      "Monday",
       "Saturday",
       "Sunday",
-      "Thursday",
       "Today"
      ]
     },
@@ -9716,7 +9719,6 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 1 foot",
       "Around 2 feet",
       "around 2 feet"
      ]
@@ -9740,7 +9742,7 @@
      "type": "string",
      "values": [
       "Mostly cloudy",
-      "Sunny"
+      "Partly sunny. Patchy fog. A chance of"
      ]
     },
     {
@@ -9748,23 +9750,23 @@
      "type": "string",
      "values": [
       "In the lower 70s",
-      "In the upper 60s"
+      "In the mid 70s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "East winds 5 to 10 mph",
-      "East winds around 15 mph"
+      "East winds around 15 mph",
+      "Southeast winds around 15 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:21 AM",
-      "7:22 AM"
+      "7:22 AM",
+      "7:23 AM"
      ]
     },
     {
@@ -9778,13 +9780,13 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A moderate risk of rip currents at all local beaches today under sunny skies. A moderate risk will continue Thursday before stronger onshore flow results in a return to high rip current risk this weekend.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Partly sunny. A slight chance of showers and thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph.",
-      "High rip current risk*. Partly sunny. Highs in the lower 70s. Southeast winds around 5 mph.",
+      "Cloudy skies much of the day today with east winds becoming southeasterly later this afternoon. Surf heights will be around 1-2 feet yielding a moderate risk for rip currents today. Surf heights increase into the weekend with the increase southeasterly winds will drive the rip current risk to high on panhandle beaches and as well as the beaches of Franklin county.",
+      "High rip current risk*. Partly sunny. A chance of showers and a slight chance of thunderstorms. Highs in the lower 70s. West winds around 15 mph.",
+      "High rip current risk*. Partly sunny. A slight chance of showers and thunderstorms. Highs in the mid 70s. Southeast winds around 20 mph.",
+      "High rip current risk*. Surf height around 2 feet. Partly sunny. A chance of showers. Highs in the mid 70s. Southeast winds around 5 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Surf height around 2 feet. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the lower 70s. Southeast winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
@@ -9811,9 +9813,9 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/products/136ec618-c1a8-4300-8d88-c66d97763428",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
+      "https://api.weather.gov/products/779582a2-d627-4beb-98de-fd90350beaa2",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
       "https://www.pcbfl.gov/174/Beach-Flags"
@@ -12337,7 +12339,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-02"
+      "2026-12-03"
      ]
     },
     {
@@ -12486,7 +12488,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 112,
+   "rows": 113,
    "columns": [
     {
      "name": "notice_id",
@@ -13691,7 +13693,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 166,
+   "rows": 168,
    "columns": [
     {
      "name": "place_id",
@@ -13790,6 +13792,7 @@
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/FWn1lKy0wNoqUYXUyBZS/d907./cropped-396.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/IWs6mUXnnBJ2jDJa89W4/ac60./cropped-698.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/Nc7tQmbT94sUg6TzK0Wo/dcd3./cropped-467.pdf",
+      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/QY05qL69fHX8REEHkR8r/02b4./cropped-041.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/S7f3hpLR5JJ4lv2ZRpPU/1fcd./cropped-040.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/T66hGuJYdx02lVMM6rWT/c1d9./cropped-969.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/UMX3wC6UPG1etGBKTVM9/ccbf./cropped-847.pdf",
@@ -13806,6 +13809,7 @@
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/jwNtuNJuKFjPXNPVcU44/dd7b./cropped-135.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/mlwyHIF8RUrB6T3Ot2Df/d59b./cropped-510.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/rjT1OFJfXXrXftFnvvLM/cc6a./cropped-001.pdf",
+      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/u9jEs5DLlXfxDVU8fpbk/22d7./cropped-310.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/ubbtWJbCLCwAynktGtIJ/91ea./cropped-729.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/vTRrMPSA0xFut5Wk3QPA/1c8d./cropped-728.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/vji28BvaPG4UNufZGc0N/be71./cropped-699.pdf"
@@ -13977,7 +13981,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 98,
+   "rows": 100,
    "columns": [
     {
      "name": "place_id",
@@ -14064,38 +14068,7 @@
     },
     {
      "name": "posted",
-     "type": "string",
-     "values": [
-      "2026-06-13",
-      "2026-06-18",
-      "2026-07-13",
-      "2026-07-17",
-      "2026-09-14",
-      "2026-09-16",
-      "2026-09-17",
-      "2026-09-28",
-      "2026-09-29",
-      "2026-09-30",
-      "2026-10-06",
-      "2026-10-08",
-      "2026-10-15",
-      "2026-10-21",
-      "2026-10-28",
-      "2026-11-02",
-      "2026-11-03",
-      "2026-11-09",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-28",
-      "2026-11-29",
-      "2026-11-30",
-      "2026-12-01"
-     ]
+     "type": "string"
     },
     {
      "name": "closes",
@@ -14136,7 +14109,8 @@
       "2026-11-25",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
      ]
     },
     {
@@ -14228,7 +14202,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-02"
+      "2026-12-03"
      ]
     }
    ],
@@ -15091,7 +15065,7 @@
    "id": "restaurants",
    "title": "Restaurants and food service",
    "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
-   "rows": 1443,
+   "rows": 1444,
    "columns": [
     {
      "name": "place_id",
@@ -15335,7 +15309,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17285,
+   "rows": 17296,
    "columns": [
     {
      "name": "place_id",
@@ -15606,7 +15580,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 20,
+   "rows": 16,
    "columns": [
     {
      "name": "place_id",
@@ -15647,28 +15621,7 @@
     },
     {
      "name": "title",
-     "type": "string",
-     "values": [
-      "Breakfast with Santa!",
-      "Card Club",
-      "Christmas Tree Lighting",
-      "Cocktails for a Cause “12 Purses & Spirits of Christmas”",
-      "Downtown Christmas Parade 2026",
-      "Downtown PC Christmas Tree Lighting Ceremony",
-      "Help Me Grow - Playgroups",
-      "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
-      "Line Dancing",
-      "PC Art Club",
-      "PC Senior Living",
-      "Powerade Panama City Beach Marathon",
-      "Read & Rhyme Storytime (Ages 3 – 5 with caregiver)",
-      "Sail Into School (Ages 3 – 5)",
-      "Sandy Steppers - Dance Class",
-      "Saturday Programs (Ages 6 – 12)",
-      "Saturday Storytime (Ages 3 – 6)",
-      "Sea Needles",
-      "Town Hall"
-     ]
+     "type": "string"
     },
     {
      "name": "summary",
@@ -15678,7 +15631,6 @@
      "name": "date",
      "type": "string",
      "values": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -15691,28 +15643,7 @@
     },
     {
      "name": "ends",
-     "type": "string",
-     "values": [
-      "2026-12-02T11:30:00",
-      "2026-12-02T17:00:00",
-      "2026-12-02T21:00:00",
-      "2026-12-03T10:30:00",
-      "2026-12-03T11:00:00",
-      "2026-12-03T13:00:00",
-      "2026-12-03T21:00:00",
-      "2026-12-03T22:00:00",
-      "2026-12-04T12:00:00",
-      "2026-12-04T14:00:00",
-      "2026-12-04T17:00:00",
-      "2026-12-04T18:00:00",
-      "2026-12-05T10:00:00",
-      "2026-12-05T11:30:00",
-      "2026-12-05T13:30:00",
-      "2026-12-05T21:00:00",
-      "2026-12-05T23:59:59",
-      "2026-12-06T11:00:00",
-      "2026-12-06T19:30:00"
-     ]
+     "type": "string"
     },
     {
      "name": "all_day",
@@ -17403,7 +17334,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-02"
+      "2026-12-03"
      ]
     },
     {
@@ -20388,7 +20319,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-02"
+      "2026-12-03"
      ]
     },
     {
@@ -20619,7 +20550,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-02"
+      "2026-12-03"
      ]
     },
     {
@@ -20657,7 +20588,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 47,
+   "rows": 48,
    "columns": [
     {
      "name": "board",
@@ -20858,6 +20789,7 @@
       "https://www.panamacity.gov/calendar.aspx?EID=7656",
       "https://www.springfieldfl.net/community/meeting/commission-meeting-76",
       "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
+      "https://www.springfieldfl.net/community/meeting/commission-meeting-78",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-54",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
