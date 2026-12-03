@@ -405,7 +405,11 @@ async function emailNotice(place, n, topic) {
     const claimed = await q(`insert into account.sends (user_id, kind, dedupe_key) values ($1, 'alert', $2) on conflict do nothing returning id`, [r.id, n.notice_id]);
     if (!claimed.length) continue;
     people++;
-    const m = require('./_emails').homeAlertEmail({...n, topic}, {home: r.address ? r : null, manage: manageUrl(r.id)});
+    // Say it affects the home only when it does; a notice that came because the account follows other areas
+    // (e.g. "All of Bay County") says which city it is for instead (a Callaway outage reached a Lynn Haven home, 2026-12-03).
+    const home2 = home ? {...r, affected: EM.reaches({...n, status: 'active'}, {home}), home_area: EM.AREAS[r.gov_id] || null, notice_area: EM.AREAS[n.gov_id] || null,
+      follows_all: (r.alert_areas || []).includes('all')} : null;
+    const m = require('./_emails').homeAlertEmail({...n, topic}, {home: home2, manage: manageUrl(r.id)});
     const s = await resend('/emails', 'POST', {from: FROM, to: [r.email], subject: m.subject, html: m.html, text: m.text,
       headers: {'List-Unsubscribe': `<${manageUrl(r.id)}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'}}, key()).catch(() => ({ok: false}));
     if (s.ok) sent++;

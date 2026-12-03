@@ -323,14 +323,17 @@ function homeAlertEmail(n, {home, manage}) {
   const head = LABEL[n.topic] || 'Alert';
   const subject = `${head}${n.topic === 'evacuation' && home && home.zone ? ` for Zone ${home.zone}` : ''}: ${clip(n.title || '', 70)}`;
   const url = `${SITE}/emergency#n-${encodeURIComponent(n.notice_id)}`;
-  const where = home ? `This affects your saved home at <b>${esc(home.address)}</b>${home.zone ? ` (evacuation Zone ${esc(home.zone)})` : ''}.` : 'This is for an area you follow in Bay County.';
+  // home.affected === false: the notice is for another area the account follows, not the saved home's.
+  const forHome = home && home.affected !== false;
+  const other = home && !forHome ? `This notice is for ${home.notice_area || 'another part of Bay County'}${home.home_area ? `, not ${home.home_area}` : ''}. You get it because your alert settings follow ${home.follows_all ? 'all of Bay County' : home.notice_area || 'more areas'}.` : '';
+  const where = forHome ? `This affects your saved home at <b>${esc(home.address)}</b>${home.zone ? ` (evacuation Zone ${esc(home.zone)})` : ''}.` : home ? esc(other) : 'This is for an area you follow in Bay County.';
   const body = ui.p(where) +
     ui.item({title: esc(n.title || head), url, meta: esc([n.source, n.issued ? itemWhen(n.issued) : null].filter(Boolean).join(' · ')), text: esc(clip(n.summary || n.instruction || '', 400))}) +
     ui.button(url, 'See the details') + ui.note('Always follow instructions from emergency officials. BayCounty.me passes notices along from the National Weather Service, FEMA\'s emergency alert system, Bay County and the cities.');
   const footer = `You’re getting this because you asked for emergency alerts by email in your BayCounty.me account. ${ui.footLink(manage, 'Change or stop these emails')}<br><br>${ui.ABOUT}`;
-  const plainWhere = home ? `This affects your saved home at ${home.address}.` : 'This is for an area you follow in Bay County.';
+  const plainWhere = forHome ? `This affects your saved home at ${home.address}.` : home ? other : 'This is for an area you follow in Bay County.';
   return {subject, text: `${head}\n\n${n.title || ''}\n${n.summary || ''}\n\n${plainWhere}\n${url}\n\nChange or stop these emails: ${manage}`,
-    html: ui.layout({title: subject, preheader: clip(n.summary || n.title || '', 120), kicker: home ? 'Alert for your home' : 'Bay County alert', hero: {tone: 'salmon', icon: 'alert', eyebrow: esc(head), title: esc(clip(n.title || head, 90))}, body, footer})};
+    html: ui.layout({title: subject, preheader: clip(n.summary || n.title || '', 120), kicker: forHome ? 'Alert for your home' : 'Bay County alert', hero: {tone: 'salmon', icon: 'alert', eyebrow: esc(head), title: esc(clip(n.title || head, 90))}, body, footer})};
 }
 
 module.exports = {accountCodeEmail, accountWelcomeEmail, homeWeeklyEmail, homeAlertEmail, confirmEmail, manageLinkEmail, adminSignInEmail, realtorSignInEmail, realtorReportEmail, digestEmail, weeklyEmail, clip};
