@@ -1,20 +1,64 @@
-// Home page: the tax-bill sentence in the Your money band ("A $200,000 home in Lynn Haven pays $3,045 a year"). It
-// follows the area and value last picked on the tax bill (localStorage homeBill), else the signed-in resident's home
-// city. Data is the latest tax year's total rate per area (tax-districts dataset), embedded at build time in #homeData.
+// Home page: interactive GIS map + tax-bill estimator ("A $200,000 home in Lynn Haven pays $3,045 a year"). Follows
+// the area and value last picked (localStorage homeBill), else the signed-in resident's home city. Data is embedded
+// at build time in #homeData (tax-districts dataset).
 (() => {
   const el = document.getElementById('homeData'); if (!el) return;
   const D = JSON.parse(el.textContent);
   let area = D.area, value = D.value, picked = false;
-  try { const s = JSON.parse(localStorage.getItem('homeBill') || '{}'); if (D.areas.some(a => a.id === s.area)) { area = s.area; picked = true; } if (s.value >= 50000 && s.value <= 600000) value = s.value; } catch (e) {}
+  try { const s = JSON.parse(localStorage.getItem('homeBill') || '{}'); if (D.areas.some(a => a.id === s.area)) { area = s.area; picked = true; } if (s.value >= 50000 && s.value <= 750000) value = s.value; } catch (e) {}
   const homeArea = c => c && (c.gov === 'county' ? 'unincorporated' : c.name);
   const goHome = () => { const h = homeArea(window.BCHomeCity && window.BCHomeCity()); if (!picked && h && D.areas.some(a => a.id === h) && h !== area) { area = h; return true; } return false; };
   const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+  const maxM = Math.max(...D.areas.map(a => a.t)) || 1;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const save = () => { try { localStorage.setItem('homeBill', JSON.stringify({area, value})); } catch (e) {} };
   const draw = () => {
     const a = D.areas.find(x => x.id === area), $ = id => document.getElementById(id);
-    if (!a || !$('hTeaseAmt')) return;
-    $('hTeaseVal').textContent = usd(value); $('hTeaseArea').textContent = a.p; $('hTeaseAmt').textContent = usd(a.t * value / 1000);
+    if (!a) return;
+    if ($('hTeaseAmt')) {
+      $('hTeaseVal').textContent = usd(value);
+      $('hTeaseArea').textContent = a.p;
+      $('hTeaseAmt').textContent = usd(a.t * value / 1000);
+    }
+    if ($('hValRange')) $('hValRange').value = value;
+    if ($('hValReadout')) $('hValReadout').textContent = usd(value);
+    if ($('hMapCity')) $('hMapCity').textContent = a.n || a.p;
+    if ($('hMapMill')) $('hMapMill').textContent = a.t.toFixed(2) + ' mills';
+    if ($('hMapTax')) $('hMapTax').textContent = usd(a.t * value / 1000) + ' / yr';
+    if ($('hMapGo')) {
+      const slug = a.slug || '';
+      $('hMapGo').href = slug ? '/governments/' + slug : '/governments';
+      $('hMapGo').textContent = 'Open ' + (slug ? (D.scope || '') + '/' + slug : (D.scope || '/governments')) + ' →';
+    }
+    document.querySelectorAll('[data-tax-area]').forEach(b => b.classList.toggle('is-on', b.dataset.taxArea === area));
+    document.querySelectorAll('[data-map-area]').forEach(g => {
+      const hit = g.dataset.mapArea === area || (g.dataset.mapArea === 'Panama City' && area === 'Panama City - Downtown DIB');
+      g.classList.toggle('is-sel', hit);
+    });
+    const bars = $('hTaxBars');
+    if (bars) {
+      const ids = [area, 'unincorporated', 'Panama City', 'Panama City Beach'];
+      const list = [];
+      ids.forEach(id => { const x = D.areas.find(y => y.id === id); if (x && !list.some(y => y.id === x.id)) list.push(x); });
+      bars.innerHTML = list.map(x => {
+        const w = Math.round(x.t / maxM * 1000) / 10;
+        return `<div class="h-at-brow${x.id === area ? ' is-sel' : ''}" data-bar-area="${esc(x.id)}">` +
+          `<span class="h-at-blbl">${esc(x.n || x.p)}</span>` +
+          `<span class="h-at-btrack"><span class="h-at-bfill" style="width:${w}%"></span></span>` +
+          `<span class="h-at-bval">${usd(x.t * value / 1000)}</span></div>`;
+      }).join('');
+    }
   };
-  if (goHome() || area !== D.area || value !== D.value) draw();
+  const pickArea = id => { if (!D.areas.some(a => a.id === id)) return; area = id; picked = true; save(); draw(); };
+  document.querySelectorAll('[data-tax-area]').forEach(b => b.addEventListener('click', () => pickArea(b.dataset.taxArea)));
+  document.querySelectorAll('[data-map-area]').forEach(g => {
+    g.addEventListener('click', () => pickArea(g.dataset.mapArea));
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickArea(g.dataset.mapArea); } });
+  });
+  const slider = document.getElementById('hValRange');
+  if (slider) slider.addEventListener('input', e => { value = +e.target.value; picked = true; save(); draw(); });
+  goHome();
+  draw();
   if (window.BCHome) window.BCHome().then(() => { if (goHome()) draw(); });
 })();
 

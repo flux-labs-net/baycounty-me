@@ -42,7 +42,8 @@ class DataTest {
             val spec = DatasetSpec.forId(d.id)
             val titled = rows.count { spec.title(it) != "Record" }
             assertTrue("${d.id}: most rows need a title", titled >= rows.size * 0.95)
-            if (rows.isNotEmpty() && spec.amountKeys.isNotEmpty() && d.id !in DatasetSpec.ownScreens) {
+            // weekly-roundup is a rolling 7-day feed; quiet weeks have no contract/vote dollar items.
+            if (rows.isNotEmpty() && spec.amountKeys.isNotEmpty() && d.id !in DatasetSpec.ownScreens && d.id != "weekly-roundup") {
                 assertTrue("${d.id}: amount column never filled", rows.any { spec.amount(it) != null })
             }
             if (DatasetSpec.known[d.id] != null) {

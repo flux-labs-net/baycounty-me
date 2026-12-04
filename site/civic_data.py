@@ -218,8 +218,12 @@ def election_dates():
             'source_url': c.get('source_url')} for c in V.get('calendar') or []]
     for ev in V.get('soe_events') or []:
         starts = ev['starts']
+        title = (ev.get('title') or '').strip()
+        if not title and ev.get('url'):
+            slug = ev['url'].rstrip('/').rsplit('/', 1)[-1]
+            title = slug.replace('-', ' ').replace('_', ' ').strip().capitalize()
         out.append({'place_id': place, 'date': starts[:10], 'end_date': None, 'starts_at': None if ev.get('all_day') else starts,
-                    'election': None, 'kind': 'soe_event', 'title': ev['title'], 'source': 'Supervisor of Elections events',
+                    'election': None, 'kind': 'soe_event', 'title': title or 'Supervisor of Elections event', 'source': 'Supervisor of Elections events',
                     'url': ev.get('url'), 'source_url': ev.get('source_url')})
     return sorted(out, key=lambda r: (r['date'], r['starts_at'] or '', r['title']))
 
