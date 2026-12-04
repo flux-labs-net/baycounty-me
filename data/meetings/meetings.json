@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T05:10:49-06:00",
+  "generated": "2026-12-04T05:16:55-06:00",
   "window": {
-    "from": "2026-12-03",
-    "to": "2027-02-01"
+    "from": "2026-12-04",
+    "to": "2027-02-02"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -22,7 +22,7 @@
       },
       "coverage": {
         "agenda_feed": 0,
-        "calendar": 3,
+        "calendar": 4,
         "expected": 0
       }
     },
@@ -100,7 +100,7 @@
       },
       "coverage": {
         "agenda_feed": 0,
-        "calendar": 1,
+        "calendar": 2,
         "expected": 0
       }
     },
@@ -237,7 +237,7 @@
       "coverage": {
         "agenda_feed": 0,
         "calendar": 0,
-        "expected": 3
+        "expected": 4
       }
     },
     {
@@ -308,10 +308,10 @@
       "calendar_url": null,
       "schedule_source_url": "https://www.cityoflynnhaven.gov/300/Planning-Commission",
       "sources": {
-        "CivicClerk": "ok (4 records)"
+        "CivicClerk": "ok (5 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 2,
         "calendar": 0,
         "expected": 0
       }
@@ -815,35 +815,92 @@
       "title": "City Commission Meeting",
       "start": "2026-12-08T17:30:00-06:00",
       "location": "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
+      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3198,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
       "calendar_source": "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
-      "items": []
+      "items": [
+        {
+          "title": "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
+          "amount": null
+        },
+        {
+          "title": "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Order #1.",
+          "amount": null
+        },
+        {
+          "title": "Approve Resolution 2026-12-614 Purchase of Bypass pump in the amount of $59,501.95 ​for City's in-kind project under ​FDEP consent Order.",
+          "amount": "$59,501.95"
+        },
+        {
+          "title": "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
+          "amount": null
+        },
+        {
+          "title": "Approve Resolution 2026-12-612 FY 2027 Budget Amendment.",
+          "amount": null
+        }
+      ],
+      "agenda_items": [
+        "Proclamation - Wreaths across America 2026.",
+        "Presentation - Certificate of Completion to Amoy Solomon.",
+        "Approval of minutes dated 11/10/26, 11/13/26, and 11/20/26.",
+        "Approve Amendment 4 of the M0089 Wyoming Ave Drainage Improvements Project and authorize Mayor to Execute.",
+        "Approve Amendment 4 of the M0125 Acme Ln Drainage Improvements Project and authorize Mayor to execute.",
+        "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
+        "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Order #1.",
+        "Approval to Surplus Asset 4730, 2020 Vetted Security Solution 2 Camera ALPR Speed Trailer.",
+        "Approval to Surplus office furniture.",
+        "Approve Resolution 2026-12-614 Purchase of Bypass pump in the amount of $59,501.95 ​for City's in-kind project under ​FDEP consent Order.",
+        "Approval of Resolution 2026-12-615 Emergency Shelter MOU.",
+        "Approval of Resolution 2026-12-616 Boys and Girls Club MOU.",
+        "Approval of Resolution 2026-12- 617 Extending the Voluntary Annexation Application Fee Waiver for an additional 180 days.",
+        "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
+        "Discussion of Case No. 5:26-ev-00032-AW-MJF Vickie Gainer (Plaintiff) vs. City of Lynn Haven (Defendant)",
+        "Discussion and possible approval of Holidays for FY 27 and Revised Policy.",
+        "Discussion and possible approval of Resolution 2026-12-613 Fee Schedule Update.",
+        "Discussion and possible approval of Resolution 2026-12-618 Amending Resolution 2025-08-465; Renaming the Finance Review Committee to The Lynn Haven Financial Accountability and Cost Transparency Board (Fact Board).",
+        "Approve Resolution 2026-12-612 FY 2027 Budget Amendment.",
+        "Mayor’s Report.",
+        "Commissioners’ Reports.",
+        "City Manager’s Report.",
+        "Finance Report.",
+        "Animal Control Building Donation.",
+        "City Attorney’s Report."
+      ]
     },
     {
       "board": "lh-cra",
       "title": "12/8/26 CRA Meetings",
       "start": "2026-12-08T17:15:00-06:00",
       "location": "825 Ohio Avenue, Lynn Haven",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)",
+      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
-      "items": []
+      "items": [
+        {
+          "title": "CRA sidewalk project 5th St. and Pennsylvania Ave. - approval of change order #1 Resolution CRA26-12-18",
+          "amount": null
+        }
+      ],
+      "agenda_items": [
+        "Approval of the CRA meeting minutes from November 10, 2026",
+        "CRA sidewalk project 5th St. and Pennsylvania Ave. - approval of change order #1 Resolution CRA26-12-18"
+      ]
     },
     {
       "board": "mb",
       "title": "City Council Meeting",
       "start": "2026-12-08T09:00:00-06:00",
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
+      "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf",
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted"
@@ -874,14 +931,15 @@
     },
     {
       "board": "mb-planning",
-      "title": "Planning and Zoning Meeting",
+      "title": "Planning and Zoning Meeting-CANCELLED",
       "start": "2026-12-14T18:00:00-06:00",
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "agenda_url": null,
       "packet_url": null,
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted"
+      "status": "posted",
+      "cancelled": true
     },
     {
       "board": "county",
@@ -1171,6 +1229,54 @@
       "source": "Springfield:https://www.springfieldfl.net/meetings",
       "status": "posted",
       "detail_url": "https://www.springfieldfl.net/community/meeting/commission-meeting-78"
+    },
+    {
+      "board": "county",
+      "title": "Bay County Board of County Commissioners Meeting",
+      "start": "2027-02-02T09:00:00-06:00",
+      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+      "status": "calendar",
+      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1715"
+    },
+    {
+      "board": "lh-planning",
+      "title": "Planning Commission",
+      "start": "2027-02-02T17:30:00-06:00",
+      "location": "825 Ohio Ave, Lynn Haven",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/2134/files"
+    },
+    {
+      "board": "parker",
+      "title": "Regular Meeting (expected)",
+      "start": "2027-02-02T17:30:00-06:00",
+      "location": "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "schedule:pattern observed in posted agendas (no published schedule found)",
+      "status": "expected",
+      "expected": true
+    },
+    {
+      "board": "pc-cra",
+      "title": "CRA Board Meeting",
+      "start": "2027-02-02T16:30:00-06:00",
+      "location": "The meeting will be held at the Bay County Government Center. - 840 W 11th St. Panama City FL 32401",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "calendar:https://www.panamacity.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
+      "status": "calendar",
+      "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7554"
     }
   ],
   "errors": [],

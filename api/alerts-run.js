@@ -44,7 +44,7 @@ function compose(email, groups) {
     n += shown.length;
     const head = describe(rule.rule_type, rule.params);
     const [tone, icon] = LOOK[rule.rule_type] || ['blue', 'bell'];
-    body += (gi ? ui.spacer(18) : '') + ui.section(tone, icon, esc(head), hits.length) +
+    body += ui.section(tone, icon, esc(head), hits.length) +
       shown.map(m => ui.item({title: esc(m.title), url: m.url, text: m.detail ? esc(m.detail) : '', more: m.url ? 'See the record' : ''})).join('');
     text += `\n${head.toUpperCase()}\n` + shown.map(m => `- ${m.title}${m.detail ? ': ' + m.detail : ''}${m.url ? ' ' + m.url : ''}`).join('\n') + '\n';
     if (hits.length > shown.length) { body += ui.p(`…and ${hits.length - shown.length} more.`, {muted: true, mb: 0, size: 14}); text += `...and ${hits.length - shown.length} more.\n`; }

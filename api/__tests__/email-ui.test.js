@@ -24,8 +24,9 @@ sys.stdout.write(u.admin_notice('S & T', body, 'Pre', 'Agenda watcher', 'blue', 
   assert.equal(py, js);
 });
 
-test('every icon and tone the emails can ask for has a light and a dark PNG', () => {
-  for (const name of ui.ICONS) for (const tone of Object.keys(ui.TONES)) for (const d of ['', '-d'])
+// The Briefing layout draws no icons, but emails sent before December 2026 still load these from /assets/email.
+test('the icons older emails load are still published', () => {
+  for (const name of ui.ICONS) for (const tone of ['blue', 'teal', 'amber', 'salmon']) for (const d of ['', '-d'])
     assert.ok(fs.existsSync(path.join(ICON_DIR, `${name}-${tone}${d}.png`)), `${name}-${tone}${d}.png`);
 });
 
@@ -44,7 +45,8 @@ test('every email is a full document with preview text, dark mode and a text par
     assert.match(m.html, /display:none;max-height:0;overflow:hidden;mso-hide:all/, p.id);
     if (p.id !== 'contact') assert.ok(m.text.length > 20, p.id);
     assert.doesNotMatch(m.html + m.text, /\b(Claude|Anthropic|Haiku|Sonnet|Opus)\b/, p.id);
-    for (const [, icon] of m.html.matchAll(/assets\/email\/([a-z]+-[a-z]+(?:-d)?)\.png/g)) assert.ok(fs.existsSync(path.join(ICON_DIR, icon + '.png')), icon);
+    assert.match(m.html, /class="bc-band-(blue|teal|amber|salmon|green) bc-px"/, p.id);
+    assert.doesNotMatch(m.html, /assets\/email\//, p.id);
   }
 });
 
@@ -67,6 +69,11 @@ test('the city email shows what happened in the city and what is coming up', () 
     assert.ok(m.html.includes(s), s);
   assert.doesNotMatch(m.html, /Old vote|New and updated/);
   assert.match(m.html, />NOV<\/div>/);
+  // the numbers strip and the ledger's right-hand column
+  assert.match(m.html, /class="bc-ink bc-stat"[^>]*>\$406K</);
+  assert.match(m.html, /white-space:nowrap"><span class="bc-ink"[^>]*>\$405,500</);
+  assert.match(m.html, /bc-tb-green bc-tf-green[^>]*>Passed 4-1</);
+  assert.match(m.html, /bc-tb-green bc-tf-green[^>]*>Lifted</);
   assert.match(m.html, /\{\{\{RESEND_UNSUBSCRIBE_URL\}\}\}/);
   assert.match(m.html, /\{\{\{contact\.prefs_token\|none\}\}\}/);
   assert.equal(digestEmail({...g, meetings: [], events: [], alerts: [], votes: [], contracts: [], notices: [], jobs: []}, {now}), null);
