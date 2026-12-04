@@ -145,6 +145,11 @@ def addr_page(out_dir):
     def T(tid, text):
         return f'<span class="term" data-term="{tid}">{text}</span>'
 
+    from home import _county_map_svg
+    from place import governments
+    gov_slugs = {g['short']: g['slug'] for g in governments() if g.get('kind') == 'city'}
+    preview_svg = _county_map_svg('Lynn Haven', gov_slugs)
+
     return f'''<div class="page tax addr">
   <header class="tx-top">
     <div class="tx-brand">
@@ -154,25 +159,48 @@ def addr_page(out_dir):
     </div>
   </header>
 
-  <section class="addr-search" role="search">
-    <label for="q" class="fld"><span>Street address</span></label>
-    <div class="ac">
-      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. 825 Ohio Ave" aria-autocomplete="list" aria-controls="acList" aria-expanded="false">
-      <ul id="acList" class="ac-list" role="listbox" hidden></ul>
-    </div>
-    <p class="muted small">Start with the house number. Lookups go straight to Bay County's public map server; BayCounty.me doesn't store what you search.</p>
-    <p class="err" id="err" role="alert" hidden></p>
-  </section>
+  <div class="addr-workbench">
+    <section class="addr-search" role="search">
+      <label for="q" class="fld"><span>Street address</span></label>
+      <div class="ac">
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. 825 Ohio Ave" aria-autocomplete="list" aria-controls="acList" aria-expanded="false">
+        <ul id="acList" class="ac-list" role="listbox" hidden></ul>
+      </div>
+      <div class="addr-samples" aria-label="Sample Bay County addresses">
+        <span class="small">Try:</span>
+        <button type="button" class="addr-sample" data-sample-addr="825 OHIO AVE">825 Ohio Ave, Lynn Haven</button>
+        <button type="button" class="addr-sample" data-sample-addr="501 HARRISON AVE">501 Harrison Ave, Panama City</button>
+        <button type="button" class="addr-sample" data-sample-addr="17007 PANAMA CITY BEACH PKWY">17007 PCB Pkwy</button>
+      </div>
+      <p class="muted small">Start with the house number. Lookups go straight to Bay County's public map server; BayCounty.me doesn't store what you search.</p>
+      <p class="err" id="err" role="alert" hidden></p>
+    </section>
+    <aside class="addr-preview" aria-label="Bay County parcel coverage map">
+      <div class="addr-preview-hd"><span>Bay County GIS · Live Parcel Lookup</span><span class="mono">9 Jurisdictions</span></div>
+      {preview_svg}
+    </aside>
+  </div>
 
   <div id="out" class="addr-out" hidden aria-live="polite">
     <div class="addr-hd">
-      <div><h2 id="aTitle"></h2><p class="muted" id="aSub"></p></div>
+      <div class="addr-hd-main">
+        <span class="addr-hd-kick">Parcel &amp; Civic Dossier</span>
+        <h2 id="aTitle"></h2>
+        <p class="muted" id="aSub"></p>
+        <div class="addr-badges" id="aBadges"></div>
+      </div>
       <div class="addr-act"><button type="button" class="pdf-btn" id="pdf"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button>
       <a class="pdf-btn" id="paLink" target="_blank" rel="noopener">Property Appraiser record ↗</a></div>
     </div>
     <p class="print-meta" id="printMeta"></p>
+    <div class="addr-strip" id="aStrip" aria-label="Address quick facts">
+      <div class="addr-scell"><span class="addr-skick is-red">Est. Property Tax</span><span class="addr-sval mono" id="asTax">—</span><span class="addr-ssub" id="asTaxSub">2026 values × FY2027 rates</span></div>
+      <div class="addr-scell"><span class="addr-skick">Zoned Public Schools</span><span class="addr-sval" id="asSch">—</span><span class="addr-ssub" id="asSchSub">Bay District Schools</span></div>
+      <div class="addr-scell"><span class="addr-skick">Flood &amp; Evac Zones</span><span class="addr-sval" id="asSafe">—</span><span class="addr-ssub" id="asSafeSub">FEMA NFHL · Bay County GIS</span></div>
+      <div class="addr-scell"><span class="addr-skick">CRA &amp; Local Services</span><span class="addr-sval" id="asCra">—</span><span class="addr-ssub" id="asCraSub">Tax increment &amp; fire service</span></div>
+    </div>
     <div class="addr-grid">
-      <section class="card a-map"><svg id="map" viewBox="0 0 400 260" role="img" aria-label="Map of the address"></svg><p class="muted small" id="mapCap"></p></section>
+      <section class="card a-map"><div class="a-map-hd"><span>Parcel Location · GIS Layer</span><span class="mono" id="mapCoords"></span></div><svg id="map" viewBox="0 0 400 260" role="img" aria-label="Map of the address"></svg><p class="muted small" id="mapCap"></p></section>
       <section class="card" id="cTax"><h3>Property tax estimate</h3><div id="taxBody"></div></section>
       <section class="card" id="cProp"><h3>The property</h3><dl class="kv" id="propBody"></dl></section>
       <section class="card" id="cA3"><h3>If Amendment 3 passes</h3><div id="a3Body"></div></section>
