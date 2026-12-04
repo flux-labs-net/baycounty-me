@@ -6,6 +6,8 @@ const PAGES = {
   '/': {datasets: ['site-updates', 'government-profiles', 'budget-detail', 'budget-per-resident', 'property-tax-rates', 'tax-districts', 'fema-michael-projects', 'debt', 'audit-findings', 'sales-tax-projects', 'cra-payments', 'community-events',
     'site-photos', 'beach-conditions', 'emergency-notices', 'meetings', 'event-road-closures'],
     endpoints: ['/search']},
+  '/fl': {datasets: ['places-directory', 'government-profiles', 'property-tax-rates', 'tax-districts', 'debt', 'audit-findings'],
+    endpoints: ['/governments']},
   // the realtor console prints the address report; agent accounts and branding are private (api/_realtor.js, migration 0074)
   '/realtor': {datasets: ['tax-districts', 'property-tax-rates', 'sales-tax-projects', 'people-directory', 'officeholder-terms', 'schools', 'school-zones', 'utility-providers', 'trash-pickup', 'trash-holidays', 'utility-rates', 'parks', 'beach-access', 'development-projects', 'road-contracts'], endpoints: ['/address-report'],
     note: 'Live map lookups (parcel, flood, districts) are made by the address-report endpoint at request time.'},

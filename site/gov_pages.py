@@ -270,8 +270,10 @@ def gov_page(key):
                                f'<span class="ui-tag">{ico("gavel")}{e(form[:1].upper() + form[1:])}</span>' if form else '',
                                f'<a class="ui-tag" href="{e(off["website"])}" target="_blank" rel="noopener">{ico("globe")}Official website</a>' if off.get('website') else ''])
     import completeness
+    from places_page import city_tier_card
     dc = completeness.by_gov(key)
     tags = completeness.chip(key, dc) + tags if dc else tags
+    city_card = city_tier_card(g)
     return f'''<div class="page tax gov-page ui">
   <header class="ui-hero">
     <div class="ui-id"><span class="ui-badge t-blue">{ico({"County": "county", "Schools": "school"}.get(kind, "city"))}</span>
@@ -280,6 +282,7 @@ def gov_page(key):
   </header>
   <nav class="ui-tiles" aria-label="On this page" data-report="skip">{tiles}</nav>
   <nav class="ui-mini" aria-label="Sections" data-off data-report="skip">{mini}</nav>
+  {city_card}
   {completeness.table(key, dc, p["short"]) if dc else ""}
   <section class="gx-top" aria-labelledby="gxTopH"><h2 class="gx-top-h muted" id="gxTopH">Fiscal year {fy_shown}{f" · {e(period)}" if period else ""}</h2>
   <div class="kpis" id="gxTop">{"".join(kp + static)}</div>{'' if gy else '<p class="muted small">No yearly figures on file for this government yet.</p>'}</section>

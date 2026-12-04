@@ -220,6 +220,8 @@ public struct DatasetSpec: Sendable {
                                  date: ["next_meeting", "last_meeting"], badge: "kind", filters: ["gov_id", "kind"], page: "governments"),
         "planning-board-members": .init(.peopleAndPay, "person.3", title: ["name"], subtitle: ["board", "seat"], detail: "source_title",
                                         date: ["term_end", "as_of"], badge: "role", filters: ["gov_id", "board", "role"], page: "governments"),
+        "places-directory": .init(.more, "map", title: ["name"], subtitle: ["scope_path", "state_name"], amount: ["budget_total"],
+                                  badge: "tier", filters: ["tier", "state_slug", "status"], page: "fl"),
         "beach-access": .init(.more, "beach.umbrella", title: ["name"], subtitle: ["address", "area"], badge: "area", filters: ["area", "wheelchair_access", "vehicle_access"], page: "beaches"),
         "beach-parking": .init(.more, "parkingsign", title: ["nearest_access"], subtitle: ["parking_type"], badge: "spaces", page: "beaches"),
         "beach-water-sites": .init(.more, "drop", title: ["name"], subtitle: ["latest_date"], badge: "latest_rating", filters: ["latest_rating"], page: "beaches"),

@@ -20712,6 +20712,126 @@
    "api": "/api/v1/datasets/planning-board-members"
   },
   {
+   "id": "places-directory",
+   "title": "Places directory",
+   "description": "Indexed state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.",
+   "rows": 9,
+   "columns": [
+    {
+     "name": "place_id",
+     "type": "string"
+    },
+    {
+     "name": "tier",
+     "type": "string",
+     "values": [
+      "city",
+      "county",
+      "state"
+     ]
+    },
+    {
+     "name": "state_code",
+     "type": "string",
+     "values": [
+      "FL"
+     ]
+    },
+    {
+     "name": "state_name",
+     "type": "string",
+     "values": [
+      "Florida"
+     ]
+    },
+    {
+     "name": "state_slug",
+     "type": "string",
+     "values": [
+      "fl"
+     ]
+    },
+    {
+     "name": "county_slug",
+     "type": "string",
+     "values": [
+      "bay"
+     ]
+    },
+    {
+     "name": "city_slug",
+     "type": "string",
+     "values": [
+      "callaway",
+      "lynn-haven",
+      "mexico-beach",
+      "panama-city",
+      "panama-city-beach",
+      "parker",
+      "springfield"
+     ]
+    },
+    {
+     "name": "name",
+     "type": "string"
+    },
+    {
+     "name": "short_name",
+     "type": "string"
+    },
+    {
+     "name": "scope_path",
+     "type": "string"
+    },
+    {
+     "name": "local_href",
+     "type": "string"
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "values": [
+      "live"
+     ]
+    },
+    {
+     "name": "governments_count",
+     "type": "number"
+    },
+    {
+     "name": "millage_min",
+     "type": "number"
+    },
+    {
+     "name": "millage_max",
+     "type": "number"
+    },
+    {
+     "name": "budget_total",
+     "type": "number"
+    },
+    {
+     "name": "debt_total",
+     "type": "number"
+    },
+    {
+     "name": "audit_findings",
+     "type": "number"
+    },
+    {
+     "name": "source_url",
+     "type": "string"
+    },
+    {
+     "name": "gov_id",
+     "type": "string"
+    }
+   ],
+   "json": "/downloads/places-directory.json",
+   "csv": "/downloads/places-directory.csv",
+   "api": "/api/v1/datasets/places-directory"
+  },
+  {
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
