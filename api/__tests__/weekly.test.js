@@ -18,8 +18,8 @@ const ed = {week_of: '2026-10-26', rows: [
 test('weekly email: sections, counts, links and escaping', () => {
   const m = weeklyEmail(ed);
   assert.equal(m.subject, 'This week in Bay County: 2 events, 1 new vote, 2 new contracts');
-  for (const s of ['Happening this week', 'Public meetings', 'New votes', 'New contracts', 'Fall Festival', 'Agenda not posted yet', '$1.7 million', '$25,000',
-    'https://baycounty.me/people/ann-leonard', 'https://baycounty.me/public-money/vendors/cbc', 'Every event this week (2)', '{{{RESEND_UNSUBSCRIBE_URL}}}', 'https://baycounty.me/this-week'])
+  for (const s of ['Happening this week', 'Public meetings', 'New votes', 'New contracts', 'Fall Festival', 'No agenda yet', '$1.7 million', '$25,000',
+    'https://baycounty.me/people/ann-leonard', 'https://baycounty.me/public-money/vendors/cbc', 'href="https://baycounty.me/events" style="color:#1E3A76;text-decoration:none;font-weight:700">All&nbsp;&rsaquo;', '{{{RESEND_UNSUBSCRIBE_URL}}}', 'https://baycounty.me/this-week'])
     assert.ok(m.html.includes(s), `html is missing ${s}`);
   assert.ok(!m.html.includes('Story time'), 'only featured events are listed');
   assert.ok(m.html.includes('&lt;Jerry&gt;') && !m.html.includes('<Jerry>'), 'names are escaped');
