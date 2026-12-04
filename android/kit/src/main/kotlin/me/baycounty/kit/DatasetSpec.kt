@@ -337,6 +337,12 @@ data class DatasetSpec(
                                     detail = "detail", amount = listOf("amount"), date = listOf("last_date"), badge = "relation",
                                     filters = listOf("relation", "from_kind", "to_kind"), page = "connections"),
         // Reference
+        "homestead-exemption-schedule" to DatasetSpec(Section.WHAT_YOU_PAY, "house", title = listOf("bills_mailed"), subtitle = listOf("rules", "fiscal_year"), detail = "note",
+                               amount = listOf("non_school_exempt"), filters = listOf("rules"), page = "public-money/amendment-3"),
+        "amendment-3-budget-impact" to DatasetSpec(Section.WHAT_YOU_PAY, "chart.bar.xaxis", title = listOf("government"), subtitle = listOf("fiscal_year"), amount = listOf("revenue_change"),
+                               filters = listOf("government", "fiscal_year"), page = "public-money/amendment-3"),
+        "amendment-3-timeline" to DatasetSpec(Section.WHAT_YOU_PAY, "calendar", title = listOf("event"), subtitle = listOf("when"), detail = "detail", date = listOf("date"), badge = "status",
+                               filters = listOf("status"), page = "public-money/amendment-3"),
         "tax-districts" to DatasetSpec(Section.WHAT_YOU_PAY, "map", title = listOf("label"), subtitle = listOf("district"), amount = listOf("total_millage"),
                                page = "public-money/tax-dollars"),
         "vendors-directory" to DatasetSpec(Section.MORE, "building.2", title = listOf("name"), subtitle = listOf("vendor_type"), filters = listOf("vendor_type"),
