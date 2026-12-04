@@ -79,14 +79,17 @@ data class AddressReport(
         return TaxEstimate(id, d.label, d.total, exact, t, lines)
     }
 
-    /** Amendment 3 savings for a homestead: (savings, owes nothing outside school tax). */
-    fun amendment3Savings(m: AddressModel): Pair<Double, Boolean>? {
+    /** Amendment 3 savings for a homestead on today's value and rates: 2027 bill ($150,000), 2028 bills on ($250,000). */
+    data class A3Savings(val savings2027: Double, val savings: Double, val toZero: Boolean)
+
+    fun amendment3Savings(m: AddressModel): A3Savings? {
         val e = taxEstimate(m) ?: return null
         if (!e.parts.homestead) return null
         val d = m.districts[e.districtID] ?: return null
         val nonM = d.stack.mapNotNull { m.auth[it] }.filter { !it.school }.sumOf { it.m }
+        val after27 = maxOf(0.0, e.parts.assessed - 150_000 - e.parts.otherExemptions)
         val after = maxOf(0.0, e.parts.assessed - 250_000 - e.parts.otherExemptions)
-        return (e.parts.otherTaxable - after) / 1000 * nonM to (after == 0.0)
+        return A3Savings(maxOf(0.0, (e.parts.otherTaxable - after27) / 1000 * nonM), maxOf(0.0, (e.parts.otherTaxable - after) / 1000 * nonM), after == 0.0)
     }
 
     /** Florida DOR land-use codes where someone could live and claim a homestead. */

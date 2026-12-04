@@ -75,7 +75,7 @@ def menu(today=None):
                  _i('Exemptions', '/public-money/exemptions', 'Homestead, veterans, seniors and more'),
                  _i('Fees & bills', '/public-money/fees-and-bills', 'Tax-bill fees, water and garbage'),
                  _i('Tourist tax', '/public-money/tourist-tax', 'The 5% bed tax visitors pay'),
-                 _i('Amendment 3', '/public-money/amendment-3', 'What the ballot amendment would change'),
+                 _i('Amendment 3', '/public-money/amendment-3', 'The new homestead exemption, and when it starts'),
              ]},
              {'group': 'Contracts & votes', 'items': [
                  _i('Contracts', '/public-money/contracts', 'Who wins them, and how'),

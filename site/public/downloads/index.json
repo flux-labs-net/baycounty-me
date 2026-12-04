@@ -3728,7 +3728,7 @@
    "id": "site-updates",
    "title": "What's new",
    "description": "Each change to the site's data and pages, newest first.",
-   "rows": 67,
+   "rows": 68,
    "columns": [
     {
      "name": "date",
@@ -3742,7 +3742,8 @@
       "2026-10-25",
       "2026-10-26",
       "2026-10-27",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-04"
      ]
     },
     {
@@ -20735,6 +20736,216 @@
    "json": "/downloads/planning-board-members.json",
    "csv": "/downloads/planning-board-members.csv",
    "api": "/api/v1/datasets/planning-board-members"
+  },
+  {
+   "id": "homestead-exemption-schedule",
+   "title": "Homestead exemption by tax year",
+   "description": "The homestead exemption and assessment caps for each tax year, before and after Amendment 3 (approved Nov 3, 2026): dollars of assessed value taken off school taxes (school_exempt) and off county, city and special-district taxes (non_school_exempt), the non-school amount for homeowners who were not Florida residents on Dec 31, 2026 (new_resident_non_school_exempt, until their fifth year), and the yearly cap on assessed value growth for homesteads (homestead_cap_pct, Save Our Homes) and for other property (non_homestead_cap_pct, non-school taxes). A tax year's bills are mailed that November and pay for the next fiscal year. estimate is true where the amount depends on inflation; blank amounts aren't set yet.",
+   "rows": 5,
+   "columns": [
+    {
+     "name": "tax_year",
+     "type": "number"
+    },
+    {
+     "name": "bills_mailed",
+     "type": "string"
+    },
+    {
+     "name": "fiscal_year",
+     "type": "string"
+    },
+    {
+     "name": "rules",
+     "type": "string",
+     "values": [
+      "Amendment 3",
+      "Before Amendment 3"
+     ]
+    },
+    {
+     "name": "school_exempt",
+     "type": "number"
+    },
+    {
+     "name": "non_school_exempt",
+     "type": "number"
+    },
+    {
+     "name": "new_resident_non_school_exempt",
+     "type": "number"
+    },
+    {
+     "name": "non_homestead_cap_pct",
+     "type": "number"
+    },
+    {
+     "name": "homestead_cap_pct",
+     "type": "number"
+    },
+    {
+     "name": "estimate",
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
+    },
+    {
+     "name": "note",
+     "type": "string"
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "values": [
+      "https://edr.state.fl.us/Content/conferences/revenueimpact/archives/2026F/_pdf/impact0710.pdf",
+      "https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/",
+      "https://www.floridarevenue.com/property/Documents/cpi_homestead_exemption.pdf"
+     ]
+    },
+    {
+     "name": "gov_id",
+     "type": "string"
+    }
+   ],
+   "json": "/downloads/homestead-exemption-schedule.json",
+   "csv": "/downloads/homestead-exemption-schedule.csv",
+   "api": "/api/v1/datasets/homestead-exemption-schedule"
+  },
+  {
+   "id": "amendment-3-budget-impact",
+   "title": "Amendment 3: what local governments will collect less",
+   "description": "The Florida Revenue Estimating Conference's estimate (July 10, 2026) of the property tax each Bay County government will no longer collect because of Amendment 3, by fiscal year (FY2028 = the 2027 tax roll, the first one affected), at today's tax rates. revenue_change is negative for a loss. fy2026_levy is what the government levied in FY2026, for scale. Bay County includes the county fire and mosquito control taxes; school taxes aren't affected. Rows with government 'All local governments in Florida' are the statewide total.",
+   "rows": 50,
+   "columns": [
+    {
+     "name": "government",
+     "type": "string",
+     "values": [
+      "All local governments in Florida",
+      "Bay County Commission (incl. fire and mosquito control)",
+      "City of Callaway",
+      "City of Lynn Haven",
+      "City of Mexico Beach",
+      "City of Panama City",
+      "City of Panama City Beach",
+      "City of Parker",
+      "City of Springfield",
+      "Special districts (water management, beach mosquito)"
+     ]
+    },
+    {
+     "name": "gov_id",
+     "type": "string",
+     "values": [
+      "county",
+      "cw",
+      "lh",
+      "mb",
+      "parker",
+      "pc",
+      "pcb",
+      "sp"
+     ]
+    },
+    {
+     "name": "fiscal_year",
+     "type": "string",
+     "values": [
+      "FY2028",
+      "FY2029",
+      "FY2030",
+      "FY2031",
+      "FY2032"
+     ]
+    },
+    {
+     "name": "tax_roll_year",
+     "type": "number"
+    },
+    {
+     "name": "revenue_change",
+     "type": "number"
+    },
+    {
+     "name": "fy2026_levy",
+     "type": "number"
+    },
+    {
+     "name": "share_of_fy2026_levy",
+     "type": "number"
+    },
+    {
+     "name": "estimate_by",
+     "type": "string",
+     "values": [
+      "Florida Revenue Estimating Conference (July 10, 2026), at today's tax rates"
+     ]
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "values": [
+      "https://edr.state.fl.us/Content/conferences/revenueimpact/archives/2026F/_pdf/impact0710.pdf"
+     ]
+    }
+   ],
+   "json": "/downloads/amendment-3-budget-impact.json",
+   "csv": "/downloads/amendment-3-budget-impact.csv",
+   "api": "/api/v1/datasets/amendment-3-budget-impact"
+  },
+  {
+   "id": "amendment-3-timeline",
+   "title": "Amendment 3: when each change starts",
+   "description": "Dates for Amendment 3, from the Legislature putting it on the ballot through the vote (with the statewide and Bay County results), the date it takes effect, the first tax bills it lowers and the later steps in 2028 to 2030. status is done or upcoming as of the site's last build.",
+   "rows": 13,
+   "columns": [
+    {
+     "name": "date",
+     "type": "string"
+    },
+    {
+     "name": "when",
+     "type": "string"
+    },
+    {
+     "name": "event",
+     "type": "string"
+    },
+    {
+     "name": "detail",
+     "type": "string"
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "values": [
+      "done",
+      "upcoming"
+     ]
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "values": [
+      "https://edr.state.fl.us/Content/conferences/revenueimpact/archives/2026F/_pdf/impact0710.pdf",
+      "https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/",
+      "https://flsenate.gov/Session/Bill/2026F/1F/BillText/Filed/PDF",
+      "https://news.wfsu.org/state-news/2026-12-02/desantis-says-he-wont-call-a-special-session-to-implement-floridas-property-tax-cut",
+      "https://www.flsenate.gov/PublishedContent/Offices/President/6_2_26_Senate_Passes_Historic_Property_Tax_Cut_for_Florida_Homeowners.pdf",
+      "https://www.wctv.tv/2026/08/14/voters-see-new-modified-ballot-language-amendment-3-ahead-general-election/",
+      "https://www.wusf.org/politics-issues/2026-11-03/florida-2026-election-results-voters-approve-amendment-3-property-tax-reduction"
+     ]
+    },
+    {
+     "name": "gov_id",
+     "type": "string"
+    }
+   ],
+   "json": "/downloads/amendment-3-timeline.json",
+   "csv": "/downloads/amendment-3-timeline.csv",
+   "api": "/api/v1/datasets/amendment-3-timeline"
   },
   {
    "id": "meetings",

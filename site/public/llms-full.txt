@@ -96,7 +96,7 @@ The 5% bed tax visitors pay
 
 ### Amendment 3
 URL: https://baycounty.me/public-money/amendment-3
-What the ballot amendment would change
+The new homestead exemption, and when it starts
 
 ### Contracts
 URL: https://baycounty.me/public-money/contracts
@@ -2381,7 +2381,7 @@ CSV: https://baycounty.me/downloads/glossary-terms.csv · JSON: https://baycount
 
 ### What's new (site-updates)
 Each change to the site's data and pages, newest first.
-Rows: 67. Columns: date, title, text, pages, gov_id
+Rows: 68. Columns: date, title, text, pages, gov_id
 CSV: https://baycounty.me/downloads/site-updates.csv · JSON: https://baycounty.me/downloads/site-updates.json
 
 ### Savings finder: opportunities (savings-opportunities)
@@ -2898,6 +2898,21 @@ CSV: https://baycounty.me/downloads/planning-boards.csv · JSON: https://baycoun
 Who sits on each planning and zoning board: name, role (chair, vice chair, member, alternate), seat and term end where the city lists them, and who appoints the board. Members are public appointees, named because the government publishes them; no addresses, phone numbers or emails. From the city's own board page where there is one (Mexico Beach, Parker), otherwise the roll call in the board's latest posted minutes (as_of is that meeting's date). Only full names are listed. person_entity_id links to the member's profile; person_match is 'official' when the member is also a local official.
 Rows: 34. Columns: board_id, gov_id, board, sort_order, name, role, seat, term_end, appointed_by, person_entity_id, person_url, person_match, as_of, source_title, source_url
 CSV: https://baycounty.me/downloads/planning-board-members.csv · JSON: https://baycounty.me/downloads/planning-board-members.json
+
+### Homestead exemption by tax year (homestead-exemption-schedule)
+The homestead exemption and assessment caps for each tax year, before and after Amendment 3 (approved Nov 3, 2026): dollars of assessed value taken off school taxes (school_exempt) and off county, city and special-district taxes (non_school_exempt), the non-school amount for homeowners who were not Florida residents on Dec 31, 2026 (new_resident_non_school_exempt, until their fifth year), and the yearly cap on assessed value growth for homesteads (homestead_cap_pct, Save Our Homes) and for other property (non_homestead_cap_pct, non-school taxes). A tax year's bills are mailed that November and pay for the next fiscal year. estimate is true where the amount depends on inflation; blank amounts aren't set yet.
+Rows: 5. Columns: tax_year, bills_mailed, fiscal_year, rules, school_exempt, non_school_exempt, new_resident_non_school_exempt, non_homestead_cap_pct, homestead_cap_pct, estimate, note, source_url, gov_id
+CSV: https://baycounty.me/downloads/homestead-exemption-schedule.csv · JSON: https://baycounty.me/downloads/homestead-exemption-schedule.json
+
+### Amendment 3: what local governments will collect less (amendment-3-budget-impact)
+The Florida Revenue Estimating Conference's estimate (July 10, 2026) of the property tax each Bay County government will no longer collect because of Amendment 3, by fiscal year (FY2028 = the 2027 tax roll, the first one affected), at today's tax rates. revenue_change is negative for a loss. fy2026_levy is what the government levied in FY2026, for scale. Bay County includes the county fire and mosquito control taxes; school taxes aren't affected. Rows with government 'All local governments in Florida' are the statewide total.
+Rows: 50. Columns: government, gov_id, fiscal_year, tax_roll_year, revenue_change, fy2026_levy, share_of_fy2026_levy, estimate_by, source_url
+CSV: https://baycounty.me/downloads/amendment-3-budget-impact.csv · JSON: https://baycounty.me/downloads/amendment-3-budget-impact.json
+
+### Amendment 3: when each change starts (amendment-3-timeline)
+Dates for Amendment 3, from the Legislature putting it on the ballot through the vote (with the statewide and Bay County results), the date it takes effect, the first tax bills it lowers and the later steps in 2028 to 2030. status is done or upcoming as of the site's last build.
+Rows: 13. Columns: date, when, event, detail, status, source_url, gov_id
+CSV: https://baycounty.me/downloads/amendment-3-timeline.csv · JSON: https://baycounty.me/downloads/amendment-3-timeline.json
 
 ### Upcoming meetings (meetings)
 Scheduled and expected meetings for every board.

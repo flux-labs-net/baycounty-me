@@ -109,12 +109,14 @@ public struct AddressReport: Sendable {
         return TaxEstimate(districtID: distID, districtLabel: d.label, mills: d.total, exact: exact, parts: t, lines: lines)
     }
 
-    /// Amendment 3 savings for a homestead: county, city and district taxes with the full $250,000 exemption on today's value.
-    public func amendment3Savings(_ m: AddressModel) -> (savings: Double, toZero: Bool)? {
+    /// Amendment 3 savings for a homestead on today's value and rates: county, city and district taxes with the $150,000
+    /// exemption (2027 bills) and the full $250,000 (2028 bills on). site/address.js does the same.
+    public func amendment3Savings(_ m: AddressModel) -> (savings2027: Double, savings: Double, toZero: Bool)? {
         guard let e = taxEstimate(m), e.parts.homestead, let d = m.districts[e.districtID] else { return nil }
         let nonM = d.stack.compactMap { m.auth[$0] }.filter { !$0.school }.reduce(0) { $0 + $1.m }
+        let after27 = max(0, e.parts.assessed - 150_000 - e.parts.otherExemptions)
         let after = max(0, e.parts.assessed - 250_000 - e.parts.otherExemptions)
-        return ((e.parts.otherTaxable - after) / 1000 * nonM, after == 0)
+        return (max(0, (e.parts.otherTaxable - after27) / 1000 * nonM), max(0, (e.parts.otherTaxable - after) / 1000 * nonM), after == 0)
     }
 
     /// Florida DOR land-use codes where someone could live and claim a homestead.

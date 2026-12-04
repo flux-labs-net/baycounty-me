@@ -31,7 +31,7 @@ Run by Flux Labs (https://fluxlabs.net/), a managed IT services company in Panam
 - [Exemptions](https://baycounty.me/public-money/exemptions): Homestead, veterans, seniors and more
 - [Fees & bills](https://baycounty.me/public-money/fees-and-bills): Tax-bill fees, water and garbage
 - [Tourist tax](https://baycounty.me/public-money/tourist-tax): The 5% bed tax visitors pay
-- [Amendment 3](https://baycounty.me/public-money/amendment-3): What the ballot amendment would change
+- [Amendment 3](https://baycounty.me/public-money/amendment-3): The new homestead exemption, and when it starts
 - [Contracts](https://baycounty.me/public-money/contracts): Who wins them, and how
 - [Vendors](https://baycounty.me/public-money/vendors): Every company paid, with contracts and votes
 - [How they voted](https://baycounty.me/public-money/votes): Every recorded vote on money decisions
@@ -89,7 +89,7 @@ Run by Flux Labs (https://fluxlabs.net/), a managed IT services company in Panam
 
 ## Data and API
 
-- [Open data](https://baycounty.me/open-data): 145 datasets as CSV and JSON, refreshed daily
+- [Open data](https://baycounty.me/open-data): 148 datasets as CSV and JSON, refreshed daily
 - [Dataset catalog (JSON)](https://baycounty.me/downloads/index.json): every dataset with its columns and download links
 - [API and assistant connector](https://baycounty.me/developers): REST API, OpenAPI description and an MCP server for AI assistants
 - [OpenAPI description](https://baycounty.me/api/v1/openapi.json): the /api/v1 endpoints

@@ -9,7 +9,7 @@ const PAGES = {
   // the realtor console prints the address report; agent accounts and branding are private (api/_realtor.js, migration 0074)
   '/realtor': {datasets: ['tax-districts', 'property-tax-rates', 'sales-tax-projects', 'people-directory', 'officeholder-terms', 'schools', 'school-zones', 'utility-providers', 'trash-pickup', 'trash-holidays', 'utility-rates', 'parks', 'beach-access', 'development-projects', 'road-contracts'], endpoints: ['/address-report'],
     note: 'Live map lookups (parcel, flood, districts) are made by the address-report endpoint at request time.'},
-  '/my-address': {datasets: ['tax-districts', 'property-tax-rates', 'fees-assessments', 'cra-payments', 'property-tax-exemptions', 'meetings', 'schools', 'school-zones', 'utility-providers', 'trash-pickup', 'trash-holidays'], endpoints: ['/schools', '/utilities'],
+  '/my-address': {datasets: ['tax-districts', 'property-tax-rates', 'homestead-exemption-schedule', 'fees-assessments', 'cra-payments', 'property-tax-exemptions', 'meetings', 'schools', 'school-zones', 'utility-providers', 'trash-pickup', 'trash-holidays'], endpoints: ['/schools', '/utilities'],
     note: 'Per-parcel lookups (exemptions, districts) are not in the API yet.'},
   // a resident's own page: their saved home and choices are private (api/_account.js, migration 0077); what it shows is
   // the public nearby feed for that home
@@ -17,8 +17,8 @@ const PAGES = {
     endpoints: ['/nearby', '/emergency', '/utilities'], note: 'The saved home address and notification choices belong to the signed-in resident and are never published.'},
   '/public-money/cra-spending': {datasets: ['cra-payments']},
   '/public-money/cra-tax-increment': {datasets: ['cra-agencies', 'cra-tax-increment', 'cra-increment-checks', 'property-tax-rates']},
-  '/public-money/tax-dollars': {datasets: ['property-tax-rates', 'tax-districts', 'budget-detail']},
-  '/public-money/amendment-3': {datasets: ['property-tax-rates', 'tax-districts', 'property-tax-exemptions']},
+  '/public-money/tax-dollars': {datasets: ['property-tax-rates', 'tax-districts', 'budget-detail', 'homestead-exemption-schedule']},
+  '/public-money/amendment-3': {datasets: ['homestead-exemption-schedule', 'amendment-3-budget-impact', 'amendment-3-timeline', 'election-results', 'property-tax-rates', 'tax-districts', 'property-tax-exemptions']},
   '/public-money/hurricane-michael': {datasets: ['fema-michael-projects']},
   '/public-money/tourist-tax': {datasets: ['bed-tax-collections', 'vendor-payments']},
   '/public-money/sales-tax-projects': {datasets: ['sales-tax-projects']},
@@ -67,7 +67,7 @@ const PAGES = {
   '/elections/voting': {datasets: ['election-dates', 'voting-locations', 'candidates-2026']},
   '/notices': {datasets: ['public-notices', 'bid-trail'], endpoints: ['/government-posts']},
   '/jobs': {datasets: ['job-openings', 'job-boards'], endpoints: ['/government-posts']},
-  '/public-money/exemptions': {datasets: ['property-tax-exemptions']},
+  '/public-money/exemptions': {datasets: ['property-tax-exemptions', 'homestead-exemption-schedule']},
   '/public-money/contracts': {datasets: ['contracts', 'change-orders', 'emergency-purchases', 'emergency-purchase-donors', 'contract-minutes-check', 'award-follow-up'], endpoints: ['/overlaps', '/records-sent']},
   '/public-money/accountability': {datasets: ['accountability-projects', 'accountability-events']},
   '/public-money/votes': {datasets: ['votes', 'member-votes', 'donor-votes', 'vote-mentions']},

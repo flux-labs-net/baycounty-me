@@ -534,12 +534,14 @@ renderTax = function (p, cityName) { // eslint-disable-line no-func-assign
   const nonM = d.stack.filter(a => !D.auth[a].school).reduce((s, a) => s + D.auth[a].m, 0);
   const try3 = `<p class="small"><a href="${esc(whatIf('/public-money/amendment-3', p, id, t))}">${esc(X.whatifA3)}</a></p>`;
   if (!t.hx) {
-    el.innerHTML = `<p>Esta propiedad no tiene exención de homestead, así que la Enmienda 3 no bajaría directamente su factura de impuestos. Limitaría qué tan rápido puede subir su valor gravado a <b>5% al año en vez de 10%</b> para los impuestos no escolares.${t.assessed < t.just ? ` Su valor ya está limitado a ${usd(t.just - t.assessed)} por debajo del mercado.` : ''}</p><p class="small"><a href="/public-money/amendment-3">Qué hace la Enmienda 3 →</a></p>` + try3;
+    el.innerHTML = `<p>Esta propiedad no tiene exención de homestead, así que la Enmienda 3 no baja directamente su factura de impuestos. A partir de 2027 limita qué tan rápido puede subir su valor gravado a <b>5% al año en vez de 10%</b> para los impuestos no escolares.${t.assessed < t.just ? ` Su valor ya está limitado a ${usd(t.just - t.assessed)} por debajo del mercado.` : ''}</p><p class="small"><a href="/public-money/amendment-3">Qué hace la Enmienda 3 →</a></p>` + try3;
     return;
   }
-  const after = Math.max(0, t.assessed - 250000 - t.other), save = (t.non - after) / 1000 * nonM;
-  el.innerHTML = `<p>Con la exención de homestead completa de $250,000, según el valor y las tasas de hoy, los impuestos del condado, de la ciudad y de los distritos de esta vivienda bajarían unos <b>${usd(save)} al año</b>${after === 0 ? ', hasta cero; aún pagaría el impuesto escolar' : ''}.</p>
-    <p class="muted small">Supone que las tasas no cambian y que el dueño ya era residente de Florida antes de 2027. Los gobiernos locales de aquí recaudarían menos; vea los cálculos del estado. <a href="/public-money/amendment-3">Enmienda 3 →</a></p>` + try3;
+  // 2027 bills: $150,000 off non-school taxes; 2028 bills on: $250,000 (data: homestead-exemption-schedule)
+  const after27 = Math.max(0, t.assessed - 150000 - t.other), save27 = Math.max(0, (t.non - after27) / 1000 * nonM);
+  const after = Math.max(0, t.assessed - 250000 - t.other), save = Math.max(0, (t.non - after) / 1000 * nonM);
+  el.innerHTML = `<p>Según el valor y las tasas de hoy, los impuestos del condado, de la ciudad y de los distritos de esta vivienda bajan unos <b>${usd(save27)}</b> en la factura de 2027 y <b>${usd(save)} al año</b> desde la factura de 2028${after === 0 ? ', hasta cero; aún paga el impuesto escolar' : ''}.</p>
+    <p class="muted small">Las facturas de 2026 no cambian. Supone que las tasas no cambian y que el dueño ya era residente de Florida antes de 2027. Los gobiernos locales de aquí recaudarán menos; vea los cálculos del estado. <a href="/public-money/amendment-3">Enmienda 3 →</a></p>` + try3;
 };
 
 /* ---------- map ---------- */

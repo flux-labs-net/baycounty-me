@@ -20,7 +20,7 @@ struct MoneyView: View {
         .init(title: "Utilities & trash day", symbol: "trash", detail: "Who provides what, and your pickup day", route: .utilities()),
         .init(title: "Fees on your tax bill", symbol: "doc.plaintext", detail: "Fire, stormwater and other flat fees", route: .dataset("fees-assessments")),
         .init(title: "Exemptions", symbol: "house", detail: "Homestead, veterans, seniors and more", route: .dataset("property-tax-exemptions")),
-        .init(title: "Amendment 3", symbol: "checklist", detail: "What the ballot amendment would change", route: .amendment3()),
+        .init(title: "Amendment 3", symbol: "checklist", detail: "Passed: the new homestead exemption, and when", route: .amendment3()),
         .init(title: "Tourist tax", symbol: "bed.double", detail: "The 5% bed tax visitors pay", route: .dataset("bed-tax-collections")),
         .init(title: "Tax rates by year", symbol: "chart.line.uptrend.xyaxis", detail: "Every taxing authority, 2020 to 2025", route: .dataset("property-tax-rates")),
     ]

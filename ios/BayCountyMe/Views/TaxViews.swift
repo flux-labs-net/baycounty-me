@@ -265,7 +265,7 @@ struct GovBudgetView: View {
     }
 }
 
-/// Amendment 3: the bill before and after, and what local governments would collect.
+/// Amendment 3 (passed Nov 2026): the 2026, 2027 and 2028 bills, and what local governments will collect.
 struct Amendment3View: View {
     @Environment(AppStore.self) private var store
     @State private var districtID: String
@@ -334,7 +334,7 @@ struct Amendment3View: View {
                     }
                     .padding(.vertical, 2)
                 }
-            } header: { Text("Your bill, before and after") } footer: { Text(Amendment3Calculator.note(kind: kind, scenarios: s)) }
+            } header: { Text("Your bill: 2026, 2027 and 2028") } footer: { Text(Amendment3Calculator.note(kind: kind, scenarios: s)) }
 
             Section {
                 let first = m.govs.first?.imp[1] ?? 1

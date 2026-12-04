@@ -287,6 +287,7 @@ def tax_page(out_dir, gov_panel=True):
           <input id="cRange" class="calc-range" type="range" min="50000" max="1000000" step="10000" value="250000" aria-label="Assessed home value slider">
           <small id="cValHint" class="muted">On your TRIM notice or the Property Appraiser's site. Not the sale price.</small></label>
         <label class="chk"><input id="cHome" type="checkbox" checked> <span>I live here full time and have a {T('homestead', 'homestead exemption')}</span></label>
+        <p class="note a3-note"><b>Amendment 3 passed.</b> This estimate is for 2026 bills, which don't change. The bigger homestead exemption starts with 2027 bills. <a href="/public-money/amendment-3#calc">See 2027 and 2028 →</a></p>
       </form>
       <div class="calc-out" aria-live="polite">
         <div class="bill-card">

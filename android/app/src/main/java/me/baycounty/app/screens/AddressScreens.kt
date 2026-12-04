@@ -349,19 +349,19 @@ private fun AmendmentSection(r: AddressReport, m: AddressModel) {
     val p = r.parcel ?: return
     val e = r.taxEstimate(m) ?: return
     val t = AddressReport.taxParts(p, r.exemptions, m.second2026)
-    FormSection("If Amendment 3 passes") {
+    FormSection("Amendment 3: starts with 2027 bills") {
         CardList {
             Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 val s = r.amendment3Savings(m)
                 if (s != null) {
                     Text(
-                        md("With the full \$250,000 homestead exemption on today's value and rates, this home's county, city and district taxes would drop by about **${Format.money(s.first)} a year**${if (s.second) ", to zero; it would still pay school tax" else ""}."),
+                        md("On today's value and rates, this home's county, city and district taxes drop by about **${Format.money(s.savings2027)}** on the 2027 bill and **${Format.money(s.savings)} a year** from the 2028 bill on${if (s.toZero) ", to zero; it still pays school tax" else ""}."),
                         style = T.subhead, color = Brand.text,
                     )
-                    Text("Assumes rates stay the same and the owner was a Florida resident before 2027.", style = T.caption, color = Brand.secondary)
+                    Text("2026 bills don't change. Assumes rates stay the same and the owner was a Florida resident before 2027.", style = T.caption, color = Brand.secondary)
                 } else {
                     Text(
-                        md("This property has no homestead exemption, so Amendment 3 wouldn't lower its tax bill directly. It would limit how fast its taxed value can rise to **5% a year instead of 10%** for non-school taxes.${if (t.assessed < t.just) " Its value is already capped ${Format.money(t.just - t.assessed)} below market." else ""}"),
+                        md("This property has no homestead exemption, so Amendment 3 doesn't lower its tax bill directly. Starting in 2027 it limits how fast its taxed value can rise to **5% a year instead of 10%** for non-school taxes.${if (t.assessed < t.just) " Its value is already capped ${Format.money(t.just - t.assessed)} below market." else ""}"),
                         style = T.subhead, color = Brand.text,
                     )
                 }
