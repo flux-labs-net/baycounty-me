@@ -2232,6 +2232,7 @@ Sources, method and corrections
 - [Bay County public records, mapped](https://baycounty.me/): Maps, money and public records for Bay County, Florida, with a source on every figure.
 - [Ask BayCounty.me](https://baycounty.me/ask): Ask a question in your own words about Bay County budgets, taxes, votes, contracts, meetings or officials, and get an answer from the public records on BayCounty.me, with links to each source.
 - [IRONMAN Florida race week: road closures and where to watch](https://baycounty.me/events/ironman-florida): IRONMAN Florida in Panama City Beach, Saturday, November 7, 2026: a live map of every road closure, hour by hour through race week, the race schedule, the swim, bike and run course, where to watch and how to get around.
+- [Florida public records by county](https://baycounty.me/fl): Explore indexed Florida counties and municipalities, property tax ranges, budgets, debt and statewide public data sources.
 - [Privacy](https://baycounty.me/privacy): What BayCounty.me and its iPhone and Android apps collect: no ads, no tracking, and optional accounts for your home and for the realtor console.
 - [Search](https://baycounty.me/search): Search every page, glossary term and public-money record on BayCounty.me.
 
@@ -2898,6 +2899,11 @@ CSV: https://baycounty.me/downloads/planning-boards.csv · JSON: https://baycoun
 Who sits on each planning and zoning board: name, role (chair, vice chair, member, alternate), seat and term end where the city lists them, and who appoints the board. Members are public appointees, named because the government publishes them; no addresses, phone numbers or emails. From the city's own board page where there is one (Mexico Beach, Parker), otherwise the roll call in the board's latest posted minutes (as_of is that meeting's date). Only full names are listed. person_entity_id links to the member's profile; person_match is 'official' when the member is also a local official.
 Rows: 34. Columns: board_id, gov_id, board, sort_order, name, role, seat, term_end, appointed_by, person_entity_id, person_url, person_match, as_of, source_title, source_url
 CSV: https://baycounty.me/downloads/planning-board-members.csv · JSON: https://baycounty.me/downloads/planning-board-members.json
+
+### Places directory (places-directory)
+Indexed state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.
+Rows: 9. Columns: place_id, tier, state_code, state_name, state_slug, county_slug, city_slug, name, short_name, scope_path, local_href, status, governments_count, millage_min, millage_max, budget_total, debt_total, audit_findings, source_url, gov_id
+CSV: https://baycounty.me/downloads/places-directory.csv · JSON: https://baycounty.me/downloads/places-directory.json
 
 ### Upcoming meetings (meetings)
 Scheduled and expected meetings for every board.

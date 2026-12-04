@@ -18,6 +18,7 @@ object SitePages {
 
     val pages: Map<String, Coverage> = mapOf(
         "/" to Coverage.Native("Home"),
+        "/fl" to Coverage.Dataset("places-directory"),
         "/my-address" to Coverage.Native("My Address"),
         "/account" to Coverage.Native("My home: sign in with an emailed code, saved home, near-my-home feed from /api/v1/nearby and settings"),
         "/public-money/cra-spending" to Coverage.Native("CRA Spending"),

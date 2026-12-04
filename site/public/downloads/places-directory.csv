@@ -1,0 +1,10 @@
+place_id,tier,state_code,state_name,state_slug,county_slug,city_slug,name,short_name,scope_path,local_href,status,governments_count,millage_min,millage_max,budget_total,debt_total,audit_findings,source_url,gov_id
+fl,state,FL,Florida,fl,,,Florida,Florida,/fl,/fl,live,9,10.8939,18.7738,1958925580,870383560,34,https://baycounty.me/fl,
+fl-bay,county,FL,Florida,fl,bay,,"Bay County, Florida",Bay County,/fl/bay,/,live,9,10.8939,18.7738,1958925580,870383560,34,https://baycounty.me,
+fl-bay-panama-city,city,FL,Florida,fl,bay,panama-city,City of Panama City,Panama City,/fl/bay/panama-city,/governments/panama-city,live,1,15.7738,15.7738,140458481,234437765,1,https://baycounty.me/governments/panama-city,
+fl-bay-panama-city-beach,city,FL,Florida,fl,bay,panama-city-beach,City of Panama City Beach,Panama City Beach,/fl/bay/panama-city-beach,/governments/panama-city-beach,live,1,10.8939,10.8939,256106154,87554742,0,https://baycounty.me/governments/panama-city-beach,
+fl-bay-lynn-haven,city,FL,Florida,fl,bay,lynn-haven,City of Lynn Haven,Lynn Haven,/fl/bay/lynn-haven,/governments/lynn-haven,live,1,15.2239,15.2239,54310755,31549735,1,https://baycounty.me/governments/lynn-haven,
+fl-bay-callaway,city,FL,Florida,fl,bay,callaway,City of Callaway,Callaway,/fl/bay/callaway,/governments/callaway,live,1,13.6739,13.6739,50215139,13230554,0,https://baycounty.me/governments/callaway,
+fl-bay-springfield,city,FL,Florida,fl,bay,springfield,City of Springfield,Springfield,/fl/bay/springfield,/governments/springfield,live,1,15.8389,15.8389,19589673,25380717,8,https://baycounty.me/governments/springfield,
+fl-bay-parker,city,FL,Florida,fl,bay,parker,City of Parker,Parker,/fl/bay/parker,/governments/parker,live,1,13.9739,13.9739,9275994,766663,7,https://baycounty.me/governments/parker,
+fl-bay-mexico-beach,city,FL,Florida,fl,bay,mexico-beach,City of Mexico Beach,Mexico Beach,/fl/bay/mexico-beach,/governments/mexico-beach,live,1,16.2239,16.2239,,3124600,7,https://baycounty.me/governments/mexico-beach,

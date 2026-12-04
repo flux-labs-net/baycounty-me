@@ -2309,3 +2309,5 @@ from site_photos import DATASETS as _SITE_PHOTOS  # noqa: E402  photos of places
 DATASETS += _SITE_PHOTOS
 from planning_boards import DATASETS as _PLANNING  # noqa: E402  planning and zoning boards and members (site/planning_boards.py)
 DATASETS += _PLANNING
+from places_page import DATASETS as _PLACES  # noqa: E402  federated /state/county/city places directory (site/places_page.py)
+DATASETS += _PLACES
