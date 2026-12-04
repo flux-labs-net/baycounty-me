@@ -1,4 +1,5 @@
 place_id,tier,state_code,state_name,state_slug,county_slug,city_slug,name,short_name,scope_path,local_href,status,governments_count,millage_min,millage_max,budget_total,debt_total,audit_findings,source_url,gov_id
+us,national,US,United States,us,,,United States,United States,/us,/us,live,9,10.8939,18.7738,1958925580,870383560,34,https://baycounty.me/us,
 fl,state,FL,Florida,fl,,,Florida,Florida,/fl,/fl,live,9,10.8939,18.7738,1958925580,870383560,34,https://baycounty.me/fl,
 fl-bay,county,FL,Florida,fl,bay,,"Bay County, Florida",Bay County,/fl/bay,/,live,9,10.8939,18.7738,1958925580,870383560,34,https://baycounty.me,
 fl-bay-panama-city,city,FL,Florida,fl,bay,panama-city,City of Panama City,Panama City,/fl/bay/panama-city,/governments/panama-city,live,1,15.7738,15.7738,140458481,234437765,1,https://baycounty.me/governments/panama-city,

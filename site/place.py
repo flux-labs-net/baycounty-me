@@ -33,6 +33,28 @@ def city_scope_path(slug):
     return f'{SCOPE_PATH}/{slug}'
 
 
+def all_places():
+    """Load every places/<id>/place.json config on disk, sorted with the active PLACE first.
+    Adding a new county or state is dropping in places/<state>-<county>/place.json."""
+    base = os.path.join(HERE, '..', 'places')
+    out = []
+    if os.path.isdir(base):
+        for entry in sorted(os.listdir(base)):
+            fp = os.path.join(base, entry, 'place.json')
+            if os.path.isfile(fp):
+                cfg = json.load(open(fp))
+                pid = cfg.get('id') or entry
+                st_slug = cfg.get('state_slug') or cfg.get('state', 'fl').lower()
+                co_slug = cfg.get('county_slug') or pid.split('-', 1)[-1]
+                cfg['_state_slug'] = st_slug
+                cfg['_county_slug'] = co_slug
+                cfg['_scope_path'] = cfg.get('scope_path') or f'/{st_slug}/{co_slug}'
+                cfg['_active'] = (pid == PLACE_ID)
+                out.append(cfg)
+    out.sort(key=lambda c: (not c.get('_active'), c.get('state_name', ''), c.get('name', '')))
+    return out
+
+
 def wordmark_html():
     """The site name as the header and footer show it: 'BayCounty' with an accent '.me'."""
     a, b = PLACE['wordmark']

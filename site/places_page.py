@@ -22,6 +22,14 @@ STATE_SOURCES = [
 ]
 
 
+NATIONAL_SOURCES = [
+    ('U.S. Census TIGER/Line GIS', 'Official state, county, municipal and school district boundary polygons for every U.S. jurisdiction.', 'https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html'),
+    ('OpenFEMA Disaster & Grant Data', 'Federal disaster declarations, Public Assistance projects and household aid nationwide.', 'https://www.fema.gov/about/openfema/data-sets'),
+    ('USASpending.gov Federal Contracts', 'Every federal prime contract award, recipient and obligated dollar by county and city.', 'https://www.usaspending.gov/'),
+    ('IRS Exempt Organizations (Form 990)', 'Public revenue, board leadership and grant records for local nonprofits and chambers.', 'https://www.irs.gov/charities-non-profits/form-990-series-downloads'),
+]
+
+
 def _money_short(n, d=1):
     if not n:
         return '—'
@@ -47,8 +55,8 @@ def _dp_simplify(ring, eps=1.2):
 
 
 def places_directory_rows():
-    """Flat rows for the places-directory dataset: indexed state, county and city tiers with live figures."""
-    from place import PLACE, PLACE_ID, STATE, STATE_SLUG, COUNTY_SLUG, SCOPE_PATH, NAME, DOMAIN, governments, city_scope_path
+    """Flat rows for the places-directory dataset: national, state, county and city tiers discovered from places/*/place.json."""
+    from place import PLACE_ID, DOMAIN, PLATFORM, all_places
     from home import bill_data, budget_data, stats
     from page_datasets import government_years
     from govs import profile
@@ -56,95 +64,298 @@ def places_directory_rows():
     bd = budget_data()
     st = stats()
     bill = bill_data()
-    govs = governments()
-    cities = [g for g in govs if g.get('kind') == 'city']
+    places = all_places()
     area_mill = {a['id']: a['t'] for a in bill['areas']}
     y27 = {r['gov_id']: r.get('budget_total') for r in government_years() if r['fiscal_year'] == 2027}
     all_mills = [a['t'] for a in bill['areas'] if a.get('t')]
-    m_min = round(min(all_mills), 4) if all_mills else None
-    m_max = round(max(all_mills), 4) if all_mills else None
+    active_m_min = round(min(all_mills), 4) if all_mills else None
+    active_m_max = round(max(all_mills), 4) if all_mills else None
 
+    total_govs = sum(len(p.get('governments') or []) for p in places)
     rows = [
         {
-            'place_id': STATE_SLUG,
-            'tier': 'state',
-            'state_code': PLACE.get('state', 'FL'),
-            'state_name': STATE,
-            'state_slug': STATE_SLUG,
+            'place_id': 'us',
+            'tier': 'national',
+            'state_code': 'US',
+            'state_name': 'United States',
+            'state_slug': 'us',
             'county_slug': None,
             'city_slug': None,
-            'name': STATE,
-            'short_name': STATE,
-            'scope_path': f'/{STATE_SLUG}',
-            'local_href': f'/{STATE_SLUG}',
+            'name': 'United States',
+            'short_name': 'United States',
+            'scope_path': '/us',
+            'local_href': '/us',
             'status': 'live',
-            'governments_count': len(govs),
-            'millage_min': m_min,
-            'millage_max': m_max,
+            'governments_count': total_govs,
+            'millage_min': active_m_min,
+            'millage_max': active_m_max,
             'budget_total': round(bd['total27'], 2) if bd.get('total27') else None,
             'debt_total': round(st['debt'], 2) if st.get('debt') else None,
             'audit_findings': st.get('findings'),
-            'source_url': f'{DOMAIN}/{STATE_SLUG}',
-        },
-        {
-            'place_id': PLACE_ID,
-            'tier': 'county',
-            'state_code': PLACE.get('state', 'FL'),
-            'state_name': STATE,
-            'state_slug': STATE_SLUG,
-            'county_slug': COUNTY_SLUG,
-            'city_slug': None,
-            'name': f'{NAME}, {STATE}',
-            'short_name': NAME,
-            'scope_path': SCOPE_PATH,
-            'local_href': '/',
-            'status': 'live',
-            'governments_count': len(govs),
-            'millage_min': m_min,
-            'millage_max': m_max,
-            'budget_total': round(bd['total27'], 2) if bd.get('total27') else None,
-            'debt_total': round(st['debt'], 2) if st.get('debt') else None,
-            'audit_findings': st.get('findings'),
-            'source_url': DOMAIN,
-        },
+            'source_url': f'{DOMAIN}/us',
+        }
     ]
 
-    for c in cities:
-        prof = profile(c['key'])
-        cm = area_mill.get(c['short'])
-        b_tot = y27.get(c['key']) or (prof.get('budget') or {}).get('total')
-        d_tot = (prof.get('debt') or {}).get('total')
-        auds = prof.get('audits') or []
-        f_cnt = len(auds[0].get('findings') or []) if auds else 0
+    # Group configured places by state so adding a county or new state lights up automatically
+    by_state = {}
+    for p in places:
+        by_state.setdefault(p['_state_slug'], []).append(p)
+
+    for st_slug, st_places in by_state.items():
+        first = st_places[0]
+        has_active = any(p['_active'] for p in st_places)
+        st_govs = sum(len(p.get('governments') or []) for p in st_places)
         rows.append({
-            'place_id': f'{PLACE_ID}-{c["slug"]}',
-            'tier': 'city',
-            'state_code': PLACE.get('state', 'FL'),
-            'state_name': STATE,
-            'state_slug': STATE_SLUG,
-            'county_slug': COUNTY_SLUG,
-            'city_slug': c['slug'],
-            'name': c['name'],
-            'short_name': c['short'],
-            'scope_path': city_scope_path(c['slug']),
-            'local_href': f'/governments/{c["slug"]}',
-            'status': 'live',
-            'governments_count': 1,
-            'millage_min': round(cm, 4) if cm is not None else None,
-            'millage_max': round(cm, 4) if cm is not None else None,
-            'budget_total': round(b_tot, 2) if b_tot else None,
-            'debt_total': round(d_tot, 2) if d_tot else None,
-            'audit_findings': f_cnt,
-            'source_url': f'{DOMAIN}/governments/{c["slug"]}',
+            'place_id': st_slug,
+            'tier': 'state',
+            'state_code': first.get('state', st_slug.upper()),
+            'state_name': first.get('state_name', st_slug.upper()),
+            'state_slug': st_slug,
+            'county_slug': None,
+            'city_slug': None,
+            'name': first.get('state_name', st_slug.upper()),
+            'short_name': first.get('state_name', st_slug.upper()),
+            'scope_path': f'/{st_slug}',
+            'local_href': f'/{st_slug}' if has_active else f'{PLATFORM.get("domain", DOMAIN)}/{st_slug}',
+            'status': 'live' if has_active else 'configured',
+            'governments_count': st_govs,
+            'millage_min': active_m_min if has_active else None,
+            'millage_max': active_m_max if has_active else None,
+            'budget_total': round(bd['total27'], 2) if (has_active and bd.get('total27')) else None,
+            'debt_total': round(st['debt'], 2) if (has_active and st.get('debt')) else None,
+            'audit_findings': st.get('findings') if has_active else None,
+            'source_url': f'{DOMAIN}/{st_slug}',
         })
+
+        for p in st_places:
+            pid = p.get('id') or f'{st_slug}-{p["_county_slug"]}'
+            is_act = p['_active']
+            govs = p.get('governments') or []
+            cities = [g for g in govs if g.get('kind') == 'city']
+            scope = p['_scope_path']
+            p_dom = p.get('domain') or DOMAIN
+            rows.append({
+                'place_id': pid,
+                'tier': 'county',
+                'state_code': p.get('state', st_slug.upper()),
+                'state_name': p.get('state_name', st_slug.upper()),
+                'state_slug': st_slug,
+                'county_slug': p['_county_slug'],
+                'city_slug': None,
+                'name': f'{p["name"]}, {p.get("state_name", "")}'.strip(', '),
+                'short_name': p['name'],
+                'scope_path': scope,
+                'local_href': '/' if is_act else scope,
+                'status': 'live' if is_act else 'configured',
+                'governments_count': len(govs),
+                'millage_min': active_m_min if is_act else None,
+                'millage_max': active_m_max if is_act else None,
+                'budget_total': round(bd['total27'], 2) if (is_act and bd.get('total27')) else None,
+                'debt_total': round(st['debt'], 2) if (is_act and st.get('debt')) else None,
+                'audit_findings': st.get('findings') if is_act else None,
+                'source_url': p_dom,
+            })
+
+            for c in cities:
+                c_scope = f'{scope}/{c["slug"]}'
+                if is_act:
+                    prof = profile(c['key'])
+                    cm = area_mill.get(c['short'])
+                    b_tot = y27.get(c['key']) or (prof.get('budget') or {}).get('total')
+                    d_tot = (prof.get('debt') or {}).get('total')
+                    auds = prof.get('audits') or []
+                    f_cnt = len(auds[0].get('findings') or []) if auds else 0
+                else:
+                    cm = b_tot = d_tot = f_cnt = None
+                rows.append({
+                    'place_id': f'{pid}-{c["slug"]}',
+                    'tier': 'city',
+                    'state_code': p.get('state', st_slug.upper()),
+                    'state_name': p.get('state_name', st_slug.upper()),
+                    'state_slug': st_slug,
+                    'county_slug': p['_county_slug'],
+                    'city_slug': c['slug'],
+                    'name': c['name'],
+                    'short_name': c['short'],
+                    'scope_path': c_scope,
+                    'local_href': f'/governments/{c["slug"]}' if is_act else c_scope,
+                    'status': 'live' if is_act else 'configured',
+                    'governments_count': 1,
+                    'millage_min': round(cm, 4) if cm is not None else None,
+                    'millage_max': round(cm, 4) if cm is not None else None,
+                    'budget_total': round(b_tot, 2) if b_tot else None,
+                    'debt_total': round(d_tot, 2) if d_tot else None,
+                    'audit_findings': f_cnt,
+                    'source_url': f'{p_dom}/governments/{c["slug"]}',
+                })
     return rows
 
 
 DATASETS = [
     ('places-directory', 'Places directory',
-     'Indexed state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.',
+     'Indexed national, state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.',
      places_directory_rows),
 ]
+
+
+def _us_map_svg(live_state_href='/fl', live_state_name='Florida'):
+    """Clean cartographic continental U.S. SVG highlighting live indexed states (Florida -> /fl)."""
+    us_body = (
+        'M34,62 L78,52 L144,54 L212,56 L264,62 L292,76 L320,66 L354,58 L368,78 '
+        'L352,102 L344,126 L332,148 L314,174 L298,194 L274,196 L254,204 L224,208 '
+        'L204,228 L184,234 L168,214 L148,198 L120,196 L90,188 L56,166 L34,122 Z'
+    )
+    fl_poly = 'M280,194 L302,194 L314,218 L322,246 L312,250 L300,226 L292,208 L276,204 Z'
+    return (
+        f'<svg class="at-map-svg" viewBox="0 0 390 275" role="img" aria-label="United States map highlighting {e(live_state_name)}">'
+        f'<rect class="at-water" width="390" height="275" rx="10"/>'
+        f'<g class="at-grid" aria-hidden="true">'
+        f'<line x1="0" y1="70" x2="390" y2="70"/><line x1="0" y1="140" x2="390" y2="140"/><line x1="0" y1="210" x2="390" y2="210"/>'
+        f'<line x1="98" y1="0" x2="98" y2="275"/><line x1="195" y1="0" x2="195" y2="275"/><line x1="292" y1="0" x2="292" y2="275"/>'
+        f'</g>'
+        f'<path class="at-county" d="{us_body}"/>'
+        f'<g class="at-fl-lines" aria-hidden="true">'
+        f'<line x1="92" y1="54" x2="88" y2="186"/><line x1="148" y1="55" x2="146" y2="198"/>'
+        f'<line x1="204" y1="56" x2="204" y2="226"/><line x1="258" y1="62" x2="256" y2="202"/>'
+        f'<line x1="308" y1="70" x2="302" y2="192"/><line x1="42" y1="112" x2="346" y2="112"/>'
+        f'<line x1="58" y1="158" x2="322" y2="158"/>'
+        f'</g>'
+        f'<a href="{e(live_state_href)}" aria-label="Open {e(live_state_name)}">'
+        f'<path class="at-city is-sel" d="{fl_poly}"/>'
+        f'<g class="at-clbl is-sel"><circle cx="304" cy="214" r="4.2"/><text x="304" y="264" text-anchor="middle">{e(live_state_name)} (/fl · Live)</text></g>'
+        f'</a>'
+        f'<text class="at-sea" x="195" y="138" text-anchor="middle">UNITED STATES · /STATE/COUNTY/CITY</text>'
+        f'</svg>'
+    )
+
+
+def national_page():
+    """National tier landing page (/us): shows every indexed state and county across the CivicLedger network."""
+    from place import PLATFORM, STATE, STATE_SLUG, NAME, SCOPE_PATH
+    rows = places_directory_rows()
+    nat = next(r for r in rows if r['tier'] == 'national')
+    states = [r for r in rows if r['tier'] == 'state']
+    counties = [r for r in rows if r['tier'] == 'county']
+    cities = [r for r in rows if r['tier'] == 'city']
+    plat = PLATFORM.get('name', 'CivicLedger')
+
+    state_chips = ''.join(
+        f'<a class="h-at-chip{" is-primary" if s["status"] == "live" else ""}" href="{e(s["local_href"])}">{e(s["name"])} ({e(s["scope_path"])})</a>'
+        for s in states
+    )
+    county_chips = ''.join(
+        f'<a class="h-at-chip" href="{e(c["local_href"])}">{e(c["short_name"])} ({e(c["scope_path"])})</a>'
+        for c in counties
+    )
+    def _state_row(s):
+        n_co = sum(1 for c in counties if c['state_slug'] == s['state_slug'])
+        sub = f'{n_co} indexed {"county" if n_co == 1 else "counties"} · {s["governments_count"]} local governments'
+        if s.get('budget_total'):
+            sub += f' · {_money_short(s["budget_total"])} budgets'
+        return (
+            f'<a class="h-at-lrow{" is-alert" if s["status"] == "live" else ""}" href="{e(s["local_href"])}">'
+            f'<span><small>State tier · {e(s["scope_path"])}</small><strong>{e(s["name"])}</strong>'
+            f'<span>{sub}</span></span>'
+            f'<b>{s["status"].title()} →<i>{e(s["scope_path"])}</i></b></a>'
+        )
+
+    def _county_row(c):
+        sub = f'{c["governments_count"]} local governments'
+        if c.get('budget_total'):
+            sub += f' · {_money_short(c["budget_total"])} budgets'
+        if c.get('debt_total'):
+            sub += f' · {_money_short(c["debt_total"])} debt'
+        if c.get('audit_findings') is not None:
+            sub += f' · {c["audit_findings"]} audit findings'
+        return (
+            f'<a class="h-at-lrow" href="{e(c["local_href"])}">'
+            f'<span><small>County tier · {e(c["scope_path"])}</small><strong>{e(c["name"])}</strong>'
+            f'<span>{sub}</span></span>'
+            f'<b>Open →<i>{e(c["scope_path"])}</i></b></a>'
+        )
+
+    state_rows = ''.join(_state_row(s) for s in states)
+    county_rows = ''.join(_county_row(c) for c in counties)
+    src_rows = ''.join(
+        f'<a class="h-at-lrow" href="{e(url)}" target="_blank" rel="noopener">'
+        f'<span><small>Nationwide primary source</small><strong>{e(title)}</strong><span>{e(desc)}</span></span>'
+        f'<b>US<i>Source ↗</i></b></a>'
+        for title, desc, url in NATIONAL_SOURCES
+    )
+
+    return f'''<div class="page home h-home h-atlas st-page">
+  <section class="h-at-hero" aria-labelledby="h1">
+    <div class="h-at-hleft">
+      <p class="h-at-kick">National Public Record · /us · {e(plat)}</p>
+      <h1 id="h1">Public records across America, <em class="hl">in plain view.</em></h1>
+      <p class="h-at-sub">One open civic ledger organized by <code>/state/county/city</code>. Look up an address or jump into any indexed state, county or municipality with primary sources on every figure.</p>
+      <form class="h-addr" action="/my-address/" method="get" role="search">
+        <label class="sr" for="usq">Look up an address</label>
+        <input id="usq" name="q" type="search" placeholder="Enter an address in {e(NAME)}, {e(STATE)}..." autocomplete="street-address">
+        <button type="submit">Look up</button>
+      </form>
+      <p class="h-addr-note">Adding a new county is one config file in <code>places/&lt;state&gt;-&lt;county&gt;/place.json</code>. Every tier updates automatically.</p>
+      <div class="h-at-cities" aria-label="Indexed states and counties">
+        <span class="h-at-clabel">States:</span>{state_chips}
+        <span class="h-at-clabel">Counties:</span>{county_chips}
+      </div>
+    </div>
+
+    <div class="h-at-map">
+      <div class="h-at-mhd">
+        <div>
+          <span class="h-at-mkick">National Map · Federated Network</span>
+          <strong class="h-at-mtitle">United States</strong>
+        </div>
+        <div class="h-at-mrate">
+          <b>{len(states)} {"state" if len(states) == 1 else "states"} live</b>
+          <span>{len(counties)} {"county" if len(counties) == 1 else "counties"} · {len(cities)} cities</span>
+        </div>
+      </div>
+      <div class="h-at-mwrap">{_us_map_svg(f"/{STATE_SLUG}", STATE)}</div>
+      <div class="h-at-mft">
+        <span class="h-at-mhint">Flagship county: <strong>{e(NAME)}</strong> ({e(SCOPE_PATH)})</span>
+        <a href="/{e(STATE_SLUG)}">Open /{e(STATE_SLUG)} →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="h-at-today" aria-label="National overview">
+    <div class="h-today">
+      <a class="h-td" href="/{e(STATE_SLUG)}"><span><b>{len(states)} {"state" if len(states) == 1 else "states"} live</b><span>Starting with {e(STATE)} (/{e(STATE_SLUG)})</span></span></a>
+      <a class="h-td" href="/"><span><b>{len(counties)} {"county" if len(counties) == 1 else "counties"} · {len(cities)} cities</b><span>{nat["governments_count"]} local governments fully indexed</span></span></a>
+      <a class="h-td" href="/compare#services"><span><b>{_money_short(nat["budget_total"])} tracked</b><span>Adopted FY2027 budgets across live governments</span></span></a>
+      <a class="h-td" href="/developers"><span><b>Open API &amp; MCP</b><span>Standardized CSV, JSON, SQL schema &amp; /api/v1</span></span></a>
+    </div>
+  </section>
+
+  <section class="h-at-dirweek st-cols" aria-labelledby="usPlaces">
+    <div>
+      <div class="h-at-sechd">
+        <h2 id="usPlaces">Indexed states &amp; counties</h2>
+        <span>Auto-loaded from <code>places/*/place.json</code></span>
+      </div>
+      <div class="h-at-ledger st-list">
+        {state_rows}
+        {county_rows}
+      </div>
+    </div>
+
+    <div>
+      <div class="h-at-sechd">
+        <h2>National public sources</h2>
+        <span>Shared across all 50 states</span>
+      </div>
+      <div class="h-at-ledger st-list">
+        {src_rows}
+        <a class="h-at-lfoot" href="/downloads/places-directory.json">
+          <span>Download the places directory dataset (JSON / CSV)</span>
+          <b>Open data →</b>
+        </a>
+      </div>
+    </div>
+  </section>
+</div>'''
 
 
 def _florida_svg(county_name, county_href):

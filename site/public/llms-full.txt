@@ -2235,6 +2235,7 @@ Sources, method and corrections
 - [Florida public records by county](https://baycounty.me/fl): Explore indexed Florida counties and municipalities, property tax ranges, budgets, debt and statewide public data sources.
 - [Privacy](https://baycounty.me/privacy): What BayCounty.me and its iPhone and Android apps collect: no ads, no tracking, and optional accounts for your home and for the realtor console.
 - [Search](https://baycounty.me/search): Search every page, glossary term and public-money record on BayCounty.me.
+- [United States public records by state and county](https://baycounty.me/us): Federated civic ledger organized by /state/county/city: indexed states, counties, local governments, open datasets and national public sources.
 
 ## Datasets
 
@@ -2901,8 +2902,8 @@ Rows: 34. Columns: board_id, gov_id, board, sort_order, name, role, seat, term_e
 CSV: https://baycounty.me/downloads/planning-board-members.csv · JSON: https://baycounty.me/downloads/planning-board-members.json
 
 ### Places directory (places-directory)
-Indexed state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.
-Rows: 9. Columns: place_id, tier, state_code, state_name, state_slug, county_slug, city_slug, name, short_name, scope_path, local_href, status, governments_count, millage_min, millage_max, budget_total, debt_total, audit_findings, source_url, gov_id
+Indexed national, state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.
+Rows: 10. Columns: place_id, tier, state_code, state_name, state_slug, county_slug, city_slug, name, short_name, scope_path, local_href, status, governments_count, millage_min, millage_max, budget_total, debt_total, audit_findings, source_url, gov_id
 CSV: https://baycounty.me/downloads/places-directory.csv · JSON: https://baycounty.me/downloads/places-directory.json
 
 ### Upcoming meetings (meetings)

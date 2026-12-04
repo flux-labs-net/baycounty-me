@@ -20738,8 +20738,8 @@
   {
    "id": "places-directory",
    "title": "Places directory",
-   "description": "Indexed state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.",
-   "rows": 9,
+   "description": "Indexed national, state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.",
+   "rows": 10,
    "columns": [
     {
      "name": "place_id",
@@ -20751,6 +20751,7 @@
      "values": [
       "city",
       "county",
+      "national",
       "state"
      ]
     },
@@ -20758,21 +20759,24 @@
      "name": "state_code",
      "type": "string",
      "values": [
-      "FL"
+      "FL",
+      "US"
      ]
     },
     {
      "name": "state_name",
      "type": "string",
      "values": [
-      "Florida"
+      "Florida",
+      "United States"
      ]
     },
     {
      "name": "state_slug",
      "type": "string",
      "values": [
-      "fl"
+      "fl",
+      "us"
      ]
     },
     {
