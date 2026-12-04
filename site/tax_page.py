@@ -277,16 +277,27 @@ def tax_page(out_dir, gov_panel=True):
     <div class="sec-hd"><h2 id="calc-h">Your bill, slice by slice</h2><span class="muted">Estimate using {FY[last]} rates</span></div>
     <div class="calc">
       <form class="calc-in" id="calcForm" onsubmit="return false">
+        <div class="calc-pills-wrap">
+          <span class="calc-step">1. Taxing area</span>
+          <div class="calc-pills" id="cDistPills" role="group" aria-label="Taxing districts"></div>
+        </div>
         <label class="fld"><span>Where is the property?</span><select id="cDist"></select></label>
-        <label class="fld"><span>{T('assessed-value', 'Assessed value')}</span>
+        <label class="fld"><span>2. {T('assessed-value', 'Assessed value')}</span>
           <span class="money"><span aria-hidden="true">$</span><input id="cVal" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off" value="250,000" aria-describedby="cValHint"></span>
+          <input id="cRange" class="calc-range" type="range" min="50000" max="1000000" step="10000" value="250000" aria-label="Assessed home value slider">
           <small id="cValHint" class="muted">On your TRIM notice or the Property Appraiser's site. Not the sale price.</small></label>
         <label class="chk"><input id="cHome" type="checkbox" checked> <span>I live here full time and have a {T('homestead', 'homestead exemption')}</span></label>
       </form>
       <div class="calc-out" aria-live="polite">
-        <div class="bill-hd"><span class="eyebrow">Estimated yearly property tax</span><span class="bill-v" id="bTotal">$0</span><span class="muted" id="bSub"></span></div>
-        <div class="stackbar" id="bStack" role="img"></div>
-        <ul class="leg" id="bLeg"></ul>
+        <div class="bill-card">
+          <div class="bill-hd">
+            <div class="bill-top"><span class="eyebrow">Estimated yearly property tax</span><span class="bill-save" id="bSave"></span></div>
+            <span class="bill-v" id="bTotal">$0</span>
+            <span class="muted" id="bSub"></span>
+          </div>
+          <div class="stackbar" id="bStack" role="img"></div>
+          <ul class="leg" id="bLeg"></ul>
+        </div>
       </div>
     </div>
     <div class="tablewrap"><table class="tx-table" id="bTable"><thead><tr><th scope="col">Who gets it</th><th scope="col" class="num">Rate (mills)</th><th scope="col" class="num">Taxed on</th><th scope="col" class="num">Your share</th><th scope="col" class="num">Of your bill</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>

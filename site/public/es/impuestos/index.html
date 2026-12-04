@@ -122,16 +122,27 @@
   <section class="tx-sec" id="calc" aria-labelledby="calc-h"><div class="sec-hd"><span class="ui-ti t-blue"><span class="ico i-chart" aria-hidden="true"></span></span><h2 id="calc-h">Su factura, parte por parte</h2><span class="muted">Cálculo aproximado con las tasas del FY2027</span></div>
     <div class="calc">
       <form class="calc-in" id="calcForm" onsubmit="return false">
+        <div class="calc-pills-wrap">
+          <span class="calc-step">1. Taxing area</span>
+          <div class="calc-pills" id="cDistPills" role="group" aria-label="Taxing districts"></div>
+        </div>
         <label class="fld"><span>¿Dónde está la propiedad?</span><select id="cDist"></select></label>
-        <label class="fld"><span><span class="term" data-term="assessed-value">Valor tasado</span></span>
+        <label class="fld"><span>2. <span class="term" data-term="assessed-value">Valor tasado</span></span>
           <span class="money"><span aria-hidden="true">$</span><input id="cVal" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off" value="250,000" aria-describedby="cValHint"></span>
+          <input id="cRange" class="calc-range" type="range" min="50000" max="1000000" step="10000" value="250000" aria-label="Assessed home value slider">
           <small id="cValHint" class="muted">Está en su <span class="term" data-term="trim">aviso TRIM</span> o en el sitio del Tasador de Propiedades. No es el precio de venta.</small></label>
         <label class="chk"><input id="cHome" type="checkbox" checked> <span>Vivo aquí todo el año y tengo la <span class="term" data-term="homestead">exención de homestead</span></span></label>
       </form>
       <div class="calc-out" aria-live="polite">
-        <div class="bill-hd"><span class="eyebrow">Impuesto a la propiedad aproximado por año</span><span class="bill-v" id="bTotal">$0</span><span class="muted" id="bSub"></span></div>
-        <div class="stackbar" id="bStack" role="img"></div>
-        <ul class="leg" id="bLeg"></ul>
+        <div class="bill-card">
+          <div class="bill-hd">
+            <div class="bill-top"><span class="eyebrow">Impuesto a la propiedad aproximado por año</span><span class="bill-save" id="bSave"></span></div>
+            <span class="bill-v" id="bTotal">$0</span>
+            <span class="muted" id="bSub"></span>
+          </div>
+          <div class="stackbar" id="bStack" role="img"></div>
+          <ul class="leg" id="bLeg"></ul>
+        </div>
       </div>
     </div>
     <div class="tablewrap"><table class="tx-table" id="bTable"><thead><tr><th scope="col">Quién lo recibe</th><th scope="col" class="num">Tasa (milésimas)</th><th scope="col" class="num">Se cobra sobre</th><th scope="col" class="num">Usted paga</th><th scope="col" class="num">Parte de su factura</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
