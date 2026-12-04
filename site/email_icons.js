@@ -1,9 +1,12 @@
-// Draws the small PNG icons the emails use (site/email-icons/<icon>-<tone>[-d].png, copied to /assets/email/ by
-// build_site.py). Email clients don't show SVG, so these are PNGs at 2x. Re-run after changing an icon or a tone:
+// Draws the small PNG icons the October 2026 emails used (site/email-icons/<icon>-<tone>[-d].png, copied to /assets/email/
+// by build_site.py). The Briefing layout (December 2026) draws no icons, but emails already sent still load these, so the
+// files stay published and this script keeps the colors they were drawn in. Email clients don't show SVG: PNGs at 2x.
 //   node site/email_icons.js      (needs Playwright's Chromium, a dev-only tool)
 const fs = require('fs');
 const path = require('path');
-const {ICONS, TONES, TONES_DARK} = require('../api/_email_ui');
+const {ICONS} = require('../api/_email_ui');
+const TONES = {blue: ['#E6EEF8', '#1E3A76'], teal: ['#E9F5F2', '#1F8A7A'], amber: ['#FDF5E6', '#9A6512'], salmon: ['#FFF1EE', '#B23A2F']};
+const TONES_DARK = {blue: ['#1C2A40', '#9DB8EA'], teal: ['#132723', '#4CC2B2'], amber: ['#2A2215', '#FFC36B'], salmon: ['#2A1B1D', '#FF8C82']};
 const PATHS = {
   alert: '<path d="M12 4 2.5 20h19L12 4ZM12 10v4M12 17h.01"/>',
   bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2ZM10 21h4"/>',
