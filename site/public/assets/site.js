@@ -171,8 +171,11 @@ window.BC = Object.assign(window.BC || {}, window.BCNames);
     const l = li.getBoundingClientRect().left, w = m.offsetWidth || Math.min(760, innerWidth - 32);
     m.style.setProperty('--mx', Math.max(16 - l, Math.min(0, innerWidth - 16 - w - l)) + 'px'); };
   document.querySelectorAll('.has-sub').forEach(li => ['mouseenter', 'focusin', 'click'].forEach(ev => li.addEventListener(ev, () => placeMega(li))));
-  document.addEventListener('click', e => { if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false'));
+    if (!e.target.closest('.sc-drop')) document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open'));
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
 })();
 // Site search: one engine (window.BCSearch) used by the /search page and the full-screen search dialog that the
 // header's search icon opens on every page. The index comes in pieces: core.json (pages, sections, glossary) first,

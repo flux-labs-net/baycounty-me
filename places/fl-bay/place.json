@@ -1,10 +1,21 @@
 {
   "id": "fl-bay",
   "state": "FL",
+  "state_slug": "fl",
   "state_name": "Florida",
+  "county_slug": "bay",
+  "scope_path": "/fl/bay",
   "name": "Bay County",
   "place_label": "Bay County, Florida",
   "site_name": "BayCounty.me",
+  "platform": {
+    "name": "CivicLedger",
+    "wordmark": [
+      "CivicLedger",
+      ".app"
+    ],
+    "domain": "https://civicledger.app"
+  },
   "place_label_es": "el condado de Bay, Florida",
   "wordmark": [
     "BayCounty",

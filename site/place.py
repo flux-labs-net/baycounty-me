@@ -19,9 +19,18 @@ DOMAIN = PLACE['domain']                  # https://baycounty.me
 NAME = PLACE['name']                      # Bay County
 LABEL = PLACE['place_label']              # Bay County, Florida
 STATE = PLACE['state_name']               # Florida
+STATE_SLUG = PLACE.get('state_slug') or PLACE.get('state', 'fl').lower()
+COUNTY_SLUG = PLACE.get('county_slug') or PLACE_ID.split('-', 1)[-1]
+SCOPE_PATH = PLACE.get('scope_path') or f'/{STATE_SLUG}/{COUNTY_SLUG}'
+PLATFORM = PLACE.get('platform') or {'name': 'CivicLedger', 'wordmark': ['CivicLedger', '.app'], 'domain': 'https://civicledger.app'}
 EMAIL = PLACE['contact_email']
 OPERATOR = PLACE['operator']
 OFFICIALS = PLACE['officials']
+
+
+def city_scope_path(slug):
+    """Canonical federated path for a municipality inside this county (/fl/bay/<city>)."""
+    return f'{SCOPE_PATH}/{slug}'
 
 
 def wordmark_html():

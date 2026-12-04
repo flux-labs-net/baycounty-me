@@ -45,7 +45,9 @@ from overlaps_page import overlaps_page, for_page as overlap_sections
 from updates import updates_page, rss, last_updated, nice as nice_date
 import page_dates
 OUT = os.path.join(ROOT, 'public')
-from place import SITE, DOMAIN, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS, wordmark_html, governments as _place_govs
+from place import (SITE, DOMAIN, NAME as PLACE_NAME, STATE as PLACE_STATE, STATE_SLUG, COUNTY_SLUG,
+                   SCOPE_PATH, PLATFORM, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS,
+                   wordmark_html, governments as _place_govs, city_scope_path)
 PREVIEW = {}  # path -> (title, summary) for link previews, filled from og.preview_text()
 from es_pages import ES_ALT, es_date, updated_key as es_updated_key  # Spanish page -> English twin (hreflang, language switch)
 EN_TO_ES = {v: k for k, v in ES_ALT.items()}
@@ -159,6 +161,49 @@ MENU_ACCT = ('<li class="menu-acct"><a href="/account"><span class="st-ic"><span
              '<svg class="acct-chev" width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 2l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>')
 
 
+def scope_bar_html(active):
+    """Persistent /state/county/city scope breadcrumb bar at the top of every page.
+    Mirrors the federated URL path (US / State / County / City) and offers a quick municipality switcher."""
+    import html as _h
+    govs = _place_govs()
+    cities = [g for g in govs if g.get('kind') == 'city']
+    cur_city = None
+    if active.startswith('/governments/'):
+        slug = active.split('/governments/', 1)[1].strip('/')
+        cur_city = next((g for g in cities if g['slug'] == slug), None)
+    route = city_scope_path(cur_city['slug']) if cur_city else SCOPE_PATH
+    city_links = ''.join(
+        f'<li><a href="/governments/{g["slug"]}"{" aria-current=page" if cur_city and cur_city["slug"] == g["slug"] else ""}>'
+        f'<span>{_h.escape(g["short"])}</span><code>{city_scope_path(g["slug"])}</code></a></li>'
+        for g in cities
+    )
+    city_label = _h.escape(cur_city['short']) if cur_city else ('Elige una ciudad' if active.startswith('/es') else 'Choose a city')
+    city_cls = 'sc-seg sc-active' if cur_city else 'sc-seg sc-pick'
+    county_cls = 'sc-seg' if cur_city else 'sc-seg sc-active'
+    plat = _h.escape(PLATFORM.get('name', 'CivicLedger'))
+    return f'''<div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
+  <div class="sc-path">
+    <span class="sc-seg sc-tier">United States</span>
+    <span class="sc-slash" aria-hidden="true">/</span>
+    <span class="sc-seg sc-tier">{_h.escape(PLACE_STATE)}</span>
+    <span class="sc-slash" aria-hidden="true">/</span>
+    <a class="{county_cls}" href="/">{_h.escape(PLACE_NAME)}</a>
+    <span class="sc-slash" aria-hidden="true">/</span>
+    <details class="sc-drop">
+      <summary class="{city_cls}">{city_label}{CHEV}</summary>
+      <div class="sc-menu" role="region" aria-label="Cities in {_h.escape(PLACE_NAME)}">
+        <div class="sc-menu-hd"><span>{_h.escape(PLACE_NAME)} · {len(cities)} cities</span><a href="/governments">All {len(govs)} govs →</a></div>
+        <ul>{city_links}</ul>
+      </div>
+    </details>
+  </div>
+  <div class="sc-meta">
+    <span class="sc-plat">{plat}</span>
+    <code class="sc-route">{_h.escape(route)}</code>
+  </div>
+</div></div>'''
+
+
 def nav_html(active):
     es = active.startswith('/es')
     items = []
@@ -174,7 +219,8 @@ def nav_html(active):
     cur = ' aria-current="page"' if active == '/ask' else ''
     ask = '' if es else f'<a class="ask-btn" href="/ask"{cur}>{ASK_ICON}<span>Ask</span></a>'
     lang = '<a class="lang-link" href="__LANGHREF__" lang="__LANGCODE__" hreflang="__LANGCODE__">__LANGLABEL__</a>' if es else ''
-    return f'''<header class="site-head"><div class="site-head-in">
+    return f'''{scope_bar_html(active)}
+<header class="site-head"><div class="site-head-in">
   <a class="wordmark" href="{'/es' if es else '/'}" aria-label="{SITE} {'inicio' if es else 'home'}"><span>{wordmark_html()}</span></a>
   <nav aria-label="Main"><ul id="site-menu" class="menu">{"".join(items)}{'' if es else MENU_ACCT}</ul></nav>
   {lang}
@@ -290,8 +336,11 @@ MENU_JS = '''(() => {
     const l = li.getBoundingClientRect().left, w = m.offsetWidth || Math.min(760, innerWidth - 32);
     m.style.setProperty('--mx', Math.max(16 - l, Math.min(0, innerWidth - 16 - w - l)) + 'px'); };
   document.querySelectorAll('.has-sub').forEach(li => ['mouseenter', 'focusin', 'click'].forEach(ev => li.addEventListener(ev, () => placeMega(li))));
-  document.addEventListener('click', e => { if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false'));
+    if (!e.target.closest('.sc-drop')) document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open'));
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
 })();
 '''
 
@@ -460,14 +509,14 @@ def _layout(title, desc, path, body, extra_head=''):
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{img}">
 <meta name="twitter:image:alt" content="{t}: {SITE}, public records for {PLACE_LABEL}">
-{ld}<meta name="theme-color" content="#1E3A76" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
+{ld}<meta name="theme-color" content="#112236" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1118" media="(prefers-color-scheme: dark)">
 <script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="alternate" type="application/rss+xml" title="{SITE} updates" href="/updates.xml">
 <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};window.si=window.si||function(){{(window.siq=window.siq||[]).push(arguments)}};</script>
