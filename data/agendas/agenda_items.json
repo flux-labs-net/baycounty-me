@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:29:10+00:00",
+ "generated": "2026-12-04T20:49:13+00:00",
  "note": "Agenda items read from posted agendas by a Claude model (data/agendas/extract_agendas.py). Amounts are the largest dollar figure printed on the item, not necessarily spending. Check the agenda itself before relying on an item.",
  "items": [
   {
@@ -428,6 +428,197 @@
     "5th St. and Pennsylvania Ave."
    ],
    "url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": null,
+   "section": "Presentation",
+   "title": "BCSO November Statistics",
+   "summary": "Deputy Erin Martin presents the Bay County Sheriff's Office November statistics.",
+   "kind": "presentation",
+   "amount": null,
+   "parties": [
+    "BCSO"
+   ],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": null,
+   "section": "Approval of Minutes",
+   "title": "Minutes – November 10, 2026 Regular Meeting",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": null,
+   "section": "Approval of Minutes",
+   "title": "Minutes – November 17, 2026 Special Meeting",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": null,
+   "section": "Approval of Minutes",
+   "title": "Minutes – November 17, 2026 Solid Waste Workshop",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": null,
+   "section": "Approval of Minutes",
+   "title": "Financial Statements – September 2026",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "1",
+   "section": "Regular Agenda",
+   "title": "Ordinance 1157 – Annexation – 210 & 218 Mary Ella Ave",
+   "summary": null,
+   "kind": "ordinance",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "210 Mary Ella Ave",
+    "218 Mary Ella Ave"
+   ],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "2",
+   "section": "Regular Agenda",
+   "title": "Ordinance 1158 – SSCPA – 210 & 218 Mary Ella Ave",
+   "summary": null,
+   "kind": "ordinance",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "210 Mary Ella Ave",
+    "218 Mary Ella Ave"
+   ],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "3",
+   "section": "Regular Agenda",
+   "title": "Ordinance 1159 – Rezoning – 210 & 218 Mary Ella Ave",
+   "summary": null,
+   "kind": "rezoning_land_use",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "210 Mary Ella Ave",
+    "218 Mary Ella Ave"
+   ],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "4",
+   "section": "Regular Agenda",
+   "title": "Discussion – Beacon Point",
+   "summary": null,
+   "kind": "other",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "Beacon Point"
+   ],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "5",
+   "section": "Regular Agenda",
+   "title": "Advisory Board Appointments – Planning Board & ½ Cent Sales Surtax",
+   "summary": null,
+   "kind": "appointment",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
+  },
+  {
+   "board": "cw",
+   "body": "Callaway City Commission",
+   "gov": "cw",
+   "date": "2026-12-08",
+   "meeting": "Regular Meeting",
+   "number": "6",
+   "section": "Regular Agenda",
+   "title": "Time Extension – Cherry St",
+   "summary": "A time extension related to Cherry Street; the attached Cherry Street Drainage Improvements master schedule is provided.",
+   "kind": "other",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "Cherry St"
+   ],
+   "url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435"
   },
   {
    "board": "county",

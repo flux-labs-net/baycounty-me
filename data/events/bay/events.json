@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-04",
- "fetched": "2026-12-04T06:24:00-0500",
+ "fetched": "2026-12-04T15:43:50-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -85,23 +85,6 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/sea-needles/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6573:2026-12-04",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Line Dancing",
-   "starts": "2026-12-04T13:00:00",
-   "ends": "2026-12-04T14:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6573",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {
@@ -714,6 +697,23 @@
    "cost": null,
    "url": "https://pcbeach.org/local-event/14th-annual-bethlehem-christmas-village/",
    "source_url": "https://pcbeach.org/local-events/",
+   "recurring": false
+  },
+  {
+   "event_id": "lynn-haven:1328:2026-12-09",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "Charter Review Advisory Committee Meeting",
+   "starts": "2026-12-09T17:30:00",
+   "ends": "2026-12-09T19:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1328",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
    "recurring": false
   },
   {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:16:55-06:00",
+  "generated": "2026-12-04T14:38:29-06:00",
   "window": {
     "from": "2026-12-04",
     "to": "2027-02-02"
@@ -173,12 +173,12 @@
       "calendar_url": "https://www.cityofcallaway.com/Calendar.aspx",
       "schedule_source_url": "https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "AgendaCenter": "ok (12 records)",
+        "AgendaCenter": "ok (13 records)",
         "calendar (iCal cat 14)": "ok (9 records)"
       },
       "coverage": {
-        "agenda_feed": 0,
-        "calendar": 1,
+        "agenda_feed": 1,
+        "calendar": 0,
         "expected": 0
       }
     },
@@ -800,15 +800,16 @@
     },
     {
       "board": "cw",
-      "title": "Commission Meeting",
+      "title": "Regular Meeting",
       "start": "2026-12-08T18:00:00-06:00",
       "location": "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
-      "agenda_url": null,
+      "agenda_url": "https://www.cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_12082026-435",
       "packet_url": null,
       "minutes_url": null,
-      "source": "calendar:https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.cityofcallaway.com/calendar.aspx?EID=2697"
+      "source": "AgendaCenter:https://www.cityofcallaway.com/AgendaCenter",
+      "status": "posted",
+      "detail_url": "https://www.cityofcallaway.com/calendar.aspx?EID=2697",
+      "calendar_source": "calendar:https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
     },
     {
       "board": "lh",
@@ -816,7 +817,7 @@
       "start": "2026-12-08T17:30:00-06:00",
       "location": "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444",
       "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
-      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3198,plainText=false)",
+      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3205,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
