@@ -592,12 +592,12 @@ a.src:hover{color:var(--blue)}
 .mm-hint{display:none;margin:0 0 6px}
 @media (max-width:760px){.mm-hint{display:block}}
 
-/* 2026 elections */
-.el-race{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:18px;margin:0 0 18px}
-.el-rh h3{margin:2px 0 4px;font-size:1.15rem}
+/* 2026 elections — Civic Atlas archival cards */
+.el-race{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:20px 22px;margin:0 0 18px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.el-rh h3{font-family:var(--f-display);margin:2px 0 4px;font-size:1.25rem;font-weight:700}
 .el-cands{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:14px}
-.el-cand{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);display:flex;flex-direction:column;gap:10px;min-width:0}
-.el-cand h4{margin:0;font-size:1.05rem}
+.el-cand{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg);display:flex;flex-direction:column;gap:10px;min-width:0}
+.el-cand h4{font-family:var(--f-display);margin:0;font-size:1.12rem;font-weight:700}
 .el-cand h5{margin:0 0 6px;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:500}
 .el-badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
 .el-links a{overflow-wrap:anywhere}
@@ -719,29 +719,29 @@ a.kpi.gx-k .v{color:var(--ink)}
 .gov-page .gx-top-h{font:500 .8rem/1.3 var(--f-body, inherit);margin:0 0 6px;letter-spacing:.01em}
 .gov-page .kpi-none .v{color:var(--muted);font-size:1.1rem}
 /* /elections top: the next election, your ballot by address, the races in four numbers */
-.el-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px;margin:0 0 4px}
-.el-day,.el-find,.el-stats{background:var(--surface);border-radius:20px;box-shadow:var(--ui-shadow);min-width:0}
-.el-day{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;padding:18px 20px}
+.el-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin:0 0 4px}
+.el-day,.el-find,.el-stats{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
+.el-day{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;padding:20px 22px}
 .el-day .ui-date{grid-row:1/3}
-.el-day .eyebrow{color:var(--muted)}
+.el-day .eyebrow{color:var(--teal);font-weight:700;letter-spacing:.1em}
 .el-day-b{display:flex;flex-direction:column;gap:4px;min-width:0}
 .el-day p{margin:0;line-height:1.5}
 .el-when{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0}
-.el-when b{font:600 1.45rem/1.2 var(--f-body);color:var(--blue);font-variant-numeric:tabular-nums}
+.el-when b{font:700 1.55rem/1.15 var(--f-display);color:var(--salmon);font-variant-numeric:tabular-nums}
 .el-when span{font-weight:600}
 .el-day.done .el-when b{color:var(--teal)}
 .el-day-a{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px!important}
-.el-day-a a{color:var(--blue)}
-.el-find{display:flex;flex-direction:column;gap:10px;padding:18px 20px;justify-content:center}
+.el-day-a a{color:var(--blue);font-weight:600}
+.el-find{display:flex;flex-direction:column;gap:10px;padding:20px 22px;justify-content:center}
 .el-find label{display:flex;flex-direction:column;gap:2px}
-.el-find label b{font-size:1.05rem}
+.el-find label b{font-family:var(--f-display);font-size:1.15rem;font-weight:700}
 .el-find-row{display:flex;gap:8px}
-.el-find input{flex:1;min-width:0;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.el-find input{flex:1;min-width:0;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit}
 .el-find a{color:var(--blue)}
-.el-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:12px 6px}
-.el-stats>div{display:flex;flex-direction:column;gap:2px;padding:2px 16px;border-left:1px solid var(--line)}
+.el-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:16px 6px}
+.el-stats>div{display:flex;flex-direction:column;gap:2px;padding:2px 18px;border-left:1px solid var(--line)}
 .el-stats>div:first-child{border-left:0}
-.el-stats b{font:600 1.4rem/1.2 var(--f-data);font-variant-numeric:tabular-nums}
+.el-stats b{font:700 1.55rem/1.15 var(--f-data);font-variant-numeric:tabular-nums;color:var(--ink)}
 .el-stats span{font-size:.84rem;color:var(--muted)}
 .el .jump{align-items:center}
 .el-asof{margin-left:auto;font-size:.78rem;color:var(--muted)}
@@ -822,3 +822,39 @@ a.ppl-ocell:hover{background:color-mix(in srgb,var(--sunken) 55%,var(--surface))
 .mt-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
 .mt-amt{font-family:var(--f-data);font-size:.8rem;font-weight:700;color:var(--salmon);white-space:nowrap}
 @media (max-width:960px){.mt-layout{grid-template-columns:1fr}.mt-rail{position:static}}
+
+/* Contracts page — Civic Atlas 4-up hairline ribbon & archival bar panels */
+.ct-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.ct-scell{padding:18px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:3px;min-width:0}
+.ct-scell:last-child{border-right:0}
+.ct-skick{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal)}
+.ct-skick.is-red{color:var(--salmon)}
+.ct-sval{font-family:var(--f-data);font-size:1.75rem;font-weight:700;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.ct-sval.is-red{color:var(--salmon)}
+.ct-ssub{font-size:.8rem;color:var(--muted);line-height:1.35}
+.ct-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.vp-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+@media (max-width:860px){.ct-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.ct-scell:nth-child(2){border-right:0}.ct-scell:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:480px){.ct-strip{grid-template-columns:1fr}.ct-scell{border-right:0;border-bottom:1px solid var(--line)}.ct-scell:last-child{border-bottom:0}}
+
+/* Governments index (/governments) — Civic Atlas jurisdiction hub */
+.govs-atlas{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px;align-items:center}
+.govs-atlas-left{display:flex;flex-direction:column;gap:16px;min-width:0}
+.govs-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.govs-scell{padding:18px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px;min-width:0}
+.govs-scell:nth-child(2n){border-right:0}
+.govs-scell:nth-last-child(-n+2){border-bottom:0}
+.govs-skick{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal)}
+.govs-skick.is-red{color:var(--salmon)}
+.govs-sval{font-family:var(--f-data);font-size:1.75rem;font-weight:700;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.govs-sval.is-red{color:var(--salmon)}
+.govs-ssub{font-size:.8rem;color:var(--muted)}
+.govs-atlas-note{margin:0;font-size:.9rem;color:var(--muted);line-height:1.55}
+.govs-atlas-note a{color:var(--salmon);font-weight:600;text-decoration:none}
+.govs-atlas-note a:hover{text-decoration:underline}
+.govs-atlas-map{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
+.govs-mhd{display:flex;justify-content:space-between;align-items:center;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:8px}
+.govs-mhd .mono{font-family:var(--f-data);color:var(--salmon)}
+.govs-atlas-map svg{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+@media (max-width:900px){.govs-atlas{grid-template-columns:1fr}}
+@media (max-width:480px){.govs-strip{grid-template-columns:1fr}.govs-scell{border-right:0!important;border-bottom:1px solid var(--line)!important}.govs-scell:last-child{border-bottom:0!important}}
