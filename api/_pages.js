@@ -6,6 +6,8 @@ const PAGES = {
   '/': {datasets: ['site-updates', 'government-profiles', 'budget-detail', 'budget-per-resident', 'property-tax-rates', 'tax-districts', 'fema-michael-projects', 'debt', 'audit-findings', 'sales-tax-projects', 'cra-payments', 'community-events',
     'site-photos', 'beach-conditions', 'emergency-notices', 'meetings', 'event-road-closures'],
     endpoints: ['/search']},
+  '/us': {datasets: ['places-directory', 'government-profiles'],
+    endpoints: ['/governments', '/datasets']},
   '/fl': {datasets: ['places-directory', 'government-profiles', 'property-tax-rates', 'tax-districts', 'debt', 'audit-findings'],
     endpoints: ['/governments']},
   // the realtor console prints the address report; agent accounts and branding are private (api/_realtor.js, migration 0074)
