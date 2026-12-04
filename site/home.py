@@ -522,7 +522,7 @@ def home_page():
       <div class="h-at-mwrap">{map_svg}</div>
       <div class="h-at-mft">
         <span class="h-at-mhint">Click any city on the map</span>
-        <a id="hMapGo" href="{sel_href}">Open {html.escape(sel_route)} →</a>
+        <a id="hMapGo" href="{sel_href}">Open <span class="h-at-route">{html.escape(sel_route)}</span><span class="h-at-rname">{html.escape(area['n']) if sel_slug else 'all governments'}</span> →</a>
       </div>
     </div>
   </section>

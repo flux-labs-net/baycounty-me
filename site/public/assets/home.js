@@ -28,7 +28,10 @@
     if ($('hMapGo')) {
       const slug = a.slug || '';
       $('hMapGo').href = slug ? '/governments/' + slug : '/governments';
-      $('hMapGo').textContent = 'Open ' + (slug ? (D.scope || '') + '/' + slug : (D.scope || '/governments')) + ' →';
+      const route = slug ? (D.scope || '') + '/' + slug : (D.scope || '/governments');
+      const span = (cls, t) => { const x = document.createElement('span'); x.className = cls; x.textContent = t; return x; };
+      // Phones show the city name; the /fl/bay/... route is for wider screens (site.css .h-at-route).
+      $('hMapGo').replaceChildren('Open ', span('h-at-route', route), span('h-at-rname', slug ? (a.n || a.p) : 'all governments'), ' →');
     }
     document.querySelectorAll('[data-tax-area]').forEach(b => b.classList.toggle('is-on', b.dataset.taxArea === area));
     document.querySelectorAll('[data-map-area]').forEach(g => {
