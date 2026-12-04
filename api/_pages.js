@@ -62,11 +62,13 @@ const PAGES = {
   '/elections': {datasets: ['candidates-2026', 'campaign-contributions-2026', 'election-dates']},
   '/elections/past': {datasets: ['campaign-history', 'campaign-contributions-history', 'campaign-results']},
   '/elections/results': {datasets: ['elections', 'election-results']},
+  // live election night count, stored by api/_election_live.js (migration 0104: election_live, election_live_snapshots)
+  '/elections/live': {datasets: ['elections', 'election-results', 'candidates-2026'], endpoints: ['/election-live', '/election-live/history']},
   '/elections/voting': {datasets: ['election-dates', 'voting-locations', 'candidates-2026']},
   '/notices': {datasets: ['public-notices', 'bid-trail'], endpoints: ['/government-posts']},
   '/jobs': {datasets: ['job-openings', 'job-boards'], endpoints: ['/government-posts']},
   '/public-money/exemptions': {datasets: ['property-tax-exemptions']},
-  '/public-money/contracts': {datasets: ['contracts', 'change-orders', 'emergency-purchases', 'emergency-purchase-donors', 'contract-minutes-check'], endpoints: ['/overlaps', '/records-sent']},
+  '/public-money/contracts': {datasets: ['contracts', 'change-orders', 'emergency-purchases', 'emergency-purchase-donors', 'contract-minutes-check', 'award-follow-up'], endpoints: ['/overlaps', '/records-sent']},
   '/public-money/accountability': {datasets: ['accountability-projects', 'accountability-events']},
   '/public-money/votes': {datasets: ['votes', 'member-votes', 'donor-votes', 'vote-mentions']},
   '/glossary': {datasets: ['glossary-terms']},
@@ -90,7 +92,7 @@ const PAGES = {
 // a government's page carries the dashboards' records for that government (gov.js narrows them by city and year), and its
 // whole budget, debt, audits and savings ideas (site/gov_detail.py), which used to be dashboards of their own
 const PREFIXES = {'/governments/': {datasets: ['government-profiles', 'government-years', 'budget-detail', 'officials-pay', 'votes', 'meetings', 'contracts', 'cra-payments',
-  'accountability-projects', 'sales-tax-projects', 'fema-michael-projects', 'savings-opportunities', 'savings-evidence', 'debt', 'bonds', 'audit-findings', 'budget-per-resident', 'entity-connections', 'officeholder-terms', 'official-photos', 'person-photos', 'data-completeness', 'contract-minutes-check'], endpoints: ['/governments/{slug}', '/entities/{id}', '/officials', '/import-progress']},
+  'accountability-projects', 'sales-tax-projects', 'fema-michael-projects', 'savings-opportunities', 'savings-evidence', 'debt', 'bonds', 'audit-findings', 'budget-per-resident', 'entity-connections', 'officeholder-terms', 'official-photos', 'person-photos', 'data-completeness', 'contract-minutes-check', 'award-follow-up', 'planning-boards', 'planning-board-members'], endpoints: ['/governments/{slug}', '/entities/{id}', '/officials', '/import-progress']},
   // each official's and candidate's profile (site/people_pages.py)
   '/people/': {datasets: ['entity-profiles', 'entity-connections', 'people-directory', 'member-votes', 'campaign-finance', 'campaign-history', 'candidates-2026', 'officials-pay', 'salary-leaders',
     'money-map-votes', 'nonprofit-officials', 'official-businesses', 'official-business-links', 'shared-owner-groups', 'owner-gifts', 'officeholder-terms', 'official-photos', 'person-photos',

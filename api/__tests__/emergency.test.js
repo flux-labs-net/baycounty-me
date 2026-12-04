@@ -300,3 +300,57 @@ test('NWS notices keep the alerts they follow; severe weather warnings are time-
   assert.equal(P.message({...n, event: 'Tropical Storm Watch'}, 'weather').critical, false);
   assert.equal(JSON.parse(P.apnsPayload({...P.message(n, 'weather')})).aps['interruption-level'], 'time-sensitive');
 });
+
+// Nov 29, 2026: NWS Tallahassee issued a Tornado Warning for Bay County at 6:23 PM and updated it at 6:37 PM as the
+// storm reached Lynn Haven. A routine update stays held; an update that gets worse (tornado confirmed, higher damage
+// threat, tornado emergency, later end time) is pushed again and says why.
+test('tornado warning updates: routine ones held, ones that get worse are pushed with the reason', async () => {
+  const db = require('../_db');
+  const Acct = require('../_account');
+  const realQ = db.q, realMail = Acct.emailNotice;
+  const sent = [], msgs = [];
+  db.q = async (sql, p) => {
+    if (/insert into push.sent/.test(sql)) {
+      if (sent.some(r => r.notice_id === p[0])) return [];
+      sent.push({notice_id: p[0], dedupe_key: p[3], suppressed: p[5], threat: p[6] ?? null, ends: p[7] ?? null});
+      return [{notice_id: p[0]}];
+    }
+    if (/select threat, ends from push.sent where notice_id = any/.test(sql)) return sent.filter(r => p[0].includes(r.notice_id)).map(r => ({threat: r.threat, ends: r.ends}));
+    if (/from push.sent where notice_id = any/.test(sql)) return sent.filter(r => p[0].includes(r.notice_id) && !r.suppressed).map(() => ({x: 1}));
+    if (/from push.devices/.test(sql)) return [{token: 'a'.repeat(64), platform: 'ios', quiet: false}];
+    return [];
+  };
+  const realSend = P.send;
+  P.send = async (devices, msg) => { msgs.push(msg); return {delivered: devices.length, failed: 0, skipped: 0, dead: [], reasons: []}; };
+  Acct.emailNotice = async () => ({sent: 0, people: 0});
+  const cfg = E.placeConfig('fl-bay');
+  const tor = (id, sent, refs, params = {}, ends = '2026-11-29T19:00:00-06:00', desc = 'SOURCE...Radar indicated rotation.') => E.nwsNotice({properties: {
+    id: 'urn:oid:' + id, status: 'Actual', event: 'Tornado Warning', severity: 'Extreme', messageType: refs.length ? 'Update' : 'Alert',
+    headline: 'Tornado Warning issued November 29', description: desc, areaDesc: 'Bay, FL', sent, expires: ends, ends,
+    references: refs.map(r => ({identifier: 'urn:oid:' + r})), parameters: {tornadoDetection: ['RADAR INDICATED'], ...params}}}, 'fl-bay', cfg);
+  try {
+    const R = require('../_emergency_run');
+    const now = Date.parse('2026-11-30T00:50:00Z');
+    await R.pushNew('fl-bay', [tor('new', '2026-11-29T18:23:00-06:00', [])], now);
+    await R.pushNew('fl-bay', [tor('con1', '2026-11-29T18:37:00-06:00', ['new'])], now);                                      // still radar indicated: held
+    await R.pushNew('fl-bay', [tor('con2', '2026-11-29T18:44:00-06:00', ['new', 'con1'], {tornadoDetection: ['OBSERVED']})], now); // confirmed: sent
+    await R.pushNew('fl-bay', [tor('con3', '2026-11-29T18:50:00-06:00', ['new', 'con1', 'con2'], {tornadoDetection: ['OBSERVED']})], now); // same: held
+    await R.pushNew('fl-bay', [tor('ext', '2026-11-29T18:55:00-06:00', ['new', 'con1', 'con2', 'con3'], {tornadoDetection: ['OBSERVED']}, '2026-11-29T19:30:00-06:00')], now);
+    await R.pushNew('fl-bay', [tor('emer', '2026-11-29T18:58:00-06:00', ['new', 'con1', 'con2', 'con3', 'ext'], {tornadoDetection: ['OBSERVED']}, '2026-11-29T19:30:00-06:00',
+      'This is a TORNADO EMERGENCY for Lynn Haven.')], now);
+    assert.deepEqual(sent.map(r => [r.notice_id.replace('nws:urn:oid:', ''), r.suppressed, r.threat]),
+      [['new', false, 1], ['con1', true, 1], ['con2', false, 3], ['con3', true, 3], ['ext', false, 3], ['emer', false, 5]]);
+    assert.deepEqual(msgs.map(m => m.title), ['Tornado Warning', 'Tornado confirmed · Tornado Warning', 'Extended to 7:30 PM · Tornado Warning', 'Tornado emergency · Tornado Warning']);
+    assert.ok(msgs.every(m => m.critical), 'tornado warnings are time-sensitive');
+    // Rows sent before the threat column existed never count as worse.
+    assert.equal(R.escalation({threat: 3, ends: '2026-11-30T02:00:00Z'}, [{threat: null, ends: null}]), '');
+  } finally { db.q = realQ; Acct.emailNotice = realMail; P.send = realSend; }
+});
+
+test('NWS threat level from the warning tags', () => {
+  assert.deepEqual(E.nwsThreat({parameters: {tornadoDetection: ['RADAR INDICATED']}}), {threat: 1, why: ''});
+  assert.equal(E.nwsThreat({parameters: {thunderstormDamageThreat: ['CONSIDERABLE']}}).threat, 2);
+  assert.equal(E.nwsThreat({parameters: {tornadoDetection: ['OBSERVED']}}).why, 'Tornado confirmed');
+  assert.equal(E.nwsThreat({parameters: {tornadoDamageThreat: ['CONSIDERABLE'], tornadoDetection: ['OBSERVED']}}).threat, 4);
+  assert.equal(E.nwsThreat({parameters: {flashFloodDamageThreat: ['CATASTROPHIC']}}).why, 'Flash flood emergency');
+});

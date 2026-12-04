@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-03T18:35:01+00:00",
+ "as_of": "2026-12-04T11:25:22+00:00",
  "errors": [],
  "finder_url": "https://www.voterfocus.com/PrecinctFinder/addressSearch?county=BAY",
  "directory_url": "https://www.voterfocus.com/PrecinctFinder/precinctDirectory?county=FL-BAY",
@@ -72,45 +72,52 @@
  ],
  "soe_events": [
   {
-   "starts": "2026-11-03T15:00",
-   "all_day": false,
-   "title": "Canvassing Board Meeting to continue canvass of vote by mail ballots, scan ballots into audit system, and ballot duplication (as\u2026",
-   "url": "https://www.bayvotesfl.gov/events/canvass-vote-by-mail-ballots/",
-   "source_url": "https://www.bayvotesfl.gov/elections/events/"
-  },
-  {
-   "starts": "2026-11-03T18:30",
-   "all_day": false,
-   "title": "Continue Canvass of Vote by Mail, scan into audit system, and duplicate (as needed). Report Preliminary results after poll close\u2026",
-   "url": "https://www.bayvotesfl.gov/events/canvass-vote-by-mail-report-preliminary-results/",
-   "source_url": "https://www.bayvotesfl.gov/elections/events/"
-  },
-  {
-   "starts": "2026-11-03T07:00",
-   "all_day": false,
-   "title": "Voting for the General Election.",
-   "url": "https://www.bayvotesfl.gov/events/general-election/",
-   "source_url": "https://www.bayvotesfl.gov/elections/events/"
-  },
-  {
-   "starts": "2026-11-05T17:01",
-   "all_day": false,
-   "title": "Canvassing Board Meeting to process Provisional Ballots and Vote By Mail Ballots referred to Canvassing Board for signature defects, and\u2026",
-   "url": "https://www.bayvotesfl.gov/events/canvassing-board-meeting-2/",
-   "source_url": "https://www.bayvotesfl.gov/elections/events/"
-  },
-  {
-   "starts": "2026-11-08T09:00",
-   "all_day": false,
-   "title": "Canvassing Board Meeting to conduct recount if required and produce 2nd Unofficial Results.",
-   "url": "https://www.bayvotesfl.gov/events/recount-if-required/",
-   "source_url": "https://www.bayvotesfl.gov/elections/events/"
-  },
-  {
    "starts": "2026-11-13T17:01",
    "all_day": false,
    "title": "Canvassing Board Meeting to canvass 10 Day Overseas ballots for General Election (F.S. 101.0695(5), File Official Results and conduct Post\u2026",
    "url": "https://www.bayvotesfl.gov/events/canvassing-board-meeting-3/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-03-06",
+   "all_day": true,
+   "title": "Deadline to send vote-by-mail ballots for Municipal Super Tuesday to absent and overseas military and overseas civilian voters. Vote by\u2026",
+   "url": "https://www.bayvotesfl.gov/events/panama-city-candidate-petition-deadline/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-03-11",
+   "all_day": true,
+   "title": "Start of Vote By Mail daily mailings for Municipal Super Tuesday election to regular domestic voters with requests on file.",
+   "url": "https://www.bayvotesfl.gov/events/vote-by-mail-send-date/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-03-22",
+   "all_day": true,
+   "title": "Voter registration deadline for Municipal Super Tuesday.",
+   "url": "https://www.bayvotesfl.gov/events/voter-registration-deadline/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-04-13",
+   "all_day": true,
+   "title": "Deadline to request a Vote by Mail Ballots for Municipal Super Tuesday.",
+   "url": "https://www.bayvotesfl.gov/events/vote-by-mail-request-deadline/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-04-20",
+   "all_day": true,
+   "title": "Cities with offices up for election: Lynn Haven, Mexico Beach, Panama City, Parker On Election Day you must vote at\u2026",
+   "url": "https://www.bayvotesfl.gov/events/municipal-super-tuesday/",
+   "source_url": "https://www.bayvotesfl.gov/elections/events/"
+  },
+  {
+   "starts": "2027-05-18",
+   "all_day": true,
+   "title": "",
+   "url": "https://www.bayvotesfl.gov/events/municipal-runoff-election-if-required/",
    "source_url": "https://www.bayvotesfl.gov/elections/events/"
   }
  ],

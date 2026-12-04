@@ -74,6 +74,34 @@ async function reach(noticeId, place, rows) {
   } catch (e) { console.error('emergency reach', e.message); }
 }
 
+// Whether a weather update got worse than every alert it follows that we already handled (rows from push.sent):
+// returns why ("Tornado confirmed", "Extended to 7:30 PM") or ''. Rows from before migration 0108 have no threat or end
+// time and never count as worse, so an update is only pushed again on something we can compare.
+const EXTEND_MIN_MS = 10 * 60e3;
+function escalation(n, prev) {
+  const threats = prev.map(r => r.threat).filter(t => t != null).map(Number);
+  if (threats.length && (n.threat || 0) > Math.max(...threats)) return n.threat_why || 'Threat raised';
+  const ends = prev.map(r => r.ends && Date.parse(r.ends)).filter(Boolean), end = Date.parse(n.ends || '');
+  if (ends.length && end && end - Math.max(...ends) >= EXTEND_MIN_MS) {
+    const tz = (E.SOURCES[n.place_id] || E.SOURCES['fl-bay'] || {}).timezone || 'America/Chicago';
+    return 'Extended to ' + new Date(end).toLocaleTimeString('en-US', {timeZone: tz, hour: 'numeric', minute: '2-digit'});
+  }
+  return '';
+}
+
+// Claim a notice in push.sent, with its threat and end time so a later update can be compared (escalation).
+// Until migration 0108 is applied the two columns don't exist; fall back so pushes never stop over it.
+async function claimSent(n, place, topic, dedupe, suppressed) {
+  try {
+    return await db.q(`insert into push.sent (notice_id, place_id, topic, dedupe_key, title, suppressed, threat, ends) values ($1, $2, $3, $4, $5, $6, $7, $8)
+      on conflict (notice_id) do nothing returning notice_id`, [n.notice_id, place, topic, dedupe, n.title, suppressed, n.threat || null, n.ends || null]);
+  } catch (e) {
+    if (e.code !== '42703' && !/column .* does not exist/.test(e.message || '')) throw e;
+    return db.q(`insert into push.sent (notice_id, place_id, topic, dedupe_key, title, suppressed) values ($1, $2, $3, $4, $5, $6)
+      on conflict (notice_id) do nothing returning notice_id`, [n.notice_id, place, topic, dedupe, n.title, suppressed]);
+  }
+}
+
 // repeats: notice_id -> the other notice_ids of the same post (api/_dupes.js); a repeat of a post already sent is not sent again.
 async function pushNew(place, notices, nowMs = Date.now(), repeats = new Map()) {
   const sent = [];
@@ -83,11 +111,14 @@ async function pushNew(place, notices, nowMs = Date.now(), repeats = new Map()) 
     const dedupe = topic === 'weather' ? `weather:${n.event}` : n.notice_id;
     const issued = Date.parse(n.issued || n.updated || '') || nowMs;
     const stale = nowMs - issued > PUSH_MAX_AGE_H * 3600e3;
-    let suppressed = stale;
-    // An update, continuation or extension of a weather alert already handled (NWS lists the alerts it follows) isn't sent again.
+    let suppressed = stale, escalated = '';
+    // An update, continuation or extension of a weather alert already handled (NWS lists the alerts it follows) isn't sent
+    // again, unless it got worse: a higher threat (tornado confirmed, damage threat raised, emergency) or a later end time.
     if (!suppressed && topic === 'weather' && (n.refs || []).length) {
-      const r = await db.q('select 1 from push.sent where notice_id = any($1::text[]) limit 1', [n.refs]);
+      const r = await db.q('select threat, ends from push.sent where notice_id = any($1::text[])', [n.refs]);
       suppressed = r.length > 0;
+      if (suppressed) escalated = escalation(n, r);
+      if (escalated) suppressed = false;
     }
     // Statements and watches that NWS reissues every few hours go out once per event per 12 hours. A newly issued
     // warning always goes out, even when the same kind of warning went out earlier that day (a second flash flood warning).
@@ -100,8 +131,7 @@ async function pushNew(place, notices, nowMs = Date.now(), repeats = new Map()) 
       suppressed = r.length > 0;
     }
     // Claim the notice first, so two overlapping runs can never send it twice.
-    const claimed = await db.q(`insert into push.sent (notice_id, place_id, topic, dedupe_key, title, suppressed) values ($1, $2, $3, $4, $5, $6)
-      on conflict (notice_id) do nothing returning notice_id`, [n.notice_id, place, topic, dedupe, n.title, suppressed]);
+    const claimed = await claimSent(n, place, topic, dedupe, suppressed);
     if (!claimed.length || suppressed) continue;
     const devices = await devicesFor(place, topic, n);
     // Quiet hours: phones that asked for them get standard alerts silently overnight; urgent ones still sound.
@@ -110,7 +140,7 @@ async function pushNew(place, notices, nowMs = Date.now(), repeats = new Map()) 
     const res = {delivered: 0, failed: 0, skipped: 0, dead: []};
     for (const [group, quiet] of [[loud, false], [soft, true]]) {
       if (!group.length) continue;
-      const r = await P.send(group, {...P.message(n, topic), quiet});
+      const r = await P.send(group, {...P.message(n, topic, undefined, escalated), quiet});
       res.delivered += r.delivered; res.failed += r.failed; res.skipped += r.skipped; res.dead.push(...r.dead);
     }
     await db.q('update push.sent set devices = $2, delivered = $3, failed = $4 where notice_id = $1', [n.notice_id, devices.length, res.delivered, res.failed]);
@@ -123,7 +153,7 @@ async function pushNew(place, notices, nowMs = Date.now(), repeats = new Map()) 
     let texts = {sent: 0, people: 0};
     try { texts = await require('./_sms').noticeTexts(place, n, topic, nowMs); } catch (e) { console.error('alert texts', e.message); }
     await reach(n.notice_id, place, [['push', devices.length, res.delivered], ['email', mail.people || 0, mail.sent || 0], ['sms', texts.people || 0, texts.sent || 0]]);
-    sent.push({notice_id: n.notice_id, topic, devices: devices.length, delivered: res.delivered});
+    sent.push({notice_id: n.notice_id, topic, devices: devices.length, delivered: res.delivered, ...(escalated ? {escalated} : {})});
   }
   return sent;
 }
@@ -177,4 +207,4 @@ async function run(place = 'fl-bay', {force = false} = {}) {
   return {place, checked_at: new Date().toISOString(), ms: Date.now() - t0, notices: r.notices.length, active, ended, pushed, agenda, errors: r.errors, sources_ok: r.ok};
 }
 
-module.exports = {run, placeRoads, sourceKey, store, pushNew, claim, reach, govFilter};
+module.exports = {escalation, run, placeRoads, sourceKey, store, pushNew, claim, reach, govFilter};

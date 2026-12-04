@@ -173,3 +173,23 @@ test('a new account gets one welcome email linking to the weekly email sign-up',
   assert.equal((src.match(/if \(u\.created\) await sendWelcome\(u\);/g) || []).length, 2, 'code and one-tap sign-in both send it');
   assert.match(src, /\(xmax = 0\) as created/);
 });
+
+test('an outage for another city does not claim to affect the saved home (Callaway notice, Lynn Haven home)', () => {
+  const EM = require('../_emergency');
+  const n = {notice_id: 'news:cw:2177', source_type: 'news', gov_id: 'cw', kind: 'utility', status: 'active', title: 'EMERGENCY WATER OUTAGE!'};
+  const home = {gov_id: 'lh', zone: null};
+  // Following only the home: a Callaway outage never reaches a Lynn Haven home.
+  assert.equal(EM.reaches(n, {areas: [], home}), false);
+  assert.equal(EM.reaches(n, {areas: ['lh'], home}), false);
+  assert.equal(EM.reaches(n, {areas: ['cw'], home}), true);
+  // Following all of Bay County still sends it, but the email names the city instead of "your saved home".
+  assert.equal(EM.reaches(n, {areas: ['all'], home}), true);
+  const m = E.homeAlertEmail({...n, topic: 'outages'}, {home: {address: '309 Landings Dr', affected: false, home_area: 'Lynn Haven', notice_area: 'Callaway', follows_all: true}, manage: 'm'});
+  assert.doesNotMatch(m.html, /affects your saved home/);
+  assert.doesNotMatch(m.html, /Alert for your home/);
+  assert.match(m.html, /This notice is for Callaway, not Lynn Haven/);
+  assert.match(m.text, /follow all of Bay County/);
+  // A Lynn Haven outage still says it affects the home.
+  const own = E.homeAlertEmail({...n, gov_id: 'lh', topic: 'outages'}, {home: {address: '309 Landings Dr', affected: true}, manage: 'm'});
+  assert.match(own.html, /affects your saved home at <b>309 Landings Dr<\/b>/);
+});

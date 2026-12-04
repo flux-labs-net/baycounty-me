@@ -127,8 +127,9 @@ async function send(devices, msg) {
 // What a notification says. Short: lock screens cut at about 110 characters. critical = time-sensitive on iPhone, so
 // it shows through Focus and Sleep: evacuation orders, severe safety alerts, and severe or extreme weather warnings.
 const LABEL = {weather: 'Weather', evacuation: 'Evacuation order', shelters: 'Shelter open', water: 'Boil-water notice', roads: 'Road closed', safety: 'Emergency alert', outages: 'Outage', general: 'Update'};
-function message(n, topic, site = 'https://baycounty.me') {
-  const lead = topic === 'weather' ? n.event || 'Weather alert' : LABEL[topic] || 'Alert';
+// escalated: why an update to an alert already sent goes out again ("Tornado confirmed"); it leads the title.
+function message(n, topic, site = 'https://baycounty.me', escalated = '') {
+  const lead = (escalated ? escalated + ' · ' : '') + (topic === 'weather' ? n.event || 'Weather alert' : LABEL[topic] || 'Alert');
   const where = ['boil-water', 'road', 'utility', 'general', 'storm'].includes(n.kind) ? (n.source || '').replace(/^City of /, '') : '';
   const zones = n.zones ? ` · Zone${n.zones.includes(',') ? 's' : ''} ${n.zones}` : '';
   const title = `${lead}${where ? ' · ' + where : ''}${zones}`.slice(0, 80);

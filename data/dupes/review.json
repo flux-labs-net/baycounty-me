@@ -3,26 +3,26 @@
  "pairs": [
   {
    "a": {
-    "key": "job:13f4ad16036b",
+    "key": "job:5a14ad608008",
     "names": [
-     "Equipment Operator I (Second Position)"
+     "Wastewater Plant Operators (Licensed C, B, or A)"
     ],
-    "source": "City of Callaway",
-    "posted": "2026-10-20",
-    "url": "https://www.cityofcallaway.com/Jobs.aspx?UniqueId=76&CommunityJobs=False&JobID=Equipment-Operator-I-Second-Position-200",
+    "source": "City of Lynn Haven",
+    "posted": "2026-11-28",
+    "url": "https://jobs.keldair.com/cityoflynnhaven/jobs/103061/wastewater-plant-operators-%28licensed-c-b-or-a%29",
     "text": null
    },
    "b": {
-    "key": "job:b892ce356ab3",
+    "key": "job:6b322c74405f",
     "names": [
-     "Equipment Operator I"
+     "Water Plant Operators (Licensed C, B or A) (Copy)"
     ],
-    "source": "City of Callaway",
-    "posted": "2026-10-20",
-    "url": "https://www.cityofcallaway.com/Jobs.aspx?UniqueId=76&CommunityJobs=False&JobID=Equipment-Operator-I-182",
+    "source": "City of Lynn Haven",
+    "posted": "2026-12-01",
+    "url": "https://jobs.keldair.com/cityoflynnhaven/jobs/103566/water-plant-operators-%28licensed-c-b-or-a%29-%28copy%29",
     "text": null
    },
-   "title": 0.6,
+   "title": 0.63,
    "body": null,
    "feed": "jobs",
    "feed_label": "Job opening"

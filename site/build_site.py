@@ -30,6 +30,7 @@ from emergency_page import emergency_page
 from hurricane_prep_page import hurricane_prep_page
 from ironman_page import ironman_page
 from elections_hub_page import results_page as election_results_page, voting_page
+from election_live_page import election_live_page
 from notices_jobs_page import notices_page, jobs_page
 from utilities_page import utilities_page
 from restaurants_page import restaurants_page, new_businesses_page, restaurant_pages
@@ -42,10 +43,11 @@ from account_page import account_page
 from business_ties_page import business_ties_page
 from overlaps_page import overlaps_page, for_page as overlap_sections
 from updates import updates_page, rss, last_updated, nice as nice_date
+import page_dates
 OUT = os.path.join(ROOT, 'public')
 from place import SITE, DOMAIN, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS, wordmark_html, governments as _place_govs
 PREVIEW = {}  # path -> (title, summary) for link previews, filled from og.preview_text()
-from es_pages import ES_ALT, updated_key as es_updated_key  # Spanish page -> English twin (hreflang, language switch)
+from es_pages import ES_ALT, es_date, updated_key as es_updated_key  # Spanish page -> English twin (hreflang, language switch)
 EN_TO_ES = {v: k for k, v in ES_ALT.items()}
 OG_VER = {}  # path -> image content hash, filled by og.build_og before pages are written
 
@@ -75,10 +77,18 @@ CHEV = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path
 SEARCH_ICON = '<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13.2 13.2L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
 
 
+def _page_ico(href):
+    """The page's icon (ui.PAGE_ICON) for a menu link; Spanish pages use their English twin's."""
+    from ui import PAGE_ICON
+    en = ES_ALT.get(href, href)
+    name = PAGE_ICON.get(en) or ('city' if en.startswith('/governments/') else 'chart')
+    return f'<span class="ico i-{name}" aria-hidden="true"></span>'
+
+
 def _link(c, active):
     cur = ' aria-current="page"' if c['href'] == active else ''
     kd = f'<span class="kd">{c["desc"]}</span>' if c.get('desc') else ''
-    return f'<li><a href="{c["href"]}"{cur}><span class="k">{c["label"]}</span>{kd}</a></li>'
+    return f'<li><a href="{c["href"]}"{cur}>{_page_ico(c["href"])}<span class="k">{c["label"]}</span>{kd}</a></li>'
 
 
 def _section(m, active):
@@ -97,7 +107,7 @@ def _section(m, active):
     if m.get('start'):
         st = m['start']
         cur = ' aria-current="page"' if st['href'] == active else ''
-        card = (f'<a class="nav-start" href="{st["href"]}"{cur}><span class="ns-e">Start here</span><span class="ns-t">{st["label"]}</span>'
+        card = (f'<a class="nav-start" href="{st["href"]}"{cur}><span class="ns-ic">{_page_ico(st["href"])}</span><span class="ns-e">Start here</span><span class="ns-t">{st["label"]}</span>'
                 f'<span class="ns-d">{st["desc"]}</span><span class="ns-go" aria-hidden="true">Open →</span></a>')
         n = len(m['groups'])
         cols = ''.join(f'<div class="nav-col"><span class="nav-gh">{g["group"]}</span><ul class="nav-links">'
@@ -119,7 +129,9 @@ def _footer_section(m, active):
 def search_dialog():
     """The full-screen search dialog the header's search icon opens (site/search.js). Before typing it lists each
     section's start page."""
-    pop = ''.join(f'<li><a href="{m["start"]["href"]}"><b>{m["start"]["label"]}</b><span>{m["label"]} · {m["start"]["desc"]}</span></a></li>'
+    from ui import SECTION_LOOK
+    pop = ''.join(f'<li><a class="sx-ic" href="{m["start"]["href"]}"><span class="ui-ti t-{SECTION_LOOK.get(m["label"], ("", "blue"))[1]}">'
+                  f'{_page_ico(m["start"]["href"])}</span><b>{m["start"]["label"]}</b><span>{m["label"]} · {m["start"]["desc"]}</span></a></li>'
                   for m in MENU if m.get('start'))
     return f'''<div class="sx" id="sx" role="dialog" aria-modal="true" aria-label="Search {SITE}" hidden>
   <div class="sx-top"><span class="wordmark" aria-hidden="true"><span>{wordmark_html()}</span></span>
@@ -177,7 +189,8 @@ def nav_html(active):
 
 def _foot_cols():
     """One footer column per menu section: its start page and first links."""
-    return ''.join(f'<div><b>{m["label"]}</b>' + ''.join(f'<a href="{c["href"]}">{c["label"]}</a>' for c in
+    from ui import ico, SECTION_LOOK
+    return ''.join(f'<div><b>{ico(SECTION_LOOK.get(m["label"], ("grid",))[0])}{m["label"]}</b>' + ''.join(f'<a href="{c["href"]}">{c["label"]}</a>' for c in
                                                      [c for c in menu_links(m) if not c['href'].startswith('/governments/')][:6]) + '</div>'
                    for m in MENU if m.get('start') and not m.get('season'))
 
@@ -408,7 +421,7 @@ def layout(title, desc, path, body, extra_head=''):
 def _layout(title, desc, path, body, extra_head=''):
     import html as _h
     from og import slug as _slug
-    from seo import head_title, meta_desc, jsonld
+    from seo import head_title, meta_desc, jsonld, NOINDEX
     from ui import data_notice
     full = _h.escape(head_title(title, path), quote=False)
     pt, pd = PREVIEW.get(path, (title, desc))
@@ -419,7 +432,7 @@ def _layout(title, desc, path, body, extra_head=''):
     img = f'{DOMAIN}/og/{_slug(path) if path in OG_VER else "home"}.png' + (f'?v={ver}' if ver else '')
     if path.startswith('/restaurants/'):  # each restaurant's card is drawn on request from its latest inspection (api/og.js)
         img = f'{DOMAIN}/api/og?p={path}'
-    robots = '<meta name="robots" content="noindex, follow">\n' if path in ('/404', '/profile') else '<meta name="robots" content="index, follow, max-image-preview:large">\n'
+    robots = '<meta name="robots" content="noindex, follow">\n' if path in NOINDEX else '<meta name="robots" content="index, follow, max-image-preview:large">\n'
     ld = '' if path == '/404' else jsonld(path, pt, pd, PAGE_LABELS, modified=last_updated(es_updated_key(path)), out_dir=OUT,
                                            kind=page_kind(path), about=page_about(path))
     return f'''<!doctype html>
@@ -479,12 +492,18 @@ def _layout(title, desc, path, body, extra_head=''):
 
 
 def write(path, html):
-    # keep each page's 'Data updated' stamp in step with its latest What's new entry
-    html = re.sub(r'Data updated [A-Z][a-z]{2} \d{1,2}, \d{4}', 'Data updated ' + nice_date(last_updated(path)), html)
     html = linkify_html(html)
     html = link_names(html, path)  # official, company and nonprofit names -> their profiles (site/entity_links.py)
     html = us_dates_html(html, es=path.startswith('/es'))  # 2025-02-10 -> Feb 10, 2025 in page text (site/dates.py)
     fp = os.path.join(OUT, path.strip('/'), 'index.html') if path != '/' else os.path.join(OUT, 'index.html')
+    # 'Page updated' / 'Data updated' / dateModified: the last day this page's content changed (site/page_dates.py)
+    d = page_dates.updated(path, html, fp, floor=last_updated(es_updated_key(path)))
+    en, es = nice_date(d), es_date(nice_date(d))
+    html = re.sub(r'Page updated [A-Z][a-z]{2} \d{1,2}, \d{4}', 'Page updated ' + en, html)
+    html = re.sub(r'Data updated [A-Z][a-z]{2} \d{1,2}, \d{4}', 'Data updated ' + en, html)
+    html = re.sub(r'Página actualizada el \d{1,2} de [a-z]+ de \d{4}', 'Página actualizada el ' + es, html)
+    html = re.sub(r'Datos actualizados el \d{1,2} de [a-z]+ de \d{4}', 'Datos actualizados el ' + es, html)
+    html = re.sub(r'"dateModified": ?"\d{4}-\d{2}-\d{2}"', f'"dateModified": "{d}"', html)
     os.makedirs(os.path.dirname(fp), exist_ok=True)
     open(fp, 'w').write(html)
 
@@ -813,6 +832,7 @@ PAGES = [
     ('/public-money/budget-compare', 'Compare budgets across years', "Compare any Bay County government's budget in two fiscal years, such as Lynn Haven FY2025 and FY2026: what grew, what shrank and what's new, by department, service and fund, in dollars and percent.", lambda: budget_compare_page(OUT, None)),
     *([('/elections', "Who's running in 2026", 'Every local race on Bay County ballots in 2026: the candidates, their platforms in their own words, links to their campaigns, and where their campaign money comes from.', elections_page)] if ELECTIONS_READY else []),
     ('/elections/results', 'Election results since 2016', "Results of every contest on a Bay County ballot since 2016, from the Supervisor of Elections: votes for each candidate and ballot question, on Election Day, early and by mail, and turnout for every election.", election_results_page),
+    ('/elections/live', 'Election night results', "Live results of the November 3, 2026 election in Bay County as the Supervisor of Elections counts them: every local, state and federal race and ballot question, precincts reporting, and early, mail and Election Day votes, refreshed every minute.", election_live_page),
     ('/elections/voting', 'Where and when to vote', "Bay County election dates, every early voting site, each precinct's Election Day polling place, and the local races on your ballot by address.", voting_page),
     ('/notices', 'Public notices', "Bids, public hearings and meetings that Bay County, the School Board, the cities and other public agencies announce, in one searchable list linked to the government that posted each.", notices_page),
     ('/jobs', 'Government jobs', "Open jobs at Bay County, Bay District Schools, the cities and the airport, read daily from each employer's own job board, with pay, closing dates and where to apply.", jobs_page),
@@ -971,6 +991,7 @@ def main():
     write_savings_data(OUT)  # savings ideas on each government's page
     for path, title, desc, fn in PAGES:
         write(path, layout(title, desc, path, fn() + overlap_sections(path)))  # overlaps live on the page they belong to
+    print('page dates:', page_dates.save(), 'pages')  # site/page_updated.json
     print('search index:', build_index(OUT, [x for x in PAGES if not x[0].startswith(PROFILE_PREFIXES)]), 'entries')  # profiles: own indexers
     open(os.path.join(OUT, 'updates.xml'), 'w').write(rss(DOMAIN))
     from app_data import write_app_data
@@ -986,7 +1007,9 @@ def main():
     from staff_page import staff_page
     staff_page(OUT)  # government workspace for city and county staff (api/gov.js)
     from seo import write_robots_and_sitemap
-    print('sitemap:', write_robots_and_sitemap(OUT, [p for p, *_ in PAGES if p != '/profile'], alternates, lambda p: last_updated(es_updated_key(p))), 'urls')
+    print('sitemap:', write_robots_and_sitemap(OUT, [p for p, *_ in PAGES if p != '/profile'], alternates, lambda p: page_dates.get(p, last_updated(es_updated_key(p)))), 'urls')
+    from llms import write_llms
+    print('llms.txt, llms-full.txt:', write_llms(OUT, MENU, menu_links, PAGES, ES_ALT), 'chars')  # site map for AI assistants
     for dp, _, fs in os.walk(OUT):
         for f in fs:
             p = os.path.join(dp, f); print(os.path.relpath(p, OUT), os.path.getsize(p))
