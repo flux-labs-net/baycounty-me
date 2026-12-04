@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "fetched": {
-  "United Way of Northwest Florida": "2026-12-03T11:20:53+00:00",
-  "Idealist": "2026-12-03T11:21:38+00:00"
+  "United Way of Northwest Florida": "2026-12-04T11:13:04+00:00",
+  "Idealist": "2026-12-04T11:13:50+00:00"
  },
  "errors": [],
  "needs": [
@@ -377,28 +377,6 @@
    "posted": null,
    "closes": null,
    "url": "https://volunteer.unitedwaynwfl.org/need/detail/?need_id=1140493",
-   "source_url": "https://volunteer.unitedwaynwfl.org/need/",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "need_id": "uw:1276027",
-   "board": "United Way of Northwest Florida",
-   "title": "Event Set-Up Cocktails for a Cause",
-   "organization": "Club 360, Inc.",
-   "organization_board_id": "uw:145409",
-   "cause": "Physical Labor",
-   "schedule": "One day",
-   "when": "Happens On Dec 3, 2026",
-   "starts": "2026-12-03",
-   "ends": "2026-12-03",
-   "description": "Assist in setting up tables with linens and decorations, placement of chairs, photobooth, signage and that nature.",
-   "details": "Register by Dec 1, 2026; Is Not Outdoors",
-   "city": "Panama City",
-   "zip": "32401",
-   "remote": false,
-   "posted": null,
-   "closes": null,
-   "url": "https://volunteer.unitedwaynwfl.org/need/detail/?need_id=1276027",
    "source_url": "https://volunteer.unitedwaynwfl.org/need/",
    "first_seen": "2026-10-27"
   },
