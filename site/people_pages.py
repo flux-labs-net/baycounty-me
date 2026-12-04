@@ -494,9 +494,37 @@ def directory_order(people=None):
 
 
 def people_index():
-    from fees_page import who_sections
+    from fees_page import who_sections, SRC as FEES_SRC, split_note
     from ui import dir_card, directory, ico, avatar, tone_of, photo_of
+    import ids as _ids
     G = EG.build()
+    officers_raw = json.load(open(FEES_SRC)).get('constitutional_officers', [])
+    short_office = {
+        'Clerk of Circuit Court & Comptroller': 'Clerk of Court',
+        'Supervisor of Elections': 'Elections Supervisor',
+        'Superintendent of Schools': 'Superintendent',
+    }
+    by_pid = {p['id'] for p in _people()}
+    off_cells = []
+    for c in sorted(officers_raw, key=lambda x: -(x.get('salary_fy2026_27') or x.get('salary_fy2025_26') or 0)):
+        raw_name = split_note(c['holder'])[0]
+        clean_name = raw_name.replace('William "Chuck" ', 'Chuck ').replace('William (Chuck) ', 'Chuck ')
+        pid = _ids.person_id(clean_name)
+        if pid not in by_pid:
+            pid = _ids.person_id(raw_name)
+        pay_val = c.get('salary_fy2026_27') or c.get('salary_fy2025_26')
+        pay_txt = f'${pay_val:,.0f}' if pay_val else 'n/a'
+        role = short_office.get(c['office'], c['office'])
+        inner = (f'<span class="ppl-orole">{e(role)}</span>'
+                 f'<span class="ppl-oname">{e(clean_name)}</span>'
+                 f'<span class="ppl-opay">{e(pay_txt)}</span>')
+        if pid in by_pid:
+            off_cells.append(f'<a class="ppl-ocell" href="/people/{pid}">{inner}</a>')
+        else:
+            off_cells.append(f'<div class="ppl-ocell">{inner}</div>')
+    officers_strip = (f'<section class="ppl-strip-wrap" aria-label="Countywide independently elected officers">'
+                      f'<div class="ppl-strip-hd"><span>Countywide Independently Elected Officers · FY2026–27 Statutory Pay</span><a href="#pay">Full pay ledger →</a></div>'
+                      f'<div class="ppl-strip">{"".join(off_cells)}</div></section>') if off_cells else ''
     cards, kinds, govs = [], Counter(), {}
     elected_govs = set()  # the boards and offices the current elected officials sit on
     total_links = 0
@@ -529,6 +557,7 @@ def people_index():
   <header class="tx-top"><div class="tx-brand"><span class="eyebrow">Connections · People</span><h1>Officials and candidates</h1>
     <p class="lede">One page for each elected official, department leader and local candidate since 2016 in these records: where they serve, campaign money from businesses and groups, how they voted, and who they connect to. Below: the five countywide officers and what top officials are paid.</p></div>
     <div class="stamp"><a class="pill" href="#co">County officers</a><a class="pill" href="#pay">Officials' pay</a><a class="pill" href="/connections">Connections network</a></div></header>
+  {officers_strip}
   <div class="kpis">{k("users", "blue", "Elected officials", kinds["elected"], f"On {len(elected_govs)} boards and offices")}{k("flag", "salmon", "On the Nov 3 ballot", on_ballot, f'Candidates in {races} local race{"s" if races != 1 else ""}')}{k("briefcase", "teal", "Department leaders", kinds["staff"], "Managers, clerks and chiefs")}{k("network", "amber", "Links in the records", f"{total_links:,}", "Companies, donors, boards and votes, counted once per link")}</div>
   <section class="tx-sec"><div class="sec-hd"><h2 id="all">Everyone</h2><span class="muted">{len(cards)} people</span></div>
     {directory(cards, "People", chips, sorted(govs.items(), key=lambda kv: kv[1]), "Search a name, seat or government", csv="baycounty-people", sorts=(('gov', 'By government'), ('c', 'Most connected'), ('az', 'A to Z')), statuses=(('', 'Current and past'), ('current', 'Current only'), ('past', 'Past only')))}

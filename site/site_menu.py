@@ -44,63 +44,63 @@ def menu(today=None):
     season = election_season(today)
     sections = [
         {'label': 'Living here', 'question': 'Day-to-day in the county',
-         'start': _i('My address', '/my-address', 'Your tax bill, trash day, schools, districts and meetings for one address'),
+         'start': _i('My address', '/my-address', 'Your tax bill, schools, flood & evac zones, trash day and who represents you'),
          'groups': [
-             {'group': 'Home and family', 'items': [
-                 _i('Utilities & trash day', '/utilities', 'Who provides what, and your pickup day'),
-                 _i('Public schools', '/schools', 'Your zoned schools, calendar, grades and spending'),
-                 _i('Restaurant inspections', '/restaurants', 'Every inspection, warning and closure'),
-                 _i('Police, fire & Sheriff', '/public-safety', 'Who covers your town, crimes reported, budgets'),
-                 _i('Government jobs', '/jobs', 'Open jobs at every local government'),
-             ]},
-             {'group': 'Outdoors and storms', 'items': [
-                 _i('Beaches', '/beaches', "Today's flag, rip currents, water quality, access"),
-                 _i('Parks', '/parks', 'Parks, boat ramps, trails and sign-ups'),
+             {'group': 'Safety & essentials', 'items': [
                  _i('Emergencies & alerts', '/emergency', 'Warnings, evacuation zones, shelters, boil-water notices'),
+                 _i('Public schools', '/schools', 'Your zoned schools, calendar, grades and spending'),
+                 _i('Police, fire & Sheriff', '/public-safety', 'Who covers your town, crimes reported, budgets'),
                  _i('Hurricane prep', '/hurricane-prep', 'Sandbags, generators, disaster help'),
+                 _i('Utilities & trash day', '/utilities', 'Who provides what, and your pickup day'),
              ]},
-             {'group': 'Around town', 'items': [
-                 _i('Events', '/events', "What's happening around the county"),
-                 _i('New businesses', '/new-businesses', 'Companies filed in Bay County, month by month'),
+             {'group': 'Growth & economy', 'items': [
                  _i('Building & development', '/development', 'New homes permitted and projects in review'),
                  _i('Road projects', '/roads', 'State road work, costs and the five-year plan'),
+                 _i('New businesses', '/new-businesses', 'Companies filed in Bay County, month by month'),
+                 _i('Government jobs', '/jobs', 'Open jobs at every local government'),
                  _i('Military and the bases', '/military', 'Base news and federal contracts to local firms'),
+             ]},
+             {'group': 'Community & outdoors', 'items': [
+                 _i('Events', '/events', "What's happening around the county"),
+                 _i('Restaurant inspections', '/restaurants', 'Every inspection, warning and closure'),
+                 _i('Beaches', '/beaches', "Today's flag, rip currents, water quality, access"),
+                 _i('Parks', '/parks', 'Parks, boat ramps, trails and sign-ups'),
              ]},
          ]},
         {'label': 'Your money', 'question': 'What you pay, where it goes',
          'start': _i('Your tax bill', '/public-money/tax-dollars', 'Who gets each dollar of your property tax, for any area'),
          'groups': [
-             {'group': 'What you pay', 'items': [
-                 _i('Fees & bills', '/public-money/fees-and-bills', 'Tax-bill fees, water and garbage'),
+             {'group': 'Taxes & benchmarks', 'items': [
+                 _i('Compare governments', '/compare', 'Budgets, taxes, debt and audits per resident'),
                  _i('Exemptions', '/public-money/exemptions', 'Homestead, veterans, seniors and more'),
+                 _i('Fees & bills', '/public-money/fees-and-bills', 'Tax-bill fees, water and garbage'),
                  _i('Tourist tax', '/public-money/tourist-tax', 'The 5% bed tax visitors pay'),
                  _i('Amendment 3', '/public-money/amendment-3', 'What the ballot amendment would change'),
-                 _i('Compare governments', '/compare', 'Budgets, taxes, debt and audits per resident'),
              ]},
-             {'group': 'Where it goes', 'items': [
-                 _i('Budgets by year', '/public-money/budget-compare', 'Compare any two years, line by line'),
-                 *([_i('Budget tracker', '/public-money/budget-tracker', 'Spending against the budget, month by month'),
-                    _i('Checkbook', '/public-money/checkbook', 'Every payment, from the government\'s own books')] if OPEN_BOOKS_PUBLIC else []),
-                 _i('CRA spending', '/public-money/cra-spending', 'What redevelopment agencies paid for'),
-                 _i('CRA tax increment', '/public-money/cra-tax-increment', 'Property tax paid to the CRAs, by year'),
-                 _i('Sales tax projects', '/public-money/sales-tax-projects', 'Half-cent projects: promised vs built'),
-                 _i('Hurricane Michael', '/public-money/hurricane-michael', 'FEMA, HUD and state recovery money'),
-             ]},
-             {'group': 'Is it spent well?', 'items': [
-                 _i('Accountability console', '/public-money/accountability', 'Big projects from approval to close'),
+             {'group': 'Contracts & votes', 'items': [
                  _i('Contracts', '/public-money/contracts', 'Who wins them, and how'),
                  _i('Vendors', '/public-money/vendors', 'Every company paid, with contracts and votes'),
                  _i('How they voted', '/public-money/votes', 'Every recorded vote on money decisions'),
+                 _i('Accountability console', '/public-money/accountability', 'Big projects from approval to close'),
+             ]},
+             {'group': 'Budgets & funds', 'items': [
+                 _i('Budgets by year', '/public-money/budget-compare', 'Compare any two years, line by line'),
+                 *([_i('Budget tracker', '/public-money/budget-tracker', 'Spending against the budget, month by month'),
+                    _i('Checkbook', '/public-money/checkbook', 'Every payment, from the government\'s own books')] if OPEN_BOOKS_PUBLIC else []),
+                 _i('Sales tax projects', '/public-money/sales-tax-projects', 'Half-cent projects: promised vs built'),
+                 _i('CRA spending', '/public-money/cra-spending', 'What redevelopment agencies paid for'),
+                 _i('CRA tax increment', '/public-money/cra-tax-increment', 'Property tax paid to the CRAs, by year'),
+                 _i('Hurricane Michael', '/public-money/hurricane-michael', 'FEMA, HUD and state recovery money'),
              ]},
          ]},
         {'label': 'Your government', 'question': 'Who runs things, and their ties',
          'start': _i(OFFICIALS['label'], OFFICIALS['href'], OFFICIALS['desc']),
          'groups': [
              {'group': 'Governments', 'items': [
-                 *[_i(g['short'], f"/governments/{g['slug']}") for g in govs],
                  _i('All governments', '/governments', 'Every local government at a glance'),
+                 *[_i(g['short'], f"/governments/{g['slug']}") for g in govs],
              ]},
-             {'group': "Who's connected", 'items': [
+             {'group': 'Money & influence', 'items': [
                  _i('Connections network', '/connections', 'Who governments paid, and who gave to officials'),
                  _i('Campaign gifts', '/connections/campaign-gifts', 'Who funds campaigns, and donors with contracts'),
                  _i('Where records overlap', '/connections/overlaps', 'Votes naming donors, agendas, bids and more'),
@@ -115,14 +115,18 @@ def menu(today=None):
             'start': elections[0], 'groups': [{'group': 'Elections', 'items': elections[1:]}]}] if season else []),
         {'label': 'Get involved', 'question': 'Show up, ask, help',
          'start': _i('Meetings', '/meetings', 'When every board meets, with agendas'),
-         'groups': [{'group': 'Show up, ask, help', 'items': [
-             _i('Public notices', '/notices', 'Bids, hearings and meetings'),
-             _i('Volunteer', '/volunteer', 'Open needs from local nonprofits'),
-             _i('Email alerts', '/alerts', 'Weekly updates for your government'),
-             _i('This week', '/this-week', 'The weekly email: events, votes, contracts'),
-             _i('Request a record', '/records-request', 'Write a public records request'),
-             _i('Letters to officials', '/correspondence', 'What we asked, and what they said'),
-         ]}]},
+         'groups': [
+             {'group': 'Stay informed', 'items': [
+                 _i('Email alerts', '/alerts', 'Weekly updates for your government'),
+                 _i('This week', '/this-week', 'The weekly email: events, votes, contracts'),
+                 _i('Public notices', '/notices', 'Bids, hearings and meetings'),
+             ]},
+             {'group': 'Take action', 'items': [
+                 _i('Request a record', '/records-request', 'Write a public records request'),
+                 _i('Letters to officials', '/correspondence', 'What we asked, and what they said'),
+                 _i('Volunteer', '/volunteer', 'Open needs from local nonprofits'),
+             ]},
+         ]},
         {'label': 'About & data', 'question': 'Sources, downloads and help', 'footer': True,
          'groups': [{'group': 'About & data', 'items': [
              _i('Glossary', '/glossary', 'Government money, explained simply'),
