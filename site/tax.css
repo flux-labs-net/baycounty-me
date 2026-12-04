@@ -786,3 +786,39 @@ a.kpi.gx-k .v{color:var(--ink)}
 .cmp-opts .tt-csv{margin-left:auto}
 @media (max-width:920px){.cmp-bcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.cmp-bcards{grid-template-columns:1fr}}
+
+/* People page — Countywide Independently Elected Officers hairline strip */
+.ppl-strip-wrap{display:flex;flex-direction:column;gap:8px}
+.ppl-strip-hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.ppl-strip-hd a{color:var(--salmon);text-decoration:none;font-size:.78rem;letter-spacing:0;text-transform:none}
+.ppl-strip-hd a:hover{text-decoration:underline}
+.ppl-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.ppl-ocell{display:flex;flex-direction:column;gap:4px;padding:16px 16px;border-right:1px solid var(--line);text-decoration:none;color:var(--ink);min-width:0;transition:background .15s}
+.ppl-ocell:last-child{border-right:0}
+a.ppl-ocell:hover{background:color-mix(in srgb,var(--sunken) 55%,var(--surface))}
+.ppl-orole{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--teal)}
+.ppl-oname{font-family:var(--f-display);font-size:1.08rem;font-weight:700;line-height:1.2;color:var(--ink)}
+.ppl-opay{font-family:var(--f-data);font-size:.9rem;font-weight:700;color:var(--salmon);font-variant-numeric:tabular-nums;margin-top:2px}
+@media (max-width:960px){.ppl-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.ppl-ocell:nth-child(3){border-right:0}.ppl-ocell:nth-child(-n+3){border-bottom:1px solid var(--line)}}
+@media (max-width:560px){.ppl-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.ppl-ocell{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.ppl-ocell:nth-child(2n){border-right:0}.ppl-ocell:nth-last-child(-n+2){border-bottom:0}}
+
+/* Meetings page — Civic Atlas two-column agenda timeline & watchdog rail */
+.mt-layout{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,.68fr);gap:32px;align-items:start}
+.mt-main{display:flex;flex-direction:column;gap:32px;min-width:0}
+.mt-rail{display:flex;flex-direction:column;gap:24px;min-width:0;position:sticky;top:calc(var(--head-h,64px) + 18px)}
+.mt-wbox{display:flex;flex-direction:column;gap:12px}
+.mt-whd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;gap:10px}
+.mt-whd h3{font-family:var(--f-display);font-size:1.25rem;font-weight:700;margin:0}
+.mt-whd a{font-size:.8rem;font-weight:600;color:var(--salmon);text-decoration:none;white-space:nowrap}
+.mt-whd a:hover{text-decoration:underline}
+.mt-wcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.mt-wrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.86rem}
+.mt-wrow:last-child{border-bottom:0}
+.mt-wrow b{color:var(--ink);display:block;font-size:.88rem}
+.mt-wval{font-family:var(--f-data);font-size:.8rem;font-weight:700;color:var(--salmon);white-space:nowrap;flex-shrink:0;text-decoration:none}
+.mt-wval a{color:var(--salmon);text-decoration:none}
+.mt-wroute{font-family:var(--f-data);font-size:.74rem;color:var(--muted);white-space:nowrap;flex-shrink:0;text-decoration:none}
+.mt-wroute:hover{color:var(--ink);text-decoration:underline}
+.mt-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.mt-amt{font-family:var(--f-data);font-size:.8rem;font-weight:700;color:var(--salmon);white-space:nowrap}
+@media (max-width:960px){.mt-layout{grid-template-columns:1fr}.mt-rail{position:static}}
