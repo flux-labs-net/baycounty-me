@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "fetched": {
-  "pcb-chamber": "2026-12-03T11:16:22+00:00",
+  "pcb-chamber": "2026-12-04T11:24:00+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -14,17 +14,17 @@
  "events": [
   {
    "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27830",
-   "title": "Cocktails for a Cause “12 Purses & Spirits of Christmas”",
-   "starts": "2026-12-03T18:00:00",
-   "ends": "2026-12-03T21:00:00",
-   "all_day": false,
+   "event_id": "pcb-chamber:27855",
+   "title": "Downtown Christmas Celebration & Holiday Bazaar",
+   "starts": "2026-12-04T00:00:00",
+   "ends": "2026-12-05T23:59:59",
+   "all_day": true,
    "venue": "Panama City Center for the Arts",
    "city": "Panama City",
    "category": "Community Events",
    "chamber_event": false,
    "cost": null,
-   "url": "https://pcbeach.org/local-event/cocktails-for-a-cause-12-purses-spirits-of-christmas-2/",
+   "url": "https://pcbeach.org/local-event/downtown-christmas-celebration-holiday-bazaar/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
