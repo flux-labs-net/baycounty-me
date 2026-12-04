@@ -14,51 +14,27 @@
 
 ### My address
 URL: https://baycounty.me/my-address
-Your tax bill, trash day, schools, districts and meetings for one address
-
-### Utilities & trash day
-URL: https://baycounty.me/utilities
-Who provides what, and your pickup day
-
-### Public schools
-URL: https://baycounty.me/schools
-Your zoned schools, calendar, grades and spending
-
-### Restaurant inspections
-URL: https://baycounty.me/restaurants
-Every inspection, warning and closure
-
-### Police, fire & Sheriff
-URL: https://baycounty.me/public-safety
-Who covers your town, crimes reported, budgets
-
-### Government jobs
-URL: https://baycounty.me/jobs
-Open jobs at every local government
-
-### Beaches
-URL: https://baycounty.me/beaches
-Today's flag, rip currents, water quality, access
-
-### Parks
-URL: https://baycounty.me/parks
-Parks, boat ramps, trails and sign-ups
+Your tax bill, schools, flood & evac zones, trash day and who represents you
 
 ### Emergencies & alerts
 URL: https://baycounty.me/emergency
 Warnings, evacuation zones, shelters, boil-water notices
 
+### Public schools
+URL: https://baycounty.me/schools
+Your zoned schools, calendar, grades and spending
+
+### Police, fire & Sheriff
+URL: https://baycounty.me/public-safety
+Who covers your town, crimes reported, budgets
+
 ### Hurricane prep
 URL: https://baycounty.me/hurricane-prep
 Sandbags, generators, disaster help
 
-### Events
-URL: https://baycounty.me/events
-What's happening around the county
-
-### New businesses
-URL: https://baycounty.me/new-businesses
-Companies filed in Bay County, month by month
+### Utilities & trash day
+URL: https://baycounty.me/utilities
+Who provides what, and your pickup day
 
 ### Building & development
 URL: https://baycounty.me/development
@@ -68,9 +44,33 @@ New homes permitted and projects in review
 URL: https://baycounty.me/roads
 State road work, costs and the five-year plan
 
+### New businesses
+URL: https://baycounty.me/new-businesses
+Companies filed in Bay County, month by month
+
+### Government jobs
+URL: https://baycounty.me/jobs
+Open jobs at every local government
+
 ### Military and the bases
 URL: https://baycounty.me/military
 Base news and federal contracts to local firms
+
+### Events
+URL: https://baycounty.me/events
+What's happening around the county
+
+### Restaurant inspections
+URL: https://baycounty.me/restaurants
+Every inspection, warning and closure
+
+### Beaches
+URL: https://baycounty.me/beaches
+Today's flag, rip currents, water quality, access
+
+### Parks
+URL: https://baycounty.me/parks
+Parks, boat ramps, trails and sign-ups
 
 ## Your money
 
@@ -78,13 +78,17 @@ Base news and federal contracts to local firms
 URL: https://baycounty.me/public-money/tax-dollars
 Who gets each dollar of your property tax, for any area
 
-### Fees & bills
-URL: https://baycounty.me/public-money/fees-and-bills
-Tax-bill fees, water and garbage
+### Compare governments
+URL: https://baycounty.me/compare
+Budgets, taxes, debt and audits per resident
 
 ### Exemptions
 URL: https://baycounty.me/public-money/exemptions
 Homestead, veterans, seniors and more
+
+### Fees & bills
+URL: https://baycounty.me/public-money/fees-and-bills
+Tax-bill fees, water and garbage
 
 ### Tourist tax
 URL: https://baycounty.me/public-money/tourist-tax
@@ -93,34 +97,6 @@ The 5% bed tax visitors pay
 ### Amendment 3
 URL: https://baycounty.me/public-money/amendment-3
 What the ballot amendment would change
-
-### Compare governments
-URL: https://baycounty.me/compare
-Budgets, taxes, debt and audits per resident
-
-### Budgets by year
-URL: https://baycounty.me/public-money/budget-compare
-Compare any two years, line by line
-
-### CRA spending
-URL: https://baycounty.me/public-money/cra-spending
-What redevelopment agencies paid for
-
-### CRA tax increment
-URL: https://baycounty.me/public-money/cra-tax-increment
-Property tax paid to the CRAs, by year
-
-### Sales tax projects
-URL: https://baycounty.me/public-money/sales-tax-projects
-Half-cent projects: promised vs built
-
-### Hurricane Michael
-URL: https://baycounty.me/public-money/hurricane-michael
-FEMA, HUD and state recovery money
-
-### Accountability console
-URL: https://baycounty.me/public-money/accountability
-Big projects from approval to close
 
 ### Contracts
 URL: https://baycounty.me/public-money/contracts
@@ -134,11 +110,39 @@ Every company paid, with contracts and votes
 URL: https://baycounty.me/public-money/votes
 Every recorded vote on money decisions
 
+### Accountability console
+URL: https://baycounty.me/public-money/accountability
+Big projects from approval to close
+
+### Budgets by year
+URL: https://baycounty.me/public-money/budget-compare
+Compare any two years, line by line
+
+### Sales tax projects
+URL: https://baycounty.me/public-money/sales-tax-projects
+Half-cent projects: promised vs built
+
+### CRA spending
+URL: https://baycounty.me/public-money/cra-spending
+What redevelopment agencies paid for
+
+### CRA tax increment
+URL: https://baycounty.me/public-money/cra-tax-increment
+Property tax paid to the CRAs, by year
+
+### Hurricane Michael
+URL: https://baycounty.me/public-money/hurricane-michael
+FEMA, HUD and state recovery money
+
 ## Your government
 
 ### Officials and pay
 URL: https://baycounty.me/people
 Every official, county officers and top salaries
+
+### All governments
+URL: https://baycounty.me/governments
+Every local government at a glance
 
 ### Bay County
 URL: https://baycounty.me/governments/bay-county
@@ -175,10 +179,6 @@ Parker, Florida: who runs it, the budget and property tax rate, debt, audit find
 ### Mexico Beach
 URL: https://baycounty.me/governments/mexico-beach
 Mexico Beach, Florida: who runs it, the budget and property tax rate, debt, audit findings, how officials voted, contracts and projects, from public records.
-
-### All governments
-URL: https://baycounty.me/governments
-Every local government at a glance
 
 ### Connections network
 URL: https://baycounty.me/connections
@@ -230,14 +230,6 @@ Every local race since 2016 and its money
 URL: https://baycounty.me/meetings
 When every board meets, with agendas
 
-### Public notices
-URL: https://baycounty.me/notices
-Bids, hearings and meetings
-
-### Volunteer
-URL: https://baycounty.me/volunteer
-Open needs from local nonprofits
-
 ### Email alerts
 URL: https://baycounty.me/alerts
 Weekly updates for your government
@@ -246,6 +238,10 @@ Weekly updates for your government
 URL: https://baycounty.me/this-week
 The weekly email: events, votes, contracts
 
+### Public notices
+URL: https://baycounty.me/notices
+Bids, hearings and meetings
+
 ### Request a record
 URL: https://baycounty.me/records-request
 Write a public records request
@@ -253,6 +249,10 @@ Write a public records request
 ### Letters to officials
 URL: https://baycounty.me/correspondence
 What we asked, and what they said
+
+### Volunteer
+URL: https://baycounty.me/volunteer
+Open needs from local nonprofits
 
 ## About & data
 
