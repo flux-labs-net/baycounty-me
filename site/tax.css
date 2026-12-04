@@ -822,3 +822,17 @@ a.ppl-ocell:hover{background:color-mix(in srgb,var(--sunken) 55%,var(--surface))
 .mt-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
 .mt-amt{font-family:var(--f-data);font-size:.8rem;font-weight:700;color:var(--salmon);white-space:nowrap}
 @media (max-width:960px){.mt-layout{grid-template-columns:1fr}.mt-rail{position:static}}
+
+/* Contracts page — Civic Atlas 4-up hairline ribbon & archival bar panels */
+.ct-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.ct-scell{padding:18px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:3px;min-width:0}
+.ct-scell:last-child{border-right:0}
+.ct-skick{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal)}
+.ct-skick.is-red{color:var(--salmon)}
+.ct-sval{font-family:var(--f-data);font-size:1.75rem;font-weight:700;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.ct-sval.is-red{color:var(--salmon)}
+.ct-ssub{font-size:.8rem;color:var(--muted);line-height:1.35}
+.ct-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.vp-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+@media (max-width:860px){.ct-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.ct-scell:nth-child(2){border-right:0}.ct-scell:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:480px){.ct-strip{grid-template-columns:1fr}.ct-scell{border-right:0;border-bottom:1px solid var(--line)}.ct-scell:last-child{border-bottom:0}}
