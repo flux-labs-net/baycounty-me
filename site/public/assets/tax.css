@@ -858,3 +858,12 @@ a.ppl-ocell:hover{background:color-mix(in srgb,var(--sunken) 55%,var(--surface))
 .govs-atlas-map svg{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
 @media (max-width:900px){.govs-atlas{grid-template-columns:1fr}}
 @media (max-width:480px){.govs-strip{grid-template-columns:1fr}.govs-scell{border-right:0!important;border-bottom:1px solid var(--line)!important}.govs-scell:last-child{border-bottom:0!important}}
+
+/* Amendment 3: when each change happens (site/amend_page.py) */
+.a3-tl{list-style:none;margin:0 0 0 8px;padding:0;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.a3-tl li{position:relative;padding-left:18px;display:grid;grid-template-columns:150px 1fr;gap:4px 16px}
+.a3-tl li::before{content:"";position:absolute;left:-7px;top:.35em;width:12px;height:12px;border-radius:50%;background:var(--surface,#fff);border:2px solid var(--muted,#888)}
+.a3-tl li.tl-done::before{background:var(--teal,#2a7d6f);border-color:var(--teal,#2a7d6f)}
+.a3-tl .tl-when{font-weight:600;font-variant-numeric:tabular-nums}
+.a3-tl li.tl-upcoming .tl-when{color:var(--muted,#666)}
+@media (max-width:640px){.a3-tl li{grid-template-columns:1fr}}

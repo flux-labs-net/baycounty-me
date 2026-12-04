@@ -314,6 +314,12 @@ public struct DatasetSpec: Sendable {
                                     detail: "detail", amount: ["amount"], date: ["last_date"], badge: "relation",
                                     filters: ["relation", "from_kind", "to_kind"], page: "connections"),
         // Reference
+        "homestead-exemption-schedule": .init(.whatYouPay, "house", title: ["bills_mailed"], subtitle: ["rules", "fiscal_year"], detail: "note",
+                                              amount: ["non_school_exempt"], filters: ["rules"], page: "public-money/amendment-3"),
+        "amendment-3-budget-impact": .init(.whatYouPay, "chart.bar.xaxis", title: ["government"], subtitle: ["fiscal_year"], amount: ["revenue_change"],
+                                           filters: ["government", "fiscal_year"], page: "public-money/amendment-3"),
+        "amendment-3-timeline": .init(.whatYouPay, "calendar", title: ["event"], subtitle: ["when"], detail: "detail", date: ["date"], badge: "status",
+                                      filters: ["status"], page: "public-money/amendment-3"),
         "tax-districts": .init(.whatYouPay, "map", title: ["label"], subtitle: ["district"], amount: ["total_millage"],
                                page: "public-money/tax-dollars"),
         "vendors-directory": .init(.more, "building.2", title: ["name"], subtitle: ["vendor_type"], filters: ["vendor_type"],

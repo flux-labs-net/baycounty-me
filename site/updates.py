@@ -10,6 +10,9 @@ from datetime import datetime, timezone
 import html
 
 CHANGES = [
+    {'date': '2026-12-04', 'title': 'Amendment 3 passed: what changes, and when',
+     'text': "Florida voters approved Amendment 3 on November 3 (61.98% statewide, 71.1% in Bay County). The Amendment 3 page now shows the result, the homestead exemption year by year ($150,000 off county, city and district taxes in 2027 and $250,000 in 2028; school taxes keep $25,000), when each change starts, and your 2026, 2027 and 2028 bills side by side. 2026 bills don't change. My Address, the tax calculator, Exemptions, the glossary and the apps say the same, and three new open datasets hold the schedule, the state's budget estimates and the dates.",
+     'pages': ['/public-money/amendment-3', '/public-money/tax-dollars', '/public-money/exemptions', '/my-address', '/glossary', '/open-data']},
     {'date': '2026-11-03', 'title': 'A new home page, with photos of the county',
      'text': "The home page opens on a photo of St. Andrews State Park with the address search on it, today's beach flag, notices, next meeting and election news in one strip, a photo card for each part of the site, this week's biggest event beside what's coming up, and the money in one band: what a typical home pays and the county's budgets, debt and audit findings. The full tax bill calculator is a click away. The photos are free-license pictures from Wikimedia Commons, each credited on the page, and the list is a new open dataset, site-photos.",
      'pages': ['/', '/open-data']},

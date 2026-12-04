@@ -184,7 +184,7 @@
   "The FY2026 budget adds 25 net new authorized positions: 835 total, up from 810 in FY2025.": "El presupuesto del FY2026 agrega 25 puestos nuevos: 835 en total, contra 810 en el FY2025.",
   "The total millage rose slightly, from 5.311 to 5.337. Coverage at the tentative stage described it as the first increase in six years and 0.99% above the rolled-back rate. The state sets the Required Local Effort portion (3.089 mills), which the district reported would yield about $104.5M toward FEFP funding.": "La tasa total subió un poco, de 5.311 a 5.337. Las noticias de la etapa provisional dijeron que era el primer aumento en seis años y que estaba 0.99% por encima de la tasa de reversión. El estado fija la parte del Esfuerzo Local Requerido (Required Local Effort, 3.089 milésimas), que según el distrito daría unos $104.5M para la fórmula FEFP.",
   "For FY2025 the school board lowered total millage by 0.172 mills.": "Para el FY2025 la junta escolar bajó la tasa total en 0.172 milésimas.",
-  "Amendment 3 on the November 2026 ballot would not change the exemption that applies to school property taxes.": "La Enmienda 3 de la boleta de noviembre de 2026 no cambiaría la exención que se aplica a los impuestos escolares.",
+  "Amendment 3, approved in November 2026, does not change the exemption that applies to school property taxes.": "La Enmienda 3, aprobada en noviembre de 2026, no cambia la exención que se aplica a los impuestos escolares.",
   "The commission kept the 4.7999 mill rate (also used in FY2023). News coverage said the city cut about $8 million in spending and gave the budget as about $136 million, which is the total excluding interfund transfers.": "La comisión mantuvo la tasa de 4.7999 milésimas (la misma del FY2023). Las noticias dijeron que la ciudad recortó unos $8 millones en gastos y dieron un presupuesto de unos $136 millones, que es el total sin contar las transferencias entre sus propios fondos.",
   "The adopted rate is 3.2% above the rolled-back rate (4.6529).": "La tasa aprobada está 3.2% por encima de la tasa de reversión (4.6529).",
   "The General Fund pays a $1.84M grant to the city's Community Redevelopment Agency. The St. Andrews CRA fund ($1.68M) and Downtown CRA fund ($0.58M) are budgeted separately.": "El fondo general le da $1.84M a la Agencia de Reurbanización Comunitaria (CRA) de la ciudad. Los fondos de la CRA de St. Andrews ($1.68M) y de la CRA del centro ($0.58M) tienen su propio presupuesto.",
@@ -378,6 +378,10 @@
   [
    "/assets/tax.js",
    "/assets/tax.es.js"
+  ],
+  [
+   "<p class=\"note a3-note\"><b>Amendment 3 passed.</b> This estimate is for 2026 bills, which don't change. The bigger homestead exemption starts with 2027 bills. <a href=\"/public-money/amendment-3#calc\">See 2027 and 2028 →</a></p>",
+   "<p class=\"note a3-note\"><b>La Enmienda 3 fue aprobada.</b> Este cálculo es para las facturas de 2026, que no cambian. La exención de homestead más grande empieza con las facturas de 2027. <a href=\"/public-money/amendment-3#calc\">Vea 2027 y 2028 (en inglés) →</a></p>"
   ]
  ],
  "js": [

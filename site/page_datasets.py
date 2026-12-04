@@ -2309,3 +2309,5 @@ from site_photos import DATASETS as _SITE_PHOTOS  # noqa: E402  photos of places
 DATASETS += _SITE_PHOTOS
 from planning_boards import DATASETS as _PLANNING  # noqa: E402  planning and zoning boards and members (site/planning_boards.py)
 DATASETS += _PLANNING
+from amendment3_data import DATASETS as _AMENDMENT3  # noqa: E402  Amendment 3 (2026) schedule, budget estimate, timeline (site/amendment3_data.py)
+DATASETS += _AMENDMENT3

@@ -534,12 +534,14 @@ renderTax = function (p, cityName) { // eslint-disable-line no-func-assign
   const nonM = d.stack.filter(a => !D.auth[a].school).reduce((s, a) => s + D.auth[a].m, 0);
   const try3 = `<p class="small"><a href="${esc(whatIf('/public-money/amendment-3', p, id, t))}">${esc(X.whatifA3)}</a></p>`;
   if (!t.hx) {
-    el.innerHTML = `<p>This property has no homestead exemption, so Amendment 3 wouldn't lower its tax bill directly. It would limit how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${t.assessed < t.just ? ` Its value is already capped ${usd(t.just - t.assessed)} below market.` : ''}</p><p class="small"><a href="/public-money/amendment-3">What Amendment 3 does →</a></p>` + try3;
+    el.innerHTML = `<p>This property has no homestead exemption, so Amendment 3 doesn't lower its tax bill directly. Starting in 2027 it limits how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${t.assessed < t.just ? ` Its value is already capped ${usd(t.just - t.assessed)} below market.` : ''}</p><p class="small"><a href="/public-money/amendment-3">What Amendment 3 does →</a></p>` + try3;
     return;
   }
-  const after = Math.max(0, t.assessed - 250000 - t.other), save = (t.non - after) / 1000 * nonM;
-  el.innerHTML = `<p>With the full $250,000 homestead exemption on today's value and rates, this home's county, city and district taxes would drop by about <b>${usd(save)} a year</b>${after === 0 ? ', to zero; it would still pay school tax' : ''}.</p>
-    <p class="muted small">Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here would collect less; see the state's estimates. <a href="/public-money/amendment-3">Amendment 3 →</a></p>` + try3;
+  // 2027 bills: $150,000 off non-school taxes; 2028 bills on: $250,000 (data: homestead-exemption-schedule)
+  const after27 = Math.max(0, t.assessed - 150000 - t.other), save27 = Math.max(0, (t.non - after27) / 1000 * nonM);
+  const after = Math.max(0, t.assessed - 250000 - t.other), save = Math.max(0, (t.non - after) / 1000 * nonM);
+  el.innerHTML = `<p>On today's value and rates, this home's county, city and district taxes drop by about <b>${usd(save27)}</b> on the 2027 bill and <b>${usd(save)} a year</b> from the 2028 bill on${after === 0 ? ', to zero; it still pays school tax' : ''}.</p>
+    <p class="muted small">2026 bills don't change. Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here will collect less; see the state's estimates. <a href="/public-money/amendment-3">Amendment 3 →</a></p>` + try3;
 };
 
 /* ---------- map ---------- */

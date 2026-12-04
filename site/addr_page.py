@@ -203,7 +203,7 @@ def addr_page(out_dir):
       <section class="card a-map"><div class="a-map-hd"><span>Parcel Location · GIS Layer</span><span class="mono" id="mapCoords"></span></div><svg id="map" viewBox="0 0 400 260" role="img" aria-label="Map of the address"></svg><p class="muted small" id="mapCap"></p></section>
       <section class="card" id="cTax"><h3>Property tax estimate</h3><div id="taxBody"></div></section>
       <section class="card" id="cProp"><h3>The property</h3><dl class="kv" id="propBody"></dl></section>
-      <section class="card" id="cA3"><h3>If Amendment 3 passes</h3><div id="a3Body"></div></section>
+      <section class="card" id="cA3"><h3>Amendment 3: starts with 2027 bills</h3><div id="a3Body"></div></section>
       <section class="card" id="cReps"><h3>Who represents you</h3><dl class="kv" id="repBody"></dl></section>
       <section class="card" id="cSch"><h3>Zoned public schools</h3><dl class="kv" id="schBody"></dl></section>
       <section class="card" id="cCra"><h3>Redevelopment district ({T('cra', 'CRA')})</h3><div id="craBody"></div></section>

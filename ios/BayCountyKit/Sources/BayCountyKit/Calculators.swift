@@ -102,11 +102,11 @@ public enum Amendment3Calculator {
             : (max(0, v - 25_000), max(0, v - min(v, 25_000) - max(0, min(v - 50_000, model.second))))
         var rows: [(String, Double, Double)]
         if k == .non {
-            rows = [("Today", today.0, today.1), ("2027 bill", today.0, today.1), ("2028 bill and after", today.0, today.1)]
+            rows = [("2026 bill (now)", today.0, today.1), ("2027 bill", today.0, today.1), ("2028 bill and after", today.0, today.1)]
         } else {
             let sch = max(0, v - 25_000)
             let e27: Double = k == .new ? 50_000 : 150_000, e28: Double = k == .new ? 51_220 : 250_000
-            rows = [("Today", today.0, today.1), ("2027 bill", sch, max(0, v - e27)), ("2028 bill and after", sch, max(0, v - e28))]
+            rows = [("2026 bill (now)", today.0, today.1), ("2027 bill", sch, max(0, v - e27)), ("2028 bill and after", sch, max(0, v - e28))]
         }
         let L = (district.total.count) - 1
         return rows.map { label, sch, oth in
@@ -123,12 +123,12 @@ public enum Amendment3Calculator {
     public static func note(kind: Kind, scenarios: [Scenario]) -> String {
         switch kind {
         case .non:
-            return "Amendment 3 doesn't lower this property's taxes directly. It slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%."
+            return "Amendment 3 doesn't lower this property's taxes directly. Starting in 2027 it slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%."
         case .new:
             return "Newer residents get $50,000 off non-school taxes for their first four years with a homestead, then the larger exemption in year five."
         case .home:
             return scenarios.count > 2 && scenarios[2].otherTaxable == 0
-                ? "At this value the home would owe no county, city or special-district property tax, only school tax."
+                ? "At this value, from the 2028 bill on, the home owes no county, city or special-district property tax, only school tax."
                 : "The savings top out once the exemption reaches $250,000. Above that, every extra dollar of value is taxed as it is today."
         }
     }
