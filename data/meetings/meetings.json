@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:38:29-06:00",
+  "generated": "2026-12-04T21:33:09-06:00",
   "window": {
     "from": "2026-12-04",
     "to": "2027-02-02"
@@ -115,12 +115,12 @@
       "calendar_url": "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "schedule_source_url": "https://www.pcbfl.gov/185/City-Council",
       "sources": {
-        "Granicus RSS": "ok (67 records)"
+        "Granicus RSS": "ok (68 records)"
       },
       "coverage": {
-        "agenda_feed": 0,
+        "agenda_feed": 1,
         "calendar": 0,
-        "expected": 3
+        "expected": 2
       }
     },
     {
@@ -920,15 +920,15 @@
     },
     {
       "board": "pcb",
-      "title": "Regular Meeting (expected)",
+      "title": "City Council",
       "start": "2026-12-10T09:00:00-06:00",
-      "location": "City Council Chambers, City Hall, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "agenda_url": null,
+      "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221",
       "packet_url": null,
       "minutes_url": null,
-      "source": "schedule:published schedule (pcbfl.gov/185/City-Council); Nov/Dec from the Granicus archive",
-      "status": "expected",
-      "expected": true
+      "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+      "status": "posted",
+      "time_from_schedule": true
     },
     {
       "board": "mb-planning",

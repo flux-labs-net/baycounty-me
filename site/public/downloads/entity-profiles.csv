@@ -630,7 +630,7 @@ business:hull-s-environmental-svcs-in,business,Business,"Hull's Environmental Sv
 business:hvl-management,business,Business,HVL Management,Business that gave to a local campaign,/profile/business/hvl-management,,1,,1000.0,,bay,
 business:i-c-contracotrs-inc,business,Business,"I-C Contracotrs, Inc.",Business that gave to a local campaign,/profile/business/i-c-contracotrs-inc,,1,,1000.0,,bay,
 business:i-kb-engineering-llc,business,Business,I KB Engineering LLC,Business that gave to a local campaign,/profile/business/i-kb-engineering-llc,,1,,1000.0,,bay,
-business:i-m-development-llc,business,Business,I & M Development LLC,Business that gave to a local campaign,/profile/business/i-m-development-llc,,1,,1000.0,,bay,
+business:i-m-development-llc,business,Business,I & M Development LLC,Business that gave to a local campaign,/profile/business/i-m-development-llc,,2,,1000.0,,bay,
 business:i-twisted-suspension,business,Business,I Twisted Suspension,Business that gave to a local campaign,/profile/business/i-twisted-suspension,,1,,200.0,,bay,
 business:iap-worldwide-services-inc,business,Business,"IAP Worldwide Services, Inc",Company with federal contracts,/profile/business/iap-worldwide-services-inc,,1,43451008.73,,,bay,https://www.usaspending.gov/search
 business:ibis-america-incorporated,business,Business,"Ibis America, Incorporated",Company with federal contracts,/profile/business/ibis-america-incorporated,,1,15470.64,,,bay,https://www.usaspending.gov/search
@@ -2817,6 +2817,7 @@ business:l22000063522,business,Business,FCH Collectibles LLC,Registered business
 business:l22000065345,business,Business,Patriot Fishing PCB LLC,Registered business,/profile/business/l22000065345,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/PATRIOT%20FISHING%20PCB%20LLC/Page1
 business:l22000066287,business,Business,"Turk's Trucking & Transit, LLC",Registered business (inactive),/profile/business/l22000066287,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&searchTerm=TURK%27S%20TRUCKING%20%26%20TRANSIT%2C%20LLC
 business:l22000067416,business,Business,"Greg Nelson Consulting, LLC",Registered business,/profile/business/l22000067416,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/GREG%20NELSON%20CONSULTING%2C%20LLC/Page1
+business:l22000070602,business,Business,"Russell-Fields Pier Development Group, LLC.",Registered business,/profile/business/l22000070602,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/RUSSELL-FIELDS%20PIER%20DEVELOPMENT%20GROUP%2C%20LLC./Page1
 business:l22000071131,business,Business,Pretty Neat Organizing LLC,Registered business,/profile/business/l22000071131,,3,,1500.0,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/Pretty%20Neat%20Organizing%20LLC/Page1
 business:l22000076143,business,Business,RIB Promotions LLC,Registered business,/profile/business/l22000076143,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/RIB%20PROMOTIONS%20LLC/Page1
 business:l22000082138,business,Business,Judy's Storage Sheds LLC,Registered business,/profile/business/l22000082138,,1,,,,bay,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults/EntityName/Judy%27s%20Storage%20Sheds%20LLC/Page1
@@ -5198,7 +5199,7 @@ gov:mb_cdc,gov,Government,Mexico Beach CDC,Tourism agency,/profile/gov/mb_cdc,,7
 gov:nwfwmd,gov,Government,Water Management District,Special district,/profile/gov/nwfwmd,,0,,,nwfwmd,bay,
 gov:parker,gov,Government,Parker,City,/governments/parker,,43,,7755040.0,parker,bay,
 gov:pc,gov,Government,Panama City,City,/governments/panama-city,,183,32179.51,196021305.95,pc,bay,
-gov:pcb,gov,Government,Panama City Beach,City,/governments/panama-city-beach,,149,595378.66,90657832.11,pcb,bay,
+gov:pcb,gov,Government,Panama City Beach,City,/governments/panama-city-beach,,154,595378.66,90657832.11,pcb,bay,
 gov:port,gov,Government,Port Authority,Special district,/profile/gov/port,,1,,,port,bay,
 gov:property_appraiser,gov,Government,Property Appraiser,Constitutional,/profile/gov/property_appraiser,,5,,,property_appraiser,bay,
 gov:schools,gov,Government,Bay District Schools,School district,/governments/bay-district-schools,,60,,,schools,bay,
@@ -15791,7 +15792,7 @@ owner:o_ffd4d37d25a3f308,owner,Business owner,Timothy Sowell,Runs a registered b
 person:adrian-welle,person,Former official,Adrian Welle,"Former council member, Group 4, Mexico Beach",/people/adrian-welle,,8,700.0,,mb,bay,
 person:al-cathey,person,Former official,Al Cathey,"Former mayor, Mexico Beach",/people/al-cathey,,9,200.04,,mb,bay,
 person:al-shortt,person,Former official,Al Shortt,"Former city manager, Panama City Beach",/people/al-shortt,,1,,,pcb,bay,
-person:allan-branch,person,Elected official,Allan Branch,"Mayor, Panama City",/people/allan-branch,,142,55951.5,,pc,bay,
+person:allan-branch,person,Elected official,Allan Branch,"Mayor, Panama City",/people/allan-branch,,144,55951.5,,pc,bay,
 person:alyssa-finneyfrock,person,Candidate,Alyssa Finneyfrock,"2026 candidate for Lake Powell Residential Golf Community Development District, Seat 2, Lake Powell CDD",/people/alyssa-finneyfrock,,1,,,lake_powell_cdd,bay,
 person:amy-baker,person,Past candidate,Amy Baker,Ran for Tax Collector in 2016,/people/amy-baker,,31,9320.59,,tax_collector,bay,
 person:andrew-kelly,person,Elected official,Andrew Kelly,"Mayor, Parker",/people/andrew-kelly,Andrew M Kelly,15,2000.0,,parker,bay,
@@ -16045,7 +16046,7 @@ person:richard-walker,person,Past candidate,Richard Walker,"Ran for Lynn Haven C
 person:richard-wolff,person,Elected official,Richard Wolff,"Mayor (Group 1), Mexico Beach",/people/richard-wolff,,24,300.0,,mb,bay,
 person:rick-anglin,person,Department leader,Rick Anglin,"Major - Jail, Warrants & Court Security, Sheriff",/people/rick-anglin,,1,,,sheriff,bay,
 person:rick-russell,person,Past candidate,Rick Russell Jr.,Ran for Panama City Beach Mayor in 2016,/people/rick-russell,,35,16367.0,,pcb,bay,
-person:robbie-hughes,person,Elected official,Robbie Hughes,"Commissioner, Ward I, Panama City",/people/robbie-hughes,,106,36504.1,,pc,bay,
+person:robbie-hughes,person,Elected official,Robbie Hughes,"Commissioner, Ward I, Panama City",/people/robbie-hughes,,108,36504.1,,pc,bay,
 person:robert-benjamin-smith,person,Past candidate,Robert Benjamin Smith,"Ran for Panama City Beach Council, Ward 4 in 2016",/people/robert-benjamin-smith,,22,10200.0,,pcb,bay,
 person:robert-carroll,person,Elected official,Robert Carroll,"County Commissioner, District 2, Bay County",/people/robert-carroll,,188,61555.0,,county,bay,
 person:robert-merritt,person,Past candidate,Robert Merritt III,"Ran for Bay County Commission, District 5 in 2024",/people/robert-merritt,,2,100.0,,county,bay,
@@ -16208,7 +16209,7 @@ vendor:bonlou-creative,vendor,Company,BonLou Creative LLC,Company paid or hired 
 vendor:boo-media,vendor,Company,"Boo Media, LLC",Company paid or hired by local governments,/profile/vendor/boo-media,,1,6000.0,,destination_pc,bay,
 vendor:bowring-marsh-bermuda-l,vendor,Company,Bowring Marsh Bermuda L,Company paid or hired by local governments,/profile/vendor/bowring-marsh-bermuda-l,,1,852019.0,,county,bay,
 vendor:brad-dad,vendor,Company,"Brad the Dad, LLC",Company paid or hired by local governments,/profile/vendor/brad-dad,,1,3400.0,,mb_cdc,bay,
-vendor:break-n-ground,vendor,Company,Break-N-Ground LLC,Company paid or hired by local governments,/profile/vendor/break-n-ground,,18,498780.0,,pc,bay,
+vendor:break-n-ground,vendor,Company,Break-N-Ground LLC,Company paid or hired by local governments,/profile/vendor/break-n-ground,,20,498780.0,,pc,bay,
 vendor:breaking-ground,vendor,Company,Breaking Ground,Company paid or hired by local governments,/profile/vendor/breaking-ground,,6,71186.0,,sp,bay,
 vendor:brock-lawn-pest-control,vendor,Company,"Brock Lawn and Pest Control, Inc",Company paid or hired by local governments,/public-money/vendors/brock-lawn-pest-control,Brock Lawn & Pest Control,3,1655.25,,destination_pc,bay,
 vendor:btw-services,vendor,Company,"BTW Services, Inc",Company paid or hired by local governments,/profile/vendor/btw-services,,1,12500.0,,destination_pc,bay,
@@ -16334,7 +16335,7 @@ vendor:gac-contractors,vendor,Company,"GAC Contractors, Inc.",Company paid or hi
 vendor:gai-consultants-community-solutions-group,vendor,Company,"GAI Consultants, Community Solutions Group",Company paid or hired by local governments,/profile/vendor/gai-consultants-community-solutions-group,,1,,,pc,bay,
 vendor:gameday-usa,vendor,Company,Gameday USA,Company paid or hired by local governments,/profile/vendor/gameday-usa,,1,25000.0,,visit_pcb,bay,
 vendor:gannett-florida-localiq,vendor,Company,Gannett Florida LocaliQ,Company paid or hired by local governments,/profile/vendor/gannett-florida-localiq,,1,763.75,,destination_pc,bay,
-vendor:garber-chevrolet-buick-gmc,vendor,Company,"Garber Chevrolet Buick GMC, Inc.",Company paid or hired by local governments,/profile/vendor/garber-chevrolet-buick-gmc,,6,625709.0,,pcb,bay,
+vendor:garber-chevrolet-buick-gmc,vendor,Company,"Garber Chevrolet Buick GMC, Inc.",Company paid or hired by local governments,/profile/vendor/garber-chevrolet-buick-gmc,,7,625709.0,,pcb,bay,
 vendor:garber-fleet-sa,vendor,Company,Garber Fleet SA,Company paid or hired by local governments,/profile/vendor/garber-fleet-sa,,1,348548.0,,lh,bay,
 vendor:gcuc,vendor,Company,Gulf Coast Utility Contractors,Company paid or hired by local governments,/public-money/vendors/gcuc,"Gulf Coast Utility Construction; Gulf Coast Utility Contractor; Gulf Coast Utility Contractor, LLC (GCUC); Gulf Coast Utility Contractors (GCUC); Gulf Coast Utility Contractors, LLC; Gulf Coast Utility Contractors, LLC (GCUC)",74,35316882.23,4250.0,county,bay,
 vendor:gemini-engineering-sciences,vendor,Company,"Gemini Engineering & Sciences, Inc.",Company paid or hired by local governments,/profile/vendor/gemini-engineering-sciences,,6,473000.0,,pcb,bay,
@@ -16381,7 +16382,7 @@ vendor:hopper,vendor,Company,Hopper (USA) Inc,Company paid or hired by local gov
 vendor:hotelbeds-usa,vendor,Company,"Hotelbeds USA, Inc",Company paid or hired by local governments,/profile/vendor/hotelbeds-usa,,1,30000.0,,destination_pc,bay,
 vendor:house-henry,vendor,Company,House of Henry,Company paid or hired by local governments,/profile/vendor/house-henry,,2,18000.0,,destination_pc,bay,
 vendor:houston-freightliner,vendor,Company,Houston Freightliner,Company paid or hired by local governments,/profile/vendor/houston-freightliner,,8,564341.0,,pc,bay,
-vendor:hr-green,vendor,Company,"HR Green, Inc.",Company paid or hired by local governments,/profile/vendor/hr-green,,7,381640.0,,pcb,bay,
+vendor:hr-green,vendor,Company,"HR Green, Inc.",Company paid or hired by local governments,/profile/vendor/hr-green,,8,381640.0,,pcb,bay,
 vendor:human-performance-consulting,vendor,Company,"Human Performance Consulting, LLC",Company paid or hired by local governments,/profile/vendor/human-performance-consulting,,4,522838.0,,pcb,bay,
 vendor:hunter-apparatus,vendor,Company,Hunter Apparatus,Company paid or hired by local governments,/profile/vendor/hunter-apparatus,,1,537266.21,,county,bay,
 vendor:hutt-insurance-agency,vendor,Company,"Hutt Insurance Agency, Inc",Company paid or hired by local governments,/public-money/vendors/hutt-insurance-agency,"Hutt Insurance Agency, Inc.",2,191420.87,500.0,visit_pcb,bay,
@@ -16409,7 +16410,7 @@ vendor:j-v-gander-distributors,vendor,Company,J.V. Gander Distributors Inc.,Comp
 vendor:jamie-lee-gulf-coast-warriors-basketball,vendor,Company,Jamie Lee - Gulf Coast Warriors Basketball,Company paid or hired by local governments,/profile/vendor/jamie-lee-gulf-coast-warriors-basketball,,1,400.0,,destination_pc,bay,
 vendor:jbj-productions,vendor,Company,"JBJ Productions, Inc",Company paid or hired by local governments,/public-money/vendors/jbj-productions,JBJ Productions,2,215327.19,,destination_pc,bay,
 vendor:jdf-rvoc-tr,vendor,Company,JDF Rvoc TR of,Company paid or hired by local governments,/profile/vendor/jdf-rvoc-tr,,1,4354833.86,,lh,bay,
-vendor:jet-vac-equipment,vendor,Company,"Jet-Vac Equipment Company, LLC",Company paid or hired by local governments,/profile/vendor/jet-vac-equipment,,7,371000.0,,lh,bay,
+vendor:jet-vac-equipment,vendor,Company,"Jet-Vac Equipment Company, LLC",Company paid or hired by local governments,/profile/vendor/jet-vac-equipment,,8,371000.0,,lh,bay,
 vendor:joepcoz,vendor,Company,"JoePCOZ, LLC",Company paid or hired by local governments,/profile/vendor/joepcoz,,4,450000.0,,pc,bay,
 vendor:john-hancock,vendor,Company,John Hancock,Company paid or hired by local governments,/profile/vendor/john-hancock,,1,390894.86,,visit_pcb,bay,
 vendor:js-s-water-holdings,vendor,Company,JS&S Water Holdings Inc,Company paid or hired by local governments,/profile/vendor/js-s-water-holdings,,1,736468.0,,county,bay,
@@ -16481,7 +16482,7 @@ vendor:miles-partnership,vendor,Company,Miles Partnership,Company paid or hired 
 vendor:mize-plumbing-services,vendor,Company,Mize Plumbing Services,Company paid or hired by local governments,/profile/vendor/mize-plumbing-services,,1,237.42,,mb_cdc,bay,
 vendor:morgenstern-phifer-messina,vendor,Company,Morgenstern Phifer Messina,Company paid or hired by local governments,/profile/vendor/morgenstern-phifer-messina,,1,,,pcb,bay,
 vendor:motorola-solutions,vendor,Company,Motorola Solutions,Company paid or hired by local governments,/profile/vendor/motorola-solutions,,16,875000.0,,pc,bay,
-vendor:mott-macdonald,vendor,Company,Mott MacDonald,Company paid or hired by local governments,/public-money/vendors/mott-macdonald,"Mott MacDonald Florida LLC; Mott MacDonald Florida, LLC",46,11504503.16,,county,bay,
+vendor:mott-macdonald,vendor,Company,Mott MacDonald,Company paid or hired by local governments,/public-money/vendors/mott-macdonald,"Mott MacDonald Florida LLC; Mott MacDonald Florida, LLC",48,11504503.16,,county,bay,
 vendor:mott-macdonald-consultants,vendor,Company,"Mott MacDonald Consultants, Inc.",Company paid or hired by local governments,/profile/vendor/mott-macdonald-consultants,,2,500000.0,,county,bay,
 vendor:mr-fence,vendor,Company,Mr. Fence of Florida,Company paid or hired by local governments,/public-money/vendors/mr-fence,"Mr Fence; Mr. Fence of Florida, Inc; Mr. Fence of Florida, Inc.",13,656769.41,1250.0,pcb,bay,
 vendor:mrd-associates,vendor,Company,"MRD Associates, Inc.",Company paid or hired by local governments,/profile/vendor/mrd-associates,,13,183750.0,,county,bay,

@@ -3,6 +3,35 @@
  "checked": "2026-12-04",
  "notices": [
   {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.3df1e6ba9e97350cf185dde66265cbe34d373af3.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Dense Fog Advisory issued December 4 at 6:04PM EST until December 5 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Visibility less than a quarter mile in dense fog. * WHERE...Portions of Big Bend and Panhandle Florida. * WHEN...Until 9 AM EST /8 AM CST/ Saturday. * IMPACTS...Low visibility could make driving conditions hazardous.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of distance ahead of you.",
+   "severity": "moderate",
+   "event": "Dense Fog Advisory",
+   "area": "Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Wakulla; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Wakulla; Northern Liberty; Southern Liberty",
+   "zones": null,
+   "issued": "2026-12-04T23:04:00.000Z",
+   "starts": "2026-12-04T23:04:00.000Z",
+   "ends": "2026-12-05T14:00:00.000Z",
+   "updated": "2026-12-04T23:04:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3df1e6ba9e97350cf185dde66265cbe34d373af3.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-04T23:10:01.318563+00:00",
+   "last_seen": "2026-12-05T03:39:57.725Z",
+   "geometry": null,
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.fb26ee94a53e1d69806b260a99ab247fd46d4541.001.1",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -26,7 +55,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.fb26ee94a53e1d69806b260a99ab247fd46d4541.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-04T16:30:01.130523+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -270,7 +299,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2178",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2178",
    "first_seen": "2026-12-03T21:50:01.293451+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -323,7 +352,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=27",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-01T19:15:01.171387+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -350,7 +379,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=29",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-03T19:55:01.29403+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -377,7 +406,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=719",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-02T20:55:01.251181+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -404,7 +433,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=28",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-01T20:35:01.216389+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -1206,7 +1235,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -1761,7 +1790,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -1869,7 +1898,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -3419,7 +3448,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -3446,7 +3475,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   },
   {
@@ -3473,7 +3502,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T20:45:15.077Z",
+   "last_seen": "2026-12-05T03:39:57.725Z",
    "geometry": null
   }
  ]

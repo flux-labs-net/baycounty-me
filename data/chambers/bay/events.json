@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "fetched": {
-  "pcb-chamber": "2026-12-04T20:43:50+00:00",
+  "pcb-chamber": "2026-12-05T03:38:40+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -12,21 +12,6 @@
   }
  ],
  "events": [
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27855",
-   "title": "Downtown Christmas Celebration & Holiday Bazaar",
-   "starts": "2026-12-04T00:00:00",
-   "ends": "2026-12-05T23:59:59",
-   "all_day": true,
-   "venue": "Panama City Center for the Arts",
-   "city": "Panama City",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/downtown-christmas-celebration-holiday-bazaar/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
   {
    "chamber_id": "pcb-chamber",
    "event_id": "pcb-chamber:22791",
