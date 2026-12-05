@@ -13,9 +13,7 @@ e = lambda s: html.escape(str(s if s is not None else ''))
 NEW_SYSTEM = 2025  # Florida agencies switched from yearly summaries to monthly incident reports (NIBRS)
 
 CSS = r"""
-.ps{--ps-1:#2a78d6;--ps-2:#eb6834;--ps-ref:var(--muted)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ps{--ps-1:#3987e5;--ps-2:#d95926}}
-:root[data-theme="dark"] .ps{--ps-1:#3987e5;--ps-2:#d95926}
+.ps{--ps-1:var(--teal);--ps-2:var(--salmon);--ps-ref:var(--muted)}
 .ps-svg{width:100%;height:auto;display:block;overflow:visible}
 .ps-svg text{font:11px var(--f-body);fill:var(--muted)}
 
@@ -40,8 +38,8 @@ CSS = r"""
 .ps-svg .new{fill:var(--sunken)}
 .ps-svg .b1{fill:var(--ps-1)}.ps-svg .b2{fill:var(--ps-2)}
 .ps-multi{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-.ps-panel{padding:14px 16px 10px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0}
-.ps-panel h3{margin:0;font-size:.95rem;font-weight:600}
+.ps-panel{padding:14px 16px 10px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
+.ps-panel h3{margin:0;font:700 .98rem/1.25 var(--f-display);letter-spacing:-.01em}
 .ps-panel p{margin:2px 0 6px;font-size:.8rem;color:var(--muted)}
 .ps-key{display:flex;gap:16px;flex-wrap:wrap;font-size:.84rem;color:var(--muted);margin:0 0 10px}
 .ps-key i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px;background:var(--ps-1)}
@@ -49,13 +47,13 @@ CSS = r"""
 .ps-key i.sq{width:10px;height:10px;border-radius:3px;vertical-align:-1px}
 .ps-key i.f{background:var(--ps-2)}
 .ps-key i.new{background:var(--sunken);height:10px;width:14px;vertical-align:-1px;border:1px solid var(--line)}
-.ps-chartcard{padding:18px;border-radius:22px;background:var(--surface);box-shadow:var(--ui-shadow)}
+.ps-chartcard{padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04)}
 .ps-trend[hidden],.ps-solved[hidden],.ps-town[hidden]{display:none}
 .ps-towns{margin-bottom:12px}
 .ps-town{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.ps-tc{padding:18px;border-radius:20px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0;display:flex;flex-direction:column;gap:6px}
-.ps-tc .eyebrow{font-size:.74rem}
-.ps-tc b{font-size:1.02rem;font-weight:600;line-height:1.3}
+.ps-tc{padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0;display:flex;flex-direction:column;gap:6px}
+.ps-tc .eyebrow{font-size:.72rem}
+.ps-tc b{font:700 1.04rem/1.3 var(--f-display);letter-spacing:-.01em}
 .ps-tc .big{font:600 1.6rem var(--f-display);font-variant-numeric:tabular-nums;line-height:1.1}
 .ps-tc .big small{font:400 .82rem var(--f-body);color:var(--muted);margin-left:4px}
 .ps-tc p{margin:0;font-size:.86rem;line-height:1.45;color:var(--muted)}
