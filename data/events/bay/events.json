@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-04",
- "fetched": "2026-12-04T22:38:40-0500",
+ "as_of": "2026-12-05",
+ "fetched": "2026-12-05T06:16:34-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,23 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "library:24460:2026-12-04",
-   "source_id": "library",
-   "source": "Northwest Regional Library System",
-   "gov": null,
-   "town": "Panama City Beach",
-   "title": "Sea Needles",
-   "starts": "2026-12-04T10:00:00",
-   "ends": "2026-12-04T12:00:00",
-   "all_day": false,
-   "venue": "Panama City Beach Public Library",
-   "category": "Library",
-   "cost": null,
-   "url": "https://www.nwrls.com/event/sea-needles/",
-   "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
   {
    "event_id": "pcb-chamber:22791",
    "source_id": "pcb-chamber",
@@ -1751,7 +1734,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/beach-book-club-2/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24165:2027-01-07",
@@ -2821,6 +2804,23 @@
    "category": "Library",
    "cost": null,
    "url": "https://www.nwrls.com/event/teen-advisory-board-ages-14-17-4/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24383:2027-02-03",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "Beach Book Club",
+   "starts": "2027-02-03T10:30:00",
+   "ends": "2027-02-03T11:30:00",
+   "all_day": false,
+   "venue": "Panama City Beach Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/beach-book-club-4/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
   }

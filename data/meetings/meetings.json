@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T21:33:09-06:00",
+  "generated": "2026-12-05T05:10:43-06:00",
   "window": {
-    "from": "2026-12-04",
-    "to": "2027-02-02"
+    "from": "2026-12-05",
+    "to": "2027-02-03"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -134,7 +134,7 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (21 records)",
+        "CivicClerk": "ok (20 records)",
         "calendar (iCal cat 14)": "ok (3 records)"
       },
       "coverage": {

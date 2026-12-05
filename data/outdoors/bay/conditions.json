@@ -1,32 +1,19 @@
 {
- "fetched_at": "2026-12-05T03:39:45+00:00",
- "issued": "2026-12-04T16:28:00+00:00",
- "product_url": "https://api.weather.gov/products/dc0f3d83-681a-4aa6-92ef-8f2e1872d8d3",
+ "fetched_at": "2026-12-05T11:17:40+00:00",
+ "issued": "2026-12-05T07:39:00+00:00",
+ "product_url": "https://api.weather.gov/products/d329463d-484b-435a-b11b-90b8552a4d97",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "A moderate risk of rip currents is forecast for the State Parks Beaches of Gulf County along with Franklin County beaches. There is a high risk the next few days for the Panhandle beaches as southerly swells with 6-second periods bring surf heights to 2-4 ft. A northwesterly wind shift likely maintains a high risk for the Emerald Coast and west-facing beaches on Monday, followed by a predominant offshore north wind lowering the risk back to moderate on Tuesday.",
+ "outlook": "Persistent onshore flow combined with southerly 6-second period swells makes for a high risk of rip currents at the Panhandle beaches with surf heights of 2 to maybe 3 ft. Elevated surf heights continue along the Emerald Coast through this weekend.",
  "periods": [
   {
-   "period": "Rest Of Today",
+   "period": "Today",
    "rip_current_risk": "High",
    "surf_height": "Around 2 feet",
    "uv_index": "Moderate",
-   "water_temperature": "66 degrees",
-   "weather": "Partly sunny. Areas of fog. A chance of",
-   "high_temperature": "In the lower 70s",
-   "winds": "Southeast winds around 15 mph",
-   "sunrise": "7:23 AM",
-   "sunset": "5:42 PM",
-   "summary": null
-  },
-  {
-   "period": "Saturday",
-   "rip_current_risk": "High",
-   "surf_height": "Around 2 feet",
-   "uv_index": null,
-   "water_temperature": null,
+   "water_temperature": "67 degrees",
    "weather": "Partly sunny. Areas of fog. A slight",
    "high_temperature": "In the mid 70s",
    "winds": "Southeast winds around 5 mph",
@@ -37,20 +24,20 @@
   {
    "period": "Sunday",
    "rip_current_risk": "High",
-   "surf_height": "around 4 feet",
+   "surf_height": "Around 3 feet",
    "uv_index": null,
    "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "High rip current risk*. Surf height around 4 feet. Partly sunny. A slight chance of showers. Highs in the lower 70s. Southeast winds around 15 mph."
+   "weather": "Partly sunny. Areas of fog",
+   "high_temperature": "In the mid 70s",
+   "winds": "Southeast winds 15 to 20 mph",
+   "sunrise": "7:24 AM",
+   "sunset": "5:42 PM",
+   "summary": null
   },
   {
    "period": "Monday",
    "rip_current_risk": "High",
-   "surf_height": null,
+   "surf_height": "around 3 feet",
    "uv_index": null,
    "water_temperature": null,
    "weather": null,
@@ -58,7 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Partly sunny. Showers likely and a chance of thunderstorms. Highs in the lower 70s. West winds around 15 mph."
+   "summary": "High rip current risk*. Surf height around 3 feet. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. West winds around 10 mph."
   },
   {
    "period": "Tuesday",
@@ -71,7 +58,20 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Partly sunny. A chance of showers and a slight chance of thunderstorms. Highs in the upper 60s. Northeast winds around 10 mph."
+   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. North winds around 10 mph."
+  },
+  {
+   "period": "Wednesday",
+   "rip_current_risk": "Moderate",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "Moderate rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the upper 60s. Northeast winds around 10 mph."
   }
  ],
  "alerts": [

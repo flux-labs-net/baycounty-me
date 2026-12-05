@@ -9670,7 +9670,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-04T16:28:00+00:00"
+      "2026-12-05T07:39:00+00:00"
      ]
     },
     {
@@ -9678,11 +9678,11 @@
      "type": "string",
      "values": [
       "Monday",
-      "Rest Of Today",
       "Rip Current Statement",
-      "Saturday",
       "Sunday",
-      "Tuesday"
+      "Today",
+      "Tuesday",
+      "Wednesday"
      ]
     },
     {
@@ -9720,7 +9720,8 @@
      "type": "string",
      "values": [
       "Around 2 feet",
-      "around 4 feet"
+      "Around 3 feet",
+      "around 3 feet"
      ]
     },
     {
@@ -9734,14 +9735,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "66 degrees"
+      "67 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Partly sunny. Areas of fog. A chance of",
+      "Partly sunny. Areas of fog",
       "Partly sunny. Areas of fog. A slight"
      ]
     },
@@ -9749,7 +9750,6 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 70s",
       "In the mid 70s"
      ]
     },
@@ -9757,7 +9757,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Southeast winds around 15 mph",
+      "Southeast winds 15 to 20 mph",
       "Southeast winds around 5 mph"
      ]
     },
@@ -9765,7 +9765,6 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:23 AM",
       "7:24 AM"
      ]
     },
@@ -9780,14 +9779,14 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A moderate risk of rip currents is forecast for the State Parks Beaches of Gulf County along with Franklin County beaches. There is a high risk the next few days for the Panhandle beaches as southerly swells with 6-second periods bring surf heights to 2-4 ft. A northwesterly wind shift likely maintains a high risk for the Emerald Coast and west-facing beaches on Monday, followed by a predominant offshore north wind lowering the risk back to moderate on Tuesday.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Partly sunny. Showers likely and a chance of thunderstorms. Highs in the lower 70s. West winds around 15 mph.",
-      "High rip current risk*. Surf height around 4 feet. Partly sunny. A slight chance of showers. Highs in the lower 70s. Southeast winds around 15 mph.",
+      "High rip current risk*. Surf height around 3 feet. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. West winds around 10 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Partly sunny. A chance of showers and a slight chance of thunderstorms. Highs in the upper 60s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the upper 60s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. North winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
+      "Persistent onshore flow combined with southerly 6-second period swells makes for a high risk of rip currents at the Panhandle beaches with surf heights of 2 to maybe 3 ft. Elevated surf heights continue along the Emerald Coast through this weekend.",
       "Rip Current Statement issued December 4 at 11:25AM EST until December 6 at 4:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
@@ -9823,7 +9822,7 @@
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/dc0f3d83-681a-4aa6-92ef-8f2e1872d8d3",
+      "https://api.weather.gov/products/d329463d-484b-435a-b11b-90b8552a4d97",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12490,7 +12489,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-04"
+      "2026-12-05"
      ]
     },
     {
@@ -12639,7 +12638,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 125,
+   "rows": 126,
    "columns": [
     {
      "name": "notice_id",
@@ -14224,14 +14223,15 @@
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
+      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26",
       "2026-11-28",
       "2026-11-30",
       "2026-12-01",
+      "2026-12-02",
       "2026-12-03",
-      "2026-12-05"
+      "2026-12-04"
      ]
     },
     {
@@ -15740,7 +15740,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 8,
+   "rows": 7,
    "columns": [
     {
      "name": "place_id",
@@ -15790,7 +15790,6 @@
      "name": "date",
      "type": "string",
      "values": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06"
      ]
@@ -15838,7 +15837,6 @@
      "type": "string",
      "values": [
       "Dave & Buster’s",
-      "Panama City Beach Public Library",
       "Parker Park",
       "Parker Public Library",
       "Start/Finish Line located at Pier Park"
