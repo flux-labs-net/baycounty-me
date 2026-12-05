@@ -3,6 +3,128 @@
  "checked": "2026-12-04",
  "notices": [
   {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.fb26ee94a53e1d69806b260a99ab247fd46d4541.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Rip Current Statement issued December 4 at 11:25AM EST until December 6 at 4:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Dangerous rip currents. * WHERE...Walton and Bay County Beaches. * WHEN...Through late Saturday night. * IMPACTS...Rip currents can sweep even the best swimmers away from shore into deeper water.",
+   "instruction": "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+   "severity": "moderate",
+   "event": "Rip Current Statement",
+   "area": "South Walton; Coastal Bay",
+   "zones": null,
+   "issued": "2026-12-04T16:25:00.000Z",
+   "starts": "2026-12-04T16:25:00.000Z",
+   "ends": "2026-12-06T09:00:00.000Z",
+   "updated": "2026-12-04T16:25:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.fb26ee94a53e1d69806b260a99ab247fd46d4541.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-04T16:30:01.130523+00:00",
+   "last_seen": "2026-12-04T20:45:15.077Z",
+   "geometry": null,
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "news:cw:2179",
+   "place_id": "fl-bay",
+   "kind": "utility",
+   "source": "City of Callaway",
+   "source_type": "news",
+   "gov_id": "cw",
+   "title": "EMERGENCY WATER OUTAGE / LOW WATER PRESSURE",
+   "summary": "There is currently an emergency outage / low pressure for all of Idaho Street.",
+   "instruction": null,
+   "severity": "minor",
+   "event": null,
+   "area": null,
+   "zones": null,
+   "issued": "2026-12-04T15:36:00.000Z",
+   "starts": null,
+   "ends": "2026-12-14T15:36:00.000Z",
+   "updated": "2026-12-04T15:36:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2179",
+   "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2179",
+   "first_seen": "2026-12-04T15:35:00.99558+00:00",
+   "last_seen": "2026-12-04T15:50:01.338241+00:00"
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.5f02599bf10ab6f425a8f8ac3fae6c4f8d6a2205.002.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Dense Fog Advisory issued December 4 at 9:37AM EST until December 4 at 1:00PM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Visibility less than a quarter mile in dense fog along the coast. * WHERE...Coastal Bay and South Walton Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of distance ahead of you.",
+   "severity": "moderate",
+   "event": "Dense Fog Advisory",
+   "area": "South Walton; Coastal Bay",
+   "zones": null,
+   "issued": "2026-12-04T14:37:00.000Z",
+   "starts": "2026-12-04T14:37:00.000Z",
+   "ends": "2026-12-04T18:00:00.000Z",
+   "updated": "2026-12-04T14:37:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5f02599bf10ab6f425a8f8ac3fae6c4f8d6a2205.002.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-04T14:40:01.751488+00:00",
+   "last_seen": "2026-12-04T17:55:09.580181+00:00",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.f32832bf7ffb34bfc0351cd34d738dbe89eaca78.002.1",
+    "nws:urn:oid:2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.003.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.5f02599bf10ab6f425a8f8ac3fae6c4f8d6a2205.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Dense Fog Advisory issued December 4 at 9:37AM EST until December 4 at 10:00AM EST by NWS Tallahassee FL",
+   "summary": "The threat for dense fog has ended.",
+   "instruction": null,
+   "severity": "moderate",
+   "event": "Dense Fog Advisory",
+   "area": "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Northern Liberty; Southern Liberty; Turner; Tift; Ben Hill; Irwin; Cook; Berrien; Brooks; Lowndes; Lanier",
+   "zones": null,
+   "issued": "2026-12-04T14:37:00.000Z",
+   "starts": "2026-12-04T14:37:00.000Z",
+   "ends": "2026-12-04T15:00:00.000Z",
+   "updated": "2026-12-04T14:37:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5f02599bf10ab6f425a8f8ac3fae6c4f8d6a2205.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-04T14:40:01.751488+00:00",
+   "last_seen": "2026-12-04T14:55:01.226037+00:00",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.f32832bf7ffb34bfc0351cd34d738dbe89eaca78.001.1",
+    "nws:urn:oid:2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.001.1",
+    "nws:urn:oid:2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.002.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.002.1",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -20,13 +142,13 @@
    "starts": "2026-12-04T09:51:00.000Z",
    "ends": "2026-12-04T15:00:00.000Z",
    "updated": "2026-12-04T09:51:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.002.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-04T09:55:03.172473+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T14:35:01.66667+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.f32832bf7ffb34bfc0351cd34d738dbe89eaca78.001.1"
@@ -52,13 +174,13 @@
    "starts": "2026-12-04T09:51:00.000Z",
    "ends": "2026-12-04T18:00:00.000Z",
    "updated": "2026-12-04T09:51:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.802a8e441d3dcf35c97a46889266935c7b0624ca.003.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-04T09:55:03.172473+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T14:35:01.66667+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.f32832bf7ffb34bfc0351cd34d738dbe89eaca78.002.1"
@@ -148,7 +270,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2178",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2178",
    "first_seen": "2026-12-03T21:50:01.293451+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -201,7 +323,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=27",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-01T19:15:01.171387+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -228,7 +350,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=29",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-03T19:55:01.29403+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -255,7 +377,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=719",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-02T20:55:01.251181+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -282,7 +404,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=28",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-01T20:35:01.216389+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -1078,13 +1200,13 @@
    "starts": null,
    "ends": "2026-12-04T20:09:34.000Z",
    "updated": "2026-11-24T20:09:34.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -1639,7 +1761,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -1747,7 +1869,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -3297,7 +3419,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -3324,7 +3446,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   },
   {
@@ -3351,7 +3473,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-04T11:25:17.755Z",
+   "last_seen": "2026-12-04T20:45:15.077Z",
    "geometry": null
   }
  ]

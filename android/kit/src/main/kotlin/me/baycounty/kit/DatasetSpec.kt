@@ -191,6 +191,8 @@ data class DatasetSpec(
         "public-notices" to DatasetSpec(Section.MORE, "megaphone", title = listOf("title"), subtitle = listOf("agency", "kind_label"), detail = "text", date = listOf("published"), badge = "kind_label", filters = listOf("agency", "kind"), page = "notices"),
         "job-openings" to DatasetSpec(Section.MORE, "briefcase", title = listOf("title"), subtitle = listOf("employer", "department"), detail = "pay", date = listOf("posted"), badge = "job_type", filters = listOf("employer", "job_type"), page = "jobs"),
         "job-boards" to DatasetSpec(Section.MORE, "building.2", title = listOf("employer"), subtitle = listOf("note"), page = "jobs"),
+        "places-directory" to DatasetSpec(Section.MORE, "map", title = listOf("name"), subtitle = listOf("scope_path", "state_name"),
+                                          amount = listOf("budget_total"), badge = "tier", filters = listOf("tier", "state_slug", "status"), page = "fl"),
         "candidates-2026" to DatasetSpec(Section.ELECTIONS, "checkmark.seal", title = listOf("candidate"), subtitle = listOf("office", "party"),
                                  amount = listOf("total_raised"), badge = "status", filters = listOf("office", "government", "status"), page = "elections"),
         "campaign-finance" to DatasetSpec(Section.ELECTIONS, "chart.bar", title = listOf("official"), subtitle = listOf("office", "election"),

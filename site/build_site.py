@@ -47,7 +47,7 @@ import page_dates
 OUT = os.path.join(ROOT, 'public')
 from place import (SITE, DOMAIN, NAME as PLACE_NAME, STATE as PLACE_STATE, STATE_SLUG, COUNTY_SLUG,
                    SCOPE_PATH, PLATFORM, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS,
-                   wordmark_html, governments as _place_govs, city_scope_path)
+                   wordmark_html, governments as _place_govs, city_scope_path, all_places as _all_places)
 PREVIEW = {}  # path -> (title, summary) for link previews, filled from og.preview_text()
 from es_pages import ES_ALT, es_date, updated_key as es_updated_key  # Spanish page -> English twin (hreflang, language switch)
 EN_TO_ES = {v: k for k, v in ES_ALT.items()}
@@ -163,40 +163,83 @@ MENU_ACCT = ('<li class="menu-acct"><a href="/account"><span class="st-ic"><span
 
 def scope_bar_html(active):
     """Persistent /state/county/city scope breadcrumb bar at the top of every page.
-    Mirrors the federated URL path (US / State / County / City) and offers a quick municipality switcher."""
+    Mirrors the federated URL path (US / State / County / City) with interactive state/county/city switchers."""
     import html as _h
     govs = _place_govs()
     cities = [g for g in govs if g.get('kind') == 'city']
+    places = _all_places()
+    state_href = f'/{STATE_SLUG}'
+    on_us = active == '/us'
+    on_state = active == state_href
     cur_city = None
     if active.startswith('/governments/'):
         slug = active.split('/governments/', 1)[1].strip('/')
         cur_city = next((g for g in cities if g['slug'] == slug), None)
-    route = city_scope_path(cur_city['slug']) if cur_city else SCOPE_PATH
-    city_links = ''.join(
-        f'<li><a href="/governments/{g["slug"]}"{" aria-current=page" if cur_city and cur_city["slug"] == g["slug"] else ""}>'
-        f'<span>{_h.escape(g["short"])}</span><code>{city_scope_path(g["slug"])}</code></a></li>'
-        for g in cities
-    )
-    city_label = _h.escape(cur_city['short']) if cur_city else ('Elige una ciudad' if active.startswith('/es') else 'Choose a city')
-    city_cls = 'sc-seg sc-active' if cur_city else 'sc-seg sc-pick'
-    county_cls = 'sc-seg' if cur_city else 'sc-seg sc-active'
+    route = '/us' if on_us else (state_href if on_state else (city_scope_path(cur_city['slug']) if cur_city else SCOPE_PATH))
     plat = _h.escape(PLATFORM.get('name', 'CivicLedger'))
+
+    if on_us:
+        seen_st = {}
+        for p in places:
+            seen_st.setdefault(p['_state_slug'], p.get('state_name', p['_state_slug'].upper()))
+        st_links = ''.join(
+            f'<li><a href="/{s}"><span>{_h.escape(nm)}</span><code>/{s}</code></a></li>'
+            for s, nm in seen_st.items()
+        )
+        path_html = (
+            f'<a class="sc-seg sc-active" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="sc-seg sc-pick">Choose a state{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Indexed states">'
+            f'<div class="sc-menu-hd"><span>United States · Indexed states</span><a href="/open-data">Open data →</a></div>'
+            f'<ul>{st_links}</ul>'
+            f'</div></details>'
+        )
+    elif on_state:
+        st_counties = [p for p in places if p['_state_slug'] == STATE_SLUG]
+        co_links = ''.join(
+            f'<li><a href="{"/" if p["_active"] else p["_scope_path"]}"><span>{_h.escape(p["name"])}</span><code>{_h.escape(p["_scope_path"])}</code></a></li>'
+            for p in st_counties
+        )
+        path_html = (
+            f'<a class="sc-seg sc-tier-link" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="sc-seg sc-active" href="{state_href}">{_h.escape(PLACE_STATE)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="sc-seg sc-pick">Choose a county{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Counties in {_h.escape(PLACE_STATE)}">'
+            f'<div class="sc-menu-hd"><span>{_h.escape(PLACE_STATE)} · Indexed counties</span><a href="/open-data">Open data →</a></div>'
+            f'<ul>{co_links}</ul>'
+            f'</div></details>'
+        )
+    else:
+        city_links = ''.join(
+            f'<li><a href="/governments/{g["slug"]}"{" aria-current=page" if cur_city and cur_city["slug"] == g["slug"] else ""}>'
+            f'<span>{_h.escape(g["short"])}</span><code>{city_scope_path(g["slug"])}</code></a></li>'
+            for g in cities
+        )
+        city_label = _h.escape(cur_city['short']) if cur_city else ('Elige una ciudad' if active.startswith('/es') else 'Choose a city')
+        city_cls = 'sc-seg sc-active' if cur_city else 'sc-seg sc-pick'
+        county_cls = 'sc-seg' if cur_city else 'sc-seg sc-active'
+        path_html = (
+            f'<a class="sc-seg sc-tier-link sc-tier" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="sc-seg sc-tier-link" href="{state_href}">{_h.escape(PLACE_STATE)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="{county_cls}" href="/">{_h.escape(PLACE_NAME)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="{city_cls}">{city_label}{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Cities in {_h.escape(PLACE_NAME)}">'
+            f'<div class="sc-menu-hd"><span>{_h.escape(PLACE_NAME)} · {len(cities)} cities</span><a href="/governments">All {len(govs)} govs →</a></div>'
+            f'<ul>{city_links}</ul>'
+            f'</div></details>'
+        )
+
     return f'''<div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
-  <div class="sc-path">
-    <span class="sc-seg sc-tier">United States</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <span class="sc-seg sc-tier">{_h.escape(PLACE_STATE)}</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <a class="{county_cls}" href="/">{_h.escape(PLACE_NAME)}</a>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <details class="sc-drop">
-      <summary class="{city_cls}">{city_label}{CHEV}</summary>
-      <div class="sc-menu" role="region" aria-label="Cities in {_h.escape(PLACE_NAME)}">
-        <div class="sc-menu-hd"><span>{_h.escape(PLACE_NAME)} · {len(cities)} cities</span><a href="/governments">All {len(govs)} govs →</a></div>
-        <ul>{city_links}</ul>
-      </div>
-    </details>
-  </div>
+  <div class="sc-path">{path_html}</div>
   <div class="sc-meta">
     <span class="sc-plat">{plat}</span>
     <code class="sc-route">{_h.escape(route)}</code>
@@ -616,7 +659,34 @@ def cra_page():
                   '<div class="stamp"><button type="button" id="pdf" class="pdf-btn"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button><span>Data updated Oct 20, 2026<br>Six CRAs · 11 districts</span></div>')
     from city_filter import city_bar as _city_bar, CRA_CODE as _CRA_CODE
     t = t.replace('</header>\n\n  <div class="kpis" id="kpis"></div>', '</header>\n' + _city_bar(list(_CRA_CODE), legacy='cra cras', label='City', all_label='All six CRAs') + '\n  <p class="print-meta" id="printMeta"></p>\n\n  <div class="kpis" id="kpis"></div>', 1)
-    t = t.replace('</style>', PRINT_CSS + '</style>', 1)
+    t = re.sub(r':root\{.*?:root\[data-theme="dark"\]\{[^}]*\}', (
+        ':root{--water:#E6EFF2;--land:#EFEBE1;--landline:#A7A090;--city:#DFDCD3;--cityline:#FCFBF7;'
+        '--c-pc:#24527A;--c-pcb:#BE4334;--c-lh:#C8841E;--c-cw:#27675C;--c-sf:#6C5B8E;--c-pk:#2D7A8A;'
+        '--good:#27675C;--warn:#C8841E;--none:#7C8895}\n'
+        '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}}\n'
+        ':root[data-theme="dark"]{'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}'
+    ), t, count=1, flags=re.S)
+    cra_atlas_css = (
+        '\n/* Civic Atlas override for CRA spending dashboard */\n'
+        '.wrap h1{font-family:var(--f-display);letter-spacing:-.025em;font-weight:700}\n'
+        '.wrap .kpis{gap:0!important;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}\n'
+        '.wrap .kpis .kpi{border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:18px 20px!important}\n'
+        '.wrap .kpis .kpi:last-child{border-right:0!important}\n'
+        '.wrap .kpis .kpi .l{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}\n'
+        '.wrap .kpis .kpi .v{font-family:var(--f-data);font-weight:700}\n'
+        '.wrap .card,.wrap .panel{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(17,34,54,.04)!important}\n'
+        '.wrap .hd{border-bottom:2px solid var(--ink)!important;padding-bottom:8px!important;margin-bottom:14px!important}\n'
+        '.wrap .hd h2{font-family:var(--f-display)!important;font-weight:700!important}\n'
+        '.wrap table thead th{background:var(--sunken)!important;border-bottom:1.5px solid var(--ink)!important;font-size:.7rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}\n'
+        '@media (max-width:760px){.wrap .kpis .kpi{border-right:0!important;border-bottom:1px solid var(--line)!important}.wrap .kpis .kpi:last-child{border-bottom:0!important}}\n'
+    )
+    t = t.replace('</style>', PRINT_CSS + cra_atlas_css + '</style>', 1)
     t = t.replace('<p class="print-meta" id="printMeta"></p>', '<p class="print-meta" id="printMeta"></p>' + CRA_EXPLAINER, 1)
     t = t.replace('<p class="lede">Every Community Redevelopment Agency in Bay County', '<p class="lede">Every ' + term('cra', 'Community Redevelopment Agency') + ' in Bay County', 1)
     t = t.replace('>Tax increment revenue by fiscal year, each on its own scale.', '>' + term('tif', 'Tax increment') + ' revenue by ' + term('fiscal-year', 'fiscal year') + ', each on its own scale.', 1)
@@ -696,6 +766,7 @@ window.BCReportMeta = () => 'Report: ' + filterSummary();
 
 
 from home import home_page
+from places_page import state_page, national_page
 from gov_pages import gov_page, govs_index
 from compare_page import compare_page
 from opendata import opendata_page
@@ -841,6 +912,8 @@ def privacy_page():
 
 PAGES = [
     ('/', 'Bay County public records, mapped', 'Maps, money and public records for Bay County, Florida, with a source on every figure.', home_page),
+    ('/us', 'United States public records by state and county', 'Federated civic ledger organized by /state/county/city: indexed states, counties, local governments, open datasets and national public sources.', national_page),
+    (f'/{STATE_SLUG}', f'{PLACE_STATE} public records by county', f'Explore indexed {PLACE_STATE} counties and municipalities, property tax ranges, budgets, debt and statewide public data sources.', state_page),
     ('/my-address', 'My Address', 'Look up any Bay County address: property tax estimate, who represents you, zoned schools, flood and evacuation zones, and whether it is in a redevelopment district.', lambda: addr_page(OUT)),
     ('/public-money/cra-spending', 'CRA Spending',
      'Interactive map and ledger of Bay County, Florida\'s six Community Redevelopment Agencies: who was paid, where, and for what.', cra_page),

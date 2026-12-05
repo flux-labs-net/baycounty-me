@@ -45,21 +45,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
-  <div class="sc-path">
-    <span class="sc-seg sc-tier">United States</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <span class="sc-seg sc-tier">Florida</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <a class="sc-seg sc-active" href="/">Bay County</a>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <details class="sc-drop">
-      <summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="sc-menu" role="region" aria-label="Cities in Bay County">
-        <div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div>
-        <ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul>
-      </div>
-    </details>
-  </div>
+  <div class="sc-path"><a class="sc-seg sc-tier-link sc-tier" href="/us">United States</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-tier-link" href="/fl">Florida</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-active" href="/">Bay County</a><span class="sc-slash" aria-hidden="true">/</span><details class="sc-drop"><summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><div class="sc-menu" role="region" aria-label="Cities in Bay County"><div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div><ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul></div></details></div>
   <div class="sc-meta">
     <span class="sc-plat">CivicLedger</span>
     <code class="sc-route">/fl/bay</code>
@@ -90,29 +76,9 @@
 <main id="main">
 <style>
 /* Layout: brand header → KPI strip → filters → map + detail rail → CRA profiles → ledger → context. */
-:root{
-  --bg:#EEF3FA; --surface:#FFFFFF; --sunken:#F4F8FC; --ink:#161B24; --muted:#5A6372; --faint:#8A93A1; --line:#DCE4EE;
-  --navy:#1E3A76; --blue:#3F6FB0; --salmon:#E5564A; --amber:#FFB84D;
-  --water:#C9DCEF; --land:#FBFCFD; --landline:#AFC2D8; --city:#EEF1F5; --cityline:#CDD6E1;
-  --c-pc:#3F6FB0; --c-pcb:#E5564A; --c-lh:#D18A1E; --c-cw:#22897C; --c-sf:#7B5FBF; --c-pk:#2F95C4;
-  --good:#1F7A4D; --warn:#A86A00; --none:#8A93A1;
-  --f-display:"Poppins", "Segoe UI", system-ui, sans-serif;
-  --f-body:"Poppins", "Segoe UI", system-ui, sans-serif;
-  --f-data:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  --r:14px;
-}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#0E131B; --surface:#151C27; --sunken:#1B2431; --ink:#E7ECF3; --muted:#A1AABA; --faint:#768092; --line:#263142;
-  --navy:#9DB8EA; --blue:#7FA6DA; --salmon:#FF8C82; --amber:#FFC36B;
-  --water:#0A1522; --land:#1D2733; --landline:#34445A; --city:#243142; --cityline:#3A4A60;
-  --c-pc:#7FA6DA; --c-pcb:#FF8C82; --c-lh:#FFB84D; --c-cw:#4CC2B2; --c-sf:#A891E0; --c-pk:#7CC7E4;
-  --good:#5FD39A; --warn:#FFC36B; --none:#768092; color-scheme:dark }}
-:root[data-theme="dark"]{
-  --bg:#0E131B; --surface:#151C27; --sunken:#1B2431; --ink:#E7ECF3; --muted:#A1AABA; --faint:#768092; --line:#263142;
-  --navy:#9DB8EA; --blue:#7FA6DA; --salmon:#FF8C82; --amber:#FFC36B;
-  --water:#0A1522; --land:#1D2733; --landline:#34445A; --city:#243142; --cityline:#3A4A60;
-  --c-pc:#7FA6DA; --c-pcb:#FF8C82; --c-lh:#FFB84D; --c-cw:#4CC2B2; --c-sf:#A891E0; --c-pk:#7CC7E4;
-  --good:#5FD39A; --warn:#FFC36B; --none:#768092; color-scheme:dark }
+:root{--water:#E6EFF2;--land:#EFEBE1;--landline:#A7A090;--city:#DFDCD3;--cityline:#FCFBF7;--c-pc:#24527A;--c-pcb:#BE4334;--c-lh:#C8841E;--c-cw:#27675C;--c-sf:#6C5B8E;--c-pk:#2D7A8A;--good:#27675C;--warn:#C8841E;--none:#7C8895}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}}
+:root[data-theme="dark"]{--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}
 
 *{box-sizing:border-box}
 
@@ -294,6 +260,19 @@ details.cx ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:
   details.cx a::after{content:" (" attr(href) ")";font-size:6.5pt;word-break:break-all;color:var(--muted)}
   .method{break-inside:avoid}
 }
+
+/* Civic Atlas override for CRA spending dashboard */
+.wrap h1{font-family:var(--f-display);letter-spacing:-.025em;font-weight:700}
+.wrap .kpis{gap:0!important;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.wrap .kpis .kpi{border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:18px 20px!important}
+.wrap .kpis .kpi:last-child{border-right:0!important}
+.wrap .kpis .kpi .l{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.wrap .kpis .kpi .v{font-family:var(--f-data);font-weight:700}
+.wrap .card,.wrap .panel{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(17,34,54,.04)!important}
+.wrap .hd{border-bottom:2px solid var(--ink)!important;padding-bottom:8px!important;margin-bottom:14px!important}
+.wrap .hd h2{font-family:var(--f-display)!important;font-weight:700!important}
+.wrap table thead th{background:var(--sunken)!important;border-bottom:1.5px solid var(--ink)!important;font-size:.7rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}
+@media (max-width:760px){.wrap .kpis .kpi{border-right:0!important;border-bottom:1px solid var(--line)!important}.wrap .kpis .kpi:last-child{border-bottom:0!important}}
 </style>
 
 <div class="wrap">
