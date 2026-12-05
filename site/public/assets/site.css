@@ -72,13 +72,23 @@ a.sc-seg:hover,.sc-seg.sc-pick:hover{background:rgba(255,255,255,.1);color:#fff}
 .sc-menu ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:2px}
 .sc-menu li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:500}
 .sc-menu li a:hover,.sc-menu li a[aria-current="page"]{background:var(--sunken);color:var(--accent-ink)}
-.sc-menu li code{font:500 .72rem var(--f-data);color:var(--muted)}
+.sc-menu li span{white-space:nowrap}
+.sc-menu li code{font:500 .72rem var(--f-data);color:var(--muted);white-space:nowrap}
 .sc-meta{display:flex;align-items:center;gap:10px;flex:none}
 .sc-plat{font-weight:600;color:#fff;opacity:.85;letter-spacing:-.01em}
 .sc-route{font:500 .72rem var(--f-data);color:var(--scope-ink);background:rgba(255,255,255,.08);padding:3px 9px;border-radius:6px;border:1px solid rgba(255,255,255,.1)}
 @media (max-width:720px){
   .sc-tier,.sc-tier + .sc-slash,.sc-meta{display:none}
-  .sc-menu{left:auto;right:0;min-width:260px}
+  /* Phones: the menu spans the bar (not the button), so it never runs off either edge; route paths are hidden. */
+  .scope-bar-in{position:relative}
+  .sc-drop{position:static}
+  .sc-menu{left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));top:calc(100% - 2px);min-width:0;
+    max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}
+  .sc-menu-hd{gap:12px}
+  .sc-menu-hd span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sc-menu-hd a{flex:none}
+  .sc-menu li a{min-height:44px;font-size:.95rem}
+  .sc-menu li code{display:none}
 }
 .site-head{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.3) blur(10px);-webkit-backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line)}
 .site-head-in{max-width:1360px;margin:0 auto;display:flex;align-items:center;gap:16px;height:64px;
@@ -756,7 +766,7 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
   table.stk thead{display:block}
   table.stk thead tr{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
   table.stk thead tr:not(:last-child){display:none}
-  table.stk thead th{display:inline-flex;border:0 !important;padding:4px 10px !important;border-radius:999px;background:var(--sunken);font-size:.72rem;white-space:nowrap}
+  table.stk thead th{display:inline-flex;border:0 !important;padding:4px 10px !important;border-radius:999px;background:var(--sunken);font-size:.72rem;white-space:normal;max-width:100%;text-align:left}
   table.stk thead th:empty{display:none}
   table.stk tbody,table.stk tfoot{display:block}
   table.stk tr{display:block;padding:10px 12px;border-bottom:1px solid var(--line)}
@@ -1071,6 +1081,8 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
 .h-at-mhint{color:var(--muted)}
 .h-at-mft a{font-family:var(--f-data);font-weight:600;color:var(--accent-ink);text-decoration:none}
 .h-at-mft a:hover{text-decoration:underline;text-underline-offset:3px}
+.h-at-rname{display:none}
+@media (max-width:720px){.h-at-mft a{font-family:inherit;text-align:right}.h-at-route{display:none}.h-at-rname{display:inline}}
 
 /* Today strip: crisp hairline columns */
 .h-atlas > .h-at-today{margin-top:0;padding-bottom:44px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
