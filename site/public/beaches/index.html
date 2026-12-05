@@ -45,21 +45,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
-  <div class="sc-path">
-    <span class="sc-seg sc-tier">United States</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <span class="sc-seg sc-tier">Florida</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <a class="sc-seg sc-active" href="/">Bay County</a>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <details class="sc-drop">
-      <summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="sc-menu" role="region" aria-label="Cities in Bay County">
-        <div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div>
-        <ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul>
-      </div>
-    </details>
-  </div>
+  <div class="sc-path"><a class="sc-seg sc-tier-link sc-tier" href="/us">United States</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-tier-link" href="/fl">Florida</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-active" href="/">Bay County</a><span class="sc-slash" aria-hidden="true">/</span><details class="sc-drop"><summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><div class="sc-menu" role="region" aria-label="Cities in Bay County"><div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div><ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul></div></details></div>
   <div class="sc-meta">
     <span class="sc-plat">CivicLedger</span>
     <code class="sc-route">/fl/bay</code>
@@ -90,73 +76,74 @@
 <main id="main">
 <style>
 .od-today{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2fr);gap:14px}
-.od-flag{display:flex;gap:18px;align-items:center;padding:22px;border-radius:24px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0}
+.od-flag{display:flex;gap:18px;align-items:center;padding:22px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
 .od-pole{flex:none;width:64px;height:84px;position:relative}
 .od-pole::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:4px;border-radius:2px;background:var(--muted);opacity:.6}
 .od-pole i{position:absolute;left:10px;top:4px;width:50px;height:34px;border-radius:2px 6px 6px 2px;background:var(--fl,#999);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .od-pole i + i{top:42px}
-.od-flag b{display:block;font:700 1.6rem/1.1 var(--f-display);letter-spacing:-.02em}
+.od-flag b{display:block;font:700 1.65rem/1.1 var(--f-display);letter-spacing:-.02em}
 .od-flag small{display:block;color:var(--muted);font-size:.84rem;margin-top:4px;line-height:1.4}
 .od-flag .od-what{font-size:.95rem;font-weight:600;margin-top:2px}
-.od-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
-.od-facts div{padding:14px 16px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0}
-.od-facts dt{font-size:.78rem;color:var(--muted)}
-.od-facts dd{margin:4px 0 0;font:600 1.15rem var(--f-body);overflow-wrap:anywhere}
-.od-risk-High{color:#D84315}.od-risk-Moderate{color:#B7791F}.od-risk-Low{color:#2E7D32}
-:root[data-theme="dark"] .od-risk-Moderate{color:#F2C230}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .od-risk-Moderate{color:#F2C230}}
+.od-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:0;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.od-facts div{padding:16px 18px;background:var(--surface);min-width:0;display:flex;flex-direction:column;justify-content:center}
+.od-facts dt{font:600 .7rem/1.3 var(--f-data);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.od-facts dd{margin:6px 0 0;font:700 1.24rem/1.2 var(--f-display);letter-spacing:-.01em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.od-risk-High{color:var(--salmon)}.od-risk-Moderate{color:#9a6700}.od-risk-Low{color:var(--teal)}
+:root[data-theme="dark"] .od-risk-Moderate{color:#e3b341}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .od-risk-Moderate{color:#e3b341}}
 .od-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
-.od-day{padding:14px 16px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0}
-.od-day b{display:block;font-size:.92rem}
+.od-day{padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
+.od-day b{display:block;font:700 .98rem/1.25 var(--f-display)}
 .od-day span{display:block;font-size:.84rem;margin-top:4px}
 .od-day small{display:block;font-size:.8rem;color:var(--muted);margin-top:4px;line-height:1.4}
-.od-alert{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:color-mix(in srgb,#E53935 10%,var(--surface));border:1px solid color-mix(in srgb,#E53935 40%,transparent)}
+.od-alert{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--tint-salmon);border:1px solid color-mix(in srgb,var(--salmon) 40%,var(--line))}
 .od-legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.od-leg{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow)}
+.od-leg{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04)}
 .od-leg i{flex:none;width:28px;height:20px;border-radius:2px 5px 5px 2px;background:var(--fl);margin-top:2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .od-leg i.dbl{box-shadow:6px 0 0 -0px var(--fl);width:22px;margin-right:6px}
 .od-leg b{display:block;font-size:.9rem}
 .od-leg small{display:block;font-size:.8rem;color:var(--muted);margin-top:2px;line-height:1.4}
 .od-sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
-.od-site{padding:14px 16px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0;display:flex;flex-direction:column;gap:6px}
-.od-site b{font-size:.94rem}
+.od-site{padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0;display:flex;flex-direction:column;gap:6px}
+.od-site b{font:700 .98rem/1.25 var(--f-display)}
 .od-site small{font-size:.8rem;color:var(--muted)}
 .od-dots{display:flex;gap:3px;flex-wrap:wrap}
 .od-dots i{width:10px;height:10px;border-radius:50%;background:var(--sunken)}
-.od-dots i.good,.od-pill.good{background:#2E9E5B}.od-dots i.mod,.od-pill.mod{background:#E0A526}.od-dots i.poor,.od-pill.poor{background:#D84315}
-.od-pill{display:inline-block;font-size:.74rem;font-weight:600;padding:2px 9px;border-radius:999px;color:#fff;background:var(--muted)}
+.od-dots i.good,.od-pill.good{background:var(--teal)}.od-dots i.mod,.od-pill.mod{background:#E0A526}.od-dots i.poor,.od-pill.poor{background:var(--salmon)}
+.od-pill{display:inline-block;font:600 .7rem var(--f-data);text-transform:uppercase;letter-spacing:.04em;padding:2px 9px;border-radius:999px;color:#fff;background:var(--muted)}
 .od-pill.mod{color:#2a1d00}
-.od-map{height:440px;border-radius:24px;box-shadow:var(--ui-shadow);overflow:hidden;background:var(--sunken);z-index:0}
+.od-map{height:440px;border-radius:16px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);overflow:hidden;background:var(--sunken);z-index:0}
 :root[data-theme="dark"] .od-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .od-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9)}}
 .od-map .leaflet-popup-content{font:.85rem/1.45 var(--f-body);margin:10px 12px}
 .od-map .leaflet-popup-content b{display:block;font-size:.92rem}
 .od-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-.od-ctl input[type=search]{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 16px;font:inherit;min-width:220px;flex:1 1 220px;max-width:360px}
+.od-ctl input[type=search]{min-height:42px;border-radius:12px;border:1.5px solid var(--ink);background:var(--surface);color:var(--ink);padding:0 14px;font:inherit;min-width:220px;flex:1 1 220px;max-width:360px;transition:border-color .14s,box-shadow .14s}
+.od-ctl input[type=search]:focus{outline:0;border-color:var(--salmon);box-shadow:0 0 0 3px var(--tint-salmon)}
 .od-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.82rem;color:var(--muted)}
 .od-key span{display:inline-flex;align-items:center;gap:6px}
 .od-key i{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
 .od-tags{display:flex;flex-wrap:wrap;gap:4px}
-.od-tags span{font-size:.72rem;padding:2px 8px;border-radius:999px;background:var(--sunken);color:var(--ink);white-space:nowrap}
+.od-tags span{font:500 .72rem var(--f-data);padding:2px 8px;border-radius:999px;background:var(--sunken);color:var(--ink);white-space:nowrap}
 .od-tbl td,.od-tbl th{vertical-align:top}
 .od-tbl td.n,.od-tbl th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .od-tbl tr[hidden]{display:none!important}
 .od .od-morebtn{width:auto;border:0;cursor:pointer;font-family:inherit}
 .od .od-morebtn[hidden]{display:none}
 .od-parks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-.od-park{display:flex;flex-direction:column;border-radius:20px;background:var(--surface);box-shadow:var(--ui-shadow);overflow:hidden;min-width:0}
+.od-park{display:flex;flex-direction:column;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);overflow:hidden;min-width:0}
 .od-park[hidden]{display:none}
 .od-park img{width:100%;height:132px;object-fit:cover;display:block;background:var(--sunken)}
 .od-park > div{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.od-park b{font-size:.96rem}
+.od-park b{font:700 1.02rem/1.25 var(--f-display);letter-spacing:-.01em}
 .od-park small{font-size:.8rem;color:var(--muted);line-height:1.4}
 .od-park .od-go{margin-top:auto;font-size:.84rem}
 .od-rec{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
-.od-rec div{padding:14px 16px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow)}
-.od-rec b{display:block;font-size:.92rem}
+.od-rec div{padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.od-rec b{display:block;font:700 .98rem/1.25 var(--f-display)}
 .od-rec a{font-size:.85rem}
 @media (max-width:860px){.od-today{grid-template-columns:1fr}.od-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.od-map{height:340px;border-radius:18px}.od-flag{padding:18px}.od-flag b{font-size:1.35rem}}
+@media (max-width:760px){.od-map{height:340px;border-radius:14px}.od-flag{padding:18px}.od-flag b{font-size:1.35rem}}
 </style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
 <div class="page tax ui od">
   <header class="tx-top ui-hero"><div class="ui-id"><span class="ui-badge t-teal"><span class="ico i-waves" aria-hidden="true"></span></span><div class="ui-hd"><div class="tx-brand"><span class="eyebrow ui-kick k-teal"><span class="ico i-home" aria-hidden="true"></span>Living here</span><h1>Beaches</h1>

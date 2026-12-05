@@ -45,21 +45,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
-  <div class="sc-path">
-    <span class="sc-seg sc-tier">United States</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <span class="sc-seg sc-tier">Florida</span>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <a class="sc-seg sc-active" href="/">Bay County</a>
-    <span class="sc-slash" aria-hidden="true">/</span>
-    <details class="sc-drop">
-      <summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="sc-menu" role="region" aria-label="Cities in Bay County">
-        <div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div>
-        <ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul>
-      </div>
-    </details>
-  </div>
+  <div class="sc-path"><a class="sc-seg sc-tier-link sc-tier" href="/us">United States</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-tier-link" href="/fl">Florida</a><span class="sc-slash" aria-hidden="true">/</span><a class="sc-seg sc-active" href="/">Bay County</a><span class="sc-slash" aria-hidden="true">/</span><details class="sc-drop"><summary class="sc-seg sc-pick">Choose a city<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary><div class="sc-menu" role="region" aria-label="Cities in Bay County"><div class="sc-menu-hd"><span>Bay County · 7 cities</span><a href="/governments">All 9 govs →</a></div><ul><li><a href="/governments/panama-city"><span>Panama City</span><code>/fl/bay/panama-city</code></a></li><li><a href="/governments/panama-city-beach"><span>Panama City Beach</span><code>/fl/bay/panama-city-beach</code></a></li><li><a href="/governments/lynn-haven"><span>Lynn Haven</span><code>/fl/bay/lynn-haven</code></a></li><li><a href="/governments/callaway"><span>Callaway</span><code>/fl/bay/callaway</code></a></li><li><a href="/governments/springfield"><span>Springfield</span><code>/fl/bay/springfield</code></a></li><li><a href="/governments/parker"><span>Parker</span><code>/fl/bay/parker</code></a></li><li><a href="/governments/mexico-beach"><span>Mexico Beach</span><code>/fl/bay/mexico-beach</code></a></li></ul></div></details></div>
   <div class="sc-meta">
     <span class="sc-plat">CivicLedger</span>
     <code class="sc-route">/fl/bay</code>
@@ -91,49 +77,49 @@
 <style>
 .gr-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 12px}
 .gr-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
-.gr-map{background:var(--surface);border-radius:24px;box-shadow:var(--ui-shadow);padding:10px;position:sticky;top:76px}
-.gr-map svg{display:block;width:100%;height:auto}
-.gr-map .land{fill:var(--sunken)}
+.gr-map{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(17,34,54,.04);padding:12px;position:sticky;top:76px}
+.gr-map svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--map-water,var(--sunken))}
+.gr-map .land{fill:var(--map-land,var(--surface))}
 .gr-map .cty{fill:none;stroke:var(--line);stroke-width:1.2}
-.gr-map .city{fill:color-mix(in srgb,var(--blue) 7%,transparent);stroke:color-mix(in srgb,var(--blue) 35%,transparent);stroke-width:.6}
+.gr-map .city{fill:color-mix(in srgb,var(--teal) 10%,transparent);stroke:color-mix(in srgb,var(--teal) 45%,transparent);stroke-width:.7}
 .gr-map .lbl{font:600 9px var(--f-body);fill:var(--ink);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--surface);stroke-width:3px;stroke-linejoin:round;opacity:.85}
 .gr-map circle{stroke:var(--surface);stroke-width:1.5;cursor:pointer}
 .gr-map a:focus-visible circle,.gr-map circle:hover{stroke:var(--ink);stroke-width:2}
 .gr-map [hidden]{display:none}
-.gr-leg{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:6px 4px 2px;padding:0;font-size:.8rem;color:var(--muted)}
+.gr-leg{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:8px 4px 2px;padding:0;font-size:.8rem;color:var(--muted)}
 .gr-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .gr-list{display:flex;flex-direction:column;gap:10px;min-width:0}
-.gr-card{padding:14px 16px;border-radius:18px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0;scroll-margin-top:90px}
-.gr-card:target{outline:2px solid var(--blue);outline-offset:2px}
+.gr-card{padding:16px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0;scroll-margin-top:90px}
+.gr-card:target{outline:2px solid var(--salmon);outline-offset:2px}
 .gr-card[hidden]{display:none}
-.gr-card h3{font-size:1rem;font-weight:600;margin:0;overflow-wrap:anywhere}
-.gr-card p{margin:4px 0 0;font-size:.88rem;line-height:1.45}
+.gr-card h3{font:700 1.05rem/1.3 var(--f-display);letter-spacing:-.01em;margin:0;overflow-wrap:anywhere}
+.gr-card p{margin:5px 0 0;font-size:.88rem;line-height:1.48}
 .gr-card .gr-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:.8rem;color:var(--muted)}
-.gr-card .gr-meta b{color:var(--ink);font-weight:600}
-.gr-pill{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 9px;border-radius:999px;margin-right:6px;vertical-align:1px;background:var(--sunken);color:var(--muted)}
+.gr-card .gr-meta b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.gr-pill{display:inline-block;font:600 .7rem var(--f-data);padding:2px 9px;border-radius:999px;margin-right:6px;vertical-align:1px;background:var(--sunken);color:var(--muted)}
 .gr-pill.s-review{background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--ink)}
-.gr-pill.s-ok{background:color-mix(in srgb,var(--teal) 16%,transparent);color:var(--teal)}
-.gr-pill.s-go{background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue)}
+.gr-pill.s-ok{background:var(--tint-teal);color:var(--teal)}
+.gr-pill.s-go{background:var(--tint-salmon);color:var(--accent-ink)}
 .gr-more{width:auto;border:0;cursor:pointer;font-family:inherit;align-self:flex-start}
 .gr-more[hidden]{display:none}
 .gr-bars{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;align-items:end;height:220px;padding:12px 4px 0;border-bottom:1px solid var(--line)}
 .gr-bar{display:flex;flex-direction:column-reverse;gap:2px;height:100%;justify-content:flex-start;position:relative}
 .gr-bar span{display:block;border-radius:0}
 .gr-bar span:last-child{border-radius:4px 4px 0 0}
-.gr-bar .sf{background:var(--blue)}
-.gr-bar .mf{background:var(--teal)}
+.gr-bar .sf{background:var(--teal)}
+.gr-bar .mf{background:var(--salmon)}
 .gr-bar.ytd .sf,.gr-bar.ytd .mf{opacity:.55}
-.gr-bar b{position:absolute;left:0;right:0;text-align:center;font:600 .74rem var(--f-body);color:var(--muted);font-variant-numeric:tabular-nums}
+.gr-bar b{position:absolute;left:0;right:0;text-align:center;font:600 .72rem var(--f-data);color:var(--muted);font-variant-numeric:tabular-nums}
 .gr-bar:hover span{filter:brightness(1.08)}
-.gr-yrs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;padding:6px 4px 0;font-size:.74rem;color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+.gr-yrs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;padding:6px 4px 0;font:500 .72rem var(--f-data);color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
 .gr-tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--surface);font-size:.8rem;line-height:1.4;padding:8px 10px;border-radius:10px;max-width:260px}
 .gr-tip[hidden]{display:none}
 .gr-tbl td.n,.gr-tbl th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gr-tbl td{vertical-align:top}
 .gr-prog{height:6px;border-radius:999px;background:var(--sunken);overflow:hidden;margin-top:8px}
-.gr-prog span{display:block;height:100%;background:var(--blue);border-radius:999px}
+.gr-prog span{display:block;height:100%;background:var(--teal);border-radius:999px}
 .gr-phases{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.gr-phases span{font-size:.76rem;padding:3px 9px;border-radius:999px;background:var(--sunken)}
+.gr-phases span{font:500 .74rem var(--f-data);padding:3px 9px;border-radius:999px;background:var(--sunken)}
 .gr-phases span b{font-weight:600}
 @media (max-width:860px){.gr-wrap{grid-template-columns:1fr}.gr-map{position:static}.gr-bars{height:170px}.gr-bar b{font-size:.66rem}.gr-yrs{font-size:.66rem}}
 </style>

@@ -759,8 +759,8 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
 .ev-list .ev-row:first-child{border-top:0;padding-top:2px}
 .ev-t{font:600 .84rem var(--f-data);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ev-b{display:flex;flex-direction:column;min-width:0}
-.ev-b a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.93rem;overflow-wrap:anywhere}
-.ev-b a:hover{color:var(--blue);text-decoration:underline}
+.ev-b a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.94rem;overflow-wrap:anywhere}
+.ev-b a:hover{color:var(--salmon);text-decoration:underline}
 .ev-b small{color:var(--muted);font-size:.8rem;line-height:1.4}
 .ev-c{font-size:.7rem;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap;align-self:center}
 .ev-c.t-salmon{background:var(--tint-salmon);color:var(--accent-ink)}
@@ -791,11 +791,12 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
 .he-src{font-size:.8rem;color:var(--muted);margin:14px 2px 0}
 .ev-ctl{display:flex;flex-direction:column;gap:10px;margin-bottom:18px}
 .ev-tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
-.ev-tools input[type=search]{flex:1 1 260px;max-width:420px;min-height:42px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}
+.ev-tools input[type=search]{flex:1 1 260px;max-width:420px;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;transition:border-color .14s,box-shadow .14s}
+.ev-tools input[type=search]:focus{outline:0;border-color:var(--salmon);box-shadow:0 0 0 3px var(--tint-salmon)}
 .ev-one{display:flex;gap:8px;align-items:center;font-size:.88rem;color:var(--muted)}
-.ev-day{margin-bottom:18px;padding:16px 20px;border-radius:20px;background:var(--surface);box-shadow:var(--ui-shadow)}
-.ev-day h3{display:flex;justify-content:space-between;align-items:baseline;font-size:1rem;font-weight:600;margin:0 0 8px}
-.ev-day h3 span{font-size:.8rem;color:var(--muted);font-weight:500}
+.ev-day{margin-bottom:18px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.ev-day h3{display:flex;justify-content:space-between;align-items:baseline;font:700 1.12rem/1.25 var(--f-display);letter-spacing:-.015em;margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.ev-day h3 span{font:600 .74rem var(--f-data);color:var(--muted);letter-spacing:.04em}
 .ev .ev-morebtn{width:auto;border:0;cursor:pointer;font-family:inherit}
 .ev .ev-morebtn[hidden]{display:none}
 .ev-srcs{columns:2;font-size:.9rem}
@@ -1119,3 +1120,50 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
   .h-atlas .h-today .h-td{flex-direction:column;gap:8px;padding:15px}
   .h-at-brow{grid-template-columns:minmax(95px,125px) minmax(0,1fr) 64px;gap:8px}
 }
+
+/* Phase 2: /state/county/city statewide page (/fl) & zoomed city tier panel */
+.sc-seg.sc-tier-link{color:var(--scope-ink);opacity:.86}
+.sc-seg.sc-tier-link:hover{opacity:1}
+.h-at-chip.is-primary{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.at-fl-lines line{stroke:var(--map-stroke);stroke-width:.6;stroke-opacity:.5}
+.at-sea{font:600 9.5px/1 var(--f-body);letter-spacing:2.4px;fill:var(--ink);fill-opacity:.36}
+.at-sib{fill:var(--bar);fill-opacity:.45;stroke:var(--surface);stroke-width:.8}
+.st-cols{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.st-list .h-at-lrow{align-items:center}
+.st-list .h-at-lrow strong{font:600 .98rem/1.3 var(--f-body);color:var(--ink)}
+.st-list .h-at-lrow.is-alert strong{color:var(--accent-ink)}
+.st-list .h-at-lrow b{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font:700 1.05rem/1.1 var(--f-data);white-space:nowrap}
+.st-list .h-at-lrow b i{font:500 .72rem/1.2 var(--f-data);font-style:normal;color:var(--muted)}
+.st-list .h-at-lrow.is-alert b i{color:var(--accent-ink)}
+.st-page .h-at-sechd code,.st-page .h-at-sub code{font:500 .85em var(--f-data);background:var(--sunken);padding:1px 6px;border-radius:5px}
+
+/* City tier overlapping tax-stack + zoomed municipal GIS panel on /governments/<city> */
+.ct-band{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow);align-items:start}
+.ct-stack{display:flex;flex-direction:column;gap:12px;min-width:0}
+.ct-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ct-hd h2{font:700 clamp(1.3rem,2.2vw,1.65rem)/1.18 var(--f-display);margin:2px 0 0;color:var(--ink)}
+.ct-mills{font:600 .78rem var(--f-data);color:var(--muted);background:var(--sunken);padding:4px 10px;border-radius:6px;white-space:nowrap}
+.ct-lede{margin:0;font-size:.9rem;color:var(--muted);line-height:1.5}
+.ct-bar{display:flex;gap:2px;height:18px;border-radius:7px;overflow:hidden;background:var(--sunken)}
+.ct-seg{display:block;height:100%}
+.ct-seg.is-school,.ct-dot.is-school{background:var(--navy)}
+.ct-seg.is-county,.ct-dot.is-county{background:var(--teal)}
+.ct-seg.is-city,.ct-dot.is-city{background:var(--salmon)}
+.ct-seg.is-other,.ct-dot.is-other{background:var(--gold)}
+.ct-rows{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ct-row{display:flex;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line);font-size:.88rem;background:var(--surface)}
+.ct-row:first-child{border-top:0}
+.ct-row.is-city{background:var(--tint-salmon)}
+.ct-dot{width:10px;height:10px;border-radius:3px;flex:none}
+.ct-name{flex:1;min-width:0;color:var(--ink)}
+.ct-name small{color:var(--muted);font-weight:400}
+.ct-row.is-city .ct-name b,.ct-row.is-city .ct-amt{color:var(--accent-ink)}
+.ct-amt{font:600 .86rem var(--f-data);color:var(--ink);white-space:nowrap}
+.ct-amt small{font-weight:400;color:var(--muted)}
+.ct-map{display:flex;flex-direction:column;gap:10px;min-width:0}
+.ct-mhd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ct-mhd code{font:600 .74rem var(--f-data);color:var(--accent-ink);background:var(--tint-salmon);padding:3px 8px;border-radius:6px}
+.ct-mft{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted)}
+.ct-mft a{font-weight:600;text-decoration:none}
+.ct-mft a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:960px){.ct-band{grid-template-columns:minmax(0,1fr);padding:18px}}

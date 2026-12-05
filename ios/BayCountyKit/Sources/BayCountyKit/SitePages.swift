@@ -15,6 +15,8 @@ public enum SitePages {
 
     public static let pages: [String: Coverage] = [
         "/": .native("Home"),
+        "/us": .dataset("places-directory"),
+        "/fl": .dataset("places-directory"),
         "/my-address": .native("My Address"),
         "/account": .native("My home: sign in with an emailed code, saved home, near-my-home feed from /api/v1/nearby and settings"),
         "/public-money/cra-spending": .native("CRA Spending"),

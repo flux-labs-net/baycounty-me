@@ -2311,3 +2311,5 @@ from planning_boards import DATASETS as _PLANNING  # noqa: E402  planning and zo
 DATASETS += _PLANNING
 from amendment3_data import DATASETS as _AMENDMENT3  # noqa: E402  Amendment 3 (2026) schedule, budget estimate, timeline (site/amendment3_data.py)
 DATASETS += _AMENDMENT3
+from places_page import DATASETS as _PLACES  # noqa: E402  federated /state/county/city places directory (site/places_page.py)
+DATASETS += _PLACES
