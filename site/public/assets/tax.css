@@ -337,11 +337,11 @@ a.src:hover{color:var(--blue)}
 .gov-card .tx-table{min-width:0}
 
 .votes-row{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0}
-.vchip{font-size:.76rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-.vchip.v-no{color:#A86A00;border-color:color-mix(in srgb,#A86A00 45%,transparent);font-weight:500}
-.vchip.v-yes{color:var(--ink)}
-:root[data-theme="dark"] .vchip.v-no{color:#F2C94C}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .vchip.v-no{color:#F2C94C}}
+.vchip{font-size:.76rem;padding:3px 9px;border-radius:7px;border:1px solid var(--line);background:var(--sunken);color:var(--muted)}
+.vchip.v-no{color:var(--salmon);background:var(--tint-salmon);border-color:color-mix(in srgb,var(--salmon) 35%,var(--line));font-weight:600}
+.vchip.v-yes{color:var(--teal);background:var(--tint-teal);border-color:color-mix(in srgb,var(--teal) 28%,var(--line))}
+.fd.vt{border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px rgba(17,34,54,.04)}
+.fd.vt .vt-h{font-family:var(--f-display);font-size:1.15rem;font-weight:700;line-height:1.25}
 
 .tx-sec > *, .tx-sec details{min-width:0;max-width:100%}
 /* Who runs Bay County: officer cards, roster lists */

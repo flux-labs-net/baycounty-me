@@ -659,7 +659,34 @@ def cra_page():
                   '<div class="stamp"><button type="button" id="pdf" class="pdf-btn"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button><span>Data updated Oct 20, 2026<br>Six CRAs · 11 districts</span></div>')
     from city_filter import city_bar as _city_bar, CRA_CODE as _CRA_CODE
     t = t.replace('</header>\n\n  <div class="kpis" id="kpis"></div>', '</header>\n' + _city_bar(list(_CRA_CODE), legacy='cra cras', label='City', all_label='All six CRAs') + '\n  <p class="print-meta" id="printMeta"></p>\n\n  <div class="kpis" id="kpis"></div>', 1)
-    t = t.replace('</style>', PRINT_CSS + '</style>', 1)
+    t = re.sub(r':root\{.*?:root\[data-theme="dark"\]\{[^}]*\}', (
+        ':root{--water:#E6EFF2;--land:#EFEBE1;--landline:#A7A090;--city:#DFDCD3;--cityline:#FCFBF7;'
+        '--c-pc:#24527A;--c-pcb:#BE4334;--c-lh:#C8841E;--c-cw:#27675C;--c-sf:#6C5B8E;--c-pk:#2D7A8A;'
+        '--good:#27675C;--warn:#C8841E;--none:#7C8895}\n'
+        '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}}\n'
+        ':root[data-theme="dark"]{'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}'
+    ), t, count=1, flags=re.S)
+    cra_atlas_css = (
+        '\n/* Civic Atlas override for CRA spending dashboard */\n'
+        '.wrap h1{font-family:var(--f-display);letter-spacing:-.025em;font-weight:700}\n'
+        '.wrap .kpis{gap:0!important;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}\n'
+        '.wrap .kpis .kpi{border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:18px 20px!important}\n'
+        '.wrap .kpis .kpi:last-child{border-right:0!important}\n'
+        '.wrap .kpis .kpi .l{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}\n'
+        '.wrap .kpis .kpi .v{font-family:var(--f-data);font-weight:700}\n'
+        '.wrap .card,.wrap .panel{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(17,34,54,.04)!important}\n'
+        '.wrap .hd{border-bottom:2px solid var(--ink)!important;padding-bottom:8px!important;margin-bottom:14px!important}\n'
+        '.wrap .hd h2{font-family:var(--f-display)!important;font-weight:700!important}\n'
+        '.wrap table thead th{background:var(--sunken)!important;border-bottom:1.5px solid var(--ink)!important;font-size:.7rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}\n'
+        '@media (max-width:760px){.wrap .kpis .kpi{border-right:0!important;border-bottom:1px solid var(--line)!important}.wrap .kpis .kpi:last-child{border-bottom:0!important}}\n'
+    )
+    t = t.replace('</style>', PRINT_CSS + cra_atlas_css + '</style>', 1)
     t = t.replace('<p class="print-meta" id="printMeta"></p>', '<p class="print-meta" id="printMeta"></p>' + CRA_EXPLAINER, 1)
     t = t.replace('<p class="lede">Every Community Redevelopment Agency in Bay County', '<p class="lede">Every ' + term('cra', 'Community Redevelopment Agency') + ' in Bay County', 1)
     t = t.replace('>Tax increment revenue by fiscal year, each on its own scale.', '>' + term('tif', 'Tax increment') + ' revenue by ' + term('fiscal-year', 'fiscal year') + ', each on its own scale.', 1)
