@@ -2232,8 +2232,10 @@ Sources, method and corrections
 - [Bay County public records, mapped](https://baycounty.me/): Maps, money and public records for Bay County, Florida, with a source on every figure.
 - [Ask BayCounty.me](https://baycounty.me/ask): Ask a question in your own words about Bay County budgets, taxes, votes, contracts, meetings or officials, and get an answer from the public records on BayCounty.me, with links to each source.
 - [IRONMAN Florida race week: road closures and where to watch](https://baycounty.me/events/ironman-florida): IRONMAN Florida in Panama City Beach, Saturday, November 7, 2026: a live map of every road closure, hour by hour through race week, the race schedule, the swim, bike and run course, where to watch and how to get around.
+- [Florida public records by county](https://baycounty.me/fl): Explore indexed Florida counties and municipalities, property tax ranges, budgets, debt and statewide public data sources.
 - [Privacy](https://baycounty.me/privacy): What BayCounty.me and its iPhone and Android apps collect: no ads, no tracking, and optional accounts for your home and for the realtor console.
 - [Search](https://baycounty.me/search): Search every page, glossary term and public-money record on BayCounty.me.
+- [United States public records by state and county](https://baycounty.me/us): Federated civic ledger organized by /state/county/city: indexed states, counties, local governments, open datasets and national public sources.
 
 ## Datasets
 
@@ -2913,6 +2915,11 @@ CSV: https://baycounty.me/downloads/amendment-3-budget-impact.csv · JSON: https
 Dates for Amendment 3, from the Legislature putting it on the ballot through the vote (with the statewide and Bay County results), the date it takes effect, the first tax bills it lowers and the later steps in 2028 to 2030. status is done or upcoming as of the site's last build.
 Rows: 13. Columns: date, when, event, detail, status, source_url, gov_id
 CSV: https://baycounty.me/downloads/amendment-3-timeline.csv · JSON: https://baycounty.me/downloads/amendment-3-timeline.json
+
+### Places directory (places-directory)
+Indexed national, state, county and municipal places in the federated /state/county/city hierarchy, with canonical scope paths, local URLs, millage ranges, adopted budgets, debt and latest audit finding counts.
+Rows: 10. Columns: place_id, tier, state_code, state_name, state_slug, county_slug, city_slug, name, short_name, scope_path, local_href, status, governments_count, millage_min, millage_max, budget_total, debt_total, audit_findings, source_url, gov_id
+CSV: https://baycounty.me/downloads/places-directory.csv · JSON: https://baycounty.me/downloads/places-directory.json
 
 ### Upcoming meetings (meetings)
 Scheduled and expected meetings for every board.

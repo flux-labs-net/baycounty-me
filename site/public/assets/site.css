@@ -1158,6 +1158,53 @@ select:not([multiple]):not([size])::-ms-expand{display:none}
   .h-at-brow{grid-template-columns:minmax(95px,125px) minmax(0,1fr) 64px;gap:8px}
 }
 
+/* Phase 2: /state/county/city statewide page (/fl) & zoomed city tier panel */
+.sc-seg.sc-tier-link{color:var(--scope-ink);opacity:.86}
+.sc-seg.sc-tier-link:hover{opacity:1}
+.h-at-chip.is-primary{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.at-fl-lines line{stroke:var(--map-stroke);stroke-width:.6;stroke-opacity:.5}
+.at-sea{font:600 9.5px/1 var(--f-body);letter-spacing:2.4px;fill:var(--ink);fill-opacity:.36}
+.at-sib{fill:var(--bar);fill-opacity:.45;stroke:var(--surface);stroke-width:.8}
+.st-cols{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.st-list .h-at-lrow{align-items:center}
+.st-list .h-at-lrow strong{font:600 .98rem/1.3 var(--f-body);color:var(--ink)}
+.st-list .h-at-lrow.is-alert strong{color:var(--accent-ink)}
+.st-list .h-at-lrow b{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font:700 1.05rem/1.1 var(--f-data);white-space:nowrap}
+.st-list .h-at-lrow b i{font:500 .72rem/1.2 var(--f-data);font-style:normal;color:var(--muted)}
+.st-list .h-at-lrow.is-alert b i{color:var(--accent-ink)}
+.st-page .h-at-sechd code,.st-page .h-at-sub code{font:500 .85em var(--f-data);background:var(--sunken);padding:1px 6px;border-radius:5px}
+
+/* City tier overlapping tax-stack + zoomed municipal GIS panel on /governments/<city> */
+.ct-band{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow);align-items:start}
+.ct-stack{display:flex;flex-direction:column;gap:12px;min-width:0}
+.ct-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ct-hd h2{font:700 clamp(1.3rem,2.2vw,1.65rem)/1.18 var(--f-display);margin:2px 0 0;color:var(--ink)}
+.ct-mills{font:600 .78rem var(--f-data);color:var(--muted);background:var(--sunken);padding:4px 10px;border-radius:6px;white-space:nowrap}
+.ct-lede{margin:0;font-size:.9rem;color:var(--muted);line-height:1.5}
+.ct-bar{display:flex;gap:2px;height:18px;border-radius:7px;overflow:hidden;background:var(--sunken)}
+.ct-seg{display:block;height:100%}
+.ct-seg.is-school,.ct-dot.is-school{background:var(--navy)}
+.ct-seg.is-county,.ct-dot.is-county{background:var(--teal)}
+.ct-seg.is-city,.ct-dot.is-city{background:var(--salmon)}
+.ct-seg.is-other,.ct-dot.is-other{background:var(--gold)}
+.ct-rows{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ct-row{display:flex;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line);font-size:.88rem;background:var(--surface)}
+.ct-row:first-child{border-top:0}
+.ct-row.is-city{background:var(--tint-salmon)}
+.ct-dot{width:10px;height:10px;border-radius:3px;flex:none}
+.ct-name{flex:1;min-width:0;color:var(--ink)}
+.ct-name small{color:var(--muted);font-weight:400}
+.ct-row.is-city .ct-name b,.ct-row.is-city .ct-amt{color:var(--accent-ink)}
+.ct-amt{font:600 .86rem var(--f-data);color:var(--ink);white-space:nowrap}
+.ct-amt small{font-weight:400;color:var(--muted)}
+.ct-map{display:flex;flex-direction:column;gap:10px;min-width:0}
+.ct-mhd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ct-mhd code{font:600 .74rem var(--f-data);color:var(--accent-ink);background:var(--tint-salmon);padding:3px 8px;border-radius:6px}
+.ct-mft{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted)}
+.ct-mft a{font-weight:600;text-decoration:none}
+.ct-mft a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:960px){.ct-band{grid-template-columns:minmax(0,1fr);padding:18px}}
+
 /* Shared page pieces (first built for the government pages): header with the picker card, section tiles, icon stat cards,
    people and meeting cards. Built by site/ui.py; ui.enhance() gives every page that uses the standard page header these pieces.
    Icons are CSS masks (.ico.i-<name>) so they follow the text color in light and dark. */
