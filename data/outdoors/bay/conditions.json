@@ -1,33 +1,20 @@
 {
- "fetched_at": "2026-12-05T11:17:40+00:00",
- "issued": "2026-12-05T07:39:00+00:00",
- "product_url": "https://api.weather.gov/products/d329463d-484b-435a-b11b-90b8552a4d97",
+ "fetched_at": "2026-12-06T11:17:17+00:00",
+ "issued": "2026-12-06T08:47:00+00:00",
+ "product_url": "https://api.weather.gov/products/47cb7b03-ac95-4cba-942f-f7991d2cbcda",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "Persistent onshore flow combined with southerly 6-second period swells makes for a high risk of rip currents at the Panhandle beaches with surf heights of 2 to maybe 3 ft. Elevated surf heights continue along the Emerald Coast through this weekend.",
+ "outlook": "...HIGH RISK OF RIP CURRENTS AT THE GULF, BAY, WALTON COUNTY BEACHES... A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
  "periods": [
   {
    "period": "Today",
    "rip_current_risk": "High",
-   "surf_height": "Around 2 feet",
+   "surf_height": "Around 4 feet",
    "uv_index": "Moderate",
-   "water_temperature": "67 degrees",
-   "weather": "Partly sunny. Areas of fog. A slight",
-   "high_temperature": "In the mid 70s",
-   "winds": "Southeast winds around 5 mph",
-   "sunrise": "7:24 AM",
-   "sunset": "5:42 PM",
-   "summary": null
-  },
-  {
-   "period": "Sunday",
-   "rip_current_risk": "High",
-   "surf_height": "Around 3 feet",
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": "Partly sunny. Areas of fog",
+   "water_temperature": "68 degrees",
+   "weather": "Partly sunny. Widespread dense fog. A",
    "high_temperature": "In the mid 70s",
    "winds": "Southeast winds 15 to 20 mph",
    "sunrise": "7:24 AM",
@@ -37,20 +24,20 @@
   {
    "period": "Monday",
    "rip_current_risk": "High",
-   "surf_height": "around 3 feet",
+   "surf_height": "Around 3 feet",
    "uv_index": null,
    "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "High rip current risk*. Surf height around 3 feet. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the lower 70s. West winds around 10 mph."
+   "weather": "Mostly cloudy. Patchy fog. Showers",
+   "high_temperature": "In the lower 70s",
+   "winds": "West winds around 15 mph, becoming",
+   "sunrise": "7:25 AM",
+   "sunset": "5:42 PM",
+   "summary": null
   },
   {
    "period": "Tuesday",
    "rip_current_risk": "Moderate",
-   "surf_height": null,
+   "surf_height": "around 2 feet",
    "uv_index": null,
    "water_temperature": null,
    "weather": null,
@@ -58,7 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 60s. North winds around 10 mph."
+   "summary": "Moderate rip current risk*. Surf height around 2 feet. Mostly sunny. Highs in the mid 60s. North winds around 10 mph."
   },
   {
    "period": "Wednesday",
@@ -71,16 +58,29 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the upper 60s. Northeast winds around 10 mph."
+   "summary": "Moderate rip current risk*. Mostly cloudy. A chance of showers. Highs in the mid 60s. Northeast winds around 10 mph."
+  },
+  {
+   "period": "Thursday",
+   "rip_current_risk": "High",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "High rip current risk*. Mostly cloudy. A chance of showers. Highs in the lower 60s. North winds around 15 mph."
   }
  ],
  "alerts": [
   {
    "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 4 at 11:25AM EST until December 6 at 4:00AM EST by NWS Tallahassee FL",
-   "starts": "2026-12-04T11:25:00-05:00",
-   "ends": "2026-12-06T04:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb26ee94a53e1d69806b260a99ab247fd46d4541.001.1"
+   "headline": "Rip Current Statement issued December 5 at 11:47AM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
+   "starts": "2026-12-05T11:47:00-05:00",
+   "ends": "2026-12-07T04:00:00-05:00",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76645c481091d7b184bdae341e4ed65b903b8304.002.1"
   }
  ],
  "flag_history": [

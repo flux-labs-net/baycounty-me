@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "fetched": {
-  "pcb-chamber": "2026-12-05T11:16:34+00:00",
+  "pcb-chamber": "2026-12-06T11:16:12+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -12,21 +12,6 @@
   }
  ],
  "events": [
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:22791",
-   "title": "Powerade Panama City Beach Marathon",
-   "starts": "2026-12-05T00:00:00",
-   "ends": "2026-12-05T23:59:59",
-   "all_day": true,
-   "venue": "Start/Finish Line located at Pier Park",
-   "city": null,
-   "category": "Chamber Events, Community Events",
-   "chamber_event": true,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/panama-city-beach-marathon/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
   {
    "chamber_id": "pcb-chamber",
    "event_id": "pcb-chamber:27827",
