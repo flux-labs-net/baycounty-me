@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-06T11:17:17+00:00",
- "issued": "2026-12-06T08:47:00+00:00",
- "product_url": "https://api.weather.gov/products/47cb7b03-ac95-4cba-942f-f7991d2cbcda",
+ "fetched_at": "2026-12-06T20:22:41+00:00",
+ "issued": "2026-12-06T17:09:00+00:00",
+ "product_url": "https://api.weather.gov/products/ae162930-cc6f-47de-a39e-f7bf9a69af24",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "...HIGH RISK OF RIP CURRENTS AT THE GULF, BAY, WALTON COUNTY BEACHES... A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
+ "outlook": "A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "High",
    "surf_height": "Around 4 feet",
    "uv_index": "Moderate",
    "water_temperature": "68 degrees",
-   "weather": "Partly sunny. Widespread dense fog. A",
+   "weather": "Mostly sunny. Patchy fog. A slight",
    "high_temperature": "In the mid 70s",
-   "winds": "Southeast winds 15 to 20 mph",
+   "winds": "South winds around 20 mph",
    "sunrise": "7:24 AM",
    "sunset": "5:42 PM",
    "summary": null
@@ -29,7 +29,7 @@
    "water_temperature": null,
    "weather": "Mostly cloudy. Patchy fog. Showers",
    "high_temperature": "In the lower 70s",
-   "winds": "West winds around 15 mph, becoming",
+   "winds": "Northwest winds around 10 mph",
    "sunrise": "7:25 AM",
    "sunset": "5:42 PM",
    "summary": null
@@ -77,10 +77,10 @@
  "alerts": [
   {
    "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 5 at 11:47AM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
-   "starts": "2026-12-05T11:47:00-05:00",
+   "headline": "Rip Current Statement issued December 6 at 12:08PM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
+   "starts": "2026-12-06T12:08:00-05:00",
    "ends": "2026-12-07T04:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76645c481091d7b184bdae341e4ed65b903b8304.002.1"
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10e5af5e8cf67a40a17daefa55b07fb6384f3e13.001.1"
   }
  ],
  "flag_history": [

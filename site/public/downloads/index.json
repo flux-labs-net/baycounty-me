@@ -9667,7 +9667,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-06T08:47:00+00:00"
+      "2026-12-06T17:09:00+00:00"
      ]
     },
     {
@@ -9675,9 +9675,9 @@
      "type": "string",
      "values": [
       "Monday",
+      "Rest Of Today",
       "Rip Current Statement",
       "Thursday",
-      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9740,7 +9740,7 @@
      "type": "string",
      "values": [
       "Mostly cloudy. Patchy fog. Showers",
-      "Partly sunny. Widespread dense fog. A"
+      "Mostly sunny. Patchy fog. A slight"
      ]
     },
     {
@@ -9755,8 +9755,8 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Southeast winds 15 to 20 mph",
-      "West winds around 15 mph, becoming"
+      "Northwest winds around 10 mph",
+      "South winds around 20 mph"
      ]
     },
     {
@@ -9778,7 +9778,7 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "...HIGH RISK OF RIP CURRENTS AT THE GULF, BAY, WALTON COUNTY BEACHES... A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
+      "A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
       "High rip current risk*. Mostly cloudy. A chance of showers. Highs in the lower 60s. North winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
@@ -9786,7 +9786,7 @@
       "Moderate rip current risk*. Mostly cloudy. A chance of showers. Highs in the mid 60s. Northeast winds around 10 mph.",
       "Moderate rip current risk*. Surf height around 2 feet. Mostly sunny. Highs in the mid 60s. North winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 5 at 11:47AM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 6 at 12:08PM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9798,7 +9798,7 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-12-05T11:47:00-05:00"
+      "2026-12-06T12:08:00-05:00"
      ]
     },
     {
@@ -9816,11 +9816,11 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76645c481091d7b184bdae341e4ed65b903b8304.002.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10e5af5e8cf67a40a17daefa55b07fb6384f3e13.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/47cb7b03-ac95-4cba-942f-f7991d2cbcda",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
+      "https://api.weather.gov/products/ae162930-cc6f-47de-a39e-f7bf9a69af24",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
@@ -12637,7 +12637,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 134,
+   "rows": 136,
    "columns": [
     {
      "name": "notice_id",
@@ -12769,6 +12769,7 @@
       "City of Lynn Haven",
       "Coastal Bay",
       "Coastal Bay; Coastal Gulf",
+      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Inland Bay; South Walton; Coastal Bay; Coastal Gulf",
       "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie; Northern Liberty; Southern…",
       "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; South Walton; Coastal Bay; Coastal Gulf; Quitman; Clay; Randolph; Calhoun; Terrell; Dougherty; Lee; Early; Miller; Baker; Seminole",
       "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; South Walton; Coastal Bay; Quitman; Clay; Randolph; Calhoun; Early; Miller; Seminole",
@@ -17975,7 +17976,7 @@
    "id": "agenda-parties",
    "title": "Companies and organizations on agendas",
    "description": "One row per company, organization or government named on a board's agenda (agenda items read from the published agenda packets), linked to its profile where the name matches, with any campaign gifts from it (or from the owners who run it) to people who serve that government (gave_to_members, gave_to). rezoning is true for rezoning and land-use items.",
-   "rows": 597,
+   "rows": 598,
    "columns": [
     {
      "name": "place_id",
