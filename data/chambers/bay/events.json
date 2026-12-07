@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "fetched": {
-  "pcb-chamber": "2026-12-06T20:21:37+00:00",
+  "pcb-chamber": "2026-12-07T11:16:45+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -12,21 +12,6 @@
   }
  ],
  "events": [
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27827",
-   "title": "Breakfast with Santa!",
-   "starts": "2026-12-06T09:00:00",
-   "ends": "2026-12-06T11:00:00",
-   "all_day": false,
-   "venue": "Dave & Buster’s",
-   "city": "Panama City Beach",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/breakfast-with-santa/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
   {
    "chamber_id": "pcb-chamber",
    "event_id": "pcb-chamber:27800",

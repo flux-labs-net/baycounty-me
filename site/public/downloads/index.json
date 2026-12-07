@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8715,7 +8715,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 38,
+   "rows": 37,
    "columns": [
     {
      "name": "place_id",
@@ -8803,7 +8803,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-06T09:00:00",
       "2026-12-09T17:30:00",
       "2026-12-10T16:30:00",
       "2026-12-12T17:30:00",
@@ -8830,7 +8829,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-06T11:00:00",
       "2026-12-10T18:30:00",
       "2026-12-12T19:30:00",
       "2026-12-12T20:30:00",
@@ -8868,7 +8866,6 @@
       "Bay Point Golf Club",
       "Capt. Anderson’s Marina",
       "Captain Anderson’s Event Center",
-      "Dave & Buster’s",
       "Edgewater Beach & Golf Resort",
       "Embassy Suites Panama City Beach, VUE55 (Rooftop)",
       "Frank Brown Park",
@@ -8959,7 +8956,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 162,
+   "rows": 165,
    "columns": [
     {
      "name": "place_id",
@@ -9050,7 +9047,6 @@
       "Bay County Public Library",
       "Capt. Anderson’s Marina",
       "Captain Anderson’s Event Center",
-      "Dave & Buster’s",
       "Historic St. Andrews",
       "McGuire’s Irish Pub",
       "Mexico Beach Welcome Center",
@@ -9667,17 +9663,17 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-06T17:09:00+00:00"
+      "2026-12-07T07:44:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
-      "Monday",
-      "Rest Of Today",
+      "Friday",
       "Rip Current Statement",
       "Thursday",
+      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9716,9 +9712,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 2 feet",
       "Around 3 feet",
-      "Around 4 feet",
-      "around 2 feet"
+      "around 1 foot"
      ]
     },
     {
@@ -9739,8 +9735,8 @@
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy. Patchy fog. Showers",
-      "Mostly sunny. Patchy fog. A slight"
+      "Mostly cloudy. Showers likely",
+      "Mostly sunny"
      ]
     },
     {
@@ -9748,45 +9744,46 @@
      "type": "string",
      "values": [
       "In the lower 70s",
-      "In the mid 70s"
+      "In the upper 60s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "Northwest winds around 10 mph",
-      "South winds around 20 mph"
+      "North winds 5 to 10 mph",
+      "West winds around 15 mph, becoming"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:24 AM",
-      "7:25 AM"
+      "7:25 AM",
+      "7:26 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:42 PM"
+      "5:42 PM",
+      "5:43 PM"
      ]
     },
     {
      "name": "summary",
      "type": "string",
      "values": [
-      "A high risk of rip currents remain in place for all beaches outside of St George Island where southerly onshore flow increases ahead of an approaching frontal system from the west. These risks appear to linger into Monday before a more offshore post-frontal flow should lower the risk to moderate by Tuesday.",
+      "A frontal system moves through this morning bringing northwest winds to area beaches. Residual swell in the water will lead to a high risk of rip currents today, however winds quickly north and lighter on Tuesday so expect a reduction in rip current risks.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Mostly cloudy. A chance of showers. Highs in the lower 60s. North winds around 15 mph.",
+      "High rip current risk*. Mostly cloudy. Highs in the lower 60s. Northwest winds around 20 mph.",
+      "High rip current risk*. Sunny. Highs in the upper 50s. North winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Mostly cloudy. A chance of showers. Highs in the mid 60s. Northeast winds around 10 mph.",
-      "Moderate rip current risk*. Surf height around 2 feet. Mostly sunny. Highs in the mid 60s. North winds around 10 mph.",
+      "Moderate rip current risk*. Surf height around 1 foot. Mostly cloudy. Showers likely. Highs in the mid 60s. Northeast winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 6 at 12:08PM EST until December 7 at 4:00AM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 7 at 2:41AM EST until December 8 at 12:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9798,14 +9795,14 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-12-06T12:08:00-05:00"
+      "2026-12-07T02:41:00-05:00"
      ]
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-07T04:00:00-05:00"
+      "2026-12-08T00:00:00-05:00"
      ]
     },
     {
@@ -9816,11 +9813,11 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.10e5af5e8cf67a40a17daefa55b07fb6384f3e13.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3c8196d4b682e9a495d848b5a8173db2d051019.002.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
-      "https://api.weather.gov/products/ae162930-cc6f-47de-a39e-f7bf9a69af24",
+      "https://api.weather.gov/products/8f6a4846-b328-4df5-b253-7f6f19f654db",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
@@ -12488,7 +12485,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-06"
+      "2026-12-07"
      ]
     },
     {
@@ -12637,7 +12634,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 136,
+   "rows": 137,
    "columns": [
     {
      "name": "notice_id",
@@ -14220,18 +14217,17 @@
       "2026-10-15",
       "2026-10-28",
       "2026-11-03",
-      "2026-11-06",
+      "2026-11-07",
+      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-28",
-      "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -14370,7 +14366,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-06"
+      "2026-12-07"
      ]
     }
    ],
@@ -15748,7 +15744,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 2,
+   "rows": 62,
    "columns": [
     {
      "name": "place_id",
@@ -15761,14 +15757,16 @@
      "name": "week_of",
      "type": "string",
      "values": [
-      "2026-11-30"
+      "2026-12-07"
      ]
     },
     {
      "name": "section",
      "type": "string",
      "values": [
-      "event"
+      "event",
+      "meeting",
+      "vote"
      ]
     },
     {
@@ -15779,6 +15777,7 @@
      "name": "featured",
      "type": "boolean",
      "values": [
+      false,
       true
      ]
     },
@@ -15792,13 +15791,35 @@
     },
     {
      "name": "summary",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Acceptance of all appointments to the After School Assistance Program Advisory Board.",
+      "Approval of Budget Amendment Resolution 20261027.1 to budget and expend funds from the 2025 CIP loan for the St. Andrews Marina Partners contract.",
+      "Approval of Budget Amendment Resolution 20261027.2 to transfer $35,055.00 in auction proceeds for use toward Police Department repairs and maintenance.",
+      "Approval of Ordinance 3318, an ordinance to vacate and abandon an unimproved portion of Fairy Avenue (clarified to include retaining an easement for water and sewer purposes).",
+      "Approval of Ordinance 3320, an ordinance amending Chapter 23 Section 23-21, Separate Meter Required of the Unified Land Development Code, exempting ADUs.",
+      "Approval of a Right-of-Way Use Agreement with the Panama City Port Authority for the Hannah Avenue Right-of-Way.",
+      "Approval of five board members to be appointed, one by each Commissioner and the two staff members are Leslie Glaze and Billy Carstarphen and this is open to anyone in Bay County.",
+      "Approval of the City Manager signing a letter of support on behalf of the City Commission for amending the special act regarding port operations.",
+      "Approval of the Consent Agenda as presented (9.a Change Order No. 1 to Break-N-Ground, $8,020.66; 9.b eleven firms for Bid PC25-052 Professional Services Contract; 9.c Task Order Amendment 4 to Mott MacDonald Florida, LLC, $100,000.00).",
+      "Approval of the revised draft scope of work for competitive invitation to bid for the Downtown Panama City Wet Slips as presented minus the boat ramp, with the marina contractor's 5 years of experience required of the bidder and additional experience obtainable through subcontractors on the team.",
+      "Approval to award Bid PC26-038 West Beach Drive Road Improvements in between 6th Street and 4th Street to Extreme Land Restoration in the amount of $2,344,112.00 and authorize the City Manager to sign the contract minus the 10% contingency.",
+      "Deny Ordinance 3316.1, an ordinance amending the Future Land Use Map of the City to reflect a designation of Mixed Use for a property at 803 Oak Ave.",
+      "Direct staff to contact the County about leasing an Excavator on the weekends, and if this is an option bring back the terms of the lease.",
+      "Direct staff to work with Huron Consulting Group, requesting information on previous municipalities and county governments they have worked with, and bring back a sample statement, and different ways to pay for options 2 and 3 to the November 17, 2026, Commission Meeting."
+     ]
     },
     {
      "name": "date",
      "type": "string",
      "values": [
-      "2026-12-06"
+      "2026-10-27",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12"
      ]
     },
     {
@@ -15818,45 +15839,108 @@
     },
     {
      "name": "gov_id",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "cw",
+      "lh",
+      "mb",
+      "pc",
+      "pcb",
+      "sp"
+     ]
     },
     {
      "name": "government",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Callaway",
+      "Lynn Haven",
+      "Mexico Beach",
+      "Panama City",
+      "Panama City Beach",
+      "Springfield"
+     ]
     },
     {
      "name": "board",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Callaway City Commission",
+      "Lynn Haven City Commission",
+      "Lynn Haven Community Redevelopment Agency (CRA) Board",
+      "Mexico Beach City Council",
+      "Panama City Beach City Council",
+      "Panama City Beach Planning Board",
+      "Panama City Commission",
+      "Springfield City Commission"
+     ]
     },
     {
      "name": "town",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Bay County",
+      "Mexico Beach",
+      "Panama City",
+      "Panama City Beach",
+      "Parker"
+     ]
     },
     {
      "name": "venue",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "825 Ohio Avenue, Lynn Haven",
+      "Bay County Public Library",
+      "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
+      "Capt. Anderson’s Marina",
+      "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "McGuire’s Irish Pub",
+      "Panama City Beach Public Library",
+      "Parker Park",
+      "Parker Public Library",
+      "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
+      "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
+      "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444"
+     ]
     },
     {
      "name": "category",
      "type": "string",
      "values": [
-      "Community"
+      "Chamber",
+      "Community",
+      "Library",
+      "appointment",
+      "budget",
+      "consent agenda",
+      "contract",
+      "land use",
+      "ordinance",
+      "policy",
+      "property",
+      "resolution"
      ]
     },
     {
      "name": "recurring",
      "type": "boolean",
      "values": [
-      false
+      false,
+      true
      ]
     },
     {
      "name": "agenda_posted",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
     },
     {
      "name": "amount",
-     "type": "string"
+     "type": "number"
     },
     {
      "name": "new_total",
@@ -15868,23 +15952,37 @@
     },
     {
      "name": "outcome",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "passed"
+     ]
     },
     {
      "name": "tally",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "4-1",
+      "5-0"
+     ]
     },
     {
      "name": "split",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
     },
     {
      "name": "voted_no",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Janice Lucas"
+     ]
     },
     {
      "name": "people",
-     "type": "string"
+     "type": "array"
     },
     {
      "name": "vendor",
@@ -15906,20 +16004,45 @@
      "name": "page_url",
      "type": "string",
      "values": [
-      "https://baycounty.me/events"
+      "https://baycounty.me/events",
+      "https://baycounty.me/meetings",
+      "https://baycounty.me/public-money/votes"
      ]
     },
     {
      "name": "source",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Bay County",
+      "City of Panama City",
+      "Mexico Beach (visitor events)",
+      "Northwest Regional Library System",
+      "Panama City Beach Chamber"
+     ]
     },
     {
      "name": "source_url",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "https://lynnhavenfl.portal.civicclerk.com/",
+      "https://mexicobeachfl.gov/government/council-meetings/",
+      "https://pcbeach.org/local-events/",
+      "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
+      "https://www.baycountyfl.gov/Calendar.aspx",
+      "https://www.cityofcallaway.com/AgendaCenter",
+      "https://www.mexicobeach.com/events/",
+      "https://www.nwrls.com/events",
+      "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902",
+      "https://www.panamacity.gov/Calendar.aspx",
+      "https://www.springfieldfl.net/meetings"
+     ]
     },
     {
      "name": "first_seen",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-05"
+     ]
     }
    ],
    "json": "/downloads/weekly-roundup.json",
@@ -17452,7 +17575,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-06"
+      "2026-12-07"
      ]
     },
     {
@@ -20438,7 +20561,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-06"
+      "2026-12-07"
      ]
     },
     {
@@ -20664,7 +20787,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-06"
+      "2026-12-07"
      ]
     },
     {
