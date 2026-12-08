@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-08",
- "fetched": "2026-12-08T06:16:19-0500",
+ "fetched": "2026-12-08T17:32:18-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -136,23 +136,6 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/mahjong-meetup-adults-2/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6995:2026-12-08",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Knifty Crafters",
-   "starts": "2026-12-08T13:30:00",
-   "ends": "2026-12-08T15:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6995",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {

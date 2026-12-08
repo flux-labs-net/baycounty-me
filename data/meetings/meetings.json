@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:10:46-06:00",
+  "generated": "2026-12-08T16:26:42-06:00",
   "window": {
     "from": "2026-12-08",
     "to": "2027-02-06"
@@ -583,7 +583,7 @@
       "start": "2026-12-08T17:30:00-06:00",
       "location": "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444",
       "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
-      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3205,plainText=false)",
+      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3209,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
@@ -595,7 +595,7 @@
           "amount": null
         },
         {
-          "title": "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Order #1.",
+          "title": "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Orders #1 and #2.",
           "amount": null
         },
         {
@@ -604,6 +604,10 @@
         },
         {
           "title": "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
+          "amount": null
+        },
+        {
+          "title": "Review and approve Resolution 2026-12-620 Approving the contract for the City Clerk/Treasurer and appointing Ms. Roman.",
           "amount": null
         },
         {
@@ -618,7 +622,7 @@
         "Approve Amendment 4 of the M0089 Wyoming Ave Drainage Improvements Project and authorize Mayor to Execute.",
         "Approve Amendment 4 of the M0125 Acme Ln Drainage Improvements Project and authorize Mayor to execute.",
         "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
-        "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Order #1.",
+        "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Orders #1 and #2.",
         "Approval to Surplus Asset 4730, 2020 Vetted Security Solution 2 Camera ALPR Speed Trailer.",
         "Approval to Surplus office furniture.",
         "Approve Resolution 2026-12-614 Purchase of Bypass pump in the amount of $59,501.95 ​for City's in-kind project under ​FDEP consent Order.",
@@ -627,6 +631,7 @@
         "Approval of Resolution 2026-12- 617 Extending the Voluntary Annexation Application Fee Waiver for an additional 180 days.",
         "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
         "Discussion of Case No. 5:26-ev-00032-AW-MJF Vickie Gainer (Plaintiff) vs. City of Lynn Haven (Defendant)",
+        "Review and approve Resolution 2026-12-620 Approving the contract for the City Clerk/Treasurer and appointing Ms. Roman.",
         "Discussion and possible approval of Holidays for FY 27 and Revised Policy.",
         "Discussion and possible approval of Resolution 2026-12-613 Fee Schedule Update.",
         "Discussion and possible approval of Resolution 2026-12-618 Amending Resolution 2025-08-465; Renaming the Finance Review Committee to The Lynn Haven Financial Accountability and Cost Transparency Board (Fact Board).",
@@ -670,7 +675,8 @@
       "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf",
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted"
+      "status": "posted",
+      "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share"
     },
     {
       "board": "pcb-planning",

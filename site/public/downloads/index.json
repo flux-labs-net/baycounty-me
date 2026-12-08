@@ -7565,7 +7565,7 @@
    "id": "data-source-sites",
    "title": "Websites our records cite",
    "description": "Every website cited by the records behind BayCounty.me, per topic, with how many distinct documents and pages from it the data links to. Counted from the data files at each build.",
-   "rows": 436,
+   "rows": 438,
    "columns": [
     {
      "name": "website",
@@ -8956,7 +8956,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 167,
+   "rows": 166,
    "columns": [
     {
      "name": "place_id",
@@ -9444,7 +9444,7 @@
      "values": [
       "2026-10-26",
       "2026-11-09",
-      "2026-11-23"
+      "2026-12-07"
      ]
     },
     {
@@ -9463,8 +9463,7 @@
      "name": "latest_advisory",
      "type": "boolean",
      "values": [
-      false,
-      true
+      false
      ]
     },
     {
@@ -9521,7 +9520,7 @@
    "id": "beach-water-samples",
    "title": "Beach water quality: samples",
    "description": "Every published Healthy Beaches sample at each site: date, enterococcus count per 100 mL, the state's rating and whether a health advisory was issued. The state's lookup shows the latest 50 samples per site; samples are kept here as they come in, so history grows from 2026 on.",
-   "rows": 745,
+   "rows": 751,
    "columns": [
     {
      "name": "place_id",
@@ -9663,7 +9662,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-08T09:08:00+00:00"
+      "2026-12-08T16:21:00+00:00"
      ]
     },
     {
@@ -9671,9 +9670,9 @@
      "type": "string",
      "values": [
       "Friday",
+      "Rest Of Today",
       "Saturday",
       "Thursday",
-      "Today",
       "Wednesday"
      ]
     },
@@ -9750,7 +9749,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds around 10 mph, becoming",
+      "North winds 5 to 10 mph",
       "Northeast winds 5 to 10 mph"
      ]
     },
@@ -9807,7 +9806,7 @@
      "type": "string",
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/2de4ce8e-0175-4ebe-8c61-702dd3a3d3b9",
+      "https://api.weather.gov/products/4659fbdc-1136-4a18-af22-d386d2871a03",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
@@ -12625,7 +12624,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 139,
+   "rows": 142,
    "columns": [
     {
      "name": "notice_id",
@@ -12839,39 +12838,7 @@
     },
     {
      "name": "source_url",
-     "type": "string",
-     "values": [
-      "https://baycounty.me/emergency",
-      "https://fl511.com/",
-      "https://mexicobeachfl.gov/government/news/",
-      "https://www.baycountyfl.gov/AlertCenter.aspx",
-      "https://www.baycountyfl.gov/CivicAlerts.aspx?aid=224",
-      "https://www.baycountyfl.gov/CivicAlerts.aspx?aid=324",
-      "https://www.baycountyfl.gov/CivicAlerts.aspx?aid=325",
-      "https://www.baycountyfl.gov/CivicAlerts.aspx?aid=326",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2155",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2156",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2157",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2158",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2163",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2169",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2170",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2171",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2177",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2178",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2179",
-      "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2180",
-      "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
-      "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
-      "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
-      "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=370",
-      "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system",
-      "https://www.panamacity.gov/AlertCenter.aspx",
-      "https://www.pcbfl.gov/AlertCenter.aspx",
-      "https://www.pcbfl.gov/CivicAlerts.aspx?aid=45",
-      "https://www.pcbfl.gov/storm",
-      "https://www.weather.gov/tae/"
-     ]
+     "type": "string"
     },
     {
      "name": "same_as",
@@ -13822,7 +13789,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 178,
+   "rows": 182,
    "columns": [
     {
      "name": "place_id",
@@ -13921,6 +13888,7 @@
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/FWn1lKy0wNoqUYXUyBZS/d907./cropped-396.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/IWs6mUXnnBJ2jDJa89W4/ac60./cropped-698.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/Nc7tQmbT94sUg6TzK0Wo/dcd3./cropped-467.pdf",
+      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/OPP7CXXmXdnDma4jOnA4/1279./cropped-530.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/QY05qL69fHX8REEHkR8r/02b4./cropped-041.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/S7f3hpLR5JJ4lv2ZRpPU/1fcd./cropped-040.pdf",
       "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/T66hGuJYdx02lVMM6rWT/c1d9./cropped-969.pdf",
@@ -14006,39 +13974,7 @@
     },
     {
      "name": "emails",
-     "type": "string",
-     "values": [
-      "abranch@panamacity.gov",
-      "alyssa.ward@pcbfl.gov; allison.marshall@pcbfl.gov",
-      "buildingdepartment@pcbfl.gov",
-      "cityclerk@panamacity.gov",
-      "cityclerk@pcbfl.gov",
-      "dmcardle@cityoflynnhaven.gov",
-      "fulleln@bay.k12.fl.us",
-      "fulleln@bay.k12.fl.us; facilities@bay.k12.fl.us",
-      "harveam@bay.k12.fl.us",
-      "jaldride@panamacity.gov",
-      "jaldridge@panamacity.gov",
-      "jpowell@mcneilcarroll.com",
-      "kmeyerl@panamacity.gov",
-      "lynne.fasone@pcbfl.gov",
-      "mell@mexicobeachfl.gov",
-      "mindy.lawyer@pcbfl.gov",
-      "planning@baycountyfl.gov",
-      "planning@cityoflynnhaven.gov",
-      "planning@panamacity.gov",
-      "purchasing@cityoflynnhaven.com",
-      "purchasing@panamacity.gov",
-      "purchasing@pcbfl.gov",
-      "purchasing@pcbfl.gov; cityclerk@pcbfl.gov",
-      "ryan.fowler@atkinsrealis.com",
-      "sbs@panhandleengineering.com",
-      "smoneyham@portpcfl.com",
-      "sware@panamacity.gov",
-      "t.brunson@mexicobeachfl.gov",
-      "vab@baycoclerk.com",
-      "ward@pcbfl.gov; allison.marshall@pcbfl.gov"
-     ]
+     "type": "string"
     },
     {
      "name": "phones",
@@ -14087,7 +14023,9 @@
       "https://lynnhavenfl.portal.civicclerk.com/event/1066/files/agenda/1051",
       "https://lynnhavenfl.v8.civicclerk.com/Meetings/Agenda?id=2112",
       "https://mexicobeachfl.gov/bids/",
+      "https://network.demandstar.com/for-business/",
       "https://panamacity.bonfirehub.com/portal/?tab=openOpportunities",
+      "https://panamacity.bonfirehub.com/portal/?tab=openOpportunities; https://www.panamacity.gov/bids.aspx; https://www.panamacity.gov/DocumentCenter/View/12277/Purchasing-Manual---Oct-28-2025?bidId=; SAM.gov; https://www.e-verify.gov/",
       "https://panamacity.bonfirehub.com/portal/?tab=openOpportunities; https://www.panamacity.gov/bids/aspx; https://www.panamacity.gov/DocumentCenter/View/12277/Purchasing-Manual---Oct-28-2025?bidId=",
       "https://procurement.opengov.com/signup",
       "lynnhavenfl.portal.civicclerk.com",
@@ -14113,7 +14051,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 87,
+   "rows": 88,
    "columns": [
     {
      "name": "place_id",
@@ -14221,13 +14159,13 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-28",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
      ]
     },
     {
@@ -14236,6 +14174,7 @@
      "values": [
       "2026-12-08",
       "2026-12-09",
+      "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2027-04-30"
@@ -15464,7 +15403,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17323,
+   "rows": 17324,
    "columns": [
     {
      "name": "place_id",
@@ -15735,7 +15674,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 55,
+   "rows": 54,
    "columns": [
     {
      "name": "place_id",
@@ -15824,7 +15763,6 @@
       "2026-12-08T11:00:00",
       "2026-12-08T12:00:00",
       "2026-12-08T15:00:00",
-      "2026-12-08T15:30:00",
       "2026-12-08T16:30:00",
       "2026-12-08T17:00:00",
       "2026-12-08T19:00:00",
@@ -17395,9 +17333,9 @@
      "type": "string",
      "values": [
       "American Red Cross - North Central Florida Region",
+      "AnB Education",
       "Bay Education Foundation",
       "Boys & Girls Clubs of Bay County",
-      "Emerald Coast Hospice - Panama City",
       "LEAD Coalition of Bay County, Inc",
       "NorthWest Student Exchange",
       "Rebuild Bay County, Inc",
@@ -17489,18 +17427,18 @@
       "2025-07-16",
       "2026-05-05",
       "2026-05-28",
-      "2026-10-01"
+      "2026-12-08"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2027-03-30",
       "2027-03-31",
       "2027-04-18",
       "2027-05-23",
-      "2027-05-24"
+      "2027-05-24",
+      "2027-06-06"
      ]
     },
     {
@@ -17509,7 +17447,8 @@
      "values": [
       "2026-10-27",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-08"
      ]
     },
     {
@@ -17520,9 +17459,9 @@
       "As a DAT member you help to provide 24-hour emergency response to local disasters, ensuring that those affected have access to resources for basic necessities such as food, shelter, and clothing. DAT Members: Attend regular team meetings and training's as required by the region/territory. Complete assigned projects and local response activities according to the needs of the DAT program. Work closely with all other DAT members to ensure goals are achieved.",
       "Be Ready to help your local community! Due to predictions for an active hurricane and wildfire season and the complexities of COVID-19, the Red Cross will need thousands to care for people when disasters strike. Train now to be a Ready Red Cross Shelter Volunteer so you can answer the call when your community needs it most! We will need volunteers to help support emergency shelters by staffing different areas including reception, registration feeding, dormitory, information collection and other vital tasks. We have both associate and supervisory level opportunities available. Will you be…",
       "Do you enjoy helping people get connected and providing good customer service? Join us as a Front Office Hero! Welcome clients and members of the public who visit the office, as well as answer the incoming calls. Connect inquiries to appropriate departments and people, and assist with office support projects. K Tasks include: Front Desk communication with guests, staff, and volunteers Assist in office administration in Red Cross department Answer telephones and take messages Light typing, data entry, work filing, spread sheets Assist is preparation of mailings, course materials packaging…",
+      "Do you want to make a difference in a young person's life while you learn about another culture, create and build friendships and make ever-lasting memories? Do you have a caring heart and extra space in your home? AnB Education is looking for you! Make a difference today and host an international student! All our students need is: A bedroom (can be shared with host sibling) 3 meals a day Transportation to and from school, if there are no school buses provided A welcoming family! All other expenses (activity fees, personal items, etc.) are paid for by the student and their natural parents.…",
       "For many in our communities, taxes can feel like a burden. VITA volunteers work to help lift that burden by offering low income families free tax preparation. Tax refunds give these families a springboard for the future by putting their hard-earned money back into their pockets. It's a simple way to offer a sense of hope. The United Way of Northwest Florida VITA program is now being offered in Bay, Calhoun, Gulf, Holmes, Jackson & Washington Counties. We need volunteers like you to help these families! Why Volunteer with VITA? Learn a New Skill - No experience is necessary. As a volunteer…",
       "Glenwood Marketplace is looking for volunteers to help with set up and break down. Set up starts at 7am, breakdown starts at 2pm. We will be doing heavy lifting, pulling, and walking. Every Saturday the Marketplace will be open. For more details call .",
-      "Listen, Read, Sing Hold a hand Make gifts for patients Run Errands or perform light housekeeping Share a gift or baked goods Veteran-to-veteran Support",
       "Mentoring is not rocket science. Check in and connect with a kid at the Club. It's that simple. We are in need of mentors who want to help young readers improve reading scores. Time on task in reading, site words, comprehension skills are so simple to lead, even a caveman can do it. Well almost...",
       "PLACEMENT PURPOSE Assist the American Red Cross Mission by education community members, organizations and agencies to prevent and prepare for emergencies. OPEN TIME DAYS Flexible Commitment will depend on scheduling of community preparedness education opportunities and availability of volunteers Approximately 2 to 4 hours per presentation or booth event Suggested minimum of 4 times a year REQUIRED TRAINING Red Cross Orientation One on one training Learn local disaster hazards and history Community Disaster Education",
       "ReadingPals is a statewide early literacy initiative that provides volunteer mentors for students from Pre-K to 3rd grade who may need extra help, utilizing one-on-one or small group settings. In Bay & Washington Counties, ReadingPals volunteers help elementary students build strong early literacy skills necessary for success. Being a ReadingPals volunteer means becoming a real-life superhero in a child’s story—someone who sparks imagination, builds confidence, and opens doors to a lifetime of possibilities through the power of reading. As a ReadingPal, you’re more than a volunteer; you’re a…",
@@ -17552,7 +17491,8 @@
      "values": [
       "Lynn Haven",
       "Panama City",
-      "Panama City Beach"
+      "Panama City Beach",
+      "Youngstown"
      ]
     },
     {
@@ -18399,7 +18339,7 @@
    "id": "bid-trail",
    "title": "Bids from notice to award",
    "description": "Each bid or proposal request in the public notices, followed by its bid number to the recorded votes and contract records (awards, change orders, emergency purchases) at the same government that carry the same number: one row per step (stage notice, vote, award, change order), oldest notice last.",
-   "rows": 25,
+   "rows": 26,
    "columns": [
     {
      "name": "place_id",
@@ -18432,6 +18372,7 @@
       "Project 414877",
       "RFP 26.27-1",
       "RFP 27-05",
+      "RFP 27-06",
       "RFQ 27-03",
       "RFQ 27-07",
       "RFQ PCB27-09"
@@ -18477,7 +18418,8 @@
       "2026-11-17",
       "2026-11-20",
       "2026-11-30",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
      ]
     },
     {
@@ -18527,6 +18469,7 @@
       "Notice to Proposers",
       "November 5, 2026 Prospective Respondents Request for Proposal (RFP) 26.27-1 Generator…",
       "RFP 27-05: Compensation Plan Conversion and Classification Study",
+      "RFP 27-06: Pump and Motor Vibration Monitoring",
       "RFQ 27-03: Standby Audit Services",
       "RFQ 27-07: Design of (2) Booster Stations and (2) 5MG Prestressed Concrete Ground Storage Tanks",
       "RFQ PCB27-09: EMERGENCY UTILITY REPAIR PROGRAM on the package",
@@ -18568,7 +18511,8 @@
       "2026-11-17",
       "2026-11-20",
       "2026-11-30",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
      ]
     },
     {
@@ -21285,7 +21229,7 @@
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1161,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3192,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3205,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3209,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/November-17-2026-City-Council-Agenda-Packet.pdf"
@@ -21325,39 +21269,7 @@
     },
     {
      "name": "detail_url",
-     "type": "string",
-     "values": [
-      "https://baycountyfl.new.swagit.com/videos/411075",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1094/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1096/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2133/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2134/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2137/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2150/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
-      "https://www.bay.k12.fl.us/school-board-meetings",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1686",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1713",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1714",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1715",
-      "https://www.cityofcallaway.com/calendar.aspx?EID=2331",
-      "https://www.cityofcallaway.com/calendar.aspx?EID=2697",
-      "https://www.panamacity.gov/calendar.aspx?EID=7549",
-      "https://www.panamacity.gov/calendar.aspx?EID=7554",
-      "https://www.panamacity.gov/calendar.aspx?EID=7565",
-      "https://www.panamacity.gov/calendar.aspx?EID=7656",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-76",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-78",
-      "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
-      "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
-      "https://youtube.com/live/N6DW4qprYos?feature=share",
-      "https://youtube.com/live/pxpDlEybhpk?feature=share"
-     ]
+     "type": "string"
     },
     {
      "name": "past",
