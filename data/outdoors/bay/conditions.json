@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-07T11:17:55+00:00",
- "issued": "2026-12-07T07:44:00+00:00",
- "product_url": "https://api.weather.gov/products/8f6a4846-b328-4df5-b253-7f6f19f654db",
+ "fetched_at": "2026-12-08T00:40:38+00:00",
+ "issued": "2026-12-07T16:34:00+00:00",
+ "product_url": "https://api.weather.gov/products/bbce3f4e-7596-49b7-bf09-15561f8adc13",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
@@ -9,14 +9,14 @@
  "outlook": "A frontal system moves through this morning bringing northwest winds to area beaches. Residual swell in the water will lead to a high risk of rip currents today, however winds quickly north and lighter on Tuesday so expect a reduction in rip current risks.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "High",
    "surf_height": "Around 3 feet",
    "uv_index": "Moderate",
-   "water_temperature": "68 degrees",
-   "weather": "Mostly cloudy. Showers likely",
+   "water_temperature": "67 degrees",
+   "weather": "Mostly cloudy. A chance of showers",
    "high_temperature": "In the lower 70s",
-   "winds": "West winds around 15 mph, becoming",
+   "winds": "North winds 10 to 15 mph",
    "sunrise": "7:25 AM",
    "sunset": "5:42 PM",
    "summary": null

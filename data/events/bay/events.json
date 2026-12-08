@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-07",
- "fetched": "2026-12-07T06:16:45-0500",
+ "fetched": "2026-12-07T19:39:27-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -54,57 +54,6 @@
  },
  "events": [
   {
-   "event_id": "panama-city:6226:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Monday Morning with the Manager",
-   "starts": "2026-12-07T08:30:00",
-   "ends": "2026-12-07T09:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6226",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
-   "event_id": "panama-city:7347:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
-   "starts": "2026-12-07T16:00:00",
-   "ends": "2026-12-07T17:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7347",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:7742:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Capital Improvement Plan Workshop",
-   "starts": "2026-12-07T16:30:00",
-   "ends": "2026-12-07T18:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Public meeting",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7742",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
    "event_id": "library:24152:2026-12-07",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -152,23 +101,6 @@
    "category": "Community",
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7569",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6944:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Zumba",
-   "starts": "2026-12-07T17:30:00",
-   "ends": "2026-12-07T18:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6944",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
@@ -632,6 +564,23 @@
    "recurring": true
   },
   {
+   "event_id": "bay-county:1750:2026-12-10",
+   "source_id": "bay-county",
+   "source": "Bay County",
+   "gov": "county",
+   "town": "Bay County",
+   "title": "Notice of Meeting for Special Meetings - Law Library Meeting - December 10, 2026",
+   "starts": "2026-12-10T12:00:00",
+   "ends": "2026-12-10T13:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.baycountyfl.gov/Calendar.aspx?EID=1750",
+   "source_url": "https://www.baycountyfl.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24368:2026-12-10",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -680,6 +629,23 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7749",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
+   "event_id": "lynn-haven:1330:2026-12-10",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "Sur Tax Meeting",
+   "starts": "2026-12-10T16:00:00",
+   "ends": "2026-12-10T16:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1330",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
    "recurring": false
   },
   {
@@ -2584,6 +2550,23 @@
    "cost": "Free",
    "url": "https://www.nwrls.com/event/crafternoon-the-library/",
    "source_url": "https://www.nwrls.com/events",
+   "recurring": false
+  },
+  {
+   "event_id": "destination-pc:9561:2027-01-29",
+   "source_id": "destination-pc",
+   "source": "Destination Panama City",
+   "gov": null,
+   "town": "Panama City",
+   "title": "Krewe of St. Andrews Mardi Gras",
+   "starts": "2027-01-29T16:00:00",
+   "ends": "2027-01-30T22:00:00",
+   "all_day": false,
+   "venue": "Historic St. Andrews",
+   "category": "Community",
+   "cost": "Free",
+   "url": "https://destinationpanamacity.com/annual-event/krewe-of-st-andrews-mardi-gras/",
+   "source_url": "https://www.destinationpanamacity.com/events/",
    "recurring": false
   },
   {

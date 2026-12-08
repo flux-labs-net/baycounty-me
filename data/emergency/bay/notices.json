@@ -3,6 +3,32 @@
  "checked": "2026-12-07",
  "notices": [
   {
+   "notice_id": "fl511:1004378",
+   "place_id": "fl-bay",
+   "kind": "road",
+   "source": "FL511 (Florida Department of Transportation)",
+   "source_type": "fl511",
+   "gov_id": null,
+   "title": "US-98: incident (Westbound)",
+   "summary": "Crash in Bay County on US-98 West, at Walton County Line. Right shoulder blocked. Last updated at 10:59 AM.",
+   "instruction": null,
+   "severity": "minor",
+   "event": "Incident",
+   "area": "Right shoulder blocked",
+   "zones": null,
+   "issued": "2026-12-07T10:54",
+   "starts": "2026-12-07T10:54",
+   "ends": null,
+   "updated": "2026-12-07T10:59",
+   "status": "ended",
+   "full_closure": false,
+   "roadway": "US-98",
+   "url": "https://fl511.com/",
+   "source_url": "https://fl511.com/",
+   "first_seen": "2026-12-07T16:05:01.469991+00:00",
+   "last_seen": "2026-12-07T16:45:02.038291+00:00"
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.b3c8196d4b682e9a495d848b5a8173db2d051019.002.1",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -26,7 +52,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b3c8196d4b682e9a495d848b5a8173db2d051019.002.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-07T07:45:09.331184+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.10e5af5e8cf67a40a17daefa55b07fb6384f3e13.001.1",
@@ -267,7 +293,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=29",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-03T19:55:01.29403+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -1602,7 +1628,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -2157,7 +2183,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -2265,7 +2291,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -3815,7 +3841,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -3842,7 +3868,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   },
   {
@@ -3869,7 +3895,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-07T11:18:08.265Z",
+   "last_seen": "2026-12-08T00:40:51.172Z",
    "geometry": null
   }
  ]
