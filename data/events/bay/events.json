@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-07",
- "fetched": "2026-12-07T19:39:27-0500",
+ "fetched": "2026-12-07T20:52:07-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -68,40 +68,6 @@
    "cost": "Free",
    "url": "https://www.nwrls.com/event/new-adult-social-hour-ages-18-25/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:7736:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Sound & Recording Open House",
-   "starts": "2026-12-07T17:00:00",
-   "ends": "2026-12-07T19:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7736",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
-   "event_id": "panama-city:7569:2026-12-07",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "VOICES - Veteran Outreach",
-   "starts": "2026-12-07T17:00:00",
-   "ends": "2026-12-07T19:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7569",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {
@@ -1445,7 +1411,7 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7517",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
+   "recurring": false
   },
   {
    "event_id": "panama-city:6946:2026-12-21",
