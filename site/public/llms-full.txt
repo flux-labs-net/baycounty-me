@@ -2631,11 +2631,6 @@ The school district's calendar as posted on its website: first and last day, hol
 Rows: 25. Columns: place_id, event_id, title, kind, starts, ends, all_day, venue, school_year, source_url, gov_id
 CSV: https://baycounty.me/downloads/school-calendar.csv · JSON: https://baycounty.me/downloads/school-calendar.json
 
-### School attendance zones (school-zones)
-The school district's attendance zones (which elementary, middle and high school serves each part of the county), from the county GIS server, one row per zone with the school it feeds (school_id), area in square miles, the county's last edit date and the zone's shape as GeoJSON (geometry, longitude/latitude, simplified to about 40 meters). mou_area marks zones the county map labels MOU (covered by a separate agreement). Choice, magnet and charter schools take students from outside their zone.
-Rows: 36. Columns: place_id, zone_id, level, zone_name, school_id, school, mou_area, pieces, area_sq_mi, last_edited, geometry, source_url, gov_id
-CSV: https://baycounty.me/downloads/school-zones.csv · JSON: https://baycounty.me/downloads/school-zones.json
-
 ### Hurricane evacuation zones (evacuation-zones)
 Bay County's hurricane evacuation zones A to D, in the order they are usually called: where each zone is, when it is ordered and what to do, with each zone's shape (geometry, GeoJSON in WGS84, simplified to about 300 m; the county map is the authority). Look up the zone for an address at /api/v1/evacuation-zone.
 Rows: 4. Columns: place_id, zone, sort_order, color, where_it_is, when_ordered, plain, zone_edited, geometry, map_url, layer_url, as_of, source_url, gov_id

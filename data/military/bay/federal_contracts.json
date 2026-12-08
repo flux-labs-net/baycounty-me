@@ -1,5 +1,5 @@
 {
-"as_of":"2026-12-02",
+"as_of":"2026-12-08",
 "county":"Bay County",
 "first_date":"2016-01-01",
 "source_url":"https://www.usaspending.gov/search",
@@ -27289,8 +27289,8 @@
 "recipient":"HULL'S ENVIRONMENTAL SERVICES, INC",
 "uei":"KHWXRT9AM555",
 "recipient_city":"Panama City",
-"award_amount":7500.0,
-"description":"UCGPC26022 PROVIDE LABOR, MATERIALS AND EQUIPMENT TO MITIGATE THE HARMFUL AFFECT OF OIL SPILL OR HAZARDOUS CHEMICAL INCIDENT, AS DIRECTED BY THE FEDERAL ON SCENE COORDINATOR REPRESENTATIVE.\\NMODIFICATION P00001 ISSUED TO INCREASE FUNDING.",
+"award_amount":1374.87,
+"description":"UCGPC26022 PROVIDE LABOR, MATERIALS AND EQUIPMENT TO MITIGATE THE HARMFUL AFFECT OF OIL SPILL OR HAZARDOUS CHEMICAL INCIDENT, AS DIRECTED BY THE FEDERAL ON SCENE COORDINATOR REPRESENTATIVE. MODIFICATION P00001 ISSUED TO INCREASE FUNDING.",
 "start_date":"2026-07-27",
 "end_date":"2026-09-27",
 "agency":"Department of Homeland Security",
@@ -139023,7 +139023,7 @@
 "recipient":"VULCAN RESEARCH AND CONTROLS, LLC",
 "uei":"Z3SJP2URJ2L4",
 "date":"2016-01-27",
-"amount":-2895.62,
+"amount":305402.12,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00008"
@@ -139034,7 +139034,7 @@
 "recipient":"VULCAN RESEARCH AND CONTROLS, LLC",
 "uei":"Z3SJP2URJ2L4",
 "date":"2016-01-27",
-"amount":305402.12,
+"amount":-2895.62,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00008"
@@ -149924,7 +149924,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2016-09-21",
-"amount":0.0,
+"amount":50000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
@@ -149935,7 +149935,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2016-09-21",
-"amount":50000.0,
+"amount":0.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
@@ -152861,7 +152861,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2016-12-05",
-"amount":94826.0,
+"amount":479937.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"2"
@@ -152872,7 +152872,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2016-12-05",
-"amount":479937.0,
+"amount":94826.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"2"
@@ -157547,7 +157547,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-04-07",
-"amount":142000.0,
+"amount":455000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"8"
@@ -157558,7 +157558,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-04-07",
-"amount":455000.0,
+"amount":142000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"8"
@@ -159549,7 +159549,7 @@
 "recipient":"VULCAN RESEARCH AND CONTROLS, LLC",
 "uei":"Z3SJP2URJ2L4",
 "date":"2017-05-25",
-"amount":0.0,
+"amount":60000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00010"
@@ -159560,7 +159560,7 @@
 "recipient":"VULCAN RESEARCH AND CONTROLS, LLC",
 "uei":"Z3SJP2URJ2L4",
 "date":"2017-05-25",
-"amount":60000.0,
+"amount":0.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00010"
@@ -167711,7 +167711,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-04",
-"amount":332800.0,
+"amount":88400.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"17"
@@ -167722,7 +167722,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-04",
-"amount":88400.0,
+"amount":332800.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"17"
@@ -167953,7 +167953,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-11",
-"amount":-27208.23,
+"amount":-18093.5,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"18"
@@ -167964,7 +167964,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-11",
-"amount":-18093.5,
+"amount":-27208.23,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"18"
@@ -168393,7 +168393,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-22",
-"amount":1369450.0,
+"amount":72000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"19"
@@ -168404,7 +168404,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2017-12-22",
-"amount":72000.0,
+"amount":1369450.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"19"
@@ -171451,7 +171451,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-03-20",
-"amount":207300.0,
+"amount":463000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"22"
@@ -171462,7 +171462,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-03-20",
-"amount":463000.0,
+"amount":207300.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"22"
@@ -172452,7 +172452,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-04-17",
-"amount":245660.0,
+"amount":669840.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"24"
@@ -172463,7 +172463,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-04-17",
-"amount":669840.0,
+"amount":245660.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"24"
@@ -173090,6 +173090,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-05-07",
+"amount":85000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"20"
+},
+{
+"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
+"award_id":"HR12",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2018-05-07",
 "amount":125180.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -173102,17 +173113,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2018-05-07",
 "amount":25000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"20"
-},
-{
-"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
-"award_id":"HR12",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-05-07",
-"amount":85000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"20"
@@ -174080,7 +174080,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-06-13",
-"amount":407378.0,
+"amount":249600.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"27"
@@ -174091,7 +174091,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-06-13",
-"amount":249600.0,
+"amount":407378.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"27"
@@ -174410,7 +174410,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-06-22",
-"amount":13000.0,
+"amount":478500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"21"
@@ -174421,7 +174421,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-06-22",
-"amount":478500.0,
+"amount":13000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"21"
@@ -176379,7 +176379,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-08-17",
-"amount":19000.0,
+"amount":105500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"22"
@@ -176390,7 +176390,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-08-17",
-"amount":105500.0,
+"amount":19000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"22"
@@ -176885,7 +176885,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-08-29",
-"amount":17000.0,
+"amount":118500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"30"
@@ -176896,7 +176896,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-08-29",
-"amount":118500.0,
+"amount":17000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"30"
@@ -177556,7 +177556,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-09-12",
-"amount":-21288.99,
+"amount":-9370.34,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"24"
@@ -177567,7 +177567,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-09-12",
-"amount":-9370.34,
+"amount":-21288.99,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"24"
@@ -179888,7 +179888,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-11-16",
-"amount":111000.0,
+"amount":35000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"33"
@@ -179899,7 +179899,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-11-16",
-"amount":35000.0,
+"amount":111000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"33"
@@ -180273,7 +180273,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-11-29",
-"amount":545530.0,
+"amount":200000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"34"
@@ -180284,7 +180284,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-11-29",
-"amount":200000.0,
+"amount":545530.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"34"
@@ -180724,17 +180724,6 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-12-14",
-"amount":5000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"25"
-},
-{
-"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
-"award_id":"HR12",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-12-14",
 "amount":70000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -180747,6 +180736,17 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2018-12-14",
 "amount":50000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"25"
+},
+{
+"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
+"award_id":"HR12",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2018-12-14",
+"amount":5000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"25"
@@ -181175,7 +181175,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-12-21",
-"amount":71550.0,
+"amount":175000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"35"
@@ -181186,7 +181186,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2018-12-21",
-"amount":175000.0,
+"amount":71550.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"35"
@@ -182462,7 +182462,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-01-25",
-"amount":271203.0,
+"amount":229000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"37"
@@ -182484,7 +182484,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-01-25",
-"amount":229000.0,
+"amount":271203.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"37"
@@ -183496,6 +183496,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-02-19",
+"amount":20000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"27"
+},
+{
+"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
+"award_id":"HR12",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2019-02-19",
 "amount":154622.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -183508,17 +183519,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2019-02-19",
 "amount":50000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"27"
-},
-{
-"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
-"award_id":"HR12",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-02-19",
-"amount":20000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"27"
@@ -183947,7 +183947,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-03-05",
-"amount":507500.0,
+"amount":197481.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"38"
@@ -183958,7 +183958,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-03-05",
-"amount":197481.0,
+"amount":507500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"38"
@@ -185267,6 +185267,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-04-11",
+"amount":782000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"39"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2019-04-11",
 "amount":295000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -185279,17 +185290,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2019-04-11",
 "amount":237000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"39"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-04-11",
-"amount":782000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"39"
@@ -185872,7 +185872,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-05-01",
-"amount":26000.0,
+"amount":274000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"28"
@@ -185883,7 +185883,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-05-01",
-"amount":274000.0,
+"amount":26000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"28"
@@ -186642,17 +186642,6 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-05-29",
-"amount":15000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"29"
-},
-{
-"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
-"award_id":"HR12",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-05-29",
 "amount":175000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -186665,6 +186654,17 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2019-05-29",
 "amount":-12000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"29"
+},
+{
+"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
+"award_id":"HR12",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2019-05-29",
+"amount":15000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"29"
@@ -189216,6 +189216,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-08-12",
+"amount":40200.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"42"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2019-08-12",
 "amount":115000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -189228,17 +189239,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2019-08-12",
 "amount":121800.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"42"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-08-12",
-"amount":40200.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"42"
@@ -189546,7 +189546,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-08-22",
-"amount":15700.0,
+"amount":83700.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"32"
@@ -189557,7 +189557,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-08-22",
-"amount":83700.0,
+"amount":15700.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"32"
@@ -189975,7 +189975,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-09-03",
-"amount":7000.0,
+"amount":215000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"43"
@@ -189986,7 +189986,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-09-03",
-"amount":215000.0,
+"amount":7000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"43"
@@ -190052,7 +190052,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-09-05",
-"amount":-880835.46,
+"amount":-125821.2,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"44"
@@ -190074,7 +190074,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-09-05",
-"amount":-125821.2,
+"amount":-880835.46,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"44"
@@ -192164,7 +192164,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-10-21",
-"amount":519731.0,
+"amount":135900.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"47"
@@ -192175,7 +192175,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-10-21",
-"amount":135900.0,
+"amount":519731.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"47"
@@ -193022,7 +193022,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-11-08",
-"amount":64200.0,
+"amount":319580.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"49"
@@ -193033,7 +193033,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-11-08",
-"amount":319580.0,
+"amount":64200.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"49"
@@ -194045,6 +194045,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2019-12-12",
+"amount":54899.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"50"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2019-12-12",
 "amount":272000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -194057,17 +194068,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2019-12-12",
 "amount":94071.18,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"50"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-12-12",
-"amount":54899.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"50"
@@ -195233,17 +195233,6 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-01-27",
-"amount":126000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"53"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-01-27",
 "amount":19000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -195256,6 +195245,17 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2020-01-27",
 "amount":37000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"53"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2020-01-27",
+"amount":126000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"53"
@@ -196564,7 +196564,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-03-13",
-"amount":185000.0,
+"amount":184300.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"55"
@@ -196575,7 +196575,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-03-13",
-"amount":184300.0,
+"amount":185000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"55"
@@ -196608,17 +196608,6 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-03-16",
-"amount":4500.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"34"
-},
-{
-"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
-"award_id":"HR12",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-03-16",
 "amount":121000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -196631,6 +196620,17 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2020-03-16",
 "amount":89000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"34"
+},
+{
+"award_key":"CONT_AWD_HR12_9700_N0017804D4068_9700",
+"award_id":"HR12",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2020-03-16",
+"amount":4500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"34"
@@ -203417,7 +203417,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-09-18",
-"amount":-167339.91,
+"amount":-41629.42,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"60"
@@ -203428,7 +203428,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-09-18",
-"amount":-41629.42,
+"amount":-167339.91,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"60"
@@ -203659,7 +203659,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-09-23",
-"amount":27976.0,
+"amount":589000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"40"
@@ -203670,7 +203670,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-09-23",
-"amount":589000.0,
+"amount":27976.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"40"
@@ -204649,7 +204649,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-10-07",
-"amount":106283.0,
+"amount":5400.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"61"
@@ -204660,7 +204660,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-10-07",
-"amount":5400.0,
+"amount":106283.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"61"
@@ -206255,7 +206255,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-11-22",
-"amount":372052.0,
+"amount":93000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"63"
@@ -206266,7 +206266,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2020-11-22",
-"amount":93000.0,
+"amount":372052.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"63"
@@ -208065,17 +208065,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
-"award_id":"W15QKN21F0110",
-"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
-"uei":"CPXAXLLYQYT3",
-"date":"2021-01-21",
-"amount":31815.26,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_SPE7M321V2043_9700_-NONE-_-NONE-",
 "award_id":"SPE7M321V2043",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -208224,6 +208213,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-01-26",
+"amount":-76676.89,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"65"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2021-01-26",
 "amount":-20990.58,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -208236,17 +208236,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2021-01-26",
 "amount":-145900.48,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"65"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-01-26",
-"amount":-76676.89,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"65"
@@ -208345,7 +208334,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-01-28",
-"amount":52500.0,
+"amount":5000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"66"
@@ -208356,7 +208345,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-01-28",
-"amount":5000.0,
+"amount":52500.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"66"
@@ -208635,17 +208624,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
-"award_id":"W15QKN21F0110",
-"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
-"uei":"CPXAXLLYQYT3",
-"date":"2021-02-04",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
@@ -211799,6 +211777,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-05-25",
+"amount":99000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"70"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2021-05-25",
 "amount":325000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -211811,17 +211800,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2021-05-25",
 "amount":52000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"70"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-05-25",
-"amount":99000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"70"
@@ -213130,6 +213108,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-07-16",
+"amount":-88000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"72"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2021-07-16",
 "amount":-47000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -213142,17 +213131,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2021-07-16",
 "amount":-38000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"72"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-07-16",
-"amount":-88000.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"72"
@@ -214098,6 +214076,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-08-24",
+"amount":-357253.39,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"73"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2021-08-24",
 "amount":-40400.0,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -214110,17 +214099,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2021-08-24",
 "amount":-64468.42,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"73"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-08-24",
-"amount":-357253.39,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"73"
@@ -218174,17 +218152,6 @@
 "mod":"P00002"
 },
 {
-"award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
-"award_id":"W15QKN21F0110",
-"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
-"uei":"CPXAXLLYQYT3",
-"date":"2022-01-25",
-"amount":34372.84,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00002"
-},
-{
 "award_key":"CONT_AWD_36C24922C0047_3600_-NONE-_-NONE-",
 "award_id":"36C24922C0047",
 "recipient":"CONTEGO ENVIRONMENTAL LLC",
@@ -218663,6 +218630,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2022-02-14",
+"amount":-265557.19,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"74"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2022-02-14",
 "amount":-52924.33,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -218675,17 +218653,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2022-02-14",
 "amount":-97302.99,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"74"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-02-14",
-"amount":-265557.19,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"74"
@@ -227205,17 +227172,6 @@
 "mod":"P00003"
 },
 {
-"award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
-"award_id":"W15QKN21F0110",
-"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
-"uei":"CPXAXLLYQYT3",
-"date":"2022-12-09",
-"amount":34372.84,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00003"
-},
-{
 "award_key":"CONT_AWD_140P5421C0018_1443_-NONE-_-NONE-",
 "award_id":"140P5421C0018",
 "recipient":"COASTAL AIR SERVICE INC",
@@ -227716,7 +227672,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2023-01-04",
-"amount":-12469.7,
+"amount":-8235.78,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"75"
@@ -227727,7 +227683,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2023-01-04",
-"amount":-8235.78,
+"amount":-12469.7,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"75"
@@ -239596,7 +239552,7 @@
 "recipient":"MARITECH MACHINE, INC.",
 "uei":"MGFUDSXK9DR8",
 "date":"2024-02-08",
-"amount":70242.62,
+"amount":8692.32,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
@@ -239607,7 +239563,7 @@
 "recipient":"MARITECH MACHINE, INC.",
 "uei":"MGFUDSXK9DR8",
 "date":"2024-02-08",
-"amount":8692.32,
+"amount":70242.62,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
@@ -250530,6 +250486,17 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2025-03-12",
+"amount":-78.94,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"77"
+},
+{
+"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
+"award_id":"HR13",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2025-03-12",
 "amount":-736.05,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
@@ -250542,17 +250509,6 @@
 "uei":"SCAKQLA3PUP5",
 "date":"2025-03-12",
 "amount":-221.07,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"77"
-},
-{
-"award_key":"CONT_AWD_HR13_9700_N0017804D4068_9700",
-"award_id":"HR13",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2025-03-12",
-"amount":-78.94,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"77"
@@ -256487,17 +256443,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N0010425PZB54_9700_-NONE-_-NONE-",
-"award_id":"N0010425PZB54",
-"recipient":"GIGLI ENTERPRISES, INC.",
-"uei":"ELRJA5VU2TC4",
-"date":"2025-09-12",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00001"
-},
-{
 "award_key":"CONT_AWD_SPE7L325V7235_9700_-NONE-_-NONE-",
 "award_id":"SPE7L325V7235",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -259006,34 +258951,12 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_SPRRA226F0017_9700_SPRRA226D0006_9700",
-"award_id":"SPRRA226F0017",
-"recipient":"DMR CONSULTING, INC.",
-"uei":"HX6PP597DG69",
-"date":"2025-12-16",
-"amount":27901.86,
-"agency":"Department of Defense",
-"sub_agency":"Defense Logistics Agency",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_SPE4A626V5423_9700_-NONE-_-NONE-",
 "award_id":"SPE4A626V5423",
 "recipient":"DMR CONSULTING, INC.",
 "uei":"HX6PP597DG69",
 "date":"2025-12-17",
 "amount":199.2,
-"agency":"Department of Defense",
-"sub_agency":"Defense Logistics Agency",
-"mod":"0"
-},
-{
-"award_key":"CONT_AWD_SPRDL126P0035_9700_-NONE-_-NONE-",
-"award_id":"SPRDL126P0035",
-"recipient":"DMR CONSULTING, INC.",
-"uei":"HX6PP597DG69",
-"date":"2025-12-17",
-"amount":7310.08,
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
@@ -259331,17 +259254,6 @@
 "uei":"ELRJA5VU2TC4",
 "date":"2025-12-30",
 "amount":18748.4,
-"agency":"Department of Defense",
-"sub_agency":"Defense Logistics Agency",
-"mod":"0"
-},
-{
-"award_key":"CONT_AWD_SPRRA226F0004_9700_SPRRA226D0002_9700",
-"award_id":"SPRRA226F0004",
-"recipient":"DMR CONSULTING, INC.",
-"uei":"HX6PP597DG69",
-"date":"2025-12-30",
-"amount":74742.75,
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
@@ -264726,17 +264638,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_SPRRA226F0099_9700_SPRRA226D0020_9700",
-"award_id":"SPRRA226F0099",
-"recipient":"DMR CONSULTING, INC.",
-"uei":"HX6PP597DG69",
-"date":"2026-06-25",
-"amount":47235.58,
-"agency":"Department of Defense",
-"sub_agency":"Defense Logistics Agency",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_N6133126P0147_9700_-NONE-_-NONE-",
 "award_id":"N6133126P0147",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -264823,17 +264724,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_SPRDL126P0035_9700_-NONE-_-NONE-",
-"award_id":"SPRDL126P0035",
-"recipient":"DMR CONSULTING, INC.",
-"uei":"HX6PP597DG69",
-"date":"2026-07-01",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Defense Logistics Agency",
-"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_SPRDL126P0035_9700_-NONE-_-NONE-",
@@ -267012,6 +266902,17 @@
 "agency":"Department of Veterans Affairs",
 "sub_agency":"Department of Veterans Affairs",
 "mod":"P00017"
+},
+{
+"award_key":"CONT_AWD_70Z08426FATCM0042_7008_70Z08423GN0009100_7008",
+"award_id":"70Z08426FATCM0042",
+"recipient":"HULL'S ENVIRONMENTAL SERVICES, INC",
+"uei":"KHWXRT9AM555",
+"date":"2026-12-03",
+"amount":-6125.13,
+"agency":"Department of Homeland Security",
+"sub_agency":"U.S. Coast Guard",
+"mod":"P00001"
 }
 ]
 }

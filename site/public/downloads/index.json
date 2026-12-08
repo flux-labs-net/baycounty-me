@@ -1345,6 +1345,7 @@
      "type": "string",
      "values": [
       "Obligated",
+      "Pending Amendment Request Approval",
       "Pending Applicant Project Review",
       "Pending Award",
       "Pending Closeout Award",
@@ -1353,6 +1354,7 @@
       "Pending Insurance Closeout Review",
       "Pending Large Project Review",
       "Pending Project Closeout Initial Review",
+      "Pending Recipient Closeout Review",
       "Pending Recipient Final Review",
       "Pending Scope and Cost Development",
       "Project Closed Out"
@@ -11391,15 +11393,7 @@
     },
     {
      "name": "zoned_levels",
-     "type": "string",
-     "values": [
-      "Elementary",
-      "Elementary, Middle",
-      "Elementary, Middle, High",
-      "High",
-      "Middle",
-      "Middle, High"
-     ]
+     "type": "string"
     },
     {
      "name": "district",
@@ -12136,144 +12130,8 @@
    "id": "school-zones",
    "title": "School attendance zones",
    "description": "The school district's attendance zones (which elementary, middle and high school serves each part of the county), from the county GIS server, one row per zone with the school it feeds (school_id), area in square miles, the county's last edit date and the zone's shape as GeoJSON (geometry, longitude/latitude, simplified to about 40 meters). mou_area marks zones the county map labels MOU (covered by a separate agreement). Choice, magnet and charter schools take students from outside their zone.",
-   "rows": 36,
-   "columns": [
-    {
-     "name": "place_id",
-     "type": "string",
-     "values": [
-      "fl-bay"
-     ]
-    },
-    {
-     "name": "zone_id",
-     "type": "string"
-    },
-    {
-     "name": "level",
-     "type": "string",
-     "values": [
-      "Elementary",
-      "High",
-      "Middle"
-     ]
-    },
-    {
-     "name": "zone_name",
-     "type": "string"
-    },
-    {
-     "name": "school_id",
-     "type": "string",
-     "values": [
-      "03-0061",
-      "03-0071",
-      "03-0081",
-      "03-0091",
-      "03-0101",
-      "03-0111",
-      "03-0131",
-      "03-0151",
-      "03-0161",
-      "03-0171",
-      "03-0201",
-      "03-0211",
-      "03-0221",
-      "03-0251",
-      "03-0262",
-      "03-0331",
-      "03-0341",
-      "03-0391",
-      "03-0461",
-      "03-0471",
-      "03-0491",
-      "03-0501",
-      "03-0511",
-      "03-0521",
-      "03-0541",
-      "03-0551",
-      "03-0571",
-      "03-0611"
-     ]
-    },
-    {
-     "name": "school",
-     "type": "string",
-     "values": [
-      "A. Crawford Mosley High School",
-      "A. Gary Walsingham Academy",
-      "Bay High School",
-      "Breakfast Point Academy",
-      "Callaway Elementary School",
-      "Cedar Grove Elementary School",
-      "Deane Bozeman School",
-      "Deer Point Elementary School",
-      "Hiland Park Elementary School",
-      "Hutchison Beach Elementary School",
-      "J.R. Arnold High School",
-      "Jinks Middle School",
-      "Lucille Moore Elementary School",
-      "Lynn Haven Elementary School",
-      "Merriam Cherry Street Elementary",
-      "Merritt Brown Middle School",
-      "Mowat Middle School",
-      "Northside Elementary School",
-      "Oscar Patterson Academy",
-      "Parker Elementary School",
-      "Patronis Elementary School",
-      "Rutherford High School",
-      "Southport Elementary School",
-      "Surfside Middle School",
-      "Tommy Smith Elementary School",
-      "Tyndall Academy",
-      "Waller Elementary School",
-      "West Bay Elementary School"
-     ]
-    },
-    {
-     "name": "mou_area",
-     "type": "boolean",
-     "values": [
-      false,
-      true
-     ]
-    },
-    {
-     "name": "pieces",
-     "type": "number"
-    },
-    {
-     "name": "area_sq_mi",
-     "type": "number"
-    },
-    {
-     "name": "last_edited",
-     "type": "string",
-     "values": [
-      "2026-09-23"
-     ]
-    },
-    {
-     "name": "geometry",
-     "type": "string"
-    },
-    {
-     "name": "source_url",
-     "type": "string",
-     "values": [
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/0",
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/1",
-      "https://gis.baycountyfl.gov/arcgis/rest/services/SchoolAttendanceZones/MapServer/2"
-     ]
-    },
-    {
-     "name": "gov_id",
-     "type": "string",
-     "values": [
-      "schools"
-     ]
-    }
-   ],
+   "rows": 0,
+   "columns": [],
    "json": "/downloads/school-zones.json",
    "csv": "/downloads/school-zones.csv",
    "api": "/api/v1/datasets/school-zones"
