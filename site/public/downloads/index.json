@@ -8956,7 +8956,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 162,
+   "rows": 167,
    "columns": [
     {
      "name": "place_id",
@@ -9639,7 +9639,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 15,
+   "rows": 14,
    "columns": [
     {
      "name": "place_id",
@@ -9663,7 +9663,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-07T16:34:00+00:00"
+      "2026-12-08T09:08:00+00:00"
      ]
     },
     {
@@ -9671,10 +9671,9 @@
      "type": "string",
      "values": [
       "Friday",
-      "Rest Of Today",
-      "Rip Current Statement",
+      "Saturday",
       "Thursday",
-      "Tuesday",
+      "Today",
       "Wednesday"
      ]
     },
@@ -9712,9 +9711,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 1 foot",
       "Around 2 feet",
-      "Around 3 feet",
-      "around 1 foot"
+      "around 3 feet"
      ]
     },
     {
@@ -9728,22 +9727,22 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "67 degrees"
+      "66 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy. A chance of showers",
-      "Mostly sunny"
+      "Mostly sunny",
+      "Partly sunny until 5 PM, then cloudy"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 70s",
+      "In the mid 60s",
       "In the upper 60s"
      ]
     },
@@ -9751,23 +9750,22 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds 10 to 15 mph",
-      "North winds 5 to 10 mph"
+      "North winds around 10 mph, becoming",
+      "Northeast winds 5 to 10 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:25 AM",
-      "7:26 AM"
+      "7:26 AM",
+      "7:27 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:42 PM",
       "5:43 PM"
      ]
     },
@@ -9775,15 +9773,14 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A frontal system moves through this morning bringing northwest winds to area beaches. Residual swell in the water will lead to a high risk of rip currents today, however winds quickly north and lighter on Tuesday so expect a reduction in rip current risks.",
+      "A moderate risk of rip currents is expected at all local beaches today and tomorrow with light northerly offshore winds. The risk increases for the Panhandle beaches on Thursday when strong northwesterly winds arrive with conditions likely remaining hazardous through Friday.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Mostly cloudy. Highs in the lower 60s. Northwest winds around 20 mph.",
       "High rip current risk*. Sunny. Highs in the upper 50s. North winds around 15 mph.",
+      "High rip current risk*. Surf height around 3 feet. Mostly cloudy. Highs in the lower 60s. Northwest winds around 20 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Surf height around 1 foot. Mostly cloudy. Showers likely. Highs in the mid 60s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Mostly sunny. Highs in the lower 60s. East winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 7 at 2:41AM EST until December 8 at 12:00AM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9794,16 +9791,12 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30",
-      "2026-12-07T02:41:00-05:00"
+      "2026-11-30"
      ]
     },
     {
      "name": "ends",
-     "type": "string",
-     "values": [
-      "2026-12-08T00:00:00-05:00"
-     ]
+     "type": "string"
     },
     {
      "name": "sort_order",
@@ -9813,12 +9806,11 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3c8196d4b682e9a495d848b5a8173db2d051019.002.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/2de4ce8e-0175-4ebe-8c61-702dd3a3d3b9",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/bbce3f4e-7596-49b7-bf09-15561f8adc13",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -9826,7 +9818,6 @@
      "name": "kind",
      "type": "string",
      "values": [
-      "alert",
       "flag",
       "forecast",
       "legend"
@@ -12485,7 +12476,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-07"
+      "2026-12-08"
      ]
     },
     {
@@ -14122,7 +14113,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 76,
+   "rows": 87,
    "columns": [
     {
      "name": "place_id",
@@ -14217,6 +14208,8 @@
       "2026-07-17",
       "2026-09-14",
       "2026-09-17",
+      "2026-09-28",
+      "2026-09-29",
       "2026-09-30",
       "2026-10-06",
       "2026-10-15",
@@ -14225,15 +14218,16 @@
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
+      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26",
       "2026-11-28",
       "2026-12-01",
+      "2026-12-02",
       "2026-12-03",
+      "2026-12-04",
       "2026-12-05",
-      "2026-12-07",
-      "2026-12-08"
+      "2026-12-07"
      ]
     },
     {
@@ -14243,6 +14237,7 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-11",
+      "2026-12-14",
       "2027-04-30"
      ]
     },
@@ -15740,7 +15735,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 57,
+   "rows": 55,
    "columns": [
     {
      "name": "place_id",
@@ -15810,7 +15805,6 @@
      "type": "string",
      "values": [
       "2026-10-27",
-      "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
@@ -15824,7 +15818,39 @@
     },
     {
      "name": "ends",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-08T10:30:00",
+      "2026-12-08T11:00:00",
+      "2026-12-08T12:00:00",
+      "2026-12-08T15:00:00",
+      "2026-12-08T15:30:00",
+      "2026-12-08T16:30:00",
+      "2026-12-08T17:00:00",
+      "2026-12-08T19:00:00",
+      "2026-12-08T20:00:00",
+      "2026-12-09T11:30:00",
+      "2026-12-09T15:00:00",
+      "2026-12-09T17:00:00",
+      "2026-12-09T21:00:00",
+      "2026-12-10T10:30:00",
+      "2026-12-10T11:00:00",
+      "2026-12-10T11:30:00",
+      "2026-12-10T13:00:00",
+      "2026-12-10T15:00:00",
+      "2026-12-10T16:30:00",
+      "2026-12-10T18:30:00",
+      "2026-12-10T22:00:00",
+      "2026-12-11T12:00:00",
+      "2026-12-11T14:00:00",
+      "2026-12-11T17:00:00",
+      "2026-12-12T12:00:00",
+      "2026-12-12T13:00:00",
+      "2026-12-12T16:00:00",
+      "2026-12-12T19:30:00",
+      "2026-12-12T20:00:00",
+      "2026-12-12T20:30:00"
+     ]
     },
     {
      "name": "all_day",
@@ -15841,8 +15867,7 @@
       "lh",
       "mb",
       "pc",
-      "pcb",
-      "sp"
+      "pcb"
      ]
     },
     {
@@ -15853,8 +15878,7 @@
       "Lynn Haven",
       "Mexico Beach",
       "Panama City",
-      "Panama City Beach",
-      "Springfield"
+      "Panama City Beach"
      ]
     },
     {
@@ -15867,8 +15891,7 @@
       "Mexico Beach City Council",
       "Panama City Beach City Council",
       "Panama City Beach Planning Board",
-      "Panama City Commission",
-      "Springfield City Commission"
+      "Panama City Commission"
      ]
     },
     {
@@ -15895,7 +15918,6 @@
       "Panama City Beach Public Library",
       "Parker Park",
       "Parker Public Library",
-      "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
       "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444"
      ]
@@ -16029,8 +16051,7 @@
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
       "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902",
-      "https://www.panamacity.gov/Calendar.aspx",
-      "https://www.springfieldfl.net/meetings"
+      "https://www.panamacity.gov/Calendar.aspx"
      ]
     },
     {
@@ -21160,7 +21181,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 47,
+   "rows": 46,
    "columns": [
     {
      "name": "board",
@@ -21253,8 +21274,7 @@
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=423",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232",
-      "https://www.springfieldfl.net/media/10961",
-      "https://www.springfieldfl.net/media/10966"
+      "https://www.springfieldfl.net/media/10961"
      ]
     },
     {
@@ -21273,10 +21293,7 @@
     },
     {
      "name": "minutes_url",
-     "type": "string",
-     "values": [
-      "https://www.springfieldfl.net/media/10971"
-     ]
+     "type": "string"
     },
     {
      "name": "source",
@@ -21287,7 +21304,6 @@
       "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "PrimeGov:https://baycountyfl.primegov.com/public/portal",
       "Springfield:https://www.springfieldfl.net/meetings",
-      "Springfield:https://www.springfieldfl.net/meetings/recent",
       "Thrillshare:https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31249/cms/events",
       "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
       "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
@@ -21309,7 +21325,39 @@
     },
     {
      "name": "detail_url",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "https://baycountyfl.new.swagit.com/videos/411075",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1094/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1096/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/2133/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/2134/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/2137/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/2150/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
+      "https://www.bay.k12.fl.us/school-board-meetings",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1686",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1713",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1714",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1715",
+      "https://www.cityofcallaway.com/calendar.aspx?EID=2331",
+      "https://www.cityofcallaway.com/calendar.aspx?EID=2697",
+      "https://www.panamacity.gov/calendar.aspx?EID=7549",
+      "https://www.panamacity.gov/calendar.aspx?EID=7554",
+      "https://www.panamacity.gov/calendar.aspx?EID=7565",
+      "https://www.panamacity.gov/calendar.aspx?EID=7656",
+      "https://www.springfieldfl.net/community/meeting/commission-meeting-76",
+      "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
+      "https://www.springfieldfl.net/community/meeting/commission-meeting-78",
+      "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
+      "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
+      "https://youtube.com/live/N6DW4qprYos?feature=share",
+      "https://youtube.com/live/pxpDlEybhpk?feature=share"
+     ]
     },
     {
      "name": "past",
