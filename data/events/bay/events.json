@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-08",
- "fetched": "2026-12-08T17:32:18-0500",
+ "fetched": "2026-12-08T18:32:23-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -188,23 +188,6 @@
    "url": "https://www.nwrls.com/event/art-club-ages-12-17/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
-  },
-  {
-   "event_id": "lynn-haven:1324:2026-12-08",
-   "source_id": "lynn-haven",
-   "source": "City of Lynn Haven",
-   "gov": "lh",
-   "town": "Lynn Haven",
-   "title": "CRA Meeting",
-   "starts": "2026-12-08T17:15:00",
-   "ends": "2026-12-08T17:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Public meeting",
-   "cost": null,
-   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1324",
-   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
-   "recurring": false
   },
   {
    "event_id": "lynn-haven:1214:2026-12-08",
