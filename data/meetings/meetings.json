@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T17:27:01-06:00",
+  "generated": "2026-12-09T05:10:46-06:00",
   "window": {
-    "from": "2026-12-08",
-    "to": "2027-02-06"
+    "from": "2026-12-09",
+    "to": "2027-02-07"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -135,10 +135,10 @@
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
         "CivicClerk": "ok (20 records)",
-        "calendar (iCal cat 14)": "ok (3 records)"
+        "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 4,
+        "agenda_feed": 3,
         "calendar": 0,
         "expected": 0
       }
@@ -157,7 +157,7 @@
         "CivicClerk": "ok (7 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 0,
         "expected": 0
       }
@@ -174,11 +174,11 @@
       "schedule_source_url": "https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
         "AgendaCenter": "ok (0 records)",
-        "calendar (iCal cat 14)": "ok (9 records)"
+        "calendar (iCal cat 14)": "ok (8 records)"
       },
       "coverage": {
         "agenda_feed": 0,
-        "calendar": 1,
+        "calendar": 0,
         "expected": 0
       }
     },
@@ -254,7 +254,7 @@
         "Council Meetings page": "ok (86 records)"
       },
       "coverage": {
-        "agenda_feed": 2,
+        "agenda_feed": 1,
         "calendar": 0,
         "expected": 3
       }
@@ -421,26 +421,6 @@
       "past": true
     },
     {
-      "board": "lh-cra",
-      "title": "11/10/26 CRA Meeting",
-      "start": "2026-11-10T17:15:00-06:00",
-      "location": "825 Ohio Ave., Lynn Haven, FL 32444",
-      "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1160,plainText=false)",
-      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1161,plainText=false)",
-      "minutes_url": null,
-      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
-      "status": "posted",
-      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/2150/files",
-      "past": true,
-      "items": [],
-      "agenda_items": [
-        "Approval of the CRA meeting minutes from 10/13/26.",
-        "Approval Residential Incentive for 1406 Michigan Ave. contingent upon project completion.",
-        "Approval of Residential Incentive for 1408 Michigan Ave. contingent upon project completion.",
-        "Discussion and possible approval of a new drive-through facility for 201 West 14th St. Community Bank"
-      ]
-    },
-    {
       "board": "pcb-planning",
       "title": "Planning Board",
       "start": "2026-11-12T13:00:00-06:00",
@@ -450,19 +430,6 @@
       "minutes_url": null,
       "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
       "status": "posted",
-      "past": true
-    },
-    {
-      "board": "mb",
-      "title": "City Council Meeting",
-      "start": "2026-11-17T09:00:00-06:00",
-      "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
-      "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/November-17-2026-City-Council-Meeting-Agenda.pdf",
-      "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/November-17-2026-City-Council-Agenda-Packet.pdf",
-      "minutes_url": null,
-      "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted",
-      "detail_url": "https://youtube.com/live/pxpDlEybhpk?feature=share",
       "past": true
     },
     {
@@ -488,19 +455,6 @@
       "minutes_url": null,
       "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
       "status": "posted",
-      "past": true
-    },
-    {
-      "board": "lh",
-      "title": "City Commission Meeting",
-      "start": "2026-11-24T17:30:00-06:00",
-      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
-      "status": "posted",
-      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1094/files",
       "past": true
     },
     {
@@ -566,29 +520,17 @@
       "past": true
     },
     {
-      "board": "cw",
-      "title": "Commission Meeting",
-      "start": "2026-12-08T18:00:00-06:00",
-      "location": "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.cityofcallaway.com/calendar.aspx?EID=2697"
-    },
-    {
       "board": "lh",
       "title": "City Commission Meeting",
       "start": "2026-12-08T17:30:00-06:00",
-      "location": "Walter T. Kelley Chambers - 825 Ohio Avenue Lynn Haven FL 32444",
+      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
       "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
       "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3209,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
-      "calendar_source": "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+      "past": true,
       "items": [
         {
           "title": "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
@@ -655,6 +597,7 @@
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
+      "past": true,
       "items": [
         {
           "title": "CRA sidewalk project 5th St. and Pennsylvania Ave. - approval of change order #1 Resolution CRA26-12-18",
@@ -676,7 +619,8 @@
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted",
-      "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share"
+      "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share",
+      "past": true
     },
     {
       "board": "pcb-planning",
