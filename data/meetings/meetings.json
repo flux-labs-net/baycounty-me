@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T20:48:23-06:00",
+  "generated": "2026-12-10T05:10:46-06:00",
   "window": {
-    "from": "2026-12-09",
-    "to": "2027-02-07"
+    "from": "2026-12-10",
+    "to": "2027-02-08"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -56,7 +56,7 @@
       "calendar_url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31249/cms/events/generate_ical?filter_ids&section_ids",
       "schedule_source_url": "https://www.bay.k12.fl.us/events",
       "sources": {
-        "District calendar (Thrillshare)": "ok (8 records)"
+        "District calendar (Thrillshare)": "ok (7 records)"
       },
       "coverage": {
         "agenda_feed": 0,
@@ -134,7 +134,7 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (20 records)",
+        "CivicClerk": "ok (19 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
@@ -154,7 +154,7 @@
       "calendar_url": null,
       "schedule_source_url": "https://lynnhavenfl.portal.civicclerk.com/",
       "sources": {
-        "CivicClerk": "ok (7 records)"
+        "CivicClerk": "ok (6 records)"
       },
       "coverage": {
         "agenda_feed": 0,
