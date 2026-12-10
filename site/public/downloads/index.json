@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8717,7 +8717,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 37,
+   "rows": 36,
    "columns": [
     {
      "name": "place_id",
@@ -8805,7 +8805,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-09T17:30:00",
       "2026-12-10T16:30:00",
       "2026-12-12T17:30:00",
       "2026-12-31T00:00:00",
@@ -8833,7 +8832,6 @@
      "values": [
       "2026-12-10T18:30:00",
       "2026-12-12T19:30:00",
-      "2026-12-12T20:30:00",
       "2026-12-31T18:30:00",
       "2026-12-31T23:59:59",
       "2027-01-15T09:00:00",
@@ -8866,7 +8864,6 @@
      "type": "string",
      "values": [
       "Bay Point Golf Club",
-      "Capt. Anderson’s Marina",
       "Captain Anderson’s Event Center",
       "Edgewater Beach & Golf Resort",
       "Embassy Suites Panama City Beach, VUE55 (Rooftop)",
@@ -8958,7 +8955,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 158,
+   "rows": 150,
    "columns": [
     {
      "name": "place_id",
@@ -9047,7 +9044,6 @@
      "type": "string",
      "values": [
       "Bay County Public Library",
-      "Capt. Anderson’s Marina",
       "Captain Anderson’s Event Center",
       "Historic St. Andrews",
       "McGuire’s Irish Pub",
@@ -13375,7 +13371,7 @@
    "id": "election-dates",
    "title": "Election dates",
    "description": "Key dates for Bay County elections: registration deadlines, early voting, vote-by-mail request and return deadlines and election days (kept by hand from the Supervisor of Elections' voter guide), plus the upcoming events on the Supervisor of Elections' calendar (canvassing board meetings, tests of the voting equipment), read daily. kind says which; starts_at is the start time when one is given.",
-   "rows": 16,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -13396,7 +13392,6 @@
       "2026-10-19",
       "2026-10-22",
       "2026-11-03",
-      "2026-11-13",
       "2027-03-06",
       "2027-03-11",
       "2027-03-22",
@@ -13414,10 +13409,7 @@
     },
     {
      "name": "starts_at",
-     "type": "string",
-     "values": [
-      "2026-11-13T17:01"
-     ]
+     "type": "string"
     },
     {
      "name": "election",
@@ -13458,7 +13450,6 @@
      "values": [
       "https://bay-soe.s3.amazonaws.com/uploads/2026/09/10131046/15004-E-Voters-Guide.pdf",
       "https://www.bayvotesfl.gov/elections/upcoming-elections/",
-      "https://www.bayvotesfl.gov/events/canvassing-board-meeting-3/",
       "https://www.bayvotesfl.gov/events/municipal-runoff-election-if-required/",
       "https://www.bayvotesfl.gov/events/municipal-super-tuesday/",
       "https://www.bayvotesfl.gov/events/panama-city-candidate-petition-deadline/",
@@ -13646,7 +13637,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 182,
+   "rows": 185,
    "columns": [
     {
      "name": "place_id",
@@ -13908,7 +13899,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 83,
+   "rows": 76,
    "columns": [
     {
      "name": "place_id",
@@ -13962,18 +13953,50 @@
     },
     {
      "name": "department",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "A Gary Walsingham Academy",
+      "Breakfast Point Academy",
+      "Cedar Grove Elem School",
+      "Deane Bozeman School",
+      "Deer Point Elem School",
+      "Development Services",
+      "ESE & Pre-K Services",
+      "Government Center",
+      "Hutchison Beach Elem School",
+      "J R Arnold High School",
+      "Logistics",
+      "Lucille Moore Elem School",
+      "Maintenance-Redmon Warehouse",
+      "Merritt Brown Middle School",
+      "Oscar Patterson Academy",
+      "Parks, Culture & Recreation",
+      "Police",
+      "Police - Non-Sworn",
+      "Public Utilities",
+      "Public Works",
+      "R L Young Transportation",
+      "Roads & Bridges Facility",
+      "Rutherford High School",
+      "St Andrew Academy",
+      "Star Ave - FIRE/EMS- Sta.15",
+      "Steelfield Road Landfill",
+      "Substitute Employees",
+      "Surfside Middle School",
+      "Thomas Dr-FIRE/EMS",
+      "West Bay Elem School"
+     ]
     },
     {
      "name": "job_type",
      "type": "string",
      "values": [
+      "Administrative",
       "Full time",
       "Full- Time",
       "Instructional",
       "Licensed",
       "Part time",
-      "Part-Time",
       "Substitutes",
       "Support"
      ]
@@ -13982,7 +14005,6 @@
      "name": "pay",
      "type": "string",
      "values": [
-      "$16.07 Hourly",
       "$33,425.60 Annually",
       "$34,756.80 Annually",
       "$36,150.40 Annually",
@@ -14006,31 +14028,30 @@
       "2026-09-29",
       "2026-09-30",
       "2026-10-08",
-      "2026-11-09",
-      "2026-11-18",
+      "2026-11-10",
+      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-23",
-      "2026-11-25",
+      "2026-11-24",
+      "2026-11-26",
       "2026-12-01",
-      "2026-12-02",
       "2026-12-03",
-      "2026-12-04",
       "2026-12-05",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
+      "2027-01-04",
       "2027-04-30"
      ]
     },
@@ -14058,7 +14079,8 @@
       "2026-12-04",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ]
     },
     {
@@ -14151,7 +14173,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-09"
+      "2026-12-10"
      ]
     }
    ],
@@ -15258,7 +15280,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17324,
+   "rows": 17329,
    "columns": [
     {
      "name": "place_id",
@@ -15529,7 +15551,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 40,
+   "rows": 33,
    "columns": [
     {
      "name": "place_id",
@@ -15609,12 +15631,7 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-09T10:30:00",
-      "2026-12-09T13:00:00",
-      "2026-12-09T13:00:00-06:00",
       "2026-12-09T14:00:00",
-      "2026-12-09T16:00:00",
-      "2026-12-09T17:30:00",
       "2026-12-09T18:00:00",
       "2026-12-10T09:00:00",
       "2026-12-10T09:00:00-06:00",
@@ -15626,7 +15643,6 @@
       "2026-12-10T16:30:00",
       "2026-12-10T18:30:00",
       "2026-12-11T10:00:00",
-      "2026-12-11T13:00:00",
       "2026-12-11T14:00:00",
       "2026-12-12T08:00:00",
       "2026-12-12T10:00:00",
@@ -15639,8 +15655,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-09T11:30:00",
-      "2026-12-09T15:00:00",
       "2026-12-09T17:00:00",
       "2026-12-09T21:00:00",
       "2026-12-10T10:30:00",
@@ -15652,14 +15666,12 @@
       "2026-12-10T18:30:00",
       "2026-12-10T22:00:00",
       "2026-12-11T12:00:00",
-      "2026-12-11T14:00:00",
       "2026-12-11T17:00:00",
       "2026-12-12T12:00:00",
       "2026-12-12T13:00:00",
       "2026-12-12T16:00:00",
       "2026-12-12T19:30:00",
-      "2026-12-12T20:00:00",
-      "2026-12-12T20:30:00"
+      "2026-12-12T20:00:00"
      ]
     },
     {
@@ -15690,7 +15702,6 @@
      "type": "string",
      "values": [
       "Panama City Beach City Council",
-      "Panama City Beach Planning Board",
       "Panama City Commission"
      ]
     },
@@ -15709,7 +15720,6 @@
      "type": "string",
      "values": [
       "Bay County Public Library",
-      "Capt. Anderson’s Marina",
       "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
       "McGuire’s Irish Pub",
       "Panama City Beach Public Library",
@@ -17287,10 +17297,10 @@
      "type": "string",
      "values": [
       "2027-03-31",
-      "2027-04-18",
       "2027-05-23",
       "2027-05-24",
-      "2027-06-06"
+      "2027-06-06",
+      "2027-06-07"
      ]
     },
     {
@@ -17384,7 +17394,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-09"
+      "2026-12-10"
      ]
     },
     {
@@ -20379,7 +20389,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-09"
+      "2026-12-10"
      ]
     },
     {
@@ -20435,7 +20445,6 @@
      "name": "next_meeting",
      "type": "string",
      "values": [
-      "2026-12-09T13:00:00-06:00",
       "2026-12-15T13:30:00-06:00",
       "2027-01-05T17:30:00-06:00"
      ]
@@ -20450,10 +20459,7 @@
     },
     {
      "name": "next_agenda_url",
-     "type": "string",
-     "values": [
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232"
-     ]
+     "type": "string"
     },
     {
      "name": "last_meeting",
@@ -20605,7 +20611,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-09"
+      "2026-12-10"
      ]
     },
     {
@@ -20977,7 +20983,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 42,
+   "rows": 41,
    "columns": [
     {
      "name": "board",
@@ -21065,8 +21071,7 @@
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=422",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=423",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232",
-      "https://www.springfieldfl.net/media/10961"
+      "https://www.springfieldfl.net/media/10991"
      ]
     },
     {
@@ -21083,7 +21088,10 @@
     },
     {
      "name": "minutes_url",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "https://www.springfieldfl.net/media/10976"
+     ]
     },
     {
      "name": "source",
@@ -21094,6 +21102,7 @@
       "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "PrimeGov:https://baycountyfl.primegov.com/public/portal",
       "Springfield:https://www.springfieldfl.net/meetings",
+      "Springfield:https://www.springfieldfl.net/meetings/recent",
       "Thrillshare:https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31249/cms/events",
       "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
       "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T05:10:46-06:00",
+  "generated": "2026-12-09T19:32:38-06:00",
   "window": {
     "from": "2026-12-09",
     "to": "2027-02-07"
@@ -212,8 +212,8 @@
       "calendar_url": "https://www.springfieldfl.net/calendar",
       "schedule_source_url": "https://www.springfieldfl.net/city-commission",
       "sources": {
-        "Meetings list /meetings": "ok (26 records)",
-        "Meetings list /meetings/recent": "ok (76 records)"
+        "Meetings list /meetings": "ok (25 records)",
+        "Meetings list /meetings/recent": "ok (75 records)"
       },
       "coverage": {
         "agenda_feed": 4,
@@ -289,10 +289,10 @@
       "calendar_url": null,
       "schedule_source_url": "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "sources": {
-        "Granicus RSS": "ok (27 records)"
+        "Granicus RSS": "ok (26 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 0,
         "expected": 0
       }
@@ -511,10 +511,10 @@
       "title": "Commission Meeting",
       "start": "2026-12-07T17:30:00-06:00",
       "location": "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
-      "agenda_url": "https://www.springfieldfl.net/media/10961",
+      "agenda_url": "https://www.springfieldfl.net/media/10991",
       "packet_url": null,
-      "minutes_url": null,
-      "source": "Springfield:https://www.springfieldfl.net/meetings",
+      "minutes_url": "https://www.springfieldfl.net/media/10976",
+      "source": "Springfield:https://www.springfieldfl.net/meetings/recent",
       "status": "posted",
       "detail_url": "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
       "past": true
@@ -621,18 +621,6 @@
       "status": "posted",
       "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share",
       "past": true
-    },
-    {
-      "board": "pcb-planning",
-      "title": "Planning Board",
-      "start": "2026-12-09T13:00:00-06:00",
-      "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232",
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-      "status": "posted",
-      "time_from_schedule": true
     },
     {
       "board": "pcb",
