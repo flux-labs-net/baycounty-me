@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T23:42:04-06:00",
+  "generated": "2026-12-11T05:10:43-06:00",
   "window": {
-    "from": "2026-12-10",
-    "to": "2027-02-08"
+    "from": "2026-12-11",
+    "to": "2027-02-09"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -118,7 +118,7 @@
         "Granicus RSS": "ok (66 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 0,
         "expected": 2
       }
@@ -134,11 +134,11 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (20 records)",
+        "CivicClerk": "ok (21 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 4,
+        "agenda_feed": 5,
         "calendar": 0,
         "expected": 0
       }
@@ -256,7 +256,7 @@
       "coverage": {
         "agenda_feed": 1,
         "calendar": 0,
-        "expected": 3
+        "expected": 4
       }
     },
     {
@@ -431,18 +431,6 @@
       "source": "Thrillshare:https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31249/cms/events",
       "status": "calendar",
       "detail_url": "https://www.bay.k12.fl.us/school-board-meetings",
-      "past": true
-    },
-    {
-      "board": "pcb",
-      "title": "City Council",
-      "start": "2026-11-19T08:45:00-06:00",
-      "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=423",
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-      "status": "posted",
       "past": true
     },
     {
@@ -631,7 +619,8 @@
       "packet_url": null,
       "minutes_url": null,
       "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-      "status": "posted"
+      "status": "posted",
+      "past": true
     },
     {
       "board": "lh",
@@ -994,6 +983,30 @@
       "source": "calendar:https://www.panamacity.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
       "status": "calendar",
       "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7554"
+    },
+    {
+      "board": "lh",
+      "title": "City Commission Meeting",
+      "start": "2027-02-09T17:30:00-06:00",
+      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1072/files"
+    },
+    {
+      "board": "mb",
+      "title": "Regular Meeting (expected)",
+      "start": "2027-02-09T09:00:00-06:00",
+      "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "schedule:published schedule (mexicobeachfl.gov council-meetings page)",
+      "status": "expected",
+      "expected": true
     }
   ],
   "errors": [],

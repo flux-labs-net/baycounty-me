@@ -8955,7 +8955,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 149,
+   "rows": 150,
    "columns": [
     {
      "name": "place_id",
@@ -9660,19 +9660,19 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-10T09:31:00+00:00"
+      "2026-12-11T07:19:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
-      "Friday",
       "Monday",
       "Rip Current Statement",
       "Saturday",
       "Sunday",
-      "Today"
+      "Today",
+      "Tuesday"
      ]
     },
     {
@@ -9709,8 +9709,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 1 foot",
       "Around 3 feet",
-      "around 2 feet"
+      "around 7 feet"
      ]
     },
     {
@@ -9724,14 +9725,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "67 degrees"
+      "65 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 9 AM, then partly",
+      "Mostly sunny until 3 PM, then mostly",
       "Sunny"
      ]
     },
@@ -9739,7 +9740,7 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 60s",
+      "In the mid 60s",
       "In the upper 50s"
      ]
     },
@@ -9747,7 +9748,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Northwest winds around 15 mph,",
+      "East winds around 15 mph",
       "North winds around 20 mph, diminishing"
      ]
     },
@@ -9755,8 +9756,8 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:27 AM",
-      "7:28 AM"
+      "7:28 AM",
+      "7:29 AM"
      ]
     },
     {
@@ -9770,15 +9771,15 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "...HIGH RISK OF RIP CURRENTS AT BAY AND GULF COUNTY BEACHES... Gusty west winds in the wake of yesterday's rain-making system will bring strong onshore flow to Bay and Gulf County beaches and a high risk of rip currents. Mostly hazardous beach conditions persist into early next.",
+      "Breezy westerly winds today will keep a high risk for rip currents for Bay and Gulf Counties. The rip current risk will lower for Saturday before increasing to high again Sunday into early next week.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Cloudy. Showers and a slight chance of thunderstorms. Highs around 70. Windy. Southeast winds around 30 mph.",
-      "High rip current risk*. Mostly cloudy. A chance of showers and a slight chance of thunderstorms. Highs in the upper 60s. West winds around 20 mph.",
+      "High rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the lower 70s. Breezy. Southwest winds around 25 mph.",
+      "High rip current risk*. Mostly sunny. Cooler. Highs in the mid 50s. Breezy. Northwest winds around 25 mph.",
+      "High rip current risk*. Surf height around 7 feet. Cloudy, showers. Highs around 70. Windy. East winds around 30 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the lower 60s. East winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 10 at 3:00AM EST until December 11 at 7:00PM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 11 at 2:16AM EST until December 11 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9790,7 +9791,7 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-12-10T03:00:00-05:00"
+      "2026-12-11T02:16:00-05:00"
      ]
     },
     {
@@ -9808,12 +9809,12 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7e38ffe8e55276dcfdfafc659200815eb1e7ee0.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.283282ac62b8bde01fa52f633b52d6d8a7f3e305.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/4d6047ec-6d81-4ca4-a813-9262412b7859",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/bdddbefc-414f-4573-977d-b01938b39198",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12336,7 +12337,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-10"
+      "2026-12-11"
      ]
     },
     {
@@ -12485,7 +12486,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 143,
+   "rows": 144,
    "columns": [
     {
      "name": "notice_id",
@@ -13908,7 +13909,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 84,
+   "rows": 85,
    "columns": [
     {
      "name": "place_id",
@@ -14008,7 +14009,7 @@
       "2026-11-11",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-24",
+      "2026-11-23",
       "2026-11-27",
       "2026-12-01",
       "2026-12-03",
@@ -15529,7 +15530,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 23,
+   "rows": 22,
    "columns": [
     {
      "name": "place_id",
@@ -15599,7 +15600,6 @@
      "type": "string",
      "values": [
       "2026-10-27",
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12"
      ]
@@ -15608,7 +15608,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-10T09:00:00-06:00",
       "2026-12-11T10:00:00",
       "2026-12-11T14:00:00",
       "2026-12-11T15:00:00-06:00",
@@ -15644,8 +15643,7 @@
      "type": "string",
      "values": [
       "lh",
-      "pc",
-      "pcb"
+      "pc"
      ]
     },
     {
@@ -15653,8 +15651,7 @@
      "type": "string",
      "values": [
       "Lynn Haven",
-      "Panama City",
-      "Panama City Beach"
+      "Panama City"
      ]
     },
     {
@@ -15662,7 +15659,6 @@
      "type": "string",
      "values": [
       "Lynn Haven City Commission",
-      "Panama City Beach City Council",
       "Panama City Commission"
      ]
     },
@@ -15682,7 +15678,6 @@
      "values": [
       "825 Ohio Avenue, Lynn Haven",
       "Bay County Public Library",
-      "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
       "Panama City Beach Public Library",
       "Parker Park"
      ]
@@ -15716,8 +15711,7 @@
      "name": "agenda_posted",
      "type": "boolean",
      "values": [
-      false,
-      true
+      false
      ]
     },
     {
@@ -15806,7 +15800,6 @@
      "type": "string",
      "values": [
       "https://lynnhavenfl.portal.civicclerk.com/",
-      "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
@@ -20943,7 +20936,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 42,
+   "rows": 43,
    "columns": [
     {
      "name": "board",
@@ -21030,7 +21023,6 @@
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=423",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425",
       "https://www.springfieldfl.net/media/10991"
@@ -21092,6 +21084,7 @@
       "https://baycountyfl.new.swagit.com/videos/411075",
       "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/1072/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/1096/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/2133/files",

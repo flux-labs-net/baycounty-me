@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-11",
- "fetched": "2026-12-11T00:47:55-0500",
+ "fetched": "2026-12-11T06:15:58-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -987,6 +987,23 @@
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=6525",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
+  },
+  {
+   "event_id": "bay-county:1617:2026-12-25",
+   "source_id": "bay-county",
+   "source": "Bay County",
+   "gov": "county",
+   "town": "Bay County",
+   "title": "Christmas Day - County Offices will be closed.",
+   "starts": "2026-12-25T08:00:00",
+   "ends": "2026-12-25T17:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.baycountyfl.gov/Calendar.aspx?EID=1617",
+   "source_url": "https://www.baycountyfl.gov/Calendar.aspx",
+   "recurring": false
   },
   {
    "event_id": "mexico-beach:10001866-1798272000-1798286400:2026-12-26",
