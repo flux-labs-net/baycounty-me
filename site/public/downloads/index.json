@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -132,7 +132,7 @@
    "id": "votes",
    "title": "Recorded votes",
    "description": "Votes by the County Commission, School Board, city commissions and CRA boards since 2016, with how each member voted: hand-researched money votes plus every motion read from the official minutes.",
-   "rows": 11826,
+   "rows": 11832,
    "columns": [
     {
      "name": "date",
@@ -352,7 +352,7 @@
    "id": "member-votes",
    "title": "Votes by member",
    "description": "One row per member per vote (long format), for tallying individual records.",
-   "rows": 57282,
+   "rows": 57312,
    "columns": [
     {
      "name": "date",
@@ -7567,7 +7567,7 @@
    "id": "data-source-sites",
    "title": "Websites our records cite",
    "description": "Every website cited by the records behind BayCounty.me, per topic, with how many distinct documents and pages from it the data links to. Counted from the data files at each build.",
-   "rows": 438,
+   "rows": 439,
    "columns": [
     {
      "name": "website",
@@ -8805,12 +8805,12 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-10T16:30:00",
       "2026-12-12T17:30:00",
       "2026-12-31T00:00:00",
       "2026-12-31T17:00:00",
       "2027-01-15T07:30:00",
       "2027-01-23T19:00:00",
+      "2027-01-28T16:30:00",
       "2027-01-29T00:00:00",
       "2027-02-20T16:00:00",
       "2027-02-20T19:00:00",
@@ -8830,12 +8830,12 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-10T18:30:00",
       "2026-12-12T19:30:00",
       "2026-12-31T18:30:00",
       "2026-12-31T23:59:59",
       "2027-01-15T09:00:00",
       "2027-01-23T21:00:00",
+      "2027-01-28T18:30:00",
       "2027-01-30T23:59:59",
       "2027-02-20T20:00:00",
       "2027-02-20T21:00:00",
@@ -8865,13 +8865,13 @@
      "values": [
       "Bay Point Golf Club",
       "Captain Anderson’s Event Center",
+      "Diadem Emerald Coast",
       "Edgewater Beach & Golf Resort",
       "Embassy Suites Panama City Beach, VUE55 (Rooftop)",
       "Frank Brown Park",
       "Gulf Coast State College",
       "Historic St. Andrews",
       "Lyndell Conference Center",
-      "McGuire’s Irish Pub",
       "McKenize Park",
       "National Peanut Festival",
       "Panama City Marina",
@@ -8955,7 +8955,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 152,
+   "rows": 148,
    "columns": [
     {
      "name": "place_id",
@@ -9045,8 +9045,8 @@
      "values": [
       "Bay County Public Library",
       "Captain Anderson’s Event Center",
+      "Diadem Emerald Coast",
       "Historic St. Andrews",
-      "McGuire’s Irish Pub",
       "Mexico Beach Welcome Center",
       "Panama City Beach Public Library",
       "Panama City Marina",
@@ -13645,7 +13645,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 185,
+   "rows": 187,
    "columns": [
     {
      "name": "place_id",
@@ -13727,6 +13727,7 @@
      "type": "string",
      "values": [
       "Display Ad (document upload)",
+      "Notice of Action ",
       "Public Notice (Other)"
      ]
     },
@@ -13788,7 +13789,6 @@
      "values": [
       "pn:592cfc86f14e",
       "pn:5cb38a6ba13e",
-      "pn:6883492f2a8b",
       "pn:790b0e1e3c16",
       "pn:8b900805578b",
       "pn:91c2fdb7224f",
@@ -13801,6 +13801,7 @@
       "pn:d91e9775060f",
       "pn:e06a9499b3a6",
       "pn:e0c7203abc5c",
+      "pn:e0d662688fd9",
       "pn:e13e7f99f672",
       "pn:e50a4c70306c"
      ]
@@ -13907,7 +13908,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 75,
+   "rows": 84,
    "columns": [
     {
      "name": "place_id",
@@ -13961,38 +13962,7 @@
     },
     {
      "name": "department",
-     "type": "string",
-     "values": [
-      "A Gary Walsingham Academy",
-      "Breakfast Point Academy",
-      "Cedar Grove Elem School",
-      "Deane Bozeman School",
-      "Deer Point Elem School",
-      "Development Services",
-      "ESE & Pre-K Services",
-      "Government Center",
-      "Hutchison Beach Elem School",
-      "J R Arnold High School",
-      "Logistics",
-      "Lucille Moore Elem School",
-      "Maintenance-Redmon Warehouse",
-      "Merritt Brown Middle School",
-      "Oscar Patterson Academy",
-      "Parks, Culture & Recreation",
-      "Police",
-      "Police - Non-Sworn",
-      "Public Utilities",
-      "Public Works",
-      "R L Young Transportation",
-      "Roads & Bridges Facility",
-      "Rutherford High School",
-      "St Andrew Academy",
-      "Star Ave - FIRE/EMS- Sta.15",
-      "Substitute Employees",
-      "Surfside Middle School",
-      "Thomas Dr-FIRE/EMS",
-      "West Bay Elem School"
-     ]
+     "type": "string"
     },
     {
      "name": "job_type",
@@ -14035,26 +14005,26 @@
       "2026-09-29",
       "2026-09-30",
       "2026-10-08",
-      "2026-11-10",
-      "2026-11-19",
+      "2026-11-11",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-23",
-      "2026-11-26",
+      "2026-11-24",
+      "2026-11-27",
       "2026-12-01",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
@@ -14079,7 +14049,6 @@
       "2026-10-30",
       "2026-11-16",
       "2026-11-19",
-      "2026-11-21",
       "2026-11-24",
       "2026-12-02",
       "2026-12-03",
@@ -14087,7 +14056,8 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ]
     },
     {
@@ -14180,7 +14150,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-10"
+      "2026-12-11"
      ]
     }
    ],
@@ -15043,7 +15013,7 @@
    "id": "restaurants",
    "title": "Restaurants and food service",
    "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
-   "rows": 1444,
+   "rows": 1445,
    "columns": [
     {
      "name": "place_id",
@@ -15208,6 +15178,7 @@
       "Follow-up visit: more time given",
       "Follow-up visit: not fixed, fine recommended",
       "Met inspection standards",
+      "Ordered closed (emergency order)",
       "Stayed closed: more time given",
       "Warning, follow-up visit set"
      ]
@@ -15287,7 +15258,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17329,
+   "rows": 17336,
    "columns": [
     {
      "name": "place_id",
@@ -15558,7 +15529,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 31,
+   "rows": 29,
    "columns": [
     {
      "name": "place_id",
@@ -15637,17 +15608,15 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-10T09:00:00",
       "2026-12-10T09:00:00-06:00",
       "2026-12-10T09:30:00",
       "2026-12-10T10:00:00",
       "2026-12-10T10:30:00",
       "2026-12-10T14:00:00",
       "2026-12-10T15:30:00",
-      "2026-12-10T16:30:00",
-      "2026-12-10T18:30:00",
       "2026-12-11T10:00:00",
       "2026-12-11T14:00:00",
+      "2026-12-11T15:00:00-06:00",
       "2026-12-12T08:00:00",
       "2026-12-12T10:00:00",
       "2026-12-12T14:00:00",
@@ -15662,11 +15631,8 @@
       "2026-12-10T10:30:00",
       "2026-12-10T11:00:00",
       "2026-12-10T11:30:00",
-      "2026-12-10T13:00:00",
       "2026-12-10T15:00:00",
       "2026-12-10T16:30:00",
-      "2026-12-10T18:30:00",
-      "2026-12-10T22:00:00",
       "2026-12-11T12:00:00",
       "2026-12-11T17:00:00",
       "2026-12-12T12:00:00",
@@ -15687,6 +15653,7 @@
      "name": "gov_id",
      "type": "string",
      "values": [
+      "lh",
       "pc",
       "pcb"
      ]
@@ -15695,6 +15662,7 @@
      "name": "government",
      "type": "string",
      "values": [
+      "Lynn Haven",
       "Panama City",
       "Panama City Beach"
      ]
@@ -15703,6 +15671,7 @@
      "name": "board",
      "type": "string",
      "values": [
+      "Lynn Haven City Commission",
       "Panama City Beach City Council",
       "Panama City Commission"
      ]
@@ -15721,9 +15690,9 @@
      "name": "venue",
      "type": "string",
      "values": [
+      "825 Ohio Avenue, Lynn Haven",
       "Bay County Public Library",
       "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "McGuire’s Irish Pub",
       "Panama City Beach Public Library",
       "Parker Park"
      ]
@@ -15732,7 +15701,6 @@
      "name": "category",
      "type": "string",
      "values": [
-      "Chamber",
       "Community",
       "Library",
       "appointment",
@@ -15758,6 +15726,7 @@
      "name": "agenda_posted",
      "type": "boolean",
      "values": [
+      false,
       true
      ]
     },
@@ -15839,15 +15808,14 @@
       "Bay County",
       "City of Panama City",
       "Mexico Beach (visitor events)",
-      "Northwest Regional Library System",
-      "Panama City Beach Chamber"
+      "Northwest Regional Library System"
      ]
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://pcbeach.org/local-events/",
+      "https://lynnhavenfl.portal.civicclerk.com/",
       "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.mexicobeach.com/events/",
@@ -17396,7 +17364,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-10"
+      "2026-12-11"
      ]
     },
     {
@@ -19086,7 +19054,7 @@
    "id": "contract-vote-dollars",
    "title": "Contract votes and their dollar figures",
    "description": "Every recorded vote since 2016 on a contract, purchase, change order or task order, or on a consent agenda, with the dollar figure it approved and whether that figure is counted in the officials' contract-dollar totals. counted false gives not_counted_reason: no figure in the record of the vote, several figures (which one passed is not clear), a consent agenda (many items in one vote), not new spending (a credit, sale, lease, fee, payment on work already approved, grant received, rate or new total), or the same item voted on again (same_item_as is the vote that is counted). amount_from says where the figure came from: the vote summary, the motion text, or a contract record tied to the vote (contract_record_ids). up_to marks a not-to-exceed ceiling; per_year marks one year's price. Rules: site/vote_dollars.py.",
-   "rows": 3573,
+   "rows": 3574,
    "columns": [
     {
      "name": "vote_id",
@@ -20391,7 +20359,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-10"
+      "2026-12-11"
      ]
     },
     {
@@ -20468,8 +20436,8 @@
      "type": "string",
      "values": [
       "2026-10-05T18:00:00-05:00",
-      "2026-11-12T13:00:00-06:00",
-      "2026-12-01T17:30:00-06:00"
+      "2026-12-01T17:30:00-06:00",
+      "2026-12-09T13:00:00-06:00"
      ]
     },
     {
@@ -20478,7 +20446,7 @@
      "values": [
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=422"
+      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424"
      ]
     },
     {
@@ -20613,7 +20581,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-10"
+      "2026-12-11"
      ]
     },
     {
@@ -20985,7 +20953,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 41,
+   "rows": 42,
    "columns": [
     {
      "name": "board",
@@ -21012,6 +20980,7 @@
      "name": "title",
      "type": "string",
      "values": [
+      "12/11/26 Special Commission Meeting",
       "12/8/26 CRA Meetings",
       "BOCC Regular Meeting",
       "Bay County Board of County Commissioners Meeting",
@@ -21069,10 +21038,11 @@
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
+      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=422",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=423",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221",
+      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424",
+      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425",
       "https://www.springfieldfl.net/media/10991"
      ]
     },
@@ -21085,6 +21055,7 @@
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3209,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
+      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf"
      ]
     },
@@ -21137,6 +21108,7 @@
       "https://lynnhavenfl.portal.civicclerk.com/event/2134/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/2137/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
+      "https://lynnhavenfl.portal.civicclerk.com/event/4161/files",
       "https://www.bay.k12.fl.us/school-board-meetings",
       "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
       "https://www.baycountyfl.gov/calendar.aspx?EID=1686",
@@ -21186,13 +21158,6 @@
     {
      "name": "agenda_items",
      "type": "array"
-    },
-    {
-     "name": "time_from_schedule",
-     "type": "boolean",
-     "values": [
-      true
-     ]
     },
     {
      "name": "cancelled",

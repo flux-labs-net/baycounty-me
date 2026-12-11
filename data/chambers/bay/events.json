@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "fetched": {
-  "pcb-chamber": "2026-12-10T11:16:04+00:00",
+  "pcb-chamber": "2026-12-11T04:33:26+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -12,21 +12,6 @@
   }
  ],
  "events": [
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:26653",
-   "title": "Annual Christmas Party | After Party",
-   "starts": "2026-12-10T16:30:00",
-   "ends": "2026-12-10T18:30:00",
-   "all_day": false,
-   "venue": "McGuire’s Irish Pub",
-   "city": "Panama City Beach",
-   "category": "Chamber Events",
-   "chamber_event": true,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/business-after-hours-annual-christmas-party-26/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
   {
    "chamber_id": "pcb-chamber",
    "event_id": "pcb-chamber:27536",
@@ -74,8 +59,8 @@
   },
   {
    "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27370",
-   "title": "Friday at the Beach – January 2026",
+   "event_id": "pcb-chamber:27876",
+   "title": "Friday at the Beach – January 2027",
    "starts": "2027-01-15T07:30:00",
    "ends": "2027-01-15T09:00:00",
    "all_day": false,
@@ -84,7 +69,7 @@
    "category": "Chamber Events",
    "chamber_event": true,
    "cost": null,
-   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-2027/",
+   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-27/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
@@ -100,6 +85,21 @@
    "chamber_event": false,
    "cost": null,
    "url": "https://pcbeach.org/local-event/emerald-coast-philharmonic-mahlers-symphony-no-1-titan/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:26494",
+   "title": "Business After Hours – January 2027",
+   "starts": "2027-01-28T16:30:00",
+   "ends": "2027-01-28T18:30:00",
+   "all_day": false,
+   "venue": "Diadem Emerald Coast",
+   "city": "Panama City Beach",
+   "category": "Chamber Events",
+   "chamber_event": true,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/business-after-hours-jan-2027/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {

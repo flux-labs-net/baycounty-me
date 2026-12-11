@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-10",
- "fetched": "2026-12-10T06:16:04-0500",
+ "fetched": "2026-12-10T23:33:26-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,23 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "panama-city:6523:2026-12-10",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "PC Senior Living",
-   "starts": "2026-12-10T09:00:00",
-   "ends": "2026-12-10T13:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6523",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
   {
    "event_id": "library:24157:2026-12-10",
    "source_id": "library",
@@ -139,23 +122,6 @@
    "recurring": true
   },
   {
-   "event_id": "bay-county:1750:2026-12-10",
-   "source_id": "bay-county",
-   "source": "Bay County",
-   "gov": "county",
-   "town": "Bay County",
-   "title": "Notice of Meeting for Special Meetings - Law Library Meeting - December 10, 2026",
-   "starts": "2026-12-10T12:00:00",
-   "ends": "2026-12-10T13:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Public meeting",
-   "cost": null,
-   "url": "https://www.baycountyfl.gov/Calendar.aspx?EID=1750",
-   "source_url": "https://www.baycountyfl.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
    "event_id": "library:24368:2026-12-10",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -187,74 +153,6 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/youth-writing-group-ages-6-12/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:7749:2026-12-10",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Special Events Handbook Committee Meeting",
-   "starts": "2026-12-10T16:00:00",
-   "ends": "2026-12-10T18:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Public meeting",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7749",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
-   "event_id": "lynn-haven:1330:2026-12-10",
-   "source_id": "lynn-haven",
-   "source": "City of Lynn Haven",
-   "gov": "lh",
-   "town": "Lynn Haven",
-   "title": "Sur Tax Meeting",
-   "starts": "2026-12-10T16:00:00",
-   "ends": "2026-12-10T16:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Public meeting",
-   "cost": null,
-   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1330",
-   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
-   "event_id": "pcb-chamber:26653",
-   "source_id": "pcb-chamber",
-   "source": "Panama City Beach Chamber",
-   "gov": null,
-   "town": "Panama City Beach",
-   "title": "Annual Christmas Party | After Party",
-   "starts": "2026-12-10T16:30:00",
-   "ends": "2026-12-10T18:30:00",
-   "all_day": false,
-   "venue": "McGuire’s Irish Pub",
-   "category": "Chamber",
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/business-after-hours-annual-christmas-party-26/",
-   "source_url": "https://pcbeach.org/local-events/",
-   "recurring": false
-  },
-  {
-   "event_id": "panama-city:7728:2026-12-10",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Sandy Steppers - Dance Class",
-   "starts": "2026-12-10T18:30:00",
-   "ends": "2026-12-10T22:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7728",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {
@@ -408,6 +306,23 @@
    "cost": null,
    "url": "https://pcbeach.org/local-event/40th-annual-boat-parade-of-lights/",
    "source_url": "https://pcbeach.org/local-events/",
+   "recurring": false
+  },
+  {
+   "event_id": "lynn-haven:1332:2026-12-14",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "Special Commission Meeting",
+   "starts": "2026-12-14T15:00:00",
+   "ends": "2026-12-14T16:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1332",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
    "recurring": false
   },
   {
@@ -867,7 +782,7 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7729",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
+   "recurring": false
   },
   {
    "event_id": "library:24456:2026-12-18",
@@ -1686,19 +1601,19 @@
    "recurring": true
   },
   {
-   "event_id": "pcb-chamber:27370",
+   "event_id": "pcb-chamber:27876",
    "source_id": "pcb-chamber",
    "source": "Panama City Beach Chamber",
    "gov": null,
    "town": "Panama City Beach",
-   "title": "Friday at the Beach – January 2026",
+   "title": "Friday at the Beach – January 2027",
    "starts": "2027-01-15T07:30:00",
    "ends": "2027-01-15T09:00:00",
    "all_day": false,
    "venue": "Captain Anderson’s Event Center",
    "category": "Chamber",
    "cost": null,
-   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-2027/",
+   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-27/",
    "source_url": "https://pcbeach.org/local-events/",
    "recurring": false
   },
@@ -2194,6 +2109,23 @@
    "url": "https://www.nwrls.com/event/read-rhyme-storytime-ages-3-5-with-caregiver-7/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "pcb-chamber:26494",
+   "source_id": "pcb-chamber",
+   "source": "Panama City Beach Chamber",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "Business After Hours – January 2027",
+   "starts": "2027-01-28T16:30:00",
+   "ends": "2027-01-28T18:30:00",
+   "all_day": false,
+   "venue": "Diadem Emerald Coast",
+   "category": "Chamber",
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/business-after-hours-jan-2027/",
+   "source_url": "https://pcbeach.org/local-events/",
+   "recurring": false
   },
   {
    "event_id": "pcb-chamber:27669",

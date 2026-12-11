@@ -1,7 +1,119 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "about": "Records request drafts for sources whose newest official record is older than the source’s usual schedule. Seeded into corr.records_requests and sent only from /admin after review.",
  "requests": [
+  {
+   "key": "stale-beach-water-fdoh",
+   "kind": "stale",
+   "check": "beach-water",
+   "check_title": "Beach water quality samples",
+   "page": "/beaches#water",
+   "government": "Florida Department of Health",
+   "government_key": "fdoh",
+   "recipient_name": "Public Records Coordinator, Florida Department of Health",
+   "recipient_email": "PublicRecordsRequest@FLHealth.gov",
+   "contact_url": "https://www.floridahealth.gov/public-records/",
+   "notes": "The Department of Health takes records requests centrally (PublicRecordsRequest@FLHealth.gov, 850-245-4005). Beach sampling in Bay County is done by the Florida Department of Health in Bay County.",
+   "max_gaps": null,
+   "gaps": [
+    {
+     "gap_id": "beach-water:Bay10:2026-10-26",
+     "location": "Beach Drive",
+     "listed_as": null,
+     "site_id": "Bay10",
+     "epa_beach_id": "FL309173",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=BEACH+DRIVE&SPNo=&SPLat=30.1640757&SPLong=-85.68754788",
+     "need": "Healthy Beaches samples at Beach Drive after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay11:2026-10-26",
+     "location": "Earl Gilbert Park",
+     "listed_as": null,
+     "site_id": "Bay11",
+     "epa_beach_id": "FL131708",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=EARL+GILBERT+PARK&SPLat=30.10676237&SPLong=-85.60231328",
+     "need": "Healthy Beaches samples at Earl Gilbert Park after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay2:2026-10-26",
+     "location": "Laguna Beach",
+     "listed_as": null,
+     "site_id": "Bay2",
+     "epa_beach_id": "FL751274",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=LAGUNA+BEACH&SPNo=&SPLat=30.23852787&SPLong=-85.92479022",
+     "need": "Healthy Beaches samples at Laguna Beach after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay3:2026-10-26",
+     "location": "PCB City Pier",
+     "listed_as": null,
+     "site_id": "Bay3",
+     "epa_beach_id": "FL414684",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=PCB+CITY+PIER&SPNo=&SPLat=30.2149011&SPLong=-85.87796972",
+     "need": "Healthy Beaches samples at PCB City Pier after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay4:2026-10-26",
+     "location": "Bid-a-wee Beach",
+     "listed_as": null,
+     "site_id": "Bay4",
+     "epa_beach_id": "FL841281",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=BID-A-WEE+BEACH&SPNo=&SPLat=30.20040528&SPLong=-85.85063557",
+     "need": "Healthy Beaches samples at Bid-a-wee Beach after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay5:2026-10-26",
+     "location": "PCB Beach Access 41",
+     "listed_as": null,
+     "site_id": "Bay5",
+     "epa_beach_id": "FL607825",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (30 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=PCB+BEACH+ACCESS+41&SPLat=30.18294937&SPLong=-85.81984275",
+     "need": "Healthy Beaches samples at PCB Beach Access 41 after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay6:2026-10-26",
+     "location": "Rick Seltzer Park",
+     "listed_as": null,
+     "site_id": "Bay6",
+     "epa_beach_id": "FL888728",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=RICK+SELTZER+PARK&SPNo=&SPLat=30.15824017&SPLong=-85.77893633",
+     "need": "Healthy Beaches samples at Rick Seltzer Park after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay7:2026-10-26",
+     "location": "Spyglass Drive",
+     "listed_as": null,
+     "site_id": "Bay7",
+     "epa_beach_id": "FL805924",
+     "last_record": "2026-10-26",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=SPYGLASS+DRIVE&SPNo=&SPLat=30.13704533&SPLong=-85.7504149",
+     "need": "Healthy Beaches samples at Spyglass Drive after October 26, 2026"
+    }
+   ]
+  },
   {
    "key": "stale-award-follow-up-sp",
    "kind": "stale",

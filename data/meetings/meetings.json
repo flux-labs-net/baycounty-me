@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T05:10:46-06:00",
+  "generated": "2026-12-10T22:27:39-06:00",
   "window": {
     "from": "2026-12-10",
     "to": "2027-02-08"
@@ -115,7 +115,7 @@
       "calendar_url": "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "schedule_source_url": "https://www.pcbfl.gov/185/City-Council",
       "sources": {
-        "Granicus RSS": "ok (68 records)"
+        "Granicus RSS": "ok (66 records)"
       },
       "coverage": {
         "agenda_feed": 1,
@@ -134,11 +134,11 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (19 records)",
+        "CivicClerk": "ok (20 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 3,
+        "agenda_feed": 4,
         "calendar": 0,
         "expected": 0
       }
@@ -289,7 +289,7 @@
       "calendar_url": null,
       "schedule_source_url": "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
       "sources": {
-        "Granicus RSS": "ok (26 records)"
+        "Granicus RSS": "ok (27 records)"
       },
       "coverage": {
         "agenda_feed": 0,
@@ -418,18 +418,6 @@
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted",
       "detail_url": "https://youtube.com/live/N6DW4qprYos?feature=share",
-      "past": true
-    },
-    {
-      "board": "pcb-planning",
-      "title": "Planning Board",
-      "start": "2026-11-12T13:00:00-06:00",
-      "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=422",
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-      "status": "posted",
       "past": true
     },
     {
@@ -623,16 +611,40 @@
       "past": true
     },
     {
-      "board": "pcb",
-      "title": "City Council",
-      "start": "2026-12-10T09:00:00-06:00",
+      "board": "pcb-planning",
+      "title": "Planning Board",
+      "start": "2026-12-09T13:00:00-06:00",
       "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
-      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221",
+      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424",
       "packet_url": null,
       "minutes_url": null,
       "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
       "status": "posted",
-      "time_from_schedule": true
+      "past": true
+    },
+    {
+      "board": "pcb",
+      "title": "City Council",
+      "start": "2026-12-10T09:00:00-06:00",
+      "location": "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "agenda_url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425",
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "Granicus:https://pcbgov.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+      "status": "posted"
+    },
+    {
+      "board": "lh",
+      "title": "12/11/26 Special Commission Meeting",
+      "start": "2026-12-11T15:00:00-06:00",
+      "location": "825 Ohio Avenue, Lynn Haven",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/4161/files",
+      "items": []
     },
     {
       "board": "mb-planning",
@@ -675,8 +687,8 @@
       "title": "City Council Meeting",
       "start": "2026-12-15T09:00:00-06:00",
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
+      "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted"
