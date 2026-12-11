@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:38:45+00:00",
+ "generated": "2026-12-11T05:53:01+00:00",
  "note": "Agenda items read from posted agendas by a Claude model (data/agendas/extract_agendas.py). Amounts are the largest dollar figure printed on the item, not necessarily spending. Check the agenda itself before relying on an item.",
  "items": [
   {
@@ -542,6 +542,525 @@
    "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=221"
   },
   {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "E.1",
+   "section": "APPROVAL OF MEETING MINUTES",
+   "title": "November 19, 2026 Regular Meeting Minutes",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "G.1",
+   "section": "PRESENTATIONS",
+   "title": "Employee Years of Service Award",
+   "summary": null,
+   "kind": "presentation",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "G.2",
+   "section": "PRESENTATIONS",
+   "title": "Half Cent Sales Tax Oversight Committee Findings by Co-Chairman Jonah Bonner",
+   "summary": null,
+   "kind": "presentation",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "G.3",
+   "section": "PRESENTATIONS",
+   "title": "Presentation by Consulting Engineering HR Green Regarding Future Wastewater Treatment Economic Analysis",
+   "summary": null,
+   "kind": "presentation",
+   "amount": null,
+   "parties": [
+    "HR Green"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.1",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-36 Approving purchase of one 2027 Chevrolet Tahoe for the Fire Department",
+   "summary": "Approves buying a 2027 Chevrolet Tahoe for the Fire Department from Garber Chevrolet Buick GMC, Inc. under the Florida Sheriffs Association agreement.",
+   "kind": "purchase",
+   "amount": 78172.7,
+   "parties": [
+    "Garber Chevrolet Buick GMC, Inc.",
+    "Florida Sheriffs Association"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.2",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-37 Approving purchase of two sewer vacuums for the Utilities Department",
+   "summary": "Approves buying two sewer vacuums from Jet-Vac Equipment Company, LLC under the Sourcewell agreement.",
+   "kind": "purchase",
+   "amount": 134000.0,
+   "parties": [
+    "Jet-Vac Equipment Company, LLC",
+    "Sourcewell"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.3",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-38 Approving purchase of one restroom and shower trailer for the Police Department",
+   "summary": "Approves buying a restroom and shower trailer from Ready2Go Trailer Sales, LLC under the Sourcewell agreement.",
+   "kind": "purchase",
+   "amount": 39657.0,
+   "parties": [
+    "Ready2Go Trailer Sales, LLC",
+    "Sourcewell"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.4",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-39 Approving purchase of five 2027 Yamaha ATVs for the Police Department",
+   "summary": "Approves buying five Yamaha ATVs from ARS Powersports – Okeechobee under the Florida Sheriffs Association agreement.",
+   "kind": "purchase",
+   "amount": 38597.3,
+   "parties": [
+    "ARS Powersports – Okeechobee",
+    "Florida Sheriffs Association"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.5",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-40 Approving purchase of one 2027 Chevrolet Colorado truck for the Building Department",
+   "summary": "Approves buying a 2027 Chevrolet Colorado truck from Alan Jay Fleet Sales under the City of Tallahassee agreement.",
+   "kind": "purchase",
+   "amount": 41620.0,
+   "parties": [
+    "Alan Jay Fleet Sales",
+    "City of Tallahassee"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.6",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-41 Approving the City Council's 2027 Regular Meeting Schedule",
+   "summary": null,
+   "kind": "resolution",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.7",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-42 Approving purchase of one Bobcat loader and one Bobcat excavator for the Utilities Department",
+   "summary": "Approves buying a Bobcat loader and excavator from Doosan Bobcat North America, Inc. under the Sourcewell contract.",
+   "kind": "purchase",
+   "amount": 387276.92,
+   "parties": [
+    "Doosan Bobcat North America, Inc.",
+    "Sourcewell"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.8",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-43 Approving purchase of two 2027 Ford Ranger trucks and six 2027 Chevrolet Silverado trucks for the Utilities Department",
+   "summary": "Approves buying eight trucks from Alan Jay Fleet Sales under the City of Tallahassee agreement.",
+   "kind": "purchase",
+   "amount": 469690.0,
+   "parties": [
+    "Alan Jay Fleet Sales",
+    "City of Tallahassee"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.9",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-44 Supporting a Transportation Alternatives Set-Aside Program funding application for the Griffin Boulevard – Gayle's Trails South Connector shared-use path",
+   "summary": "Supports and authorizes a funding application for the shared-use path connector.",
+   "kind": "grant",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "Griffin Boulevard – Gayle's Trails South Connector"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.10",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-45 Combined task order and notice to proceed with Dewberry Engineering, Inc. for surveying services, CRA Front Beach Road Segment 4.1 and 4.2",
+   "summary": "Approves a combined task order and notice to proceed for professional surveying services, not to exceed the stated amount.",
+   "kind": "contract",
+   "amount": 59758.0,
+   "parties": [
+    "Dewberry Engineering, Inc."
+   ],
+   "addresses": [
+    "Front Beach Road Segment 4.1 and 4.2"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.11",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-46 Combined task order and notice to proceed with Southeastern Surveying and Mapping Corp. for surveying services, CRA Front Beach Road Segment 4.3",
+   "summary": "Approves a combined task order and notice to proceed for professional surveying services, not to exceed the stated amount.",
+   "kind": "contract",
+   "amount": 58300.0,
+   "parties": [
+    "Southeastern Surveying and Mapping Corp."
+   ],
+   "addresses": [
+    "Front Beach Road Segment 4.3"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.12",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution 27-47 Six-month extension of Phase Three construction deadline under beachfront lease with Russell-Fields Pier Development Group, LLC",
+   "summary": "Extends the Phase Three construction deadline from December 31, 2026 to June 30, 2027 and authorizes an extension agreement.",
+   "kind": "resolution",
+   "amount": null,
+   "parties": [
+    "Russell-Fields Pier Development Group, LLC"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.13",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution 27-48 Updated and restated professional services agreement with Mark G. Lawson, P.A. for special counsel services",
+   "summary": "Approves continued special counsel services and expenditures not to exceed the stated amount for fiscal year 2027.",
+   "kind": "contract",
+   "amount": 582000.0,
+   "parties": [
+    "Mark G. Lawson, P.A."
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "I.14",
+   "section": "CONSENT AGENDA",
+   "title": "Resolution No. 27-49 Accepting certain sewer facilities from Lawrence Thompson",
+   "summary": "Accepts sewer facilities in exchange for a revenue certificate payable solely from 75% of impact fees collected for sewer connections to those facilities.",
+   "kind": "resolution",
+   "amount": 41803.72,
+   "parties": [],
+   "addresses": [
+    "Lakeside Dr"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.1",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Ordinance No. 1690 Amending Chapter 19, Article I of the Code of Ordinances relating to peddling and solicitation – second reading/public hearing",
+   "summary": "Extends the permit requirement to commercial peddling in or from the public right-of-way and establishes annual permits, renewal procedures, and progressive discipline.",
+   "kind": "ordinance",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.2",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Resolution No. 27-50 Agreement with C.W. Roberts Contracting, Inc. for CRA Front Beach Road Segment 4.1 design-build project",
+   "summary": "Approves the agreement with a base amount, a contingency, and an early-completion incentive.",
+   "kind": "contract",
+   "amount": 40930472.0,
+   "parties": [
+    "C.W. Roberts Contracting, Inc."
+   ],
+   "addresses": [
+    "Front Beach Road Segment 4.1"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.3",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Resolution 27-51 Voluntary financing program for private property sewer connection costs, Laguna Beach Sewer Expansion Project",
+   "summary": null,
+   "kind": "resolution",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "Laguna Beach"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.4",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Resolution No. 27-52 Adopting state and federal legislative and executive branch priorities for fiscal year 2026-2027",
+   "summary": null,
+   "kind": "resolution",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.5",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Resolution No. 27-53 Agreements with The Ashley Group of Panama City Beach, Inc. for purchase of property at 17687 Ashley Drive",
+   "summary": "Approves the city's purchase of the property and the seller's lease of it after closing, and a budget amendment to fund the purchase.",
+   "kind": "purchase",
+   "amount": 4100000.0,
+   "parties": [
+    "The Ashley Group of Panama City Beach, Inc."
+   ],
+   "addresses": [
+    "17687 Ashley Drive"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.6",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Resolution No. 27-54 Settlement statement related to donation of beachfront property from I & M Development, LLC",
+   "summary": "Authorizes accepting the donated property subject to deed restrictions and a budget amendment for closing costs.",
+   "kind": "resolution",
+   "amount": null,
+   "parties": [
+    "I & M Development, LLC"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.7",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Appointment to the Firefighters' Pension Board",
+   "summary": null,
+   "kind": "appointment",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.8",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "South Arnold Road and Front Beach Roundabout Landscaping Schematic Design",
+   "summary": null,
+   "kind": "other",
+   "amount": null,
+   "parties": [],
+   "addresses": [
+    "South Arnold Road and Front Beach Roundabout"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.9",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Free or reduced off-season parking for residents at certain city parking facilities",
+   "summary": null,
+   "kind": "other",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "J.10",
+   "section": "REGULAR AGENDA AND DISCUSSION / ACTION ITEMS",
+   "title": "Supporting federal legislation to protect the Gulf Test and Training Range at Eglin Air Force Base",
+   "summary": null,
+   "kind": "resolution",
+   "amount": null,
+   "parties": [
+    "Eglin Air Force Base"
+   ],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
+   "board": "pcb",
+   "body": "Panama City Beach City Council",
+   "gov": "pcb",
+   "date": "2026-12-10",
+   "meeting": "City Council",
+   "number": "K.1",
+   "section": "CITY MANAGER REPORT",
+   "title": "City Manager HIP Update",
+   "summary": null,
+   "kind": "presentation",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
+  },
+  {
    "board": "pcb-planning",
    "body": "Panama City Beach Planning Board",
    "gov": "pcb",
@@ -595,6 +1114,61 @@
     "Parcel 34063-002-000"
    ],
    "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&event_id=232"
+  },
+  {
+   "board": "pcb-planning",
+   "body": "Panama City Beach Planning Board",
+   "gov": "pcb",
+   "date": "2026-12-09",
+   "meeting": "Planning Board",
+   "number": "3",
+   "section": null,
+   "title": "Approval of the November 12, 2026 Planning Board Meeting Minutes",
+   "summary": null,
+   "kind": "minutes_approval",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424"
+  },
+  {
+   "board": "pcb-planning",
+   "body": "Panama City Beach Planning Board",
+   "gov": "pcb",
+   "date": "2026-12-09",
+   "meeting": "Planning Board",
+   "number": "5",
+   "section": null,
+   "title": "Code Enforcement Update",
+   "summary": null,
+   "kind": "presentation",
+   "amount": null,
+   "parties": [],
+   "addresses": [],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424"
+  },
+  {
+   "board": "pcb-planning",
+   "body": "Panama City Beach Planning Board",
+   "gov": "pcb",
+   "date": "2026-12-09",
+   "meeting": "Planning Board",
+   "number": "6.A",
+   "section": "Regular Agenda Items",
+   "title": "Modification of the Tapestry Park Planned Unit Development (PUD)",
+   "summary": "VCP Tapestry Park EATB, LLC (owner) and Toomer Street Development, LLC (applicant) request approval to modify the Tapestry Park PUD on about 14.87 acres on the north side of Hutchison Boulevard and east of Clara Avenue.",
+   "kind": "rezoning_land_use",
+   "amount": null,
+   "parties": [
+    "VCP Tapestry Park EATB, LLC",
+    "Toomer Street Development, LLC"
+   ],
+   "addresses": [
+    "North side of Hutchison Boulevard, east of Clara Avenue",
+    "Parcel 34063-002-010",
+    "Parcel 34063-002-000"
+   ],
+   "url": "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424"
   },
   {
    "board": "lh",
