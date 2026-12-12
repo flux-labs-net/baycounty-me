@@ -9660,7 +9660,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-11T17:42:00+00:00"
+      "2026-12-12T08:53:00+00:00"
      ]
     },
     {
@@ -9668,10 +9668,10 @@
      "type": "string",
      "values": [
       "Monday",
-      "Rest Of Today",
-      "Saturday",
       "Sunday",
-      "Tuesday"
+      "Today",
+      "Tuesday",
+      "Wednesday"
      ]
     },
     {
@@ -9708,7 +9708,8 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 1 foot",
+      "Around 2 feet",
+      "Around 5 feet",
       "around 7 feet"
      ]
     },
@@ -9716,7 +9717,7 @@
      "name": "uv_index",
      "type": "string",
      "values": [
-      "Moderate"
+      "Low"
      ]
     },
     {
@@ -9730,15 +9731,15 @@
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly sunny until 3 PM, then mostly",
-      "Sunny"
+      "Cloudy. Showers and a slight chance of",
+      "Sunny until 11 AM, then mostly cloudy"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 60s",
+      "Around 70",
       "In the mid 60s"
      ]
     },
@@ -9747,14 +9748,13 @@
      "type": "string",
      "values": [
       "East winds around 15 mph",
-      "North winds around 10 mph"
+      "Windy. East winds 25 to 30 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:28 AM",
       "7:29 AM"
      ]
     },
@@ -9762,18 +9762,19 @@
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:43 PM"
+      "5:43 PM",
+      "5:44 PM"
      ]
     },
     {
      "name": "summary",
      "type": "string",
      "values": [
-      "Breezy westerly winds today will keep a high risk for rip currents for Gulf County. The rip current risk will lower for Saturday before increasing to high again Sunday into early next week.",
+      "A moderate risk of rip currents is forecast today before increasing to a high risk Sunday into early next week with increasing onshore flow.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the lower 70s. Breezy. Southwest winds around 25 mph.",
       "High rip current risk*. Mostly sunny. Cooler. Highs in the mid 50s. Breezy. Northwest winds around 25 mph.",
-      "High rip current risk*. Surf height around 7 feet. Cloudy, showers. Highs around 70. Windy. East winds around 30 mph.",
+      "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph.",
+      "High rip current risk*. Surf height around 7 feet. Cloudy. Showers and a chance of thunderstorms. Highs in the lower 70s. Southwest winds around 20 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Moderate surf and/or currents. Use caution.",
@@ -9806,7 +9807,7 @@
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/b86845a6-1600-4d36-8dec-b114b8e5d980",
+      "https://api.weather.gov/products/dfd8da86-85e8-4a7e-a548-53e3121da55d",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12328,7 +12329,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-11"
+      "2026-12-12"
      ]
     },
     {
@@ -13900,7 +13901,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 78,
+   "rows": 77,
    "columns": [
     {
      "name": "place_id",
@@ -13997,17 +13998,17 @@
       "2026-10-27",
       "2026-11-12",
       "2026-11-21",
-      "2026-11-24",
+      "2026-11-23",
       "2026-11-28",
       "2026-12-01",
       "2026-12-03",
+      "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11",
-      "2026-12-12"
+      "2026-12-11"
      ]
     },
     {
