@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-11",
- "fetched": "2026-12-11T23:22:00-0500",
+ "as_of": "2026-12-12",
+ "fetched": "2026-12-12T00:45:25-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,23 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "library:24458:2026-12-11",
-   "source_id": "library",
-   "source": "Northwest Regional Library System",
-   "gov": null,
-   "town": "Panama City Beach",
-   "title": "Sea Needles",
-   "starts": "2026-12-11T10:00:00",
-   "ends": "2026-12-11T12:00:00",
-   "all_day": false,
-   "venue": "Panama City Beach Public Library",
-   "category": "Library",
-   "cost": null,
-   "url": "https://www.nwrls.com/event/sea-needles-2/",
-   "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
   {
    "event_id": "mexico-beach:10001865-1797062400-1797076800:2026-12-12",
    "source_id": "mexico-beach",
@@ -1428,7 +1411,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/youth-dungeons-dragons-ages-8-12-2/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24417:2027-01-14",
@@ -1955,7 +1938,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/pcb-library-bingo/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24098:2027-01-27",
@@ -2583,6 +2566,40 @@
    "category": "Library",
    "cost": null,
    "url": "https://www.nwrls.com/event/art-club-ages-12-17-4/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24772:2027-02-10",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "PCB Library Bingo",
+   "starts": "2027-02-10T11:00:00",
+   "ends": "2027-02-10T12:00:00",
+   "all_day": false,
+   "venue": "Panama City Beach Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/pcb-library-bingo-2/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24123:2027-02-10",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City",
+   "title": "Youth Dungeons & Dragons (Ages 8 – 12)",
+   "starts": "2027-02-10T14:00:00",
+   "ends": "2027-02-10T17:00:00",
+   "all_day": false,
+   "venue": "Bay County Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/youth-dungeons-dragons-ages-8-12-4/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
   }

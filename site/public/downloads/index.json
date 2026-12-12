@@ -6762,7 +6762,7 @@
    "id": "entity-connections",
    "title": "Connections between people, companies and organizations",
    "description": "Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.",
-   "rows": 22859,
+   "rows": 22860,
    "columns": [
     {
      "name": "link_id",
@@ -8955,7 +8955,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 149,
+   "rows": 150,
    "columns": [
     {
      "name": "place_id",
@@ -15518,7 +15518,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 20,
+   "rows": 19,
    "columns": [
     {
      "name": "place_id",
@@ -15587,7 +15587,6 @@
      "type": "string",
      "values": [
       "2026-10-27",
-      "2026-12-11",
       "2026-12-12"
      ]
     },
@@ -15595,7 +15594,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-11T10:00:00",
       "2026-12-12T08:00:00",
       "2026-12-12T10:00:00",
       "2026-12-12T14:00:00",
@@ -15607,7 +15605,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-11T12:00:00",
       "2026-12-12T12:00:00",
       "2026-12-12T13:00:00",
       "2026-12-12T16:00:00",
@@ -15649,8 +15646,7 @@
      "values": [
       "Bay County",
       "Mexico Beach",
-      "Panama City",
-      "Panama City Beach"
+      "Panama City"
      ]
     },
     {
@@ -15658,7 +15654,6 @@
      "type": "string",
      "values": [
       "Bay County Public Library",
-      "Panama City Beach Public Library",
       "Parker Park"
      ]
     },
@@ -17846,7 +17841,7 @@
    "id": "agenda-parties",
    "title": "Companies and organizations on agendas",
    "description": "One row per company, organization or government named on a board's agenda (agenda items read from the published agenda packets), linked to its profile where the name matches, with any campaign gifts from it (or from the owners who run it) to people who serve that government (gave_to_members, gave_to). rezoning is true for rezoning and land-use items.",
-   "rows": 623,
+   "rows": 633,
    "columns": [
     {
      "name": "place_id",
