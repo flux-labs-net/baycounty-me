@@ -3,6 +3,62 @@
  "checked": "2026-12-11",
  "notices": [
   {
+   "notice_id": "alert:pc:725",
+   "place_id": "fl-bay",
+   "kind": "road",
+   "source": "City of Panama City",
+   "source_type": "alert-center",
+   "gov_id": "pc",
+   "title": "Temporary Intersection Closure at 4th St. & Oak Ave. begins Monday, Dec. 14.",
+   "summary": "Temporary Intersection Closure at 4th Street & Oak Avenue begins Monday, Dec. 14.",
+   "instruction": null,
+   "severity": "minor",
+   "event": null,
+   "area": null,
+   "zones": null,
+   "issued": "2026-12-11T20:09:26.000Z",
+   "starts": null,
+   "ends": null,
+   "updated": "2026-12-11T20:09:26.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=725",
+   "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
+   "first_seen": "2026-12-11T20:10:05.789289+00:00",
+   "last_seen": "2026-12-12T04:23:20.186Z",
+   "geometry": null
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.2e5ac4ccf9c8f8ce22fafa910d6b3a2dde114bbd.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "The Rip Current Statement has been cancelled.",
+   "summary": "The Rip Current Statement has been cancelled and is no longer in effect.",
+   "instruction": null,
+   "severity": "minor",
+   "event": "Rip Current Statement",
+   "area": "Coastal Bay",
+   "zones": null,
+   "issued": "2026-12-11T17:34:00.000Z",
+   "starts": "2026-12-11T17:34:00.000Z",
+   "ends": "2026-12-12T00:00:00.000Z",
+   "updated": "2026-12-11T17:34:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2e5ac4ccf9c8f8ce22fafa910d6b3a2dde114bbd.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-11T17:35:01.287563+00:00",
+   "last_seen": "2026-12-11T23:55:01.322614+00:00",
+   "geometry": null,
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.283282ac62b8bde01fa52f633b52d6d8a7f3e305.001.1",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -20,13 +76,13 @@
    "starts": "2026-12-11T07:16:00.000Z",
    "ends": "2026-12-12T00:00:00.000Z",
    "updated": "2026-12-11T07:16:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.283282ac62b8bde01fa52f633b52d6d8a7f3e305.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-11T07:20:09.425977+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-11T17:30:03.31224+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.a7e38ffe8e55276dcfdfafc659200815eb1e7ee0.001.1"
@@ -87,7 +143,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=721",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-08T18:25:01.560728+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-11T13:30:03.101182+00:00",
    "geometry": null
   },
   {
@@ -114,7 +170,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "first_seen": "2026-12-08T21:55:01.759725+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -141,7 +197,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=722",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-08T19:50:01.477893+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -1796,7 +1852,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -2351,7 +2407,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=716",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-12T15:55:01.956941+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -2453,13 +2509,13 @@
    "starts": null,
    "ends": null,
    "updated": "2026-11-11T12:57:43.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=710",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-11-06T20:35:02.562709+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-11T12:55:01.709642+00:00",
    "geometry": null
   },
   {
@@ -4009,7 +4065,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -4036,7 +4092,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   },
   {
@@ -4063,7 +4119,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-11T11:17:31.062Z",
+   "last_seen": "2026-12-12T04:23:20.186Z",
    "geometry": null
   }
  ]

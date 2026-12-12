@@ -146,6 +146,11 @@
      "source": "campaign"
     },
     {
+     "role": "2027 candidate: Panama City Mayor",
+     "gov_id": "pc",
+     "source": "finance_2026"
+    },
+    {
      "role": "2025 candidate: Panama City Mayor",
      "gov_id": "pc",
      "office": "Panama City Mayor",

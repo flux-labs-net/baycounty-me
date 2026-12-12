@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-11T11:17:17+00:00",
- "issued": "2026-12-11T07:19:00+00:00",
- "product_url": "https://api.weather.gov/products/4d6047ec-6d81-4ca4-a813-9262412b7859",
+ "fetched_at": "2026-12-12T04:23:07+00:00",
+ "issued": "2026-12-11T17:42:00+00:00",
+ "product_url": "https://api.weather.gov/products/b86845a6-1600-4d36-8dec-b114b8e5d980",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "Breezy westerly winds today will keep a high risk for rip currents for Bay and Gulf Counties. The rip current risk will lower for Saturday before increasing to high again Sunday into early next week.",
+ "outlook": "Breezy westerly winds today will keep a high risk for rip currents for Gulf County. The rip current risk will lower for Saturday before increasing to high again Sunday into early next week.",
  "periods": [
   {
-   "period": "Today",
-   "rip_current_risk": "High",
-   "surf_height": "Around 3 feet",
+   "period": "Rest Of Today",
+   "rip_current_risk": "Moderate",
+   "surf_height": "Around 1 foot",
    "uv_index": "Moderate",
-   "water_temperature": "65 degrees",
+   "water_temperature": "66 degrees",
    "weather": "Sunny",
-   "high_temperature": "In the upper 50s",
-   "winds": "North winds around 20 mph, diminishing",
+   "high_temperature": "In the lower 60s",
+   "winds": "North winds around 10 mph",
    "sunrise": "7:28 AM",
    "sunset": "5:43 PM",
    "summary": null
@@ -74,15 +74,7 @@
    "summary": "High rip current risk*. Mostly sunny. Cooler. Highs in the mid 50s. Breezy. Northwest winds around 25 mph."
   }
  ],
- "alerts": [
-  {
-   "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 11 at 2:16AM EST until December 11 at 7:00PM EST by NWS Tallahassee FL",
-   "starts": "2026-12-11T02:16:00-05:00",
-   "ends": "2026-12-11T19:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.283282ac62b8bde01fa52f633b52d6d8a7f3e305.001.1"
-  }
- ],
+ "alerts": [],
  "flag_history": [
   {
    "date": "2026-10-27",

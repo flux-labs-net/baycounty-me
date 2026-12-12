@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T05:10:43-06:00",
+  "generated": "2026-12-11T22:16:34-06:00",
   "window": {
     "from": "2026-12-11",
     "to": "2027-02-09"
@@ -17,12 +17,12 @@
       "calendar_url": "https://www.baycountyfl.gov/Calendar.aspx",
       "schedule_source_url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "sources": {
-        "PrimeGov": "ok (25 records)",
+        "PrimeGov": "ok (26 records)",
         "calendar (iCal cat 38)": "ok (25 records)"
       },
       "coverage": {
-        "agenda_feed": 0,
-        "calendar": 4,
+        "agenda_feed": 1,
+        "calendar": 3,
         "expected": 0
       }
     },
@@ -134,11 +134,11 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (21 records)",
+        "CivicClerk": "ok (23 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 5,
+        "agenda_feed": 7,
         "calendar": 0,
         "expected": 0
       }
@@ -624,16 +624,30 @@
     },
     {
       "board": "lh",
-      "title": "12/11/26 Special Commission Meeting",
-      "start": "2026-12-11T15:00:00-06:00",
+      "title": "12/14/26 Special Commission Meeting",
+      "start": "2026-12-14T15:00:00-06:00",
       "location": "825 Ohio Avenue, Lynn Haven",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3215,plainText=false)",
+      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3216,plainText=false)",
       "minutes_url": null,
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/4161/files",
-      "items": []
+      "items": [
+        {
+          "title": "Discussion and possible acceptance of General Fund Donation of $100,000 from James Finch.",
+          "amount": "$100,000"
+        },
+        {
+          "title": "Discussion and possible approval to appoint Ms. Roman as Interim City Clerk-Treasurer until her employment contract is approved.",
+          "amount": null
+        }
+      ],
+      "agenda_items": [
+        "Discussion and possible acceptance of General Fund Donation of $100,000 from James Finch.",
+        "Discussion and possible acceptance of a donation of a prefabricated building for the Animal Shelter from James Finch.",
+        "Discussion and possible approval to appoint Ms. Roman as Interim City Clerk-Treasurer until her employment contract is approved."
+      ]
     },
     {
       "board": "mb-planning",
@@ -649,15 +663,65 @@
     },
     {
       "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
+      "title": "BOCC Regular Meeting",
       "start": "2026-12-15T09:00:00-06:00",
       "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
+      "packet_url": "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1962&compileOutputType=1",
       "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1605"
+      "source": "PrimeGov:https://baycountyfl.primegov.com/public/portal",
+      "status": "posted",
+      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
+      "calendar_source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+      "items": [
+        {
+          "title": "FY 2027 Budget Amendment - Board adopt a resolution amending the Fiscal Year 2026-2027 Budget.",
+          "amount": null
+        },
+        {
+          "title": "FY2027 FDOT Block Grant - Board adopt the attached resolution for the Public Transportation Grant Agreement with the Florida Department of Transportation.",
+          "amount": null
+        },
+        {
+          "title": "Justice Assistance Grant Program Certificate of Participation - Board to authorize the chairman to sign the Certificate of Participation for administration of the Edward Byrne Memorial Justice Assistance Grant- FY2025 JAGC countywide program funds.",
+          "amount": null
+        },
+        {
+          "title": "Seawall and Dredging Project CEI Services Change Order - Approve the attached change order in the amount of $110,149.88 to CDR Maguire, Inc. for Construction and Inspection Services.",
+          "amount": "$110,149.88"
+        },
+        {
+          "title": "Contract 25-11 Janitorial Services Amendment - Approve the amendment to Contract 25-11 with J&H Janitorial Company, LLC, adding six properties at an annual increase of $97,758.95 for a new annual contract total of $328,340.03.",
+          "amount": "$97,758.95"
+        },
+        {
+          "title": "Preventive HVAC Maintenance for Bay County Jail - Approve the three-year service agreement with Trane U.S., Inc., in the amount of $211,016 for preventive HVAC maintenance at the Bay County Jail",
+          "amount": "$211,016"
+        },
+        {
+          "title": "Military Point Automatic Backwash Filter Rehab - Authorize staff to direct purchase two filter packages for the Military Point Advanced Wastewater Facility in the amount of $738,985.00 from Aqua-Aerobic Systems, Inc.",
+          "amount": "$738,985.00"
+        }
+      ],
+      "agenda_items": [
+        "Revenues & Expenditures, Inventory Deletions and Check Registers - Board acknowledge receipt of the reports and approve inventory deletions.",
+        "FY 2027 Budget Amendment - Board adopt a resolution amending the Fiscal Year 2026-2027 Budget.",
+        "FY2027 FDOT Block Grant - Board adopt the attached resolution for the Public Transportation Grant Agreement with the Florida Department of Transportation.",
+        "Incentive and Recommendations Report - Approve the Affordable Housing Advisory Committee Incentive and Recommendations Report for submittal to Florida Housing Finance Corporation.",
+        "Extension of Data Center Moratorium Ordinance - Board to extend the moratorium imposed by Ordinance 26-40 for an additional 6 months, for a total of 12 months.",
+        "Board Appointments - Board to review and approve the appointments or reappointments to the various commission appointed boards.",
+        "Public Emergency Medical Transportation Letter of Agreement - Ratify the FY 26-27 Public Emergency Medical Transportation Letter of Agreement with the Agency for Health Care Administration.",
+        "Emergency Services & Dispatch Agreement with City of Lynn Haven - Board approve the Emergency Services agreement for mutual aid, automatic aid, and dispatch services with the City of Lynn, effective January 1, 2027, through January 1, 2032.",
+        "Justice Assistance Grant Program Certificate of Participation - Board to authorize the chairman to sign the Certificate of Participation for administration of the Edward Byrne Memorial Justice Assistance Grant- FY2025 JAGC countywide program funds.",
+        "Seawall and Dredging Project CEI Services Change Order - Approve the attached change order in the amount of $110,149.88 to CDR Maguire, Inc. for Construction and Inspection Services.",
+        "Contract 25-11 Janitorial Services Amendment - Approve the amendment to Contract 25-11 with J&H Janitorial Company, LLC, adding six properties at an annual increase of $97,758.95 for a new annual contract total of $328,340.03.",
+        "Preventive HVAC Maintenance for Bay County Jail - Approve the three-year service agreement with Trane U.S., Inc., in the amount of $211,016 for preventive HVAC maintenance at the Bay County Jail",
+        "Military Point Automatic Backwash Filter Rehab - Authorize staff to direct purchase two filter packages for the Military Point Advanced Wastewater Facility in the amount of $738,985.00 from Aqua-Aerobic Systems, Inc.",
+        "PLZCA20260241 - Zone Change - 22000 Panama City Beach Parkway - Board to conduct a quasi-judicial public hearing pursuant to Section 307 of the Land Development Regulations and approve a proposed zone change from “C-2” Plaza Commercial to “C-3” General Commercial. Located at 22000 Panama City Beach Parkway, in the unincorporated Panama City Beach area.",
+        "PLZCA20260257 - Zone Change - Northeast corner of Panama City Beach Parkway & Gulf View Drive - Board to conduct a quasi-judicial public hearing pursuant to Section 307 of the Land Development Regulations and approve a proposed zone change from “C-2” Plaza Commercial to “C-3” General Commercial. Located at the northeast corner of Panama City Beach Parkway and Gulf View Drive, in the unincorporated",
+        "PLDPA20260259 & PLZCA20260258 - Small Scale Amendment & Zone Change - 1305 E. Highway 388 - Board to conduct a quasi-judicial public hearing and approve a proposal of a Small-Scale Amendment to the Bay County Comprehensive Plan, Future Land Use Map, and to approve a proposed zone change from “AG-2” Agriculture/Timberland to the “R-1” Single-Family zone. Located at 1305 E. Highway 388, in the Sand ",
+        "Resolution to Use Uniform Method of Collecting Non Ad Valorem Special Assessments - Conduct a public hearing and approve the attached resolution electing to use the uniform method of collection for any non-ad valorem special assessment program."
+      ]
     },
     {
       "board": "county-planning",
@@ -814,6 +878,19 @@
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
       "calendar_source": "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+    },
+    {
+      "board": "lh",
+      "title": "City Commission Meeting",
+      "start": "2027-01-12T17:30:00-06:00",
+      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/5161/files",
+      "items": []
     },
     {
       "board": "mb",
@@ -995,6 +1072,18 @@
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1072/files"
+    },
+    {
+      "board": "lh",
+      "title": "City Commission Meeting",
+      "start": "2027-02-09T17:30:00-06:00",
+      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/5162/files"
     },
     {
       "board": "mb",
