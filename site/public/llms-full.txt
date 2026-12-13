@@ -2249,12 +2249,12 @@ CSV: https://baycounty.me/downloads/government-profiles.csv · JSON: https://bay
 
 ### Recorded votes (votes)
 Votes by the County Commission, School Board, city commissions and CRA boards since 2016, with how each member voted: hand-researched money votes plus every motion read from the official minutes.
-Rows: 11,832. Columns: date, government, board, category, headline, summary, amount, outcome, tally, split, voted_yes, voted_no, absent_or_abstained, agenda_item, source_title, source_url, members, source_type, verified, vote_method, mover, seconder, source_page, vote_id, contract_ids, contract_match_method, gov_id
+Rows: 11,839. Columns: date, government, board, category, headline, summary, amount, outcome, tally, split, voted_yes, voted_no, absent_or_abstained, agenda_item, source_title, source_url, members, source_type, verified, vote_method, mover, seconder, source_page, vote_id, contract_ids, contract_match_method, gov_id
 CSV: https://baycounty.me/downloads/votes.csv · JSON: https://baycounty.me/downloads/votes.json
 
 ### Votes by member (member-votes)
 One row per member per vote (long format), for tallying individual records.
-Rows: 57,312. Columns: date, board, member, vote, headline, source_url, gov_id, source_type, vote_id, person_id
+Rows: 57,347. Columns: date, board, member, vote, headline, source_url, gov_id, source_type, vote_id, person_id
 CSV: https://baycounty.me/downloads/member-votes.csv · JSON: https://baycounty.me/downloads/member-votes.json
 
 ### Contracts (contracts)
@@ -2524,12 +2524,12 @@ CSV: https://baycounty.me/downloads/chamber-leaders.csv · JSON: https://baycoun
 
 ### Chambers of commerce: events and programs (chamber-events)
 Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.
-Rows: 36. Columns: place_id, chamber_id, chamber, kind, sort_order, title, schedule, about, starts, ends, all_day, venue, city, category, chamber_event, cost, event_id, url, source_url, gov_id
+Rows: 35. Columns: place_id, chamber_id, chamber, kind, sort_order, title, schedule, about, starts, ends, all_day, venue, city, category, chamber_event, cost, event_id, url, source_url, gov_id
 CSV: https://baycounty.me/downloads/chamber-events.csv · JSON: https://baycounty.me/downloads/chamber-events.json
 
 ### Community events (community-events)
 What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 150. Columns: place_id, event_id, source_id, source, gov, town, title, starts, ends, all_day, venue, category, recurring, cost, url, source_url, same_as, first_posted, gov_id
+Rows: 145. Columns: place_id, event_id, source_id, source, gov, town, title, starts, ends, all_day, venue, category, recurring, cost, url, source_url, same_as, first_posted, gov_id
 CSV: https://baycounty.me/downloads/community-events.csv · JSON: https://baycounty.me/downloads/community-events.json
 
 ### Beach access points (beach-access)
@@ -2554,7 +2554,7 @@ CSV: https://baycounty.me/downloads/beach-water-samples.csv · JSON: https://bay
 
 ### Beach conditions and flags (beach-conditions)
 From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.
-Rows: 14. Columns: place_id, zone, issued, period, flag_color, meaning, rip_current_risk, surf_height, uv_index, water_temperature, weather, high_temperature, winds, sunrise, sunset, summary, date, ends, sort_order, source_url, kind, gov_id
+Rows: 16. Columns: place_id, zone, issued, period, flag_color, meaning, rip_current_risk, surf_height, uv_index, water_temperature, weather, high_temperature, winds, sunrise, sunset, summary, date, ends, sort_order, source_url, kind, gov_id
 CSV: https://baycounty.me/downloads/beach-conditions.csv · JSON: https://baycounty.me/downloads/beach-conditions.json
 
 ### Parks (parks)
@@ -2649,7 +2649,7 @@ CSV: https://baycounty.me/downloads/emergency-resources.csv · JSON: https://bay
 
 ### Emergency notices archive (emergency-notices)
 Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 146. Columns: notice_id, place_id, kind, source, source_type, gov_id, title, summary, instruction, severity, event, area, zones, issued, starts, ends, updated, status, full_closure, roadway, first_seen, last_seen, url, source_url, same_as, first_posted
+Rows: 151. Columns: notice_id, place_id, kind, source, source_type, gov_id, title, summary, instruction, severity, event, area, zones, issued, starts, ends, updated, status, full_closure, roadway, first_seen, last_seen, url, source_url, same_as, first_posted
 CSV: https://baycounty.me/downloads/emergency-notices.csv · JSON: https://baycounty.me/downloads/emergency-notices.json
 
 ### Hurricane prep steps (hurricane-prep)
@@ -2729,7 +2729,7 @@ CSV: https://baycounty.me/downloads/restaurants.csv · JSON: https://baycounty.m
 
 ### Restaurant inspections (restaurant-inspections)
 Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.
-Rows: 17,346. Columns: place_id, visit_id, license_number, business_name, city, date, inspection_type, visit_number, disposition, result, result_level, high_priority, intermediate, basic, total_violations, violation_codes, violation_items, source_url, gov_id
+Rows: 17,353. Columns: place_id, visit_id, license_number, business_name, city, date, inspection_type, visit_number, disposition, result, result_level, high_priority, intermediate, basic, total_violations, violation_codes, violation_items, source_url, gov_id
 CSV: https://baycounty.me/downloads/restaurant-inspections.csv · JSON: https://baycounty.me/downloads/restaurant-inspections.json
 
 ### New businesses (new-businesses)
@@ -2739,7 +2739,7 @@ CSV: https://baycounty.me/downloads/new-businesses.csv · JSON: https://baycount
 
 ### This week in Bay County (weekly-roundup)
 This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.
-Rows: 19. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
+Rows: 16. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
 CSV: https://baycounty.me/downloads/weekly-roundup.csv · JSON: https://baycounty.me/downloads/weekly-roundup.json
 
 ### Military installations (military-installations)
@@ -2849,12 +2849,12 @@ CSV: https://baycounty.me/downloads/campaign-results.csv · JSON: https://baycou
 
 ### Contract votes and their dollar figures (contract-vote-dollars)
 Every recorded vote since 2016 on a contract, purchase, change order or task order, or on a consent agenda, with the dollar figure it approved and whether that figure is counted in the officials' contract-dollar totals. counted false gives not_counted_reason: no figure in the record of the vote, several figures (which one passed is not clear), a consent agenda (many items in one vote), not new spending (a credit, sale, lease, fee, payment on work already approved, grant received, rate or new total), or the same item voted on again (same_item_as is the vote that is counted). amount_from says where the figure came from: the vote summary, the motion text, or a contract record tied to the vote (contract_record_ids). up_to marks a not-to-exceed ceiling; per_year marks one year's price. Rules: site/vote_dollars.py.
-Rows: 3,574. Columns: vote_id, gov_id, body, board, date, agenda_item, headline, category, kind, amount, amount_from, up_to, per_year, counted, not_counted_reason, same_item_as, outcome, tally, vote_method, verified, contract_record_ids, contract_vendor_ids, source_type, source_title, source_url, source_page
+Rows: 3,576. Columns: vote_id, gov_id, body, board, date, agenda_item, headline, category, kind, amount, amount_from, up_to, per_year, counted, not_counted_reason, same_item_as, outcome, tally, vote_method, verified, contract_record_ids, contract_vendor_ids, source_type, source_title, source_url, source_page
 CSV: https://baycounty.me/downloads/contract-vote-dollars.csv · JSON: https://baycounty.me/downloads/contract-vote-dollars.json
 
 ### Contract dollars by member vote (member-contract-dollars)
 One row per board member per counted contract vote (counted true in contract-vote-dollars): how the member voted (yes, no, absent, abstain) on that dollar figure. Sum amount where vote is yes and outcome is passed for the dollars a member voted to approve.
-Rows: 4,317. Columns: vote_id, person_id, member, vote, gov_id, board, date, headline, kind, amount, up_to, per_year, outcome, tally, vote_method, source_url, source_page
+Rows: 4,322. Columns: vote_id, person_id, member, vote, gov_id, board, date, headline, kind, amount, up_to, per_year, outcome, tally, vote_method, source_url, source_page
 CSV: https://baycounty.me/downloads/member-contract-dollars.csv · JSON: https://baycounty.me/downloads/member-contract-dollars.json
 
 ### Contract dollars each official voted on (contract-dollar-totals)
@@ -2864,7 +2864,7 @@ CSV: https://baycounty.me/downloads/contract-dollar-totals.csv · JSON: https://
 
 ### Contract votes checked against the contract list (contract-minutes-check)
 Every passed contract vote read from the minutes since October 2022 (consent agendas and votes that approve no spending, such as mutual aid, interlocal agreements, terminations and rejected bids, left out), checked against the contracts dataset. status: in_list (tied to a contract, change order or emergency purchase there, contract_record_ids), under_threshold (the vote's one clear figure is below list_threshold, the smallest award the list collects for that government), after_review (the meeting is after list_reviewed_through, the last meeting date read into the list), no_amount (the minutes give no single clear dollar figure), or missing (at or above the threshold, before the review date, and not in the list). amount is the vote's one clear figure from contract-vote-dollars. checked_note explains a vote looked at by hand (for example, the minutes don't name the seller). Rules: site/contract_coverage.py.
-Rows: 711. Columns: vote_id, gov_id, board, date, year, headline, kind, amount, up_to, status, checked_note, in_contract_list, contract_record_ids, list_threshold, list_reviewed_through, source_title, source_url
+Rows: 713. Columns: vote_id, gov_id, board, date, year, headline, kind, amount, up_to, status, checked_note, in_contract_list, contract_record_ids, list_threshold, list_reviewed_through, source_title, source_url
 CSV: https://baycounty.me/downloads/contract-minutes-check.csv · JSON: https://baycounty.me/downloads/contract-minutes-check.json
 
 ### Contract awards and what came after (award-follow-up)

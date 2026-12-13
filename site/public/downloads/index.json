@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -132,7 +132,7 @@
    "id": "votes",
    "title": "Recorded votes",
    "description": "Votes by the County Commission, School Board, city commissions and CRA boards since 2016, with how each member voted: hand-researched money votes plus every motion read from the official minutes.",
-   "rows": 11832,
+   "rows": 11839,
    "columns": [
     {
      "name": "date",
@@ -352,7 +352,7 @@
    "id": "member-votes",
    "title": "Votes by member",
    "description": "One row per member per vote (long format), for tallying individual records.",
-   "rows": 57312,
+   "rows": 57347,
    "columns": [
     {
      "name": "date",
@@ -8717,7 +8717,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 36,
+   "rows": 35,
    "columns": [
     {
      "name": "place_id",
@@ -8805,7 +8805,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-12T17:30:00",
       "2026-12-31T00:00:00",
       "2026-12-31T17:00:00",
       "2027-01-15T07:30:00",
@@ -8830,7 +8829,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-12T19:30:00",
       "2026-12-31T18:30:00",
       "2026-12-31T23:59:59",
       "2027-01-15T09:00:00",
@@ -8874,7 +8872,6 @@
       "Lyndell Conference Center",
       "McKenize Park",
       "National Peanut Festival",
-      "Panama City Marina",
       "Panama Country Club",
       "Pier Park"
      ]
@@ -8955,7 +8952,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 150,
+   "rows": 145,
    "columns": [
     {
      "name": "place_id",
@@ -9104,17 +9101,11 @@
     },
     {
      "name": "same_as",
-     "type": "string",
-     "values": [
-      "panama-city:7743:2026-12-12"
-     ]
+     "type": "string"
     },
     {
      "name": "first_posted",
-     "type": "string",
-     "values": [
-      "2026-12-12T16:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "gov_id",
@@ -9636,7 +9627,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 16,
    "columns": [
     {
      "name": "place_id",
@@ -9660,16 +9651,18 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-12T08:53:00+00:00"
+      "2026-12-12T16:12:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
+      "High Surf Advisory",
       "Monday",
+      "Rest Of Today",
+      "Rip Current Statement",
       "Sunday",
-      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9724,7 +9717,7 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "66 degrees"
+      "65 degrees"
      ]
     },
     {
@@ -9732,7 +9725,7 @@
      "type": "string",
      "values": [
       "Cloudy. Showers and a slight chance of",
-      "Sunny until 11 AM, then mostly cloudy"
+      "Mostly cloudy"
      ]
     },
     {
@@ -9770,14 +9763,16 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A moderate risk of rip currents is forecast today before increasing to a high risk Sunday into early next week with increasing onshore flow.",
+      "A moderate risk of rip currents is forecast today before increasing to a high risk Sunday into early next week with increasing onshore flow. There's also the increasing likelihood of a High Surf Advisory for all area beaches Sunday and Monday.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
+      "High Surf Advisory issued December 12 at 3:14PM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
       "High rip current risk*. Mostly sunny. Cooler. Highs in the mid 50s. Breezy. Northwest winds around 25 mph.",
       "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph.",
       "High rip current risk*. Surf height around 7 feet. Cloudy. Showers and a chance of thunderstorms. Highs in the lower 70s. Southwest winds around 20 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Moderate surf and/or currents. Use caution.",
+      "Rip Current Statement issued December 12 at 3:14PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9788,12 +9783,18 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-12T19:00:00-05:00",
+      "2026-12-13T13:00:00-05:00"
      ]
     },
     {
      "name": "ends",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-14T19:00:00-05:00",
+      "2026-12-15T19:00:00-05:00"
+     ]
     },
     {
      "name": "sort_order",
@@ -9803,11 +9804,13 @@
      "name": "source_url",
      "type": "string",
      "values": [
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca9c7e8d4a1d950ee7416845ef54dc0a9126c5bb.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca9c7e8d4a1d950ee7416845ef54dc0a9126c5bb.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/3a14e785-839c-42b0-b0db-f6c783cc8ce7",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/dfd8da86-85e8-4a7e-a548-53e3121da55d",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -9815,6 +9818,7 @@
      "name": "kind",
      "type": "string",
      "values": [
+      "alert",
       "flag",
       "forecast",
       "legend"
@@ -12478,7 +12482,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 146,
+   "rows": 151,
    "columns": [
     {
      "name": "notice_id",
@@ -12561,12 +12565,14 @@
       "If outdoors, consider seeking shelter inside a building.",
       "If you have any information on the whereabouts of this child please contact the New Smyrna Beach Police Department at 386-424-2000 or 911. #FLAMBER.",
       "If you have any information on the whereabouts of this child please contact the Tallahassee Police Department at 850-606-5800 or 911. #FLAMBER.",
+      "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
       "Take steps now to protect tender plants from the cold.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
+      "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
       "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
      ]
     },
@@ -13996,19 +14002,20 @@
       "2026-09-29",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-12",
-      "2026-11-21",
-      "2026-11-23",
-      "2026-11-28",
+      "2026-11-13",
+      "2026-11-22",
+      "2026-11-24",
+      "2026-11-29",
       "2026-12-01",
       "2026-12-03",
-      "2026-12-04",
       "2026-12-05",
+      "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
      ]
     },
     {
@@ -14141,7 +14148,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-12"
+      "2026-12-13"
      ]
     }
    ],
@@ -15248,7 +15255,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17346,
+   "rows": 17353,
    "columns": [
     {
      "name": "place_id",
@@ -15519,7 +15526,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 19,
+   "rows": 16,
    "columns": [
     {
      "name": "place_id",
@@ -15595,22 +15602,16 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-12T08:00:00",
-      "2026-12-12T10:00:00",
       "2026-12-12T14:00:00",
-      "2026-12-12T16:00:00",
-      "2026-12-12T17:00:00"
+      "2026-12-12T16:00:00"
      ]
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-12T12:00:00",
-      "2026-12-12T13:00:00",
       "2026-12-12T16:00:00",
-      "2026-12-12T19:30:00",
-      "2026-12-12T20:00:00"
+      "2026-12-12T19:30:00"
      ]
     },
     {
@@ -15645,8 +15646,6 @@
      "name": "town",
      "type": "string",
      "values": [
-      "Bay County",
-      "Mexico Beach",
       "Panama City"
      ]
     },
@@ -15655,7 +15654,7 @@
      "type": "string",
      "values": [
       "Bay County Public Library",
-      "Parker Park"
+      "Panama City Marina"
      ]
     },
     {
@@ -15761,9 +15760,7 @@
      "name": "source",
      "type": "string",
      "values": [
-      "Bay County",
-      "City of Panama City",
-      "Mexico Beach (visitor events)",
+      "Destination Panama City",
       "Northwest Regional Library System"
      ]
     },
@@ -15771,11 +15768,9 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://www.baycountyfl.gov/Calendar.aspx",
-      "https://www.mexicobeach.com/events/",
+      "https://www.destinationpanamacity.com/events/",
       "https://www.nwrls.com/events",
-      "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902",
-      "https://www.panamacity.gov/Calendar.aspx"
+      "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902"
      ]
     },
     {
@@ -17318,7 +17313,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-12"
+      "2026-12-13"
      ]
     },
     {
@@ -19008,7 +19003,7 @@
    "id": "contract-vote-dollars",
    "title": "Contract votes and their dollar figures",
    "description": "Every recorded vote since 2016 on a contract, purchase, change order or task order, or on a consent agenda, with the dollar figure it approved and whether that figure is counted in the officials' contract-dollar totals. counted false gives not_counted_reason: no figure in the record of the vote, several figures (which one passed is not clear), a consent agenda (many items in one vote), not new spending (a credit, sale, lease, fee, payment on work already approved, grant received, rate or new total), or the same item voted on again (same_item_as is the vote that is counted). amount_from says where the figure came from: the vote summary, the motion text, or a contract record tied to the vote (contract_record_ids). up_to marks a not-to-exceed ceiling; per_year marks one year's price. Rules: site/vote_dollars.py.",
-   "rows": 3574,
+   "rows": 3576,
    "columns": [
     {
      "name": "vote_id",
@@ -19263,7 +19258,7 @@
    "id": "member-contract-dollars",
    "title": "Contract dollars by member vote",
    "description": "One row per board member per counted contract vote (counted true in contract-vote-dollars): how the member voted (yes, no, absent, abstain) on that dollar figure. Sum amount where vote is yes and outcome is passed for the dollars a member voted to approve.",
-   "rows": 4317,
+   "rows": 4322,
    "columns": [
     {
      "name": "vote_id",
@@ -19511,7 +19506,7 @@
    "id": "contract-minutes-check",
    "title": "Contract votes checked against the contract list",
    "description": "Every passed contract vote read from the minutes since October 2022 (consent agendas and votes that approve no spending, such as mutual aid, interlocal agreements, terminations and rejected bids, left out), checked against the contracts dataset. status: in_list (tied to a contract, change order or emergency purchase there, contract_record_ids), under_threshold (the vote's one clear figure is below list_threshold, the smallest award the list collects for that government), after_review (the meeting is after list_reviewed_through, the last meeting date read into the list), no_amount (the minutes give no single clear dollar figure), or missing (at or above the threshold, before the review date, and not in the list). amount is the vote's one clear figure from contract-vote-dollars. checked_note explains a vote looked at by hand (for example, the minutes don't name the seller). Rules: site/contract_coverage.py.",
-   "rows": 711,
+   "rows": 713,
    "columns": [
     {
      "name": "vote_id",
@@ -20313,7 +20308,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-12"
+      "2026-12-13"
      ]
     },
     {
@@ -20535,7 +20530,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-12"
+      "2026-12-13"
      ]
     },
     {

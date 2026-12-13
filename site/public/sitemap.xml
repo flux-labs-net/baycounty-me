@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://baycounty.me/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/chambers</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/compare</loc>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/elections</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/elections"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/elecciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/elections"/>
@@ -88,11 +88,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/elections/results</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/elections/voting</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/emergency</loc>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/es/elecciones</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/elections"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/elecciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/elections"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/events</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/events/ironman-florida</loc>
@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/governments/mexico-beach</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/panama-city</loc>
@@ -214,7 +214,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/governments/parker</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/springfield</loc>
@@ -252,7 +252,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/notices</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/open-data</loc>
@@ -644,7 +644,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/erik-fosshage</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/ethan-register</loc>
@@ -1048,11 +1048,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/linda-hamilton</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/lisa-logan</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/lynne-schneider</loc>
@@ -1284,7 +1284,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/richard-wolff</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/rick-anglin</loc>
@@ -1396,7 +1396,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/steve-cox</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/steve-george</loc>
@@ -2229,7 +2229,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/votes</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-safety</loc>
@@ -2248,7 +2248,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/15th-street-flea-market-1305290</loc>
@@ -2400,7 +2400,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/applebees-neighborhood-grill-bar-1303951</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/applebees-neighborhood-grill-bar-1304644</loc>
@@ -3228,7 +3228,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/chick-fil-a-23rd-and-77-1305732</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/chick-fil-a-of-panama-cty-mall-1301128</loc>
@@ -4068,7 +4068,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/five-guys-burgers-fries-1305484</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/flamingo-hotel-tower-1306003</loc>
@@ -4388,7 +4388,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hampton-inn-suites-panama-city-beach-beachfront-1305755</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hams-sandwich-shack-1350210</loc>
@@ -4600,7 +4600,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hungry-howies-272-1303081</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hungry-howies-pizza-subs-261-1304241</loc>
@@ -5912,7 +5912,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/panama-pizzeria-east-end-1305572</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pancakery-1305280</loc>
@@ -5924,7 +5924,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/panda-express-2673-1305768</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/panera-bread-1028-1305269</loc>
@@ -6260,7 +6260,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pressed-1350327</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pressed-at-the-rec-cafe-concessions-catering-1306111</loc>
@@ -6992,7 +6992,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/squared-grouper-1350443</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/squidlys-seafood-1305720</loc>
@@ -7424,7 +7424,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/tazikis-mediterranean-cafe-1305712</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/techspresso-1306049</loc>
@@ -7960,7 +7960,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wonderworks-1305454</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wrap-it-up-1350221</loc>
@@ -8032,7 +8032,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/roads</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/schools</loc>
@@ -8044,7 +8044,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/this-week</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/updates</loc>
@@ -8060,6 +8060,6 @@
   </url>
   <url>
     <loc>https://baycounty.me/volunteer</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
