@@ -8952,7 +8952,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 145,
+   "rows": 147,
    "columns": [
     {
      "name": "place_id",
@@ -9046,7 +9046,6 @@
       "Historic St. Andrews",
       "Mexico Beach Welcome Center",
       "Panama City Beach Public Library",
-      "Panama City Marina",
       "Panama Country Club",
       "Parker Park",
       "Parker Public Library",
@@ -9077,8 +9076,7 @@
      "name": "cost",
      "type": "string",
      "values": [
-      "Free",
-      "Free for spectators"
+      "Free"
      ]
     },
     {
@@ -9651,7 +9649,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-12T16:12:00+00:00"
+      "2026-12-13T10:27:00+00:00"
      ]
     },
     {
@@ -9660,9 +9658,9 @@
      "values": [
       "High Surf Advisory",
       "Monday",
-      "Rest Of Today",
       "Rip Current Statement",
-      "Sunday",
+      "Thursday",
+      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9693,17 +9691,16 @@
      "name": "rip_current_risk",
      "type": "string",
      "values": [
-      "High",
-      "Moderate"
+      "High"
      ]
     },
     {
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 2 feet",
-      "Around 5 feet",
-      "around 7 feet"
+      "Around 4 feet",
+      "Around 6 feet",
+      "around 6 feet"
      ]
     },
     {
@@ -9717,15 +9714,15 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "65 degrees"
+      "64 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Cloudy. Showers and a slight chance of",
-      "Mostly cloudy"
+      "Mostly cloudy. Showers",
+      "Mostly cloudy. Showers and a chance of"
      ]
     },
     {
@@ -9733,14 +9730,14 @@
      "type": "string",
      "values": [
       "Around 70",
-      "In the mid 60s"
+      "In the lower 70s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "East winds around 15 mph",
+      "Breezy. Southwest winds 20 to 25 mph",
       "Windy. East winds 25 to 30 mph"
      ]
     },
@@ -9748,14 +9745,14 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:29 AM"
+      "7:29 AM",
+      "7:30 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:43 PM",
       "5:44 PM"
      ]
     },
@@ -9763,16 +9760,16 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A moderate risk of rip currents is forecast today before increasing to a high risk Sunday into early next week with increasing onshore flow. There's also the increasing likelihood of a High Surf Advisory for all area beaches Sunday and Monday.",
+      "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... Dangerous beach conditions expected today through at least Monday night when strong winds produce rough surf and a high risk of rip currents. As a reminder, double red beach flags means that the waters are closed to the public.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High Surf Advisory issued December 12 at 3:14PM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
-      "High rip current risk*. Mostly sunny. Cooler. Highs in the mid 50s. Breezy. Northwest winds around 25 mph.",
+      "High Surf Advisory issued December 13 at 2:14AM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
+      "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. South winds around 15 mph.",
       "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph.",
-      "High rip current risk*. Surf height around 7 feet. Cloudy. Showers and a chance of thunderstorms. Highs in the lower 70s. Southwest winds around 20 mph.",
+      "High rip current risk*. Surf height around 6 feet. Partly sunny. Cooler. Highs in the upper 50s. Breezy. Northwest winds around 25 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 12 at 3:14PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 13 at 2:14AM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9784,7 +9781,7 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-12-12T19:00:00-05:00",
+      "2026-12-13T02:14:00-05:00",
       "2026-12-13T13:00:00-05:00"
      ]
     },
@@ -9804,13 +9801,13 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca9c7e8d4a1d950ee7416845ef54dc0a9126c5bb.001.1",
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca9c7e8d4a1d950ee7416845ef54dc0a9126c5bb.001.2",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/3a14e785-839c-42b0-b0db-f6c783cc8ce7",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
+      "https://api.weather.gov/products/f7a4a7ca-ce68-4add-b181-be878b5bfb4d",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12333,7 +12330,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-12"
+      "2026-12-13"
      ]
     },
     {
@@ -12482,7 +12479,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 151,
+   "rows": 156,
    "columns": [
     {
      "name": "notice_id",
@@ -12573,7 +12570,8 @@
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
       "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects."
+      "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
+      "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
      ]
     },
     {
@@ -12595,6 +12593,7 @@
       "Dense Fog Advisory",
       "Flash Flood Warning",
       "Flood Advisory",
+      "Flood Watch",
       "Frost Advisory",
       "High Surf Advisory",
       "Incident",
@@ -12606,39 +12605,7 @@
     },
     {
      "name": "area",
-     "type": "string",
-     "values": [
-      "Bay, FL",
-      "Bay, FL; Gulf, FL",
-      "Bay, FL; Walton, FL; Washington, FL",
-      "Both shoulders blocked",
-      "Central Walton; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Northern Liberty; Southern Liberty; Tift; Ben Hill; Irwin; Colquitt; Cook; Berrien; Seminole; Decatur; Grady; Thomas; Brooks; Lowndes; Lanier",
-      "City of Lynn Haven",
-      "Coastal Bay",
-      "Coastal Bay; Coastal Gulf",
-      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Inland Bay; South Walton; Coastal Bay; Coastal Gulf",
-      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie; Northern Liberty; Southern…",
-      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; South Walton; Coastal Bay; Coastal Gulf; Quitman; Clay; Randolph; Calhoun; Terrell; Dougherty; Lee; Early; Miller; Baker; Seminole",
-      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; South Walton; Coastal Bay; Quitman; Clay; Randolph; Calhoun; Early; Miller; Seminole",
-      "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; South Walton; Coastal Bay",
-      "FLORIDA-ALL",
-      "Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Northern Liberty; Southern Liberty; Worth; Turner; Tift; Ben Hill; Irwin; Colquitt; Cook; Berrien; Seminole; Decatur; Grady; Thomas; Brooks; Lowndes; Lanier",
-      "Geneva; North Walton; Central Walton; Holmes; Washington; Inland Bay; South Walton; Coastal Bay",
-      "Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Wakulla; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Wakulla; Northern Liberty; Southern Liberty",
-      "Left lane blocked",
-      "Left shoulder blocked",
-      "Lynn Haven",
-      "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Northern Liberty; Southern Liberty",
-      "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Northern Liberty; Southern Liberty; Turner; Tift; Ben Hill; Irwin; Cook; Berrien; Brooks; Lowndes; Lanier",
-      "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; South Walton; Coastal Bay; Coastal Gulf",
-      "North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; South Walton; Coastal Bay",
-      "Right lane blocked",
-      "Right shoulder blocked",
-      "South Walton; Coastal Bay",
-      "South Walton; Coastal Bay; Coastal Franklin",
-      "South Walton; Coastal Bay; Coastal Gulf",
-      "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin"
-     ]
+     "type": "string"
     },
     {
      "name": "zones",
@@ -14004,18 +13971,17 @@
       "2026-10-27",
       "2026-11-13",
       "2026-11-22",
-      "2026-11-24",
+      "2026-11-23",
       "2026-11-29",
       "2026-12-01",
       "2026-12-03",
-      "2026-12-05",
+      "2026-12-04",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11",
-      "2026-12-12"
+      "2026-12-11"
      ]
     },
     {
@@ -15526,7 +15492,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 16,
+   "rows": 14,
    "columns": [
     {
      "name": "place_id",
@@ -15546,7 +15512,6 @@
      "name": "section",
      "type": "string",
      "values": [
-      "event",
       "vote"
      ]
     },
@@ -15572,54 +15537,26 @@
     },
     {
      "name": "summary",
-     "type": "string",
-     "values": [
-      "Acceptance of all appointments to the After School Assistance Program Advisory Board.",
-      "Approval of Budget Amendment Resolution 20261027.1 to budget and expend funds from the 2025 CIP loan for the St. Andrews Marina Partners contract.",
-      "Approval of Budget Amendment Resolution 20261027.2 to transfer $35,055.00 in auction proceeds for use toward Police Department repairs and maintenance.",
-      "Approval of Ordinance 3318, an ordinance to vacate and abandon an unimproved portion of Fairy Avenue (clarified to include retaining an easement for water and sewer purposes).",
-      "Approval of Ordinance 3320, an ordinance amending Chapter 23 Section 23-21, Separate Meter Required of the Unified Land Development Code, exempting ADUs.",
-      "Approval of a Right-of-Way Use Agreement with the Panama City Port Authority for the Hannah Avenue Right-of-Way.",
-      "Approval of five board members to be appointed, one by each Commissioner and the two staff members are Leslie Glaze and Billy Carstarphen and this is open to anyone in Bay County.",
-      "Approval of the City Manager signing a letter of support on behalf of the City Commission for amending the special act regarding port operations.",
-      "Approval of the Consent Agenda as presented (9.a Change Order No. 1 to Break-N-Ground, $8,020.66; 9.b eleven firms for Bid PC25-052 Professional Services Contract; 9.c Task Order Amendment 4 to Mott MacDonald Florida, LLC, $100,000.00).",
-      "Approval of the revised draft scope of work for competitive invitation to bid for the Downtown Panama City Wet Slips as presented minus the boat ramp, with the marina contractor's 5 years of experience required of the bidder and additional experience obtainable through subcontractors on the team.",
-      "Approval to award Bid PC26-038 West Beach Drive Road Improvements in between 6th Street and 4th Street to Extreme Land Restoration in the amount of $2,344,112.00 and authorize the City Manager to sign the contract minus the 10% contingency.",
-      "Deny Ordinance 3316.1, an ordinance amending the Future Land Use Map of the City to reflect a designation of Mixed Use for a property at 803 Oak Ave.",
-      "Direct staff to contact the County about leasing an Excavator on the weekends, and if this is an option bring back the terms of the lease.",
-      "Direct staff to work with Huron Consulting Group, requesting information on previous municipalities and county governments they have worked with, and bring back a sample statement, and different ways to pay for options 2 and 3 to the November 17, 2026, Commission Meeting."
-     ]
+     "type": "string"
     },
     {
      "name": "date",
      "type": "string",
      "values": [
-      "2026-10-27",
-      "2026-12-12"
+      "2026-10-27"
      ]
     },
     {
      "name": "starts",
-     "type": "string",
-     "values": [
-      "2026-12-12T14:00:00",
-      "2026-12-12T16:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "ends",
-     "type": "string",
-     "values": [
-      "2026-12-12T16:00:00",
-      "2026-12-12T19:30:00"
-     ]
+     "type": "string"
     },
     {
      "name": "all_day",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "gov_id",
@@ -15644,25 +15581,16 @@
     },
     {
      "name": "town",
-     "type": "string",
-     "values": [
-      "Panama City"
-     ]
+     "type": "string"
     },
     {
      "name": "venue",
-     "type": "string",
-     "values": [
-      "Bay County Public Library",
-      "Panama City Marina"
-     ]
+     "type": "string"
     },
     {
      "name": "category",
      "type": "string",
      "values": [
-      "Community",
-      "Library",
       "appointment",
       "budget",
       "consent agenda",
@@ -15676,11 +15604,7 @@
     },
     {
      "name": "recurring",
-     "type": "boolean",
-     "values": [
-      false,
-      true
-     ]
+     "type": "string"
     },
     {
      "name": "agenda_posted",
@@ -15752,24 +15676,17 @@
      "name": "page_url",
      "type": "string",
      "values": [
-      "https://baycounty.me/events",
       "https://baycounty.me/public-money/votes"
      ]
     },
     {
      "name": "source",
-     "type": "string",
-     "values": [
-      "Destination Panama City",
-      "Northwest Regional Library System"
-     ]
+     "type": "string"
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://www.destinationpanamacity.com/events/",
-      "https://www.nwrls.com/events",
       "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902"
      ]
     },
@@ -20902,7 +20819,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 45,
+   "rows": 46,
    "columns": [
     {
      "name": "board",
