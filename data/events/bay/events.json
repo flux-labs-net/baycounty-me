@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-13",
- "fetched": "2026-12-13T21:38:05-0500",
+ "as_of": "2026-12-14",
+ "fetched": "2026-12-14T06:16:02-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -867,6 +867,40 @@
    "cost": null,
    "url": "https://mexicobeach.com/event/farmers-market/2026-12-26/",
    "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
+   "event_id": "panama-city:7353:2026-12-28",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
+   "starts": "2026-12-28T16:00:00",
+   "ends": "2026-12-28T17:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7353",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": true
+  },
+  {
+   "event_id": "panama-city:6947:2026-12-28",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Zumba",
+   "starts": "2026-12-28T17:30:00",
+   "ends": "2026-12-28T18:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6947",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {
@@ -2227,7 +2261,7 @@
    "cost": null,
    "url": "https://mexicobeach.com/event/winter-residents-coffee-donuts/2027-02-05/",
    "source_url": "https://www.mexicobeach.com/events/",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24796:2027-02-05",
@@ -2296,6 +2330,23 @@
    "url": "https://www.nwrls.com/event/teen-dungeons-dragons-ages-13-17-7/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "library:24388:2027-02-08",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "Drop-In Craft: Valentine’s Day Cards",
+   "starts": "2027-02-08T09:00:00",
+   "ends": "2027-02-12T17:00:00",
+   "all_day": false,
+   "venue": "Panama City Beach Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/drop-in-craft-valentines-day-cards/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": false
   },
   {
    "event_id": "library:24352:2027-02-08",
@@ -2549,6 +2600,40 @@
    "category": "Library",
    "cost": null,
    "url": "https://www.nwrls.com/event/youth-writing-group-ages-6-12-4/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "mexico-beach:10002070-1802419200-1802424600:2027-02-12",
+   "source_id": "mexico-beach",
+   "source": "Mexico Beach (visitor events)",
+   "gov": null,
+   "town": "Mexico Beach",
+   "title": "Winter Resident's Coffee & Donuts",
+   "starts": "2027-02-12T08:00:00",
+   "ends": "2027-02-12T09:30:00",
+   "all_day": false,
+   "venue": "Mexico Beach Welcome Center",
+   "category": "Community",
+   "cost": null,
+   "url": "https://mexicobeach.com/event/winter-residents-coffee-donuts/2027-02-12/",
+   "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24794:2027-02-12",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "Sea Needles",
+   "starts": "2027-02-12T10:00:00",
+   "ends": "2027-02-12T12:00:00",
+   "all_day": false,
+   "venue": "Panama City Beach Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/sea-needles-9/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
   }

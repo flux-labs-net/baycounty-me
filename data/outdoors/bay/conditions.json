@@ -1,35 +1,22 @@
 {
- "fetched_at": "2026-12-14T02:39:15+00:00",
- "issued": "2026-12-13T18:28:00+00:00",
- "product_url": "https://api.weather.gov/products/1bb8ec50-52eb-4e52-879e-b2dd2d3f4b3b",
+ "fetched_at": "2026-12-14T11:17:08+00:00",
+ "issued": "2026-12-14T10:28:00+00:00",
+ "product_url": "https://api.weather.gov/products/41665281-1deb-4ea0-aa75-e01856fb43a0",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... Dangerous beach conditions expected today through at least Monday night when strong winds produce rough surf and a high risk of rip currents. As a reminder, double red beach flags means that the waters are closed to the public.",
+ "outlook": "Hazardous beach conditions persist through today with high surf at the FL Panhandle beaches until this evening. A high risk of rip currents continue into tomorrow with perhaps a brief lull before breezy post- frontal winds arrive mid-week.",
  "periods": [
   {
-   "period": "Rest Of Today",
-   "rip_current_risk": "High",
-   "surf_height": "Around 4 feet",
-   "uv_index": "Low",
-   "water_temperature": "64 degrees",
-   "weather": "Mostly cloudy. Showers",
-   "high_temperature": "Around 70",
-   "winds": "Windy. East winds around 30 mph",
-   "sunrise": "7:29 AM",
-   "sunset": "5:44 PM",
-   "summary": null
-  },
-  {
-   "period": "Monday",
+   "period": "Today",
    "rip_current_risk": "High",
    "surf_height": "Around 6 feet",
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": "Cloudy. Showers and a chance of",
+   "uv_index": "Low",
+   "water_temperature": "66 degrees",
+   "weather": "Mostly cloudy. Showers and a chance of",
    "high_temperature": "In the lower 70s",
-   "winds": "Breezy. Southwest winds 15 to 20 mph",
+   "winds": "South winds 15 to 20 mph",
    "sunrise": "7:30 AM",
    "sunset": "5:44 PM",
    "summary": null
@@ -37,20 +24,20 @@
   {
    "period": "Tuesday",
    "rip_current_risk": "High",
-   "surf_height": "around 6 feet",
+   "surf_height": "Around 6 feet",
    "uv_index": null,
    "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "High rip current risk*. Surf height around 6 feet. Partly sunny. Cooler. Highs in the upper 50s. Breezy. Northwest winds around 25 mph."
+   "weather": "Mostly cloudy until 1 PM, then mostly",
+   "high_temperature": "In the upper 50s",
+   "winds": "Breezy. Northwest winds 20 to 25 mph",
+   "sunrise": "7:31 AM",
+   "sunset": "5:44 PM",
+   "summary": null
   },
   {
    "period": "Wednesday",
    "rip_current_risk": "High",
-   "surf_height": null,
+   "surf_height": "around 3 feet",
    "uv_index": null,
    "water_temperature": null,
    "weather": null,
@@ -58,7 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph."
+   "summary": "High rip current risk*. Surf height around 3 feet. Sunny. Highs in the mid 50s. North winds around 10 mph."
   },
   {
    "period": "Thursday",
@@ -72,6 +59,19 @@
    "sunrise": null,
    "sunset": null,
    "summary": "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. Southeast winds around 15 mph."
+  },
+  {
+   "period": "Friday",
+   "rip_current_risk": "Moderate",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
   }
  ],
  "alerts": [

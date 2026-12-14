@@ -8952,7 +8952,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 147,
+   "rows": 152,
    "columns": [
     {
      "name": "place_id",
@@ -9649,18 +9649,18 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-13T18:28:00+00:00"
+      "2026-12-14T10:28:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
+      "Friday",
       "High Surf Advisory",
-      "Monday",
-      "Rest Of Today",
       "Rip Current Statement",
       "Thursday",
+      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9691,16 +9691,16 @@
      "name": "rip_current_risk",
      "type": "string",
      "values": [
-      "High"
+      "High",
+      "Moderate"
      ]
     },
     {
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 4 feet",
       "Around 6 feet",
-      "around 6 feet"
+      "around 3 feet"
      ]
     },
     {
@@ -9714,39 +9714,39 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "64 degrees"
+      "66 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Cloudy. Showers and a chance of",
-      "Mostly cloudy. Showers"
+      "Mostly cloudy until 1 PM, then mostly",
+      "Mostly cloudy. Showers and a chance of"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "Around 70",
-      "In the lower 70s"
+      "In the lower 70s",
+      "In the upper 50s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Southwest winds 15 to 20 mph",
-      "Windy. East winds around 30 mph"
+      "Breezy. Northwest winds 20 to 25 mph",
+      "South winds 15 to 20 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:29 AM",
-      "7:30 AM"
+      "7:30 AM",
+      "7:31 AM"
      ]
     },
     {
@@ -9760,14 +9760,14 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... Dangerous beach conditions expected today through at least Monday night when strong winds produce rough surf and a high risk of rip currents. As a reminder, double red beach flags means that the waters are closed to the public.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
+      "Hazardous beach conditions persist through today with high surf at the FL Panhandle beaches until this evening. A high risk of rip currents continue into tomorrow with perhaps a brief lull before breezy post- frontal winds arrive mid-week.",
       "High Surf Advisory issued December 13 at 2:34PM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
       "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. Southeast winds around 15 mph.",
-      "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph.",
-      "High rip current risk*. Surf height around 6 feet. Partly sunny. Cooler. Highs in the upper 50s. Breezy. Northwest winds around 25 mph.",
+      "High rip current risk*. Surf height around 3 feet. Sunny. Highs in the mid 50s. North winds around 10 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
+      "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Rip Current Statement issued December 13 at 2:34PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
@@ -9802,8 +9802,8 @@
      "values": [
       "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.1",
       "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.2",
-      "https://api.weather.gov/products/1bb8ec50-52eb-4e52-879e-b2dd2d3f4b3b",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/41665281-1deb-4ea0-aa75-e01856fb43a0",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
@@ -12329,7 +12329,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-13"
+      "2026-12-14"
      ]
     },
     {
@@ -13971,18 +13971,16 @@
       "2026-10-08",
       "2026-10-27",
       "2026-11-14",
+      "2026-11-16",
       "2026-11-23",
-      "2026-11-24",
-      "2026-11-30",
       "2026-12-01",
       "2026-12-03",
-      "2026-12-05",
+      "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11",
-      "2026-12-12"
+      "2026-12-11"
      ]
     },
     {
@@ -15494,7 +15492,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 14,
+   "rows": 47,
    "columns": [
     {
      "name": "place_id",
@@ -15507,13 +15505,15 @@
      "name": "week_of",
      "type": "string",
      "values": [
-      "2026-12-07"
+      "2026-12-14"
      ]
     },
     {
      "name": "section",
      "type": "string",
      "values": [
+      "event",
+      "meeting",
       "vote"
      ]
     },
@@ -15539,78 +15539,200 @@
     },
     {
      "name": "summary",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Adopt Resolution 26-05.",
+      "Adopt Resolution 26-06.",
+      "Approve Ordinance 901.",
+      "Approve Ordinance 903.",
+      "Approve the boat ramp lease agreement with the St Joe Company.",
+      "Approve the one-year contract extension with Atkins Realis.",
+      "Approve the pier Change Order #1 for $1,750,196.20.",
+      "Motion by Commissioner Chval to approve the lot split at 2713 Gornall Ave.",
+      "Motion by Commissioner Chval to approve the lot split for 3114 E. 2nd St.",
+      "Motion by Commissioner Griffis to approve the lot split for 307 Helen Ave.",
+      "Motion by Commissioner Hamre to approve this year's annual Christmas Bonus in the amount of $500 for all full-time employees with at least 90 days of service.",
+      "Motion by Commissioner Kennington to approve the Consent Agenda.",
+      "Motion by Commissioner Kennington to approve the lot split for 3717 E. 7th St. as requested."
+     ]
     },
     {
      "name": "date",
      "type": "string",
      "values": [
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-07",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
      ]
     },
     {
      "name": "starts",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-14T15:00:00-06:00",
+      "2026-12-14T16:00:00",
+      "2026-12-14T17:00:00",
+      "2026-12-14T17:30:00",
+      "2026-12-14T18:00:00-06:00",
+      "2026-12-15T09:00:00-06:00",
+      "2026-12-15T09:30:00",
+      "2026-12-15T10:00:00",
+      "2026-12-15T12:00:00",
+      "2026-12-15T13:30:00",
+      "2026-12-15T13:30:00-06:00",
+      "2026-12-15T14:00:00",
+      "2026-12-15T16:00:00",
+      "2026-12-15T16:30:00-06:00",
+      "2026-12-15T17:30:00-06:00",
+      "2026-12-15T18:00:00",
+      "2026-12-16T10:30:00",
+      "2026-12-16T14:00:00",
+      "2026-12-16T16:00:00",
+      "2026-12-16T18:00:00",
+      "2026-12-17T09:00:00",
+      "2026-12-17T10:30:00",
+      "2026-12-17T15:30:00",
+      "2026-12-17T17:30:00",
+      "2026-12-17T18:00:00",
+      "2026-12-17T18:30:00",
+      "2026-12-18T10:00:00",
+      "2026-12-18T14:00:00",
+      "2026-12-18T18:30:00",
+      "2026-12-19T14:00:00"
+     ]
     },
     {
      "name": "ends",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-14T17:00:00",
+      "2026-12-14T18:30:00",
+      "2026-12-15T10:30:00",
+      "2026-12-15T11:00:00",
+      "2026-12-15T15:00:00",
+      "2026-12-15T15:30:00",
+      "2026-12-15T19:00:00",
+      "2026-12-15T20:00:00",
+      "2026-12-16T11:30:00",
+      "2026-12-16T17:00:00",
+      "2026-12-16T21:00:00",
+      "2026-12-17T11:00:00",
+      "2026-12-17T13:00:00",
+      "2026-12-17T16:30:00",
+      "2026-12-17T18:30:00",
+      "2026-12-17T19:00:00",
+      "2026-12-17T22:00:00",
+      "2026-12-18T12:00:00",
+      "2026-12-18T17:00:00",
+      "2026-12-18T19:30:00",
+      "2026-12-19T16:00:00"
+     ]
     },
     {
      "name": "all_day",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false
+     ]
     },
     {
      "name": "gov_id",
      "type": "string",
      "values": [
-      "pc"
+      "county",
+      "lh",
+      "mb",
+      "parker",
+      "pc",
+      "sp"
      ]
     },
     {
      "name": "government",
      "type": "string",
      "values": [
-      "Panama City"
+      "Bay County",
+      "Lynn Haven",
+      "Mexico Beach",
+      "Panama City",
+      "Parker",
+      "Springfield"
      ]
     },
     {
      "name": "board",
      "type": "string",
      "values": [
-      "Panama City Commission"
+      "Bay County Board of County Commissioners",
+      "Bay County Planning Commission",
+      "Lynn Haven City Commission",
+      "Mexico Beach City Council",
+      "Mexico Beach Planning & Zoning Board",
+      "Panama City City Commission",
+      "Parker City Council",
+      "Springfield City Commission"
      ]
     },
     {
      "name": "town",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Mexico Beach",
+      "Panama City",
+      "Panama City Beach"
+     ]
     },
     {
      "name": "venue",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "825 Ohio Avenue, Lynn Haven",
+      "Bay County Government Center - 840 W 11th St. Panama City FL 32401",
+      "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
+      "Bay County Public Library",
+      "Government Center - 840 W. 11th st. Panama City FL 32401",
+      "Panama City Beach Public Library",
+      "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
+      "Under the Palms Park",
+      "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
+      "Wild Root Coffee & Tea"
+     ]
     },
     {
      "name": "category",
      "type": "string",
      "values": [
-      "appointment",
-      "budget",
+      "Community",
+      "Library",
       "consent agenda",
       "contract",
+      "fees",
       "land use",
-      "ordinance",
-      "policy",
+      "personnel",
       "property",
       "resolution"
      ]
     },
     {
      "name": "recurring",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
     },
     {
      "name": "agenda_posted",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
     },
     {
      "name": "amount",
@@ -15635,7 +15757,6 @@
      "name": "tally",
      "type": "string",
      "values": [
-      "4-1",
       "5-0"
      ]
     },
@@ -15643,20 +15764,16 @@
      "name": "split",
      "type": "boolean",
      "values": [
-      false,
-      true
+      false
      ]
     },
     {
      "name": "voted_no",
-     "type": "string",
-     "values": [
-      "Janice Lucas"
-     ]
+     "type": "string"
     },
     {
      "name": "people",
-     "type": "array"
+     "type": "string"
     },
     {
      "name": "vendor",
@@ -15678,25 +15795,43 @@
      "name": "page_url",
      "type": "string",
      "values": [
+      "https://baycounty.me/events",
+      "https://baycounty.me/meetings",
       "https://baycounty.me/public-money/votes"
      ]
     },
     {
      "name": "source",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "City of Panama City",
+      "Mexico Beach (visitor events)",
+      "Northwest Regional Library System"
+     ]
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://www.panamacity.gov/AgendaCenter/ViewFile/Minutes/_10272026-902"
+      "https://baycountyfl.primegov.com/public/portal",
+      "https://cityofparker.com/government/agendas-minutes/",
+      "https://lynnhavenfl.portal.civicclerk.com/",
+      "https://mexicobeachfl.gov/government/council-meetings/",
+      "https://mexicobeachfl.gov/uploads/2026/09/October-27-2026-City-Council-Meeting-Minutes.pdf",
+      "https://www.baycountyfl.gov/Calendar.aspx",
+      "https://www.mexicobeach.com/events/",
+      "https://www.nwrls.com/events",
+      "https://www.panamacity.gov/AgendaCenter",
+      "https://www.panamacity.gov/Calendar.aspx",
+      "https://www.springfieldfl.net/media/10976"
      ]
     },
     {
      "name": "first_seen",
      "type": "string",
      "values": [
-      "2026-12-05"
+      "2026-12-11",
+      "2026-12-13"
      ]
     }
    ],

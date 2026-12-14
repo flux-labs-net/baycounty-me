@@ -1,6 +1,6 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "notices": [
   {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.49a8c6d7a427b35cae508fed315bfb63a9d9e428.002.1",
@@ -177,7 +177,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.aff28bc9e70e33c9fc0df51c1a66e29501714b28.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-13T19:45:02.153426+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -206,7 +206,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.2",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-13T19:35:04.091476+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.968847ce7349ec084ea55fd8f73f1087d2470600.003.2"
@@ -238,7 +238,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-13T19:35:04.091476+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.968847ce7349ec084ea55fd8f73f1087d2470600.003.1"
@@ -669,7 +669,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=725",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-11T20:10:05.789289+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -813,7 +813,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "first_seen": "2026-12-08T21:55:01.759725+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -840,7 +840,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=722",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-08T19:50:01.477893+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -2495,7 +2495,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -4708,7 +4708,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -4735,7 +4735,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   },
   {
@@ -4762,7 +4762,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-14T02:39:30.343Z",
+   "last_seen": "2026-12-14T11:17:20.210Z",
    "geometry": null
   }
  ]
