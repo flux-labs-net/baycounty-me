@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "fetched": {
-  "United Way of Northwest Florida": "2026-12-13T11:20:22+00:00",
-  "Idealist": "2026-12-13T11:21:10+00:00"
+  "United Way of Northwest Florida": "2026-12-14T02:42:27+00:00",
+  "Idealist": "2026-12-14T02:43:17+00:00"
  },
  "errors": [],
  "needs": [
@@ -203,6 +203,28 @@
    "url": "https://www.idealist.org/en/volunteer-opportunity/9b0eff89f104435188ecec7aac36cfc8-open-your-door-to-an-exchange-student-gain-family-for-life-anb-education-youngstown",
    "source_url": "https://www.idealist.org/en/volunteer-in-panama-city-fl",
    "first_seen": "2026-12-08"
+  },
+  {
+   "need_id": "idealist:2b6773f676924988951576a78da13f42",
+   "board": "Idealist",
+   "title": "Volunteer for Emerald Coast Hospice",
+   "organization": "Emerald Coast Hospice - Panama City",
+   "organization_board_id": null,
+   "cause": null,
+   "schedule": "Ongoing",
+   "when": null,
+   "starts": null,
+   "ends": null,
+   "description": "Listen, Read, Sing Hold a hand Make gifts for patients Run Errands or perform light housekeeping Share a gift or baked goods Veteran-to-veteran Support",
+   "details": null,
+   "city": "Panama City",
+   "zip": "32405",
+   "remote": false,
+   "posted": "2026-10-01",
+   "closes": "2027-03-30",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/2b6773f676924988951576a78da13f42-volunteer-for-emerald-coast-hospice-emerald-coast-hospice-panama-city-panama-city",
+   "source_url": "https://www.idealist.org/en/volunteer-in-panama-city-fl",
+   "first_seen": "2026-12-14"
   },
   {
    "need_id": "idealist:98b602b5aaae421b9a5f94c2ca78595e",

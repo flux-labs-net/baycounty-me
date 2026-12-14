@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -9649,7 +9649,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-13T10:27:00+00:00"
+      "2026-12-13T18:28:00+00:00"
      ]
     },
     {
@@ -9658,9 +9658,9 @@
      "values": [
       "High Surf Advisory",
       "Monday",
+      "Rest Of Today",
       "Rip Current Statement",
       "Thursday",
-      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9721,8 +9721,8 @@
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy. Showers",
-      "Mostly cloudy. Showers and a chance of"
+      "Cloudy. Showers and a chance of",
+      "Mostly cloudy. Showers"
      ]
     },
     {
@@ -9737,8 +9737,8 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Southwest winds 20 to 25 mph",
-      "Windy. East winds 25 to 30 mph"
+      "Breezy. Southwest winds 15 to 20 mph",
+      "Windy. East winds around 30 mph"
      ]
     },
     {
@@ -9762,14 +9762,14 @@
      "values": [
       "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... Dangerous beach conditions expected today through at least Monday night when strong winds produce rough surf and a high risk of rip currents. As a reminder, double red beach flags means that the waters are closed to the public.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High Surf Advisory issued December 13 at 2:14AM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
-      "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. South winds around 15 mph.",
+      "High Surf Advisory issued December 13 at 2:34PM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
+      "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. Southeast winds around 15 mph.",
       "High rip current risk*. Sunny. Highs in the mid 50s. North winds around 10 mph.",
       "High rip current risk*. Surf height around 6 feet. Partly sunny. Cooler. Highs in the upper 50s. Breezy. Northwest winds around 25 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 13 at 2:14AM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
+      "Rip Current Statement issued December 13 at 2:34PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9781,8 +9781,7 @@
       "2026-11-17",
       "2026-11-24",
       "2026-11-30",
-      "2026-12-13T02:14:00-05:00",
-      "2026-12-13T13:00:00-05:00"
+      "2026-12-13T14:34:00-05:00"
      ]
     },
     {
@@ -9801,13 +9800,13 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.1",
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.2",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.1",
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.2",
+      "https://api.weather.gov/products/1bb8ec50-52eb-4e52-879e-b2dd2d3f4b3b",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/f7a4a7ca-ce68-4add-b181-be878b5bfb4d",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12479,7 +12478,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 156,
+   "rows": 167,
    "columns": [
     {
      "name": "notice_id",
@@ -12564,6 +12563,7 @@
       "If you have any information on the whereabouts of this child please contact the Tallahassee Police Department at 850-606-5800 or 911. #FLAMBER.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+      "People are urged to secure loose objects that could be blown around or damaged by the wind.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
       "Take steps now to protect tender plants from the cold.",
@@ -12596,6 +12596,7 @@
       "Flood Watch",
       "Frost Advisory",
       "High Surf Advisory",
+      "High Wind Warning",
       "Incident",
       "Rip Current Statement",
       "Special Weather Statement",
@@ -13874,7 +13875,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 77,
+   "rows": 78,
    "columns": [
     {
      "name": "place_id",
@@ -13969,19 +13970,19 @@
       "2026-09-29",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-13",
-      "2026-11-22",
+      "2026-11-14",
       "2026-11-23",
-      "2026-11-29",
+      "2026-11-24",
+      "2026-11-30",
       "2026-12-01",
       "2026-12-03",
-      "2026-12-04",
-      "2026-12-06",
+      "2026-12-05",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
      ]
     },
     {
@@ -14021,7 +14022,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-14"
      ]
     },
     {
@@ -14114,7 +14116,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-13"
+      "2026-12-14"
      ]
     }
    ],
@@ -17009,7 +17011,7 @@
    "id": "volunteer-needs",
    "title": "Volunteer needs",
    "description": "Open volunteer needs in the county, read every day from public volunteer boards (United Way of Northwest Florida's volunteer center and Idealist): what volunteers do, the organization, a plain cause, when (ongoing, one day or shifts), the city and ZIP, and the board's sign-up link. nonprofit_id and organization_entity_id link to the local nonprofit's profile where the name matches. No street addresses or contact details.",
-   "rows": 21,
+   "rows": 22,
    "columns": [
     {
      "name": "place_id",
@@ -17034,6 +17036,7 @@
       "AnB Education",
       "Bay Education Foundation",
       "Boys & Girls Clubs of Bay County",
+      "Emerald Coast Hospice - Panama City",
       "LEAD Coalition of Bay County, Inc",
       "NorthWest Student Exchange",
       "Rebuild Bay County, Inc",
@@ -17125,6 +17128,7 @@
       "2025-07-16",
       "2026-05-05",
       "2026-05-28",
+      "2026-10-01",
       "2026-12-08"
      ]
     },
@@ -17132,6 +17136,7 @@
      "name": "closes",
      "type": "string",
      "values": [
+      "2027-03-30",
       "2027-03-31",
       "2027-05-23",
       "2027-05-24",
@@ -17146,7 +17151,8 @@
       "2026-10-27",
       "2026-11-24",
       "2026-11-25",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-14"
      ]
     },
     {
@@ -17160,6 +17166,7 @@
       "Do you want to make a difference in a young person's life while you learn about another culture, create and build friendships and make ever-lasting memories? Do you have a caring heart and extra space in your home? AnB Education is looking for you! Make a difference today and host an international student! All our students need is: A bedroom (can be shared with host sibling) 3 meals a day Transportation to and from school, if there are no school buses provided A welcoming family! All other expenses (activity fees, personal items, etc.) are paid for by the student and their natural parents.…",
       "For many in our communities, taxes can feel like a burden. VITA volunteers work to help lift that burden by offering low income families free tax preparation. Tax refunds give these families a springboard for the future by putting their hard-earned money back into their pockets. It's a simple way to offer a sense of hope. The United Way of Northwest Florida VITA program is now being offered in Bay, Calhoun, Gulf, Holmes, Jackson & Washington Counties. We need volunteers like you to help these families! Why Volunteer with VITA? Learn a New Skill - No experience is necessary. As a volunteer…",
       "Glenwood Marketplace is looking for volunteers to help with set up and break down. Set up starts at 7am, breakdown starts at 2pm. We will be doing heavy lifting, pulling, and walking. Every Saturday the Marketplace will be open. For more details call .",
+      "Listen, Read, Sing Hold a hand Make gifts for patients Run Errands or perform light housekeeping Share a gift or baked goods Veteran-to-veteran Support",
       "Mentoring is not rocket science. Check in and connect with a kid at the Club. It's that simple. We are in need of mentors who want to help young readers improve reading scores. Time on task in reading, site words, comprehension skills are so simple to lead, even a caveman can do it. Well almost...",
       "PLACEMENT PURPOSE Assist the American Red Cross Mission by education community members, organizations and agencies to prevent and prepare for emergencies. OPEN TIME DAYS Flexible Commitment will depend on scheduling of community preparedness education opportunities and availability of volunteers Approximately 2 to 4 hours per presentation or booth event Suggested minimum of 4 times a year REQUIRED TRAINING Red Cross Orientation One on one training Learn local disaster hazards and history Community Disaster Education",
       "ReadingPals is a statewide early literacy initiative that provides volunteer mentors for students from Pre-K to 3rd grade who may need extra help, utilizing one-on-one or small group settings. In Bay & Washington Counties, ReadingPals volunteers help elementary students build strong early literacy skills necessary for success. Being a ReadingPals volunteer means becoming a real-life superhero in a child’s story—someone who sparks imagination, builds confidence, and opens doors to a lifetime of possibilities through the power of reading. As a ReadingPal, you’re more than a volunteer; you’re a…",
@@ -17230,7 +17237,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-13"
+      "2026-12-14"
      ]
     },
     {
@@ -20225,7 +20232,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-13"
+      "2026-12-14"
      ]
     },
     {
@@ -20447,7 +20454,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-13"
+      "2026-12-14"
      ]
     },
     {

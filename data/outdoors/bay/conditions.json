@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-13T11:17:01+00:00",
- "issued": "2026-12-13T10:27:00+00:00",
- "product_url": "https://api.weather.gov/products/f7a4a7ca-ce68-4add-b181-be878b5bfb4d",
+ "fetched_at": "2026-12-14T02:39:15+00:00",
+ "issued": "2026-12-13T18:28:00+00:00",
+ "product_url": "https://api.weather.gov/products/1bb8ec50-52eb-4e52-879e-b2dd2d3f4b3b",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
@@ -9,14 +9,14 @@
  "outlook": "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... Dangerous beach conditions expected today through at least Monday night when strong winds produce rough surf and a high risk of rip currents. As a reminder, double red beach flags means that the waters are closed to the public.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "High",
    "surf_height": "Around 4 feet",
    "uv_index": "Low",
    "water_temperature": "64 degrees",
    "weather": "Mostly cloudy. Showers",
    "high_temperature": "Around 70",
-   "winds": "Windy. East winds 25 to 30 mph",
+   "winds": "Windy. East winds around 30 mph",
    "sunrise": "7:29 AM",
    "sunset": "5:44 PM",
    "summary": null
@@ -27,9 +27,9 @@
    "surf_height": "Around 6 feet",
    "uv_index": null,
    "water_temperature": null,
-   "weather": "Mostly cloudy. Showers and a chance of",
+   "weather": "Cloudy. Showers and a chance of",
    "high_temperature": "In the lower 70s",
-   "winds": "Breezy. Southwest winds 20 to 25 mph",
+   "winds": "Breezy. Southwest winds 15 to 20 mph",
    "sunrise": "7:30 AM",
    "sunset": "5:44 PM",
    "summary": null
@@ -71,23 +71,23 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. South winds around 15 mph."
+   "summary": "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. Southeast winds around 15 mph."
   }
  ],
  "alerts": [
   {
-   "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 13 at 2:14AM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
-   "starts": "2026-12-13T02:14:00-05:00",
-   "ends": "2026-12-15T19:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.2"
+   "event": "High Surf Advisory",
+   "headline": "High Surf Advisory issued December 13 at 2:34PM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
+   "starts": "2026-12-13T14:34:00-05:00",
+   "ends": "2026-12-14T19:00:00-05:00",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.1"
   },
   {
-   "event": "High Surf Advisory",
-   "headline": "High Surf Advisory issued December 13 at 2:14AM EST until December 14 at 7:00PM EST by NWS Tallahassee FL",
-   "starts": "2026-12-13T13:00:00-05:00",
-   "ends": "2026-12-14T19:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d658c72d5991127fc92c770b86eef727d55a67e.001.1"
+   "event": "Rip Current Statement",
+   "headline": "Rip Current Statement issued December 13 at 2:34PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
+   "starts": "2026-12-13T14:34:00-05:00",
+   "ends": "2026-12-15T19:00:00-05:00",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.816d8f07c8e9ab3ab2a77cc4e2661edbf9b4fd8e.003.2"
   }
  ],
  "flag_history": [
