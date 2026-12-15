@@ -3,6 +3,35 @@
  "checked": "2026-12-15",
  "notices": [
   {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.bd663ba166af75a1ea1b10b822f44585983256fc.002.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Freeze Warning issued December 15 at 3:59AM EST until December 16 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Sub-freezing temperatures as low as 30 expected. * WHERE...Portions of Big Bend and Panhandle Florida and south central and southwest Georgia. * WHEN...From 1 AM EST /midnight CST/ to 9 AM EST /8 AM CST/ Wednesday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+   "instruction": "Take steps now to protect tender plants from the cold. To prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
+   "severity": "severe",
+   "event": "Freeze Warning",
+   "area": "Central Walton; Washington; Jackson; Inland Bay; Calhoun; Gadsden; Northern Liberty; Worth; Turner; Mitchell; Colquitt; Seminole; Decatur; Grady; Thomas",
+   "zones": null,
+   "issued": "2026-12-15T08:59:00.000Z",
+   "starts": "2026-12-16T06:00:00.000Z",
+   "ends": "2026-12-16T14:00:00.000Z",
+   "updated": "2026-12-15T08:59:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.bd663ba166af75a1ea1b10b822f44585983256fc.002.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-15T09:00:01.637864+00:00",
+   "last_seen": "2026-12-15T11:17:42.888Z",
+   "geometry": null,
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.f33d50ec18072082252aa740c8c90a3b7c6ac215.001.2",
    "place_id": "fl-bay",
    "kind": "weather",
@@ -26,7 +55,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f33d50ec18072082252aa740c8c90a3b7c6ac215.001.2",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-15T00:20:01.307076+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -114,7 +143,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   },
   {
@@ -1132,7 +1161,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "first_seen": "2026-12-08T21:55:01.759725+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   },
   {
@@ -2814,7 +2843,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   },
   {
@@ -5027,7 +5056,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   },
   {
@@ -5054,7 +5083,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   },
   {
@@ -5081,7 +5110,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-15T08:51:17.838Z",
+   "last_seen": "2026-12-15T11:17:42.888Z",
    "geometry": null
   }
  ]

@@ -9645,7 +9645,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-14T16:24:00+00:00"
+      "2026-12-15T10:39:00+00:00"
      ]
     },
     {
@@ -9653,10 +9653,10 @@
      "type": "string",
      "values": [
       "Friday",
-      "Rest Of Today",
       "Rip Current Statement",
+      "Saturday",
       "Thursday",
-      "Tuesday",
+      "Today",
       "Wednesday"
      ]
     },
@@ -9687,6 +9687,7 @@
      "type": "string",
      "values": [
       "High",
+      "Low",
       "Moderate"
      ]
     },
@@ -9694,38 +9695,38 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 3 feet",
       "Around 5 feet",
-      "Around 6 feet",
-      "around 3 feet"
+      "around 2 feet"
      ]
     },
     {
      "name": "uv_index",
      "type": "string",
      "values": [
-      "Low"
+      "Moderate"
      ]
     },
     {
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "66 degrees"
+      "65 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 1 PM, then mostly",
-      "Mostly cloudy. Showers and a slight"
+      "Mostly cloudy until 3 PM, then sunny",
+      "Sunny"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 70s",
+      "In the mid 50s",
       "In the upper 50s"
      ]
     },
@@ -9733,15 +9734,14 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Northwest winds 20 to 25 mph",
-      "South winds 15 to 20 mph"
+      "Breezy. Northwest winds around 25 mph",
+      "North winds 10 to 15 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:30 AM",
       "7:31 AM"
      ]
     },
@@ -9749,19 +9749,20 @@
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:44 PM"
+      "5:44 PM",
+      "5:45 PM"
      ]
     },
     {
      "name": "summary",
      "type": "string",
      "values": [
+      "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "Hazardous beach conditions persist through today with high surf at the FL Panhandle beaches until this evening. A high risk of rip currents continue into tomorrow with perhaps a brief lull before breezy post- frontal winds arrive mid-week.",
-      "High rip current risk*. Sunny. A slight chance of showers. Highs in the lower 60s. Southeast winds around 15 mph.",
-      "High rip current risk*. Surf height around 3 feet. Sunny. Highs in the mid 50s. North winds around 10 mph.",
+      "High rip current risk*. Surf height around 2 feet. Sunny. A slight chance of showers. Highs in the mid 60s. Southeast winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
+      "Low rip current risk*. Mostly cloudy. A slight chance of showers. Highs in the upper 50s. Northeast winds around 15 mph.",
       "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Rip Current Statement issued December 14 at 7:16PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
@@ -9797,9 +9798,9 @@
       "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f33d50ec18072082252aa740c8c90a3b7c6ac215.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
+      "https://api.weather.gov/products/71d7e4ac-6fcc-4a21-9fa7-5feb3cca00c3",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/b6351b4d-850c-49a2-95c4-6c75ea1ca1b8",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12471,7 +12472,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 178,
+   "rows": 179,
    "columns": [
     {
      "name": "notice_id",
@@ -12560,6 +12561,7 @@
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
       "Take steps now to protect tender plants from the cold.",
+      "Take steps now to protect tender plants from the cold. To prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
       "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
@@ -12588,6 +12590,7 @@
       "Flash Flood Warning",
       "Flood Advisory",
       "Flood Watch",
+      "Freeze Warning",
       "Frost Advisory",
       "High Surf Advisory",
       "High Wind Warning",
@@ -13871,7 +13874,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 82,
+   "rows": 81,
    "columns": [
     {
      "name": "place_id",
@@ -13965,9 +13968,8 @@
       "2026-07-13",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-14",
       "2026-11-15",
-      "2026-11-16",
+      "2026-11-17",
       "2026-11-23",
       "2026-12-01",
       "2026-12-03",
