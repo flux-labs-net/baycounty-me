@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T05:10:47-06:00",
+  "generated": "2026-12-15T02:43:06-06:00",
   "window": {
-    "from": "2026-12-14",
-    "to": "2027-02-12"
+    "from": "2026-12-15",
+    "to": "2027-02-13"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -138,7 +138,7 @@
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 7,
+        "agenda_feed": 6,
         "calendar": 0,
         "expected": 0
       }
@@ -387,7 +387,7 @@
         "Council Meetings page": "ok (29 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 0,
         "expected": 0
       }
@@ -496,73 +496,6 @@
       "past": true
     },
     {
-      "board": "lh",
-      "title": "City Commission Meeting",
-      "start": "2026-12-08T17:30:00-06:00",
-      "location": "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444",
-      "agenda_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3195,plainText=false)",
-      "packet_url": "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3209,plainText=false)",
-      "minutes_url": null,
-      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
-      "status": "posted",
-      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/1070/files",
-      "past": true,
-      "items": [
-        {
-          "title": "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
-          "amount": null
-        },
-        {
-          "title": "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Orders #1 and #2.",
-          "amount": null
-        },
-        {
-          "title": "Approve Resolution 2026-12-614 Purchase of Bypass pump in the amount of $59,501.95 ​for City's in-kind project under ​FDEP consent Order.",
-          "amount": "$59,501.95"
-        },
-        {
-          "title": "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
-          "amount": null
-        },
-        {
-          "title": "Review and approve Resolution 2026-12-620 Approving the contract for the City Clerk/Treasurer and appointing Ms. Roman.",
-          "amount": null
-        },
-        {
-          "title": "Approve Resolution 2026-12-612 FY 2027 Budget Amendment.",
-          "amount": null
-        }
-      ],
-      "agenda_items": [
-        "Proclamation - Wreaths across America 2026.",
-        "Presentation - Certificate of Completion to Amoy Solomon.",
-        "Approval of minutes dated 11/10/26, 11/13/26, and 11/20/26.",
-        "Approve Amendment 4 of the M0089 Wyoming Ave Drainage Improvements Project and authorize Mayor to Execute.",
-        "Approve Amendment 4 of the M0125 Acme Ln Drainage Improvements Project and authorize Mayor to execute.",
-        "Approval of Resolution # 2026-12-611 supporting the FDOT TA grant application for Carolina Ave. sidewalk.",
-        "Approval of Resolution #2026-12-619 GCUC Construction Contract Florida Ave. Improvements Project #22033 M0044 - Change Orders #1 and #2.",
-        "Approval to Surplus Asset 4730, 2020 Vetted Security Solution 2 Camera ALPR Speed Trailer.",
-        "Approval to Surplus office furniture.",
-        "Approve Resolution 2026-12-614 Purchase of Bypass pump in the amount of $59,501.95 ​for City's in-kind project under ​FDEP consent Order.",
-        "Approval of Resolution 2026-12-615 Emergency Shelter MOU.",
-        "Approval of Resolution 2026-12-616 Boys and Girls Club MOU.",
-        "Approval of Resolution 2026-12- 617 Extending the Voluntary Annexation Application Fee Waiver for an additional 180 days.",
-        "Final Reading and possible approval of Ordinance 1199 Approving the Hera Contract for Registration of Foreclosing Mortgaged Property.",
-        "Discussion of Case No. 5:26-ev-00032-AW-MJF Vickie Gainer (Plaintiff) vs. City of Lynn Haven (Defendant)",
-        "Review and approve Resolution 2026-12-620 Approving the contract for the City Clerk/Treasurer and appointing Ms. Roman.",
-        "Discussion and possible approval of Holidays for FY 27 and Revised Policy.",
-        "Discussion and possible approval of Resolution 2026-12-613 Fee Schedule Update.",
-        "Discussion and possible approval of Resolution 2026-12-618 Amending Resolution 2025-08-465; Renaming the Finance Review Committee to The Lynn Haven Financial Accountability and Cost Transparency Board (Fact Board).",
-        "Approve Resolution 2026-12-612 FY 2027 Budget Amendment.",
-        "Mayor’s Report.",
-        "Commissioners’ Reports.",
-        "City Manager’s Report.",
-        "Finance Report.",
-        "Animal Control Building Donation.",
-        "City Attorney’s Report."
-      ]
-    },
-    {
       "board": "lh-cra",
       "title": "12/8/26 CRA Meetings",
       "start": "2026-12-08T17:15:00-06:00",
@@ -633,9 +566,10 @@
       "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
       "status": "posted",
       "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/4161/files",
+      "past": true,
       "items": [
         {
-          "title": "Discussion and possible acceptance of General Fund Donation of $100,000 from James Finch.",
+          "title": "Discussion and possible approval of Resolution 2026-12-622 Accepting a General Fund Donation of $100,000 from James Finch.",
           "amount": "$100,000"
         },
         {
@@ -644,22 +578,10 @@
         }
       ],
       "agenda_items": [
-        "Discussion and possible acceptance of General Fund Donation of $100,000 from James Finch.",
-        "Discussion and possible acceptance of a donation of a prefabricated building for the Animal Shelter from James Finch.",
+        "Discussion and possible approval of Resolution 2026-12-622 Accepting a General Fund Donation of $100,000 from James Finch.",
+        "Discussion and possible approval of Resolution 2026-12-623 Accepting a donation of a prefabricated building for the Animal Shelter from James Finch.",
         "Discussion and possible approval to appoint Ms. Roman as Interim City Clerk-Treasurer until her employment contract is approved."
       ]
-    },
-    {
-      "board": "mb-planning",
-      "title": "Planning and Zoning Meeting-CANCELLED",
-      "start": "2026-12-14T18:00:00-06:00",
-      "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted",
-      "cancelled": true
     },
     {
       "board": "county",
