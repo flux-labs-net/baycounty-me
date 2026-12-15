@@ -70,6 +70,11 @@ jobs:
         if: steps.fetch_fema_ledger.outcome == 'failure' || steps.fetch_sales_tax_map.outcome == 'failure' || steps.fetch_development.outcome == 'failure' || steps.fetch_roads.outcome == 'failure' || steps.fetch_schools.outcome == 'failure' || steps.fetch_fema_rebuild.outcome == 'failure' || steps.fetch_federal_contracts.outcome == 'failure' || steps.fetch_crime.outcome == 'failure'
         run: |
           echo "::warning title=Weekly refresh::FEMA fetch: ${{ steps.fetch_fema_ledger.outcome }}; GIS fetch: ${{ steps.fetch_sales_tax_map.outcome }}; development: ${{ steps.fetch_development.outcome }}; roads: ${{ steps.fetch_roads.outcome }}; schools fetch: ${{ steps.fetch_schools.outcome }}; FEMA rebuild money: ${{ steps.fetch_fema_rebuild.outcome }}; USAspending fetch: ${{ steps.fetch_federal_contracts.outcome }}; FBI crime data: ${{ steps.fetch_crime.outcome }}. The previous files were kept."
+      - name: Keep the last good copy of anything that came back empty or much smaller
+        # A source that answers with nothing (the county GIS did for school zones on 2026-12-08) would otherwise
+        # overwrite good data. guard_shrink.py puts the committed copy back and sets an alert, which emails the admins.
+        id: guard_shrink
+        run: python3 .github/scripts/guard_shrink.py data/michael/pa_ledger.json data/surtax/gis_projects.json data/development/bay/projects.json data/development/bay/permits.json data/roads/bay/fdot.json data/schools/bay/schools.json data/schools/bay/zones.json data/military/bay/federal_contracts.json data/safety/bay/fbi.json
       - name: Rebuild site
         id: rebuild_site
         run: |
