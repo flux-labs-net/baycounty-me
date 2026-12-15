@@ -2,9 +2,14 @@ import Foundation
 
 /// Restaurant inspections (/restaurants and /restaurants/<name>-<license>), from the restaurants dataset (one row per
 /// license, with its latest result and recent_results) and, for one restaurant, its rows in restaurant-inspections read
-/// from /api/v1 by license number. Same order, filters and wording as site/restaurants_page.py. Same as the Android kit.
+/// from /api/v1 by license number. One list: the Closed this year and New this year chips show each place's closure or
+/// opening, and restaurant-weeks / restaurant-problems hold the week line and the common problems. Same order, filters
+/// and wording as site/restaurants_page.py. Same as the Android kit.
 public enum Restaurants {
-    public static let datasets = ["restaurants"]
+    public static let datasets = ["restaurants", "restaurant-weeks", "restaurant-problems"]
+
+    /// The state's license search, where the inspector's full notes are.
+    public static let stateSearch = URL(string: "https://www.myfloridalicense.com/wl11.asp?mode=0&SID=&brd=H")!
 
     /// The list's filters, the same chips as the site.
     public enum Show: String, CaseIterable, Sendable {
@@ -77,9 +82,79 @@ public enum Restaurants {
             case .gone: return !now
             }
         }.sorted { a, b in
-            let x = a.string("last_inspection") ?? "", y = b.string("last_inspection") ?? ""
-            return x != y ? x > y : (a.string("business_name") ?? "") > (b.string("business_name") ?? "")
+            // the closed chip lists the newest closure first, the new chip the newest opening, the rest latest inspected first
+            for k in [sortKey(show), "last_inspection"] {
+                let x = a.string(k) ?? "", y = b.string(k) ?? ""
+                if x != y { return x > y }
+            }
+            return (a.string("business_name") ?? "") > (b.string("business_name") ?? "")
         }
+    }
+
+    static func sortKey(_ show: Show) -> String {
+        switch show { case .closed: "last_closure"; case .new: "opened"; default: "last_inspection" }
+    }
+
+    /// The list for a city, or, when nothing in that city matches, the rest of the county (noneInCity true) like the site.
+    public static func listOrCounty(_ rows: [Row], query: String = "", city: String, show: Show = .latest, today: String) -> (rows: [Row], noneInCity: Bool) {
+        let here = list(rows, query: query, city: city, show: show, today: today)
+        if city.isEmpty || !here.isEmpty { return (here, false) }
+        let all = list(rows, query: query, show: show, today: today)
+        return all.isEmpty ? (here, false) : (all, true)
+    }
+
+    /// How many places each chip holds for this search and city (the counts on the chips).
+    public static func counts(_ rows: [Row], query: String = "", city: String? = nil, today: String) -> [Show: Int] {
+        Dictionary(uniqueKeysWithValues: Show.allCases.map { ($0, list(rows, query: query, city: city, show: $0, today: today).count) })
+    }
+
+    /// "316 places in Panama City, latest inspected first" (the line over the list, as on the site).
+    public static func countLabel(_ n: Int, city: String, show: Show, noneInCity: Bool = false) -> String {
+        let say: String
+        switch show {
+        case .closed: say = " closed by the state in the last 12 months, newest first"
+        case .new: say = " opened in the last 12 months, newest first"
+        default: say = ", latest inspected first"
+        }
+        return "\(Format.number(Double(n))) place\(n == 1 ? "" : "s")\(!city.isEmpty && !noneInCity ? " in \(city)" : "")\(say)"
+    }
+
+    /// A closed place's latest closure: whether it reopened (and when), or is still closed.
+    public static func closureStatus(_ r: Row) -> (text: String, tone: Tone) {
+        if let back = r.string("last_closure_reopened"), !back.isEmpty {
+            return ("Reopened \(dateLabel(back))\(back == r.string("last_closure") ? " (same day)" : "")", .good)
+        }
+        if r.string("last_result_level") == "closed" { return ("Still closed as of \(dateLabel(r.string("last_inspection")))", .bad) }
+        return ("No reopening visit on file yet", .none)
+    }
+
+    /// "3 high priority. Food held at the wrong temperature, Cross-contamination" for the latest closure.
+    public static func closureFound(_ r: Row) -> String? {
+        guard let items = r.string("last_closure_items"), !items.isEmpty else { return nil }
+        let hp = r.number("last_closure_high_priority").map { "\(Int($0)) high priority. " } ?? ""
+        return hp + items.replacingOccurrences(of: "; ", with: ", ")
+    }
+
+    /// The week line: the latest week's inspections, follow-ups and closures, and the last 52 weeks' routine results and closures.
+    public struct WeekLine: Equatable, Sendable {
+        public let start: String
+        public let inspections: Int, followUps: Int, closures: Int
+        public let routinePercent: Int?, yearClosures: Int
+    }
+
+    public static func weekLine(_ weeks: [Row]) -> WeekLine? {
+        let w = weeks.sorted { ($0.number("weeks_ago") ?? 0) < ($1.number("weeks_ago") ?? 0) }
+        guard let f = w.first else { return nil }
+        let yr = w.prefix(52), n = { (r: Row, k: String) in Int(r.number(k) ?? 0) }
+        let routine = yr.reduce(0) { $0 + n($1, "routine_inspections") }, met = yr.reduce(0) { $0 + n($1, "routine_met") }
+        return WeekLine(start: f.string("week_start") ?? "", inspections: n(f, "inspections"), followUps: n(f, "follow_ups"), closures: n(f, "closures"),
+                        routinePercent: routine > 0 ? Int((Double(met) / Double(routine) * 100).rounded()) : nil,
+                        yearClosures: yr.reduce(0) { $0 + n($1, "closures") })
+    }
+
+    /// The ten most cited problems in the last 12 months, fire safety items aside (they don't count against a place).
+    public static func problems(_ rows: [Row]) -> [Row] {
+        Array(rows.filter { $0.bool("fire_safety") != true }.sorted { ($0.number("rank") ?? 0) < ($1.number("rank") ?? 0) }.prefix(10))
     }
 
     /// Cities with a licensed place, the busiest first.
@@ -97,8 +172,10 @@ public enum Restaurants {
         return (start, rows.filter { ($0.string("last_inspection") ?? "") >= start }.count)
     }
 
-    /// One plain paragraph about a restaurant, from its row (the site's page says the same from every inspection).
+    /// One plain paragraph about a restaurant: the summary column the site writes (its page shows the same words), or,
+    /// from an older download without it, a shorter one built from the row.
     public static func summary(_ r: Row) -> String {
+        if let s = r.string("summary"), !s.isEmpty { return s }
         let name = r.string("business_name") ?? "This place"
         guard let last = r.string("last_inspection"), let res = r.string("last_result") else {
             return "\(name) has no inspections on file since 2016 yet. New licenses are inspected soon after they open."

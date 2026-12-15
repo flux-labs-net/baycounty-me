@@ -192,6 +192,7 @@ fun RouteScreen(route: Route) {
         Route.Military -> MilitaryScreen()
         Route.Restaurants -> RestaurantsScreen()
         is Route.Restaurant -> RestaurantDetailScreen(route.license)
+        Route.RestaurantsAbout -> RestaurantsAboutScreen()
         Route.MyHome -> MyHomeScreen()
         Route.AccountSettings -> AccountSettingsScreen()
         Route.Meetings -> MeetingsScreen()
@@ -224,10 +225,13 @@ suspend fun openScreenshotRoute(store: AppStore, nav: Nav, arg: String) {
         "accproject" to Route.AccountabilityProject("pcb-fbr-seg3"), "budget" to Route.BudgetCompare("lh"),
         "craincrement" to Route.CRAIncrement, "chambers" to Route.Chambers, "events" to Route.Events, "beaches" to Route.Beaches, "parks" to Route.Parks, "schools" to Route.Schools, "emergency" to Route.Emergency, "hurricaneprep" to Route.HurricanePrep, "utilities" to Route.Utilities(UTILITIES_SAMPLE), "volunteer" to Route.Volunteer, "military" to Route.Military, "myhome" to Route.MyHome, "pastelections" to Route.Dataset("campaign-history"),
         "roads" to Route.Dataset("road-contracts"), "development" to Route.Dataset("development-projects"),
-        "restaurants" to Route.Restaurants, "restaurant" to Route.Restaurant("1305433"), "newbusinesses" to Route.Dataset("new-businesses"),
+        "restaurants" to Route.Restaurants, "restaurant" to Route.Restaurant("1305433"), "restaurantsabout" to Route.RestaurantsAbout, "newbusinesses" to Route.Dataset("new-businesses"),
         "publicsafety" to Route.PublicSafety, "overlaps" to Route.Overlaps, "taxbill" to Route.TaxBill(),
     )
+    me.baycounty.app.screens.RestaurantsStart.show = null
     simple[arg]?.let { nav.replace(it); return }
+    // "restaurants:closed" or "restaurants:new" opens the list on that chip
+    if (arg in setOf("restaurants:closed", "restaurants:new")) { me.baycounty.app.screens.RestaurantsStart.show = arg.substringAfter(":"); nav.replace(Route.Restaurants); return }
     if (arg == "setup") { store.previewSetup(); return }
     if (arg == "myhome:settings") { nav.replace(Route.MyHome); nav.push(Route.AccountSettings); return }
     when {

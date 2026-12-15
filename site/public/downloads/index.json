@@ -14976,7 +14976,7 @@
   {
    "id": "restaurants",
    "title": "Restaurants and food service",
-   "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
+   "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first), the latest emergency closure's reopening date (last_closure_reopened, blank while it has no passing reopening visit), high-priority count and violation items, a plain-language summary of its record (summary, the same words its page and the apps show) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
    "rows": 1445,
    "columns": [
     {
@@ -15201,6 +15201,22 @@
      "type": "string"
     },
     {
+     "name": "last_closure_reopened",
+     "type": "string"
+    },
+    {
+     "name": "last_closure_high_priority",
+     "type": "number"
+    },
+    {
+     "name": "last_closure_items",
+     "type": "string"
+    },
+    {
+     "name": "summary",
+     "type": "string"
+    },
+    {
      "name": "source_url",
      "type": "string",
      "values": [
@@ -15380,6 +15396,146 @@
    "json": "/downloads/restaurant-inspections.json",
    "csv": "/downloads/restaurant-inspections.csv",
    "api": "/api/v1/datasets/restaurant-inspections"
+  },
+  {
+   "id": "restaurant-weeks",
+   "title": "Restaurant inspections by week",
+   "description": "Food safety inspections in the county in 7-day weeks counted back from the newest inspection on file (weeks_ago 0 is the latest week), since 2016: inspections, places inspected, follow-ups set (a warning or a recommended fine), emergency closures, and first routine inspections and how many met standards. The last 52 rows are the last 12 months. From the Florida DBPR Division of Hotels and Restaurants.",
+   "rows": 572,
+   "columns": [
+    {
+     "name": "place_id",
+     "type": "string",
+     "values": [
+      "fl-bay"
+     ]
+    },
+    {
+     "name": "week_start",
+     "type": "string"
+    },
+    {
+     "name": "week_end",
+     "type": "string"
+    },
+    {
+     "name": "weeks_ago",
+     "type": "number"
+    },
+    {
+     "name": "inspections",
+     "type": "number"
+    },
+    {
+     "name": "places",
+     "type": "number"
+    },
+    {
+     "name": "follow_ups",
+     "type": "number"
+    },
+    {
+     "name": "closures",
+     "type": "number"
+    },
+    {
+     "name": "routine_inspections",
+     "type": "number"
+    },
+    {
+     "name": "routine_met",
+     "type": "number"
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "values": [
+      "https://www2.myfloridalicense.com/hotels-restaurants/public-records/"
+     ]
+    },
+    {
+     "name": "gov_id",
+     "type": "string"
+    }
+   ],
+   "json": "/downloads/restaurant-weeks.json",
+   "csv": "/downloads/restaurant-weeks.csv",
+   "api": "/api/v1/datasets/restaurant-weeks"
+  },
+  {
+   "id": "restaurant-problems",
+   "title": "Most common restaurant violations",
+   "description": "How often each food safety violation item was cited in the county in the last 52 weeks of inspections (period_start to period_end), counting first visits only, not follow-ups: inspections that cited it, all first visits, and the share. Fire safety items (fire_safety) are reported to fire officials. From the Florida DBPR Division of Hotels and Restaurants.",
+   "rows": 44,
+   "columns": [
+    {
+     "name": "place_id",
+     "type": "string",
+     "values": [
+      "fl-bay"
+     ]
+    },
+    {
+     "name": "rank",
+     "type": "number"
+    },
+    {
+     "name": "violation_code",
+     "type": "string"
+    },
+    {
+     "name": "violation",
+     "type": "string"
+    },
+    {
+     "name": "fire_safety",
+     "type": "boolean",
+     "values": [
+      false,
+      true
+     ]
+    },
+    {
+     "name": "inspections_cited",
+     "type": "number"
+    },
+    {
+     "name": "first_visits",
+     "type": "number"
+    },
+    {
+     "name": "share",
+     "type": "number"
+    },
+    {
+     "name": "period_start",
+     "type": "string",
+     "values": [
+      "2025-12-13"
+     ]
+    },
+    {
+     "name": "period_end",
+     "type": "string",
+     "values": [
+      "2026-12-11"
+     ]
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "values": [
+      "https://www2.myfloridalicense.com/hotels-restaurants/public-records/"
+     ]
+    },
+    {
+     "name": "gov_id",
+     "type": "string"
+    }
+   ],
+   "json": "/downloads/restaurant-problems.json",
+   "csv": "/downloads/restaurant-problems.csv",
+   "api": "/api/v1/datasets/restaurant-problems"
   },
   {
    "id": "new-businesses",

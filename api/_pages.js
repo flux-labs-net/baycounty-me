@@ -42,7 +42,7 @@ const PAGES = {
   '/roads': {datasets: ['road-contracts', 'road-work-program', 'sales-tax-projects', 'entity-profiles']},
   '/schools': {datasets: ['schools', 'school-grades', 'school-grade-state', 'school-bell-times', 'school-spending', 'school-enrollment', 'school-calendar', 'school-zones', 'meetings'], endpoints: ['/schools', '/overlaps']},
   '/utilities': {datasets: ['utility-providers', 'trash-pickup', 'trash-holidays', 'utility-rates'], endpoints: ['/utilities']},
-  '/restaurants': {datasets: ['restaurants', 'restaurant-inspections']},
+  '/restaurants': {datasets: ['restaurants', 'restaurant-inspections', 'restaurant-weeks', 'restaurant-problems']},
   '/new-businesses': {datasets: ['new-businesses', 'restaurants']},
   '/this-week': {datasets: ['weekly-roundup', 'community-events', 'meetings', 'votes', 'contracts', 'change-orders']},
   '/volunteer': {datasets: ['volunteer-needs', 'volunteer-orgs', 'nonprofits']},
