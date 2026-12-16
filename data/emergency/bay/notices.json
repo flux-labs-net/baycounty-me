@@ -26,7 +26,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2184",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2184",
    "first_seen": "2026-12-15T20:25:01.155698+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.56553829fc43963ac5d83de53ccc27c6703f9254.002.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-15T17:45:01.37828+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.bd663ba166af75a1ea1b10b822f44585983256fc.001.2",
@@ -113,7 +113,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -1248,7 +1248,7 @@
    "url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "source_url": "https://www.cityofcallaway.com/CivicAlerts.aspx?aid=2182",
    "first_seen": "2026-12-08T21:55:01.759725+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -2930,7 +2930,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=365",
    "first_seen": "2026-11-07T19:35:02.59984+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -5143,7 +5143,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -5170,7 +5170,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   },
   {
@@ -5197,7 +5197,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-16T05:11:11.815Z",
+   "last_seen": "2026-12-16T05:56:29.602Z",
    "geometry": null
   }
  ]
