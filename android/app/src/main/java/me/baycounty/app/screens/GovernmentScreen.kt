@@ -1,12 +1,20 @@
 package me.baycounty.app.screens
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -16,8 +24,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import java.util.Locale
 import me.baycounty.app.Route
 import me.baycounty.app.ui.*
 import me.baycounty.kit.BayCountyClient
@@ -62,7 +76,7 @@ fun GovernmentScreen(govID: String, part: GovPart? = null, startYear: Int? = nul
         }
     }) {
         if (part == null) item {
-            PageHero("Governments", g.name, g.population?.let { "${Format.number(it)} residents (2025 estimate)" }, badge = { GovBadge(govID, 48.dp) })
+            DossierHeader(g, yc, rows("government-years"))
         }
         item { MenuPicker("Fiscal year $picked", GovYear.years(govID).map { it to "FY$it" }, "Fiscal year $picked. Changes every section below.") { year = it } }
         if (part == null) {
@@ -82,6 +96,70 @@ fun GovernmentScreen(govID: String, part: GovPart? = null, startYear: Int? = nul
                 GovPart.RECORDS -> RecordsSection(g)
             }
         }
+    }
+}
+
+/** Civic Ledger editorial Jurisdiction Dossier card with 2x2 archival KPI ribbon. */
+@Composable
+private fun DossierHeader(g: Government, yc: YearCtx, gy: List<DataRow>) {
+    val yr = GovYear.row(gy, yc.govID, yc.year)
+    val budgetVal = yr?.number("budget_total") ?: g.budgetTotal
+    val millageVal = yr?.number("millage") ?: g.millage
+    val debtVal = yr?.number("debt_total") ?: g.debtTotal
+
+    val budgetText = budgetVal?.let { Format.compactMoney(it) } ?: "No data"
+    val taxText = millageVal?.let { "${String.format(Locale.US, "%.4f", it)} mills" } ?: "None"
+    val debtText = debtVal?.let { if (it > 0) Format.compactMoney(it) else "None" } ?: "No data"
+    val popText = g.population?.let { Format.number(Math.rint(it)) } ?: "No data"
+
+    val shape = RoundedCornerShape(16.dp)
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .background(Brand.surface, shape)
+            .border(1.5.dp, Brand.navy.copy(alpha = 0.7f), shape)
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text("/fl/bay/${g.slug}", style = T.caption.copy(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold), color = Brand.salmon)
+                Text(g.name, style = TextStyle(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 26.sp, lineHeight = 31.sp), color = Brand.text)
+                Text((g.population?.let { "${Format.number(Math.rint(it))} residents · " } ?: "") + "Bay County, FL", style = T.caption, color = Brand.secondary)
+            }
+            GovBadge(yc.govID, 44.dp)
+        }
+        Box(Modifier.fillMaxWidth().height(1.5.dp).background(Brand.navy.copy(alpha = 0.75f)))
+        val gridShape = RoundedCornerShape(10.dp)
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .clip(gridShape)
+                .background(Brand.sunken.copy(alpha = 0.55f), gridShape)
+                .border(1.dp, Brand.hairline, gridShape),
+        ) {
+            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
+                DossierCell("ADOPTED BUDGET", budgetText, yc.fy, Modifier.weight(1f))
+                Box(Modifier.width(1.dp).fillMaxHeight().background(Brand.hairline))
+                DossierCell("TAX RATE", taxText, "Per \$1,000 taxable", Modifier.weight(1f))
+            }
+            RowDivider()
+            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
+                DossierCell("DEBT OWED", debtText, "Audited total", Modifier.weight(1f))
+                Box(Modifier.width(1.dp).fillMaxHeight().background(Brand.hairline))
+                DossierCell("RESIDENTS", popText, "2025 estimate", Modifier.weight(1f))
+            }
+        }
+    }
+}
+
+@Composable
+private fun DossierCell(label: String, value: String, note: String, modifier: Modifier = Modifier) {
+    Column(modifier.padding(horizontal = 12.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        Text(label, style = T.caption2.copy(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, fontSize = 9.5.sp, letterSpacing = 0.6.sp), color = Brand.secondary)
+        Text(value, style = T.headline.copy(fontWeight = FontWeight.Bold), color = Brand.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(note, style = T.caption2, color = Brand.secondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 
