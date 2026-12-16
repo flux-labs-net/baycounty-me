@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8717,7 +8717,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 35,
+   "rows": 37,
    "columns": [
     {
      "name": "place_id",
@@ -8806,6 +8806,7 @@
      "type": "string",
      "values": [
       "2026-12-31T00:00:00",
+      "2026-12-31T16:00:00",
       "2026-12-31T17:00:00",
       "2027-01-15T07:30:00",
       "2027-01-23T19:00:00",
@@ -8822,6 +8823,7 @@
       "2027-04-08T09:00:00",
       "2027-06-05T07:00:00",
       "2027-06-22T08:00:00",
+      "2027-07-23T07:30:00",
       "2027-09-21T08:00:00"
      ]
     },
@@ -8831,6 +8833,7 @@
      "values": [
       "2026-12-31T18:30:00",
       "2026-12-31T23:59:59",
+      "2027-01-01T01:00:00",
       "2027-01-15T09:00:00",
       "2027-01-23T21:00:00",
       "2027-01-28T18:30:00",
@@ -8846,6 +8849,7 @@
       "2027-04-09T17:00:00",
       "2027-06-05T09:30:00",
       "2027-06-22T09:30:00",
+      "2027-07-23T15:30:00",
       "2027-09-21T09:30:00"
      ]
     },
@@ -8863,9 +8867,11 @@
      "values": [
       "Bay Point Golf Club",
       "Captain Anderson’s Event Center",
+      "Dave & Buster’s",
       "Diadem Emerald Coast",
       "Edgewater Beach & Golf Resort",
       "Embassy Suites Panama City Beach, VUE55 (Rooftop)",
+      "FSU Holley Academic Center",
       "Frank Brown Park",
       "Gulf Coast State College",
       "Historic St. Andrews",
@@ -8952,7 +8958,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 150,
+   "rows": 143,
    "columns": [
     {
      "name": "place_id",
@@ -8970,7 +8976,6 @@
      "type": "string",
      "values": [
       "bay-county",
-      "callaway",
       "destination-pc",
       "library",
       "mexico-beach",
@@ -8983,7 +8988,6 @@
      "type": "string",
      "values": [
       "Bay County",
-      "City of Callaway",
       "City of Panama City",
       "Destination Panama City",
       "Mexico Beach (visitor events)",
@@ -8996,7 +9000,6 @@
      "type": "string",
      "values": [
       "county",
-      "cw",
       "pc"
      ]
     },
@@ -9005,7 +9008,6 @@
      "type": "string",
      "values": [
       "Bay County",
-      "Callaway",
       "Lynn Haven",
       "Mexico Beach",
       "Panama City",
@@ -9039,6 +9041,7 @@
      "values": [
       "Bay County Public Library",
       "Captain Anderson’s Event Center",
+      "Dave & Buster’s",
       "Diadem Emerald Coast",
       "Historic St. Andrews",
       "Mexico Beach Boat Ramp",
@@ -9087,7 +9090,6 @@
      "values": [
       "https://pcbeach.org/local-events/",
       "https://www.baycountyfl.gov/Calendar.aspx",
-      "https://www.cityofcallaway.com/Calendar.aspx",
       "https://www.destinationpanamacity.com/events/",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
@@ -9107,7 +9109,6 @@
      "type": "string",
      "values": [
       "county",
-      "cw",
       "pc"
      ]
     }
@@ -9621,7 +9622,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 15,
+   "rows": 14,
    "columns": [
     {
      "name": "place_id",
@@ -9645,7 +9646,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-15T10:39:00+00:00"
+      "2026-12-15T16:31:00+00:00"
      ]
     },
     {
@@ -9653,10 +9654,9 @@
      "type": "string",
      "values": [
       "Friday",
-      "Rip Current Statement",
+      "Rest Of Today",
       "Saturday",
       "Thursday",
-      "Today",
       "Wednesday"
      ]
     },
@@ -9711,14 +9711,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "65 degrees"
+      "64 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 3 PM, then sunny",
+      "Mostly cloudy until 3 PM, then mostly",
       "Sunny"
      ]
     },
@@ -9734,7 +9734,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Northwest winds around 25 mph",
+      "Breezy. Northwest winds 20 to 25 mph",
       "North winds 10 to 15 mph"
      ]
     },
@@ -9757,7 +9757,7 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
+      "A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
       "High rip current risk*. Surf height around 2 feet. Sunny. A slight chance of showers. Highs in the mid 60s. Southeast winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
@@ -9765,7 +9765,6 @@
       "Low rip current risk*. Mostly cloudy. A slight chance of showers. Highs in the upper 50s. Northeast winds around 15 mph.",
       "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Rip Current Statement issued December 14 at 7:16PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9776,16 +9775,12 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30",
-      "2026-12-14T19:16:00-05:00"
+      "2026-11-30"
      ]
     },
     {
      "name": "ends",
-     "type": "string",
-     "values": [
-      "2026-12-15T19:00:00-05:00"
-     ]
+     "type": "string"
     },
     {
      "name": "sort_order",
@@ -9795,10 +9790,9 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f33d50ec18072082252aa740c8c90a3b7c6ac215.001.2",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/3d44161d-cf7f-4a2f-994c-c11f8d564962",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
-      "https://api.weather.gov/products/71d7e4ac-6fcc-4a21-9fa7-5feb3cca00c3",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
       "https://www.pcbfl.gov/174/Beach-Flags"
@@ -9808,7 +9802,6 @@
      "name": "kind",
      "type": "string",
      "values": [
-      "alert",
       "flag",
       "forecast",
       "legend"
@@ -12616,7 +12609,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 179,
+   "rows": 182,
    "columns": [
     {
      "name": "notice_id",
@@ -13487,7 +13480,7 @@
    "id": "election-dates",
    "title": "Election dates",
    "description": "Key dates for Bay County elections: registration deadlines, early voting, vote-by-mail request and return deadlines and election days (kept by hand from the Supervisor of Elections' voter guide), plus the upcoming events on the Supervisor of Elections' calendar (canvassing board meetings, tests of the voting equipment), read daily. kind says which; starts_at is the start time when one is given.",
-   "rows": 15,
+   "rows": 16,
    "columns": [
     {
      "name": "place_id",
@@ -13508,10 +13501,11 @@
       "2026-10-19",
       "2026-10-22",
       "2026-11-03",
+      "2027-01-11",
       "2027-03-06",
       "2027-03-11",
       "2027-03-22",
-      "2027-04-13",
+      "2027-04-08",
       "2027-04-20",
       "2027-05-18"
      ]
@@ -13525,7 +13519,10 @@
     },
     {
      "name": "starts_at",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2027-01-11T12:00"
+     ]
     },
     {
      "name": "election",
@@ -13566,6 +13563,7 @@
      "values": [
       "https://bay-soe.s3.amazonaws.com/uploads/2026/09/10131046/15004-E-Voters-Guide.pdf",
       "https://www.bayvotesfl.gov/elections/upcoming-elections/",
+      "https://www.bayvotesfl.gov/events/municipal-candidate-qualifying/",
       "https://www.bayvotesfl.gov/events/municipal-runoff-election-if-required/",
       "https://www.bayvotesfl.gov/events/municipal-super-tuesday/",
       "https://www.bayvotesfl.gov/events/panama-city-candidate-petition-deadline/",
@@ -14018,7 +14016,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 81,
+   "rows": 88,
    "columns": [
     {
      "name": "place_id",
@@ -14109,28 +14107,31 @@
      "name": "posted",
      "type": "string",
      "values": [
+      "2026-06-18",
       "2026-07-13",
-      "2026-10-08",
+      "2026-07-17",
+      "2026-09-30",
       "2026-10-27",
-      "2026-11-15",
-      "2026-11-17",
-      "2026-11-23",
-      "2026-12-01",
+      "2026-11-16",
+      "2026-11-18",
+      "2026-11-24",
       "2026-12-03",
-      "2026-12-04",
+      "2026-12-05",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-12",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
@@ -14156,7 +14157,6 @@
       "2026-11-16",
       "2026-11-19",
       "2026-11-24",
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-08",
@@ -14165,7 +14165,8 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
      ]
     },
     {
@@ -14258,7 +14259,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-15"
+      "2026-12-16"
      ]
     }
    ],
@@ -15121,7 +15122,7 @@
    "id": "restaurants",
    "title": "Restaurants and food service",
    "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first), the latest emergency closure's reopening date (last_closure_reopened, blank while it has no passing reopening visit), high-priority count and violation items, a plain-language summary of its record (summary, the same words its page and the apps show) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
-   "rows": 1445,
+   "rows": 1446,
    "columns": [
     {
      "name": "place_id",
@@ -15381,7 +15382,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17353,
+   "rows": 17362,
    "columns": [
     {
      "name": "place_id",
@@ -15655,14 +15656,14 @@
      "name": "period_start",
      "type": "string",
      "values": [
-      "2025-12-13"
+      "2025-12-16"
      ]
     },
     {
      "name": "period_end",
      "type": "string",
      "values": [
-      "2026-12-11"
+      "2026-12-14"
      ]
     },
     {
@@ -15792,7 +15793,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 40,
+   "rows": 32,
    "columns": [
     {
      "name": "place_id",
@@ -15874,16 +15875,7 @@
      "type": "string",
      "values": [
       "2026-12-15T09:00:00-06:00",
-      "2026-12-15T09:30:00",
-      "2026-12-15T10:00:00",
-      "2026-12-15T12:00:00",
-      "2026-12-15T13:30:00",
-      "2026-12-15T13:30:00-06:00",
-      "2026-12-15T14:00:00",
-      "2026-12-15T16:00:00",
-      "2026-12-15T16:30:00-06:00",
       "2026-12-15T17:30:00-06:00",
-      "2026-12-15T18:00:00",
       "2026-12-16T10:30:00",
       "2026-12-16T14:00:00",
       "2026-12-16T16:00:00",
@@ -15896,6 +15888,7 @@
       "2026-12-17T18:30:00",
       "2026-12-18T10:00:00",
       "2026-12-18T14:00:00",
+      "2026-12-18T15:30:00",
       "2026-12-18T18:30:00",
       "2026-12-19T14:00:00"
      ]
@@ -15904,12 +15897,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-15T10:30:00",
-      "2026-12-15T11:00:00",
-      "2026-12-15T15:00:00",
-      "2026-12-15T15:30:00",
-      "2026-12-15T19:00:00",
-      "2026-12-15T20:00:00",
       "2026-12-16T11:30:00",
       "2026-12-16T17:00:00",
       "2026-12-16T21:00:00",
@@ -15920,6 +15907,7 @@
       "2026-12-17T19:00:00",
       "2026-12-17T22:00:00",
       "2026-12-18T12:00:00",
+      "2026-12-18T16:00:00",
       "2026-12-18T17:00:00",
       "2026-12-18T19:30:00",
       "2026-12-19T16:00:00"
@@ -15939,7 +15927,6 @@
       "county",
       "mb",
       "parker",
-      "pc",
       "sp"
      ]
     },
@@ -15949,7 +15936,6 @@
      "values": [
       "Bay County",
       "Mexico Beach",
-      "Panama City",
       "Parker",
       "Springfield"
      ]
@@ -15959,9 +15945,7 @@
      "type": "string",
      "values": [
       "Bay County Board of County Commissioners",
-      "Bay County Planning Commission",
       "Mexico Beach City Council",
-      "Panama City City Commission",
       "Parker City Council",
       "Springfield City Commission"
      ]
@@ -15979,10 +15963,8 @@
      "name": "venue",
      "type": "string",
      "values": [
-      "Bay County Government Center - 840 W 11th St. Panama City FL 32401",
-      "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
+      "Bay County Government Center, 840 W. 11th St., Panama City, FL",
       "Bay County Public Library",
-      "Government Center - 840 W. 11th st. Panama City FL 32401",
       "Panama City Beach Public Library",
       "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
       "Under the Palms Park",
@@ -16076,7 +16058,38 @@
     },
     {
      "name": "url",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-05%20on%20a%20sc#all",
+      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-06%20declari#all",
+      "https://baycounty.me/public-money/votes?q=Council%20approved%20Change%20Order%20%231%20for%20the#all",
+      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20901%20on%20second#all",
+      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20903%20on%20second#all",
+      "https://baycounty.me/public-money/votes?q=Council%20approved%20a%20one-year%20contract%20ext#all",
+      "https://baycounty.me/public-money/votes?q=Council%20approved%20the%20boat%20ramp%20lease%20agr#all",
+      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20a%20%24500%20Christmas#all",
+      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20consent%20agen#all",
+      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20at#all",
+      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20fo#all",
+      "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
+      "https://mexicobeach.com/event/movie-in-the-park/",
+      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
+      "https://www.nwrls.com/event/chess-chat-ages-8-12/",
+      "https://www.nwrls.com/event/lego-club-ages-6-12/",
+      "https://www.nwrls.com/event/read-rhyme-storytime-ages-3-5-with-caregiver-3/",
+      "https://www.nwrls.com/event/sea-needles-3/",
+      "https://www.nwrls.com/event/shelf-indulgence-book-club-off-site/",
+      "https://www.nwrls.com/event/teen-dungeons-dragons-ages-13-17-2/",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6524",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6714",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7156",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7350",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7500",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7501",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7722",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7729",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7759"
+     ]
     },
     {
      "name": "page_url",
@@ -16104,10 +16117,8 @@
       "https://cityofparker.com/government/agendas-minutes/",
       "https://mexicobeachfl.gov/government/council-meetings/",
       "https://mexicobeachfl.gov/uploads/2026/09/October-27-2026-City-Council-Meeting-Minutes.pdf",
-      "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
-      "https://www.panamacity.gov/AgendaCenter",
       "https://www.panamacity.gov/Calendar.aspx",
       "https://www.springfieldfl.net/media/10976"
      ]
@@ -17658,7 +17669,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-15"
+      "2026-12-16"
      ]
     },
     {
@@ -20653,7 +20664,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-15"
+      "2026-12-16"
      ]
     },
     {
@@ -20709,8 +20720,8 @@
      "name": "next_meeting",
      "type": "string",
      "values": [
-      "2026-12-15T13:30:00-06:00",
-      "2027-01-05T17:30:00-06:00"
+      "2027-01-05T17:30:00-06:00",
+      "2027-01-19T13:30:00-06:00"
      ]
     },
     {
@@ -20875,7 +20886,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-15"
+      "2026-12-16"
      ]
     },
     {
@@ -21247,7 +21258,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 44,
+   "rows": 43,
    "columns": [
     {
      "name": "board",
@@ -21305,7 +21316,6 @@
       "1311 Balboa Ave, Panama City, FL 32401",
       "825 Ohio Ave, Lynn Haven",
       "825 Ohio Avenue, Lynn Haven",
-      "Bay County Government Center - 840 W 11th St. Panama City FL 32401",
       "Bay County Government Center, 840 W. 11th St., Panama City, FL",
       "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
       "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
@@ -21357,6 +21367,7 @@
      "name": "minutes_url",
      "type": "string",
      "values": [
+      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf",
       "https://www.springfieldfl.net/media/10976"
      ]
     },
@@ -21406,15 +21417,13 @@
       "https://lynnhavenfl.portal.civicclerk.com/event/5161/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/5162/files",
       "https://www.bay.k12.fl.us/school-board-meetings",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1686",
       "https://www.baycountyfl.gov/calendar.aspx?EID=1713",
       "https://www.baycountyfl.gov/calendar.aspx?EID=1714",
       "https://www.baycountyfl.gov/calendar.aspx?EID=1715",
+      "https://www.baycountyfl.gov/calendar.aspx?EID=1751",
       "https://www.cityofcallaway.com/calendar.aspx?EID=2331",
       "https://www.panamacity.gov/calendar.aspx?EID=7549",
       "https://www.panamacity.gov/calendar.aspx?EID=7554",
-      "https://www.panamacity.gov/calendar.aspx?EID=7565",
       "https://www.panamacity.gov/calendar.aspx?EID=7656",
       "https://www.springfieldfl.net/community/meeting/commission-meeting-76",
       "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
@@ -21422,7 +21431,8 @@
       "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
       "https://youtube.com/live/MaXs9kKHOvU?feature=share",
-      "https://youtube.com/live/N6DW4qprYos?feature=share"
+      "https://youtube.com/live/N6DW4qprYos?feature=share",
+      "https://youtube.com/live/hcw1ZwQwgQc?feature=share"
      ]
     },
     {
@@ -21456,18 +21466,17 @@
      "type": "array"
     },
     {
-     "name": "calendar_source",
-     "type": "string",
-     "values": [
-      "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
-     ]
-    },
-    {
      "name": "expected",
      "type": "boolean",
      "values": [
       true
+     ]
+    },
+    {
+     "name": "calendar_source",
+     "type": "string",
+     "values": [
+      "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
      ]
     }
    ],

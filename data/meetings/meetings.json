@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T05:10:48-06:00",
+  "generated": "2026-12-15T23:03:39-06:00",
   "window": {
     "from": "2026-12-15",
     "to": "2027-02-13"
@@ -18,7 +18,7 @@
       "schedule_source_url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "sources": {
         "PrimeGov": "ok (26 records)",
-        "calendar (iCal cat 38)": "ok (25 records)"
+        "calendar (iCal cat 38)": "ok (24 records)"
       },
       "coverage": {
         "agenda_feed": 1,
@@ -37,7 +37,7 @@
       "calendar_url": "https://www.baycountyfl.gov/Calendar.aspx",
       "schedule_source_url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
       "sources": {
-        "calendar (iCal cat 26)": "ok (1 records)"
+        "calendar (iCal cat 26)": "ok (3 records)"
       },
       "coverage": {
         "agenda_feed": 0,
@@ -76,11 +76,11 @@
       "schedule_source_url": "https://panamacity.gov/401/About-Meetings",
       "sources": {
         "AgendaCenter": "ok (0 records)",
-        "calendar (iCal cat 22)": "ok (50 records)"
+        "calendar (iCal cat 22)": "ok (49 records)"
       },
       "coverage": {
         "agenda_feed": 0,
-        "calendar": 2,
+        "calendar": 1,
         "expected": 0
       }
     },
@@ -525,7 +525,7 @@
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
       "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf",
-      "minutes_url": null,
+      "minutes_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf",
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted",
       "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share",
@@ -587,14 +587,12 @@
       "board": "county",
       "title": "BOCC Regular Meeting",
       "start": "2026-12-15T09:00:00-06:00",
-      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
+      "location": "Bay County Government Center, 840 W. 11th St., Panama City, FL",
       "agenda_url": "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
       "packet_url": "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1962&compileOutputType=1",
       "minutes_url": null,
       "source": "PrimeGov:https://baycountyfl.primegov.com/public/portal",
       "status": "posted",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1605",
-      "calendar_source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "items": [
         {
           "title": "FY 2027 Budget Amendment - Board adopt a resolution amending the Fiscal Year 2026-2027 Budget.",
@@ -646,18 +644,6 @@
       ]
     },
     {
-      "board": "county-planning",
-      "title": "Planning Commission Meeting",
-      "start": "2026-12-15T13:30:00-06:00",
-      "location": "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1686"
-    },
-    {
       "board": "mb",
       "title": "City Council Meeting",
       "start": "2026-12-15T09:00:00-06:00",
@@ -666,7 +652,8 @@
       "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted"
+      "status": "posted",
+      "detail_url": "https://youtube.com/live/hcw1ZwQwgQc?feature=share"
     },
     {
       "board": "parker",
@@ -679,18 +666,6 @@
       "source": "schedule:pattern observed in posted agendas (no published schedule found)",
       "status": "expected",
       "expected": true
-    },
-    {
-      "board": "pc",
-      "title": "City Commission Meeting",
-      "start": "2026-12-15T16:30:00-06:00",
-      "location": "Bay County Government Center - 840 W 11th St. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.panamacity.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7565"
     },
     {
       "board": "sp",
@@ -837,6 +812,18 @@
       "source": "schedule:published schedule (pcbfl.gov/185/City-Council); Nov/Dec from the Granicus archive",
       "status": "expected",
       "expected": true
+    },
+    {
+      "board": "county-planning",
+      "title": "Planning Commission Meeting",
+      "start": "2027-01-19T13:30:00-06:00",
+      "location": "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+      "status": "calendar",
+      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1751"
     },
     {
       "board": "parker",

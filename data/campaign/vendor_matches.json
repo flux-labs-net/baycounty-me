@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "method": "Business contributors to current officeholders (campaign.json), 2026 local candidates (../elections/finance_2026.json) and every other local campaign since 2016 (campaign_history.json) were compared with every payee on this site: contracts, change orders and emergency purchases (../contracts/contracts.json), Bay County and Lynn Haven check registers, payments by the three tourism agencies (../money/payments.json) and the CRA ledger (../merged.json). Both sides are resolved to vendor ids in ../entities/vendors.json: names are matched after removing punctuation, \"&\"/\"and\" and legal suffixes, plus hand-checked joins of truncated or misspelled names (each with its evidence in vendors.json). Nothing is fuzzy-matched. \"exact\" = the filed name matches the vendor's name; \"likely\" = the filing truncates, abbreviates or misspells it. One row per contributor spelling, candidate and paying government. A match shows only that an organization with the same name appears in both public records; it does not show why a gift was made or how a contract was awarded. Built by build_vendor_matches.py.",
  "count_rows": 580,
  "count_contributor_candidate_pairs": 209,
@@ -637,7 +637,7 @@
    "same_government_as_office": false
   },
   {
-   "contributor": "TK Vandy LLC",
+   "contributor": "TKVandy LLC",
    "contributor_spellings": [
     "TK Vandy LLC",
     "TKVandy LLC"
@@ -650,7 +650,7 @@
    "office": "School Board, District 2",
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "gift_source": "2026 candidates (finance_2026.json)",
-   "contribution_amount": 500.0,
+   "contribution_amount": 250.0,
    "refunded_by_campaign": null,
    "contribution_dates": [
     "2026-06-27",
@@ -681,7 +681,7 @@
    "same_government_as_office": false
   },
   {
-   "contributor": "TK Vandy LLC",
+   "contributor": "TKVandy LLC",
    "contributor_spellings": [
     "TK Vandy LLC",
     "TKVandy LLC"
@@ -694,7 +694,7 @@
    "office": "School Board, District 2",
    "election": "2026 Primary/General (Aug 18 / Nov 3, 2026)",
    "gift_source": "2026 candidates (finance_2026.json)",
-   "contribution_amount": 500.0,
+   "contribution_amount": 250.0,
    "refunded_by_campaign": null,
    "contribution_dates": [
     "2026-06-27",

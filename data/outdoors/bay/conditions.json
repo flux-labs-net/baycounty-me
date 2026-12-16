@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-15T11:17:27+00:00",
- "issued": "2026-12-15T10:39:00+00:00",
- "product_url": "https://api.weather.gov/products/71d7e4ac-6fcc-4a21-9fa7-5feb3cca00c3",
+ "fetched_at": "2026-12-16T05:10:58+00:00",
+ "issued": "2026-12-15T16:31:00+00:00",
+ "product_url": "https://api.weather.gov/products/3d44161d-cf7f-4a2f-994c-c11f8d564962",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "...HIGH RISK OF RIP CURRENTS AT ALL LOCAL BEACHES... A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
+ "outlook": "A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "High",
    "surf_height": "Around 5 feet",
    "uv_index": "Moderate",
-   "water_temperature": "65 degrees",
-   "weather": "Mostly cloudy until 3 PM, then sunny",
+   "water_temperature": "64 degrees",
+   "weather": "Mostly cloudy until 3 PM, then mostly",
    "high_temperature": "In the upper 50s",
-   "winds": "Breezy. Northwest winds around 25 mph",
+   "winds": "Breezy. Northwest winds 20 to 25 mph",
    "sunrise": "7:31 AM",
    "sunset": "5:44 PM",
    "summary": null
@@ -74,15 +74,7 @@
    "summary": "Low rip current risk*. Mostly cloudy. A slight chance of showers. Highs in the upper 50s. Northeast winds around 15 mph."
   }
  ],
- "alerts": [
-  {
-   "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 14 at 7:16PM EST until December 15 at 7:00PM EST by NWS Tallahassee FL",
-   "starts": "2026-12-14T19:16:00-05:00",
-   "ends": "2026-12-15T19:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f33d50ec18072082252aa740c8c90a3b7c6ac215.001.2"
-  }
- ],
+ "alerts": [],
  "flag_history": [
   {
    "date": "2026-10-27",

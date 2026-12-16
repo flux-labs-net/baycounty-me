@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "fetched": {
-  "pcb-chamber": "2026-12-15T11:16:15+00:00",
+  "pcb-chamber": "2026-12-16T05:09:48+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -25,6 +25,21 @@
    "chamber_event": false,
    "cost": null,
    "url": "https://pcbeach.org/local-event/new-years-eve-beach-ball-drop-2/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:27887",
+   "title": "New Year’s Eve at Dave & Buster’s!",
+   "starts": "2026-12-31T16:00:00",
+   "ends": "2027-01-01T01:00:00",
+   "all_day": false,
+   "venue": "Dave & Buster’s",
+   "city": "Panama City Beach",
+   "category": "Community Events",
+   "chamber_event": false,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/new-years-eve-at-dave-busters/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
@@ -265,6 +280,21 @@
    "chamber_event": true,
    "cost": null,
    "url": "https://pcbeach.org/local-event/the-womens-series-66/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:25244",
+   "title": "Women’s Work-Life Symposium",
+   "starts": "2027-07-23T07:30:00",
+   "ends": "2027-07-23T15:30:00",
+   "all_day": false,
+   "venue": "FSU Holley Academic Center",
+   "city": null,
+   "category": "Chamber Events, Community Events",
+   "chamber_event": true,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/womens-work-life-symposium-2/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
