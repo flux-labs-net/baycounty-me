@@ -290,11 +290,13 @@ struct HomeView: View {
             "accountability": .accountability, "accproject": .accountabilityProject("pcb-fbr-seg3"),
             "budget": .budgetCompare(govID: "lh"), "craincrement": .craIncrement, "chambers": .chambers, "events": .events, "beaches": .beaches, "parks": .parks, "schools": .schools, "emergency": .emergency, "hurricaneprep": .hurricanePrep, "volunteer": .volunteer, "military": .military, "myhome": .myHome, "myhome:settings": .myHome, "pastelections": .dataset("campaign-history"),
             "roads": .dataset("road-contracts"), "development": .dataset("development-projects"),
-            "restaurants": .restaurants, "restaurant": .restaurant("1305433"), "newbusinesses": .dataset("new-businesses"),
+            "restaurants": .restaurants, "restaurant": .restaurant("1305433"), "restaurantsabout": .restaurantsAbout, "newbusinesses": .dataset("new-businesses"),
             "publicsafety": .publicSafety, "overlaps": .overlaps, "taxbill": .taxBill(),
         ]
         if arg == "setup" { showSetup = true; return }
         if let r = simple[arg] { path = [r]; return }
+        // "restaurants:closed" or "restaurants:new" opens the list on that chip
+        if ["restaurants:closed", "restaurants:new"].contains(arg) { path = [.restaurants]; return }
         if arg == "tab:search" { store.tab = .search; return }
         if arg == "tab:meetings" { path = [.meetings]; return }
         let tabs: [String: AppStore.Tab] = ["tab:governments": .decides, "tab:decides": .decides, "tab:living": .living, "tab:money": .money]

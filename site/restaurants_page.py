@@ -50,8 +50,13 @@ CSS = r"""
 .rs-dots i{width:10px;height:10px;border-radius:3px;background:var(--teal)}
 .rs-dots i.warn{background:var(--amber)}.rs-dots i.bad{background:var(--salmon)}.rs-dots i.none{background:var(--line)}
 .rs-date{font:500 .74rem var(--f-data);color:var(--muted);white-space:nowrap}
-.rs-tabs{display:flex;flex-wrap:wrap;gap:6px}
-.rs-pane[hidden]{display:none}
+.rs-rows a.rs-c{grid-template-columns:minmax(0,1fr);gap:6px}
+.rs-tags{display:flex;flex-wrap:wrap;gap:6px}
+.rs-why{font-size:.86rem;line-height:1.45;color:var(--ink-2,var(--muted))}
+.rs-who{color:var(--blue,#3F6FB0)!important}
+.rs-res.new{background:var(--tint-blue,#E6EEF8);color:var(--ink)}
+.chip b{font-family:var(--f-data);font-weight:700;margin-left:4px}
+.rs-prob li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
 .rs-tbl td,.rs-tbl th{vertical-align:top}
 .rs-tbl td.n,.rs-tbl th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .rs-tbl small{display:block;color:var(--muted);font-size:.78rem}
@@ -84,7 +89,7 @@ LEVEL_WORD = {'ok': 'met standards', 'warning': 'warning', 'fine': 'fine recomme
 RS_JS = r"""
 (() => {
   const box = document.getElementById('rsList'); if (!box) return;
-  const q = document.getElementById('rsQ'), city = document.getElementById('rsCity'), cnt = document.getElementById('rsCount'), more = document.getElementById('rsMore');
+  const q = document.getElementById('rsQ'), city = document.getElementById('rsCity'), cnt = document.getElementById('rsCount'), more = document.getElementById('rsMore'), legend = document.getElementById('rsLegend');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const CLS = {ok: 'ok', warning: 'warn', fine: 'bad', closed: 'bad'}, WORD = {ok: 'met standards', warning: 'warning', fine: 'fine recommended', closed: 'closed'};
   const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : '';
@@ -96,24 +101,51 @@ RS_JS = r"""
       lv.map(l => `<i class="${l ? CLS[l] || '' : 'none'}"></i>`).join('') + '</span>';
   }
   function row(r) {
-    // [license, name, kind, city, street, licensed_now, last_date, last_level, last_short, opened, last_closure, recent, url, licensee]
-    const [lic, name, kind, cty, street, now, last, lvl, res, opened, clo, recent, url] = r;
-    return `<li><a class="rs-r" href="${esc(url)}"><span><b>${esc(name)}</b><small>${esc(kind)}${street ? `<span class="rs-st"> · ${esc(street)}</span>` : ''}${cty ? ' · ' + esc(cty) : ''}${now ? '' : ' · No longer licensed'}</small></span>
+    // [license, name, kind, city, street, licensed_now, last_date, last_level, last_short, opened, last_closure, recent, url, licensee,
+    //  closure_reopened, closure_high_priority, closure_items]
+    const [lic, name, kind, cty, street, now, last, lvl, res, opened, clo, recent, url, who, back, hp, items] = r;
+    const where = `${esc(kind)}${street ? `<span class="rs-st"> · ${esc(street)}</span>` : ''}${cty ? ' · ' + esc(cty) : ''}${now ? '' : ' · No longer licensed'}`;
+    if (show === 'closed') {
+      // a closure card: when it closed, when it reopened (or that it is still closed), what the inspector found
+      const st = back ? `<span class="rs-res ok">Reopened ${esc(fmt(back))}${back === clo ? ' (same day)' : ''}</span>`
+        : lvl === 'closed' ? `<span class="rs-res bad">Still closed as of ${esc(fmt(last))}</span>` : '<span class="rs-res">No reopening visit on file yet</span>';
+      return `<li><a class="rs-r rs-c" href="${esc(url)}"><span><b>${esc(name)}</b><small>${where}</small></span>
+        <span class="rs-tags"><span class="rs-res bad">Closed ${esc(fmt(clo))}</span>${st}</span>
+        ${items ? `<span class="rs-why"><b>Inspector found:</b> ${hp == null ? '' : `${hp} high priority. `}${esc(items.replace(/; /g, ', '))}</span>` : ''}</a></li>`;
+    }
+    if (show === 'new') {
+      return `<li><a class="rs-r" href="${esc(url)}"><span><b>${esc(name)}</b><small>${where}</small>${who ? `<small class="rs-who">License holder: ${esc(who)}</small>` : ''}</span>
+        <span class="rs-side"><span class="rs-res new">Opened ${esc(fmt(opened))}</span>${res ? `<span class="rs-date">${esc(res)}</span>` : ''}</span></a></li>`;
+    }
+    return `<li><a class="rs-r" href="${esc(url)}"><span><b>${esc(name)}</b><small>${where}</small></span>
       <span class="rs-side">${res ? `<span class="rs-res ${CLS[lvl] || ''}">${esc(res)}</span>` : '<span class="rs-res">Not inspected yet</span>'}
       <span class="rs-date">${esc(fmt(last))}</span>${recent ? dots(recent) : ''}</span></a></li>`;
   }
+  // the five chips' rules, the same as the apps (BayCountyKit Restaurants.list)
+  const FIT = {'': (r, t) => t ? true : r[5], follow: r => r[5] && (r[7] === 'warning' || r[7] === 'fine' || r[7] === 'closed'),
+               closed: r => (r[10] || '') >= D.year_ago, 'new': r => r[5] && (r[9] || '') >= D.year_ago, gone: r => !r[5]};
+  // the closed chip lists newest closure first, the new chip newest opening first, the rest latest inspected first
+  const KEY = {closed: 10, 'new': 9};
+  const SAY = {'': ', latest inspected first', follow: ', latest inspected first', closed: ' closed by the state in the last 12 months, newest first',
+               'new': ' opened in the last 12 months, newest first', gone: ', latest inspected first'};
   function filter() {
     if (!D) return;
-    const t = q.value.trim().toLowerCase(), c = city.value, yr = D.year_ago;
-    const fit = r => (!t || (r[1] + ' ' + (r[13] || '') + ' ' + (r[4] || '')).toLowerCase().includes(t)) &&
-      (show === 'follow' ? r[5] && (r[7] === 'warning' || r[7] === 'fine' || r[7] === 'closed') : show === 'closed' ? (r[10] || '') >= yr :
-       show === 'new' ? r[5] && (r[9] || '') >= yr : show === 'gone' ? !r[5] : (t ? true : r[5]));
+    const t = q.value.trim().toLowerCase(), c = city.value;
+    const hit = r => !t || (r[1] + ' ' + (r[13] || '') + ' ' + (r[4] || '')).toLowerCase().includes(t);
+    const fit = r => hit(r) && FIT[show](r, t);
+    // a count on each chip, for the picked city and search
+    document.querySelectorAll('#rsShow button').forEach(b => {
+      const v = b.dataset.v, n = b.querySelector('b');
+      if (n) n.textContent = D.r.filter(r => (!c || r[3] === c) && hit(r) && FIT[v](r, t)).length.toLocaleString('en-US');
+    });
     let ok = D.r.filter(r => (!c || r[3] === c) && fit(r)), note = '';
     // a city with nothing that matches says so, then shows the rest of the county
     if (c && !ok.length && D.r.some(fit)) { ok = D.r.filter(fit); note = `<li><span class="rs-r"><span><b>None in ${esc(c)}.</b> <span class="muted">Here's the rest of Bay County:</span></span></span></li>`; }
+    if (KEY[show]) ok = ok.slice().sort((a, b) => (b[KEY[show]] || '').localeCompare(a[KEY[show]] || '') || (b[6] || '').localeCompare(a[6] || ''));
     box.innerHTML = note + ok.slice(0, N).map(row).join('') || '<li><span class="rs-r"><span class="muted">Nothing matches. Try another name or street.</span></span></li>';
-    cnt.textContent = `${ok.length.toLocaleString('en-US')} place${ok.length === 1 ? '' : 's'}, latest inspected first` + (ok.length > N ? `. Showing ${N}` : '');
-    more.hidden = ok.length <= N;
+    cnt.textContent = `${ok.length.toLocaleString('en-US')} place${ok.length === 1 ? '' : 's'}${c && !note ? ' in ' + c : ''}${SAY[show]}` + (ok.length > N ? `. Showing ${N}` : '');
+    legend.hidden = show === 'closed' || show === 'new';
+    more.hidden = ok.length <= N; more.style.display = more.hidden ? 'none' : '';
   }
   document.getElementById('rsShow').addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
@@ -121,10 +153,6 @@ RS_JS = r"""
   });
   q.addEventListener('input', () => { N = 30; filter(); }); city.addEventListener('change', () => { N = 30; filter(); });
   more.addEventListener('click', () => { N += 60; filter(); });
-  document.querySelectorAll('.rs-tabs').forEach(g => g.addEventListener('click', ev => {
-    const b = ev.target.closest('button'); if (!b) return;
-    g.querySelectorAll('button').forEach(x => { const on = x === b; x.setAttribute('aria-pressed', on); document.getElementById(x.dataset.pane).hidden = !on; });
-  }));
   fetch('/data/restaurants-page.json').then(r => r.json()).then(j => {
     D = j;
     // no city picked yet: a signed-in reader starts on their home's city
@@ -157,7 +185,7 @@ NB_JS = r"""
       <td>${esc(r[5] || '')} <span class="muted">${esc(r[6] || '')}</span></td><td class="n">${esc(fmt(r[3]))}</td><td><a class="src" href="${esc(r[8])}" target="_blank" rel="noopener">State record</a></td></tr>`).join('')
       || '<tr><td colspan="5" class="muted">No filings match.</td></tr>';
     cnt.textContent = `${ok.length.toLocaleString('en-US')} filing${ok.length === 1 ? '' : 's'} in the last 12 months` + (ok.length > N ? `, showing ${N}` : '');
-    more.hidden = ok.length <= N;
+    more.hidden = ok.length <= N; more.style.display = more.hidden ? 'none' : '';
   }
   [q, city, type].forEach(x => x.addEventListener(x === q ? 'input' : 'change', () => { N = 25; filter(); }));
   more.addEventListener('click', () => { N += 100; filter(); });
@@ -227,29 +255,12 @@ def _by_license():
     return R, I, by
 
 
-def summary(r, hist, today=None):
-    """One plain paragraph about a restaurant's record, for the top of its page (and the app's detail screen)."""
-    today = today or dt.date.today()
-    year_ago = (today - dt.timedelta(days=365)).isoformat()
-    if not hist:
-        return f'{r["business_name"]} has no inspections on file since 2016 yet. New licenses are inspected soon after they open.'
-    last = hist[0]
-    first = next((x for x in hist if x['visit_number'] == 1), last)
-    out = [f'Last inspected <b>{_fmt(last["date"])}</b>: {e(last["result"].lower() if last["result"][0].isupper() and last["result"][1:2].islower() else last["result"])}.']
-    if last is not first and first['result_level'] != 'ok':
-        out.append(f'That was a follow-up to a {_hist_type(first).lower()} on {_fmt(first["date"])} that found {_plural(first["high_priority"], "high-priority violation")}.')
-    elif last['visit_number'] == 1 and last['total_violations']:
-        out.append(f'The inspector found {_plural(last["high_priority"], "high-priority violation")}, {last["intermediate"]} intermediate and {last["basic"]} basic.')
-    clo = [x for x in hist if x['result_level'] == 'closed' and x['disposition'] == 'Emergency order recommended']
-    clo_year = [x for x in clo if x['date'] >= year_ago]
-    if clo_year:
-        out.append(f'The state closed it {_times(len(clo_year))} in the last 12 months (most recently {_fmt(clo_year[0]["date"])}).')
-    elif clo:
-        out.append(f'It was last closed by the state on {_fmt(clo[0]["date"])}.')
-    else:
-        out.append('It has never been closed by the state since 2016.')
-    out.append(f'{_plural(len(hist), "inspection")} since {hist[-1]["date"][:4]}.')
-    return ' '.join(out)
+def summary(r, hist=None, today=None):
+    """The plain paragraph about a restaurant's record (the summary column of the restaurants dataset, written by
+    page_datasets.restaurant_summary so the site and both apps say the same), with the inspection date in bold."""
+    import re as _re
+    say = e(r.get('summary') or '')
+    return _re.sub(r'^Last inspected ([A-Z][a-z]{2} \d{1,2}, \d{4})', r'Last inspected <b>\1</b>', say)
 
 
 def _share_text(r, hist, where, today):
@@ -356,22 +367,24 @@ def restaurants_page(out_dir):
     # the page's own data file: one compact row per license, latest inspected first (same rows as the restaurants dataset)
     order = sorted(R, key=lambda r: (r.get('last_inspection') or '', r['business_name']), reverse=True)
     rows = [[r['license_number'], r['business_name'], r['kind'], r['city'], r['address'], r['licensed_now'], r['last_inspection'], r['last_result_level'],
-             SHORT.get(r['last_result'], r['last_result']), r['opened'], r['last_closure'], r['recent_results'], r['page_url'], r['licensee']] for r in order]
+             SHORT.get(r['last_result'], r['last_result']), r['opened'], r['last_closure'], r['recent_results'], r['page_url'], r['licensee'],
+             r.get('last_closure_reopened'), r.get('last_closure_high_priority'), r.get('last_closure_items')] for r in order]
     os.makedirs(os.path.join(out_dir, 'data'), exist_ok=True)
     json.dump({'r': rows, 'year_ago': year_ago, 'updated': today.isoformat()}, open(os.path.join(out_dir, 'data', 'restaurants-page.json'), 'w'),
               ensure_ascii=False, separators=(',', ':'))
 
     now = [r for r in R if r['licensed_now']]
     latest = max((x['date'] for x in I), default='')
-    wk0 = (dt.date.fromisoformat(latest) - dt.timedelta(days=6)).isoformat() if latest else ''
-    week = [x for x in I if x['date'] >= wk0]
-    wk_follow = sum(1 for x in week if x['result_level'] in ('warning', 'fine'))
-    wk_closed = sum(1 for x in week if x['disposition'] == 'Emergency order recommended')
-    recent = [x for x in I if x['date'] >= year_ago]
-    closed = [x for x in I if x['disposition'] == 'Emergency order recommended']
-    closed_year = [x for x in closed if x['date'] >= year_ago]
-    opened = sorted((r for r in R if r.get('opened')), key=lambda r: r['opened'], reverse=True)
-    opened_year = [r for r in opened if r['opened'] >= year_ago]
+    # the week line and the 12-month figures, from restaurant-weeks (the apps read the same rows)
+    from page_datasets import restaurant_weeks, restaurant_problems
+    W = restaurant_weeks()
+    wk = W[0] if W else {'week_start': '', 'inspections': 0, 'follow_ups': 0, 'closures': 0}
+    yr = W[:52]
+    yr_routine, yr_met, yr_closed = sum(w['routine_inspections'] for w in yr), sum(w['routine_met'] for w in yr), sum(w['closures'] for w in yr)
+    count = lambda f: sum(1 for r in R if f(r))
+    chip_n = {'': len(now), 'follow': count(lambda r: r['licensed_now'] and r['last_result_level'] in ('warning', 'fine', 'closed')),
+              'closed': count(lambda r: (r['last_closure'] or '') >= year_ago), 'new': count(lambda r: r['licensed_now'] and (r['opened'] or '') >= year_ago),
+              'gone': count(lambda r: not r['licensed_now'])}
 
     # first page of the list, so it reads before the script runs (and for search engines)
     first_rows = ''.join(
@@ -379,37 +392,12 @@ def restaurants_page(out_dir):
         f'<span class="rs-side">{_pill(SHORT.get(r["last_result"], r["last_result"]), r["last_result_level"])}<span class="rs-date">{_fmt(r["last_inspection"])}</span>{_dots(r["recent_results"]) if r.get("recent_results") else ""}</span></a></li>'
         for r in [r for r in order if r['licensed_now']][:30])
 
-    # most cited violations in the last 12 months (first visits, not follow-ups)
-    vc = Counter()
-    for x in recent:
-        if x['visit_number'] == 1:
-            for part in (x.get('violation_codes') or '').split('; '):
-                if ':' in part:
-                    vc[part.split(':')[0]] += 1
-    first_visits = sum(1 for x in recent if x['visit_number'] == 1)
-    vbars = _hbars([(e(VIOLATION.get(c, 'Item ' + c)), n, None) for c, n in vc.most_common(10)], first_visits)
+    # most cited problems in the last 52 weeks (restaurant-problems): fire safety items aside, they don't count against a place
+    P = [x for x in restaurant_problems() if not x['fire_safety']][:10]
+    vbars = _hbars([(e(x['violation']), x['inspections_cited'], None) for x in P], P[0]['first_visits'] if P else None)
 
-    # closures: newest first, two years
-    two = (today - dt.timedelta(days=730)).isoformat()
-    reopen = {}
-    for x in I:
-        if x['disposition'] == 'Emergency Order Callback Complied':
-            reopen.setdefault(x['license_number'], []).append(x['date'])
-    clo_rows = ''
-    for x in [x for x in closed if x['date'] >= two]:
-        r = lic_of.get(x['license_number'].lstrip('0')) or {}
-        back = min((d for d in reopen.get(x['license_number'], []) if d >= x['date']), default=None)
-        why = x.get('violation_items') or ''
-        name = f'<a href="{e(r["page_url"])}">{e(x["business_name"])}</a>' if r.get('page_url') else e(x['business_name'])
-        clo_rows += (f'<tr><td>{name}<small>{e(r.get("city") or x["city"])}</small></td>'
-                     f'<td class="n">{_fmt(x["date"])}</td><td>{("Reopened " + _fmt(back)) if back else "<span class=muted>No reopening visit on file yet</span>"}</td>'
-                     f'<td class="wrap small">{x["high_priority"]} high priority · {e(why[:220] + ("…" if len(why) > 220 else ""))}</td></tr>')
-    open_rows = ''.join(f'<tr><td><a href="{e(r["page_url"])}">{e(r["business_name"])}</a><small>{e(r["kind"])}</small></td><td>{e(r["city"] or "")}</td>'
-                        f'<td>{_plink(r.get("licensee_entity_id"), r["licensee"]) if r.get("licensee") else ""}</td><td class="n">{_fmt(r["opened"])}</td></tr>' for r in opened[:25])
     cities = sorted({r['city'] for r in now if r.get('city')}, key=lambda c: (-sum(1 for r in now if r['city'] == c), c))
     city_opts = ''.join(f'<option value="{e(c)}">{e(c)}</option>' for c in cities)
-    routine_year = [x for x in recent if x['inspection_type'].startswith('Routine') and x['visit_number'] == 1]
-    clean = sum(1 for x in routine_year if x['result_level'] == 'ok')
 
     return f'''<style>{CSS}</style>
 <div class="page tax rs">
@@ -420,25 +408,20 @@ def restaurants_page(out_dir):
   <section class="tx-sec"><div class="sec-hd"><h2 id="search">Look up a restaurant</h2></div>
     <div class="rs-ctl rs-find"><input type="search" id="rsQ" placeholder="Restaurant, owner or street" aria-label="Search restaurants by name, owner or street" autocomplete="off">
       <select id="rsCity" aria-label="City"><option value="">All cities</option>{city_opts}</select></div>
-    <div class="chips" id="rsShow" role="group" aria-label="Show"><button type="button" class="chip" data-v="" aria-pressed="true">Latest inspected</button><button type="button" class="chip" data-v="follow" aria-pressed="false">Needs a follow-up</button><button type="button" class="chip" data-v="closed" aria-pressed="false">Closed this year</button><button type="button" class="chip" data-v="new" aria-pressed="false">New this year</button><button type="button" class="chip" data-v="gone" aria-pressed="false">No longer licensed</button></div>
-    <p class="rs-week">Week of {_fmt(wk0)}: <b>{len(week)}</b> inspections, <b>{wk_follow}</b> needing a follow-up, <b>{wk_closed}</b> {"closure" if wk_closed == 1 else "closures"}. In the last 12 months, {clean / len(routine_year) * 100 if routine_year else 0:.0f}% of routine inspections met standards and the state closed {_plural(len(closed_year), "place")}.</p>
+    <div class="chips" id="rsShow" role="group" aria-label="Show"><button type="button" class="chip" data-v="" aria-pressed="true">Latest inspected<b>{chip_n[""]:,}</b></button><button type="button" class="chip" data-v="follow" aria-pressed="false">Needs a follow-up<b>{chip_n["follow"]:,}</b></button><button type="button" class="chip" data-v="closed" aria-pressed="false">Closed this year<b>{chip_n["closed"]:,}</b></button><button type="button" class="chip" data-v="new" aria-pressed="false">New this year<b>{chip_n["new"]:,}</b></button><button type="button" class="chip" data-v="gone" aria-pressed="false">No longer licensed<b>{chip_n["gone"]:,}</b></button></div>
+    <p class="rs-week">Week of {_fmt(wk['week_start'])}, countywide: <b>{wk['inspections']}</b> inspections, <b>{wk['follow_ups']}</b> needing a follow-up, <b>{wk['closures']}</b> {"closure" if wk['closures'] == 1 else "closures"}. In the last 12 months, {yr_met / yr_routine * 100 if yr_routine else 0:.0f}% of routine inspections met standards and the state ordered {_plural(yr_closed, "emergency closure")}.</p>
     <p class="rs-count" id="rsCount" aria-live="polite">{len(now):,} places, latest inspected first. Showing 30</p>
     <ul class="rs-rows" id="rsList">{first_rows}</ul>
-    <p class="note">The squares are the last six inspections, oldest to newest: <span class="rs-dots" aria-hidden="true"><i></i></span> met standards or fixed, <span class="rs-dots" aria-hidden="true"><i class="warn"></i></span> warning, <span class="rs-dots" aria-hidden="true"><i class="bad"></i></span> closed or fine recommended.</p>
+    <p class="note" id="rsLegend">The squares are the last six inspections, oldest to newest: <span class="rs-dots" aria-hidden="true"><i></i></span> met standards or fixed, <span class="rs-dots" aria-hidden="true"><i class="warn"></i></span> warning, <span class="rs-dots" aria-hidden="true"><i class="bad"></i></span> closed or fine recommended.</p>
     <div><button type="button" class="ui-btn" id="rsMore">Show more</button></div></section>
 
-  <section class="tx-sec"><div class="sec-hd"><h2>More about local restaurants</h2></div>
-    <div class="chips rs-tabs" role="group" aria-label="Pick a list"><button type="button" class="chip" data-pane="rsClo" aria-pressed="true">Closures</button><button type="button" class="chip" data-pane="rsProb" aria-pressed="false">Common problems</button><button type="button" class="chip" data-pane="rsNew" aria-pressed="false">Just opened</button><button type="button" class="chip" data-pane="rsHow" aria-pressed="false">How inspections work</button></div>
-    <div class="rs-pane" id="rsClo"><p>An emergency closure is not a penalty: the state closes a place until conditions that put people at risk are fixed, then lets it reopen after a passing visit. Last two years, newest first.</p>
-      <div class="tablewrap"><table class="tx-table rs-tbl"><thead><tr><th>Business</th><th class="n">Closed</th><th>Reopened</th><th>What the inspector found</th></tr></thead><tbody>{clo_rows or '<tr><td colspan="4" class="muted">None in the last two years.</td></tr>'}</tbody></table></div></div>
-    <div class="rs-pane" id="rsProb" hidden><p class="muted">Share of inspections that cited each problem, last 12 months (first visits, not follow-ups).</p>{vbars}
+  <section class="tx-sec"><div class="sec-hd"><h2 id="about">About restaurant inspections</h2></div>
+    <div class="rs-two"><div><h3>Common problems</h3><p class="muted">Share of {P[0]['first_visits'] if P else 0:,} inspections in the last 12 months that cited each problem (first visits, not follow-ups).</p>{vbars}
       <p class="note">Fire safety items are reported to fire officials and don't count against the restaurant.</p></div>
-    <div class="rs-pane" id="rsNew" hidden><p class="muted">{len(opened_year):,} new food licenses in the last 12 months.</p>
-      <div class="tablewrap"><table class="tx-table rs-tbl"><thead><tr><th>Business</th><th>City</th><th>License holder</th><th class="n">Opened</th></tr></thead><tbody>{open_rows}</tbody></table></div>
-      <p class="note">"Opened" is the date of a new license's first inspection. A new owner of an existing restaurant gets a new license, so a change of hands can show up here too.</p></div>
-    <div class="rs-pane" id="rsHow" hidden><ol class="ex-steps"><li><b>The state inspects, not the county.</b> Inspectors from the Division of Hotels and Restaurants visit every licensed food business one or more times a year without notice, and again after a complaint.</li>
+    <div><h3>How inspections work</h3><ol class="ex-steps"><li><b>The state inspects, not the county.</b> Inspectors from the Division of Hotels and Restaurants visit every licensed food business one or more times a year without notice, and again after a complaint.</li>
       <li><b>Violations come in three levels.</b> High priority violations are the ones most likely to make someone sick, like food held at the wrong temperature. Intermediate and basic violations are things like missing thermometers or dirty floors.</li>
-      <li><b>Serious problems get a follow-up, a fine or a closure.</b> A warning means the inspector comes back to check. If it isn't fixed, the state can recommend a fine. Roaches, rodents, sewage or no hot water can close a place on the spot until it passes again.</li></ol></div></section>
+      <li><b>Serious problems get a follow-up, a fine or a closure.</b> A warning means the inspector comes back to check. If it isn't fixed, the state can recommend a fine. Roaches, rodents, sewage or no hot water can close a place on the spot until it passes again. An emergency closure isn't a penalty: the place reopens after a passing visit.</li></ol>
+      <p class="note">"Opened" on the New this year list is a new license's first inspection. A new owner gets a new license, so a change of hands shows up there too.</p></div></div></section>
 
   <section class="tx-sec method"><div class="sec-hd"><h2 id="method">Where this comes from</h2></div>
     <ul class="plain">
@@ -446,7 +429,7 @@ def restaurants_page(out_dir):
       <li><b>Licenses</b> come from the state's daily list of licensed food businesses. A business inspected since 2016 that isn't on today's list is shown as no longer licensed. Food trucks, caterers and event vendors show only their city, since their license address can be a home.</li>
       <li><b>Results in plain words:</b> the state's disposition codes are rewritten, for example "Call Back - Complied" becomes "Follow-up visit: fixed". The original code is in the data.</li>
       <li><b>License holders</b> link to a profile when the name matches a company local governments paid or exactly one state corporate filing. A person is named only when they run a registered business at the license address. A franchise is usually licensed to its operator, not the brand.</li>
-      <li><b>Data:</b> <a href="/api/v1/datasets/restaurants">restaurants</a> (<a href="/downloads/restaurants.csv">CSV</a>) · <a href="/api/v1/datasets/restaurant-inspections">restaurant-inspections</a> (<a href="/downloads/restaurant-inspections.csv">CSV</a>).</li>
+      <li><b>Data:</b> <a href="/api/v1/datasets/restaurants">restaurants</a> (<a href="/downloads/restaurants.csv">CSV</a>) · <a href="/api/v1/datasets/restaurant-inspections">restaurant-inspections</a> (<a href="/downloads/restaurant-inspections.csv">CSV</a>) · <a href="/api/v1/datasets/restaurant-weeks">restaurant-weeks</a> · <a href="/api/v1/datasets/restaurant-problems">restaurant-problems</a>.</li>
     </ul></section>
 </div>
 <link rel="stylesheet" href="/assets/tax.css">

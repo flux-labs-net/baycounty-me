@@ -26,7 +26,7 @@ import sys
 IOS_ALL = ("home home:rent home:unset setup taxbill myhome myhome:settings address:825_Ohio_Ave tax amendment3 glossary "
            "vendors vendor people person moneymap donors contracts votes salaries accountability accproject cra "
            "craincrement chambers events beaches parks roads development schools emergency hurricaneprep "
-           "utilities:825_Ohio_Ave restaurants restaurant newbusinesses volunteer military publicsafety overlaps budget "
+           "utilities:825_Ohio_Ave restaurants restaurants:closed restaurants:new restaurantsabout restaurant newbusinesses volunteer military publicsafety overlaps budget "
            "pastelections updates tab:living tab:governments gov:county gov:lh tab:money tab:meetings tab:search "
            "record:contract record:vote record:board record:nonprofit").split()
 IOS_DARK = "home:rent taxbill myhome tab:living tab:governments tab:money tab:meetings gov:county person budget tax record:board".split()
@@ -34,10 +34,10 @@ IOS_CHARTS = "craincrement cra budget vendor person tax contracts schools public
 ANDROID_JVM = ("home,home:rent,home:unset,setup,taxbill,tab:living,tab:governments,tab:money,tab:meetings,tab:search,"
                "gov:county,gov:lh,tax,amendment3,glossary,vendors,vendor,people,person,moneymap,donors,contracts,votes,"
                "salaries,accountability,accproject,cra,craincrement,chambers,events,beaches,parks,roads,development,"
-               "schools,emergency,hurricaneprep,utilities,restaurants,restaurant,newbusinesses,volunteer,military,"
+               "schools,emergency,hurricaneprep,utilities,restaurants,restaurants:closed,restaurants:new,restaurantsabout,restaurant,newbusinesses,volunteer,military,"
                "publicsafety,overlaps,budget,pastelections,updates,about,explore,myaddress,myhome,myhome:settings,"
                "record:contract,record:vote,record:board,record:nonprofit").split(",")
-ANDROID_EMU = ("home home:rent setup taxbill myhome restaurants restaurant beaches parks events emergency "
+ANDROID_EMU = ("home home:rent setup taxbill myhome restaurants restaurants:closed restaurants:new restaurantsabout restaurant beaches parks events emergency "
                "address:825_Ohio_Ave tax amendment3 glossary vendors vendor people person moneymap donors contracts votes "
                "salaries accountability accproject cra craincrement budget pastelections updates about explore myaddress "
                "tab:living tab:governments tab:money tab:meetings tab:search gov:county gov:lh record:contract record:vote "
@@ -96,7 +96,7 @@ BY_FILE = {
     "recordshare": "record",
     "reference": "glossary updates about",
     "remotephoto": "people person gov",
-    "restaurants": "restaurants restaurant",
+    "restaurants": "restaurants restaurants:closed restaurants:new restaurantsabout restaurant",
     "schooldetails": "schools",
     "schools": "schools",
     "search": "tab:search",

@@ -7,13 +7,20 @@ import java.util.Locale
 
 /** Restaurant inspections (/restaurants and /restaurants/<name>-<license>), from the restaurants dataset (one row per
  *  license, with its latest result and recent_results) and, for one restaurant, its rows in restaurant-inspections read
- *  from /api/v1 by license number. Same order, filters and wording as site/restaurants_page.py and the Swift kit. */
+ *  from /api/v1 by license number. One list: the Closed this year and New this year chips show each place's closure or
+ *  opening, and restaurant-weeks / restaurant-problems hold the week line and the common problems. Same order, filters
+ *  and wording as site/restaurants_page.py and the Swift kit. */
 object Restaurants {
-    val datasets = listOf("restaurants")
+    val datasets = listOf("restaurants", "restaurant-weeks", "restaurant-problems")
+
+    /** The state's license search, where the inspector's full notes are. */
+    const val STATE_SEARCH = "https://www.myfloridalicense.com/wl11.asp?mode=0&SID=&brd=H"
 
     /** The list's filters, the same chips as the site. */
-    enum class Show(val label: String) {
-        LATEST("Latest inspected"), FOLLOW("Needs a follow-up"), CLOSED("Closed this year"), NEW("New this year"), GONE("No longer licensed")
+    enum class Show(val label: String, val key: String) {
+        LATEST("Latest inspected", ""), FOLLOW("Needs a follow-up", "follow"), CLOSED("Closed this year", "closed"), NEW("New this year", "new"),
+        GONE("No longer licensed", "gone");
+        companion object { fun of(key: String?): Show = entries.firstOrNull { it.key == key } ?: LATEST }
     }
 
     /** Result words short enough for a list row (site SHORT). */
@@ -62,8 +69,67 @@ object Restaurants {
                 Show.NEW -> now && (r.string("opened") ?: "") >= ya
                 Show.GONE -> !now
             }
-        }.sortedWith(compareByDescending<Row> { it.string("last_inspection") ?: "" }.thenByDescending { it.string("business_name") ?: "" })
+        }.sortedWith(compareByDescending<Row> { it.string(sortKey(show)) ?: "" }.thenByDescending { it.string("last_inspection") ?: "" }
+            .thenByDescending { it.string("business_name") ?: "" })
     }
+
+    /** The closed chip lists the newest closure first, the new chip the newest opening, the rest latest inspected first. */
+    internal fun sortKey(show: Show) = when (show) { Show.CLOSED -> "last_closure"; Show.NEW -> "opened"; else -> "last_inspection" }
+
+    /** The list for a city, or, when nothing in that city matches, the rest of the county (second true) like the site. */
+    fun listOrCounty(rows: List<Row>, query: String = "", city: String, show: Show = Show.LATEST, today: String): Pair<List<Row>, Boolean> {
+        val here = list(rows, query, city, show, today)
+        if (city.isEmpty() || here.isNotEmpty()) return here to false
+        val all = list(rows, query, null, show, today)
+        return if (all.isEmpty()) here to false else all to true
+    }
+
+    /** How many places each chip holds for this search and city (the counts on the chips). */
+    fun counts(rows: List<Row>, query: String = "", city: String? = null, today: String): Map<Show, Int> =
+        Show.entries.associateWith { list(rows, query, city, it, today).size }
+
+    /** "316 places in Panama City, latest inspected first" (the line over the list, as on the site). */
+    fun countLabel(n: Int, city: String, show: Show, noneInCity: Boolean = false): String {
+        val say = when (show) {
+            Show.CLOSED -> " closed by the state in the last 12 months, newest first"
+            Show.NEW -> " opened in the last 12 months, newest first"
+            else -> ", latest inspected first"
+        }
+        return "${Format.number(n.toDouble())} place${if (n == 1) "" else "s"}${if (city.isNotEmpty() && !noneInCity) " in $city" else ""}$say"
+    }
+
+    /** A closed place's latest closure: whether it reopened (and when), or is still closed. */
+    fun closureStatus(r: Row): Pair<String, Tone> {
+        val back = r.string("last_closure_reopened")
+        if (!back.isNullOrEmpty()) return "Reopened ${dateLabel(back)}${if (back == r.string("last_closure")) " (same day)" else ""}" to Tone.GOOD
+        if (r.string("last_result_level") == "closed") return "Still closed as of ${dateLabel(r.string("last_inspection"))}" to Tone.BAD
+        return "No reopening visit on file yet" to Tone.NONE
+    }
+
+    /** "3 high priority. Food held at the wrong temperature, Cross-contamination" for the latest closure. */
+    fun closureFound(r: Row): String? {
+        val items = r.string("last_closure_items")?.takeIf { it.isNotEmpty() } ?: return null
+        val hp = r.number("last_closure_high_priority")?.let { "${it.toInt()} high priority. " } ?: ""
+        return hp + items.replace("; ", ", ")
+    }
+
+    /** The week line: the latest week's inspections, follow-ups and closures, and the last 52 weeks' routine results and closures. */
+    data class WeekLine(val start: String, val inspections: Int, val followUps: Int, val closures: Int, val routinePercent: Int?, val yearClosures: Int)
+
+    fun weekLine(weeks: List<Row>): WeekLine? {
+        val w = weeks.sortedBy { it.number("weeks_ago") ?: 0.0 }
+        val f = w.firstOrNull() ?: return null
+        val yr = w.take(52)
+        fun n(r: Row, k: String) = (r.number(k) ?: 0.0).toInt()
+        val routine = yr.sumOf { n(it, "routine_inspections") }
+        val met = yr.sumOf { n(it, "routine_met") }
+        return WeekLine(f.string("week_start") ?: "", n(f, "inspections"), n(f, "follow_ups"), n(f, "closures"),
+                        if (routine > 0) Math.round(met.toDouble() / routine * 100).toInt() else null, yr.sumOf { n(it, "closures") })
+    }
+
+    /** The ten most cited problems in the last 12 months, fire safety items aside (they don't count against a place). */
+    fun problems(rows: List<Row>): List<Row> =
+        rows.filter { it.bool("fire_safety") != true }.sortedBy { it.number("rank") ?: 0.0 }.take(10)
 
     /** Cities with a licensed place, the busiest first. */
     fun cities(rows: List<Row>): List<String> =
@@ -77,8 +143,10 @@ object Restaurants {
         return start to rows.count { (it.string("last_inspection") ?: "") >= start }
     }
 
-    /** One plain paragraph about a restaurant, from its row (the site's page says the same from every inspection). */
+    /** One plain paragraph about a restaurant: the summary column the site writes (its page shows the same words), or,
+     *  from an older download without it, a shorter one built from the row. */
     fun summary(r: Row): String {
+        r.string("summary")?.takeIf { it.isNotEmpty() }?.let { return it }
         val name = r.string("business_name") ?: "This place"
         val last = r.string("last_inspection")
         val res = r.string("last_result")

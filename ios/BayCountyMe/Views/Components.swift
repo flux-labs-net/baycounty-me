@@ -72,6 +72,7 @@ enum Route: Hashable {
     case military
     case restaurants
     case restaurant(String)
+    case restaurantsAbout
     case myHome
     case meetings
     case publicSafety
@@ -143,6 +144,7 @@ extension View {
                 case .military: MilitaryView()
                 case .restaurants: RestaurantsView()
                 case .restaurant(let lic): RestaurantDetailView(license: lic)
+                case .restaurantsAbout: RestaurantsAboutView()
                 case .myHome: MyHomeView()
                 case .publicSafety: PublicSafetyView()
                 case .overlaps: OverlapsView()

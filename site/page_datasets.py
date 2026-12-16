@@ -1084,6 +1084,13 @@ def _restaurant_rows():
             # the result level of the last six visits, newest first, for the track-record strip on the site and apps
             'recent_results': ' '.join(x['result_level'] for x, raw in hist[:6]) or None,
             'page_url': restaurant_slug(rest_case(name), key),
+            # the latest emergency closure: when it reopened (the first passing reopening visit after it) and what was found
+            'last_closure_reopened': min((x['date'] for x, raw in hist if closures and x['disposition'] == 'Emergency Order Callback Complied'
+                                          and x['date'] >= closures[0]['date']), default=None),
+            'last_closure_high_priority': closures[0]['high_priority'] if closures else None,
+            'last_closure_items': closures[0]['violation_items'] if closures else None,
+            # the plain paragraph at the top of the restaurant's page, written once here so the site and both apps say the same
+            'summary': restaurant_summary(rest_case(name), [x for x, raw in hist], today),
             'source_url': lic_file if l else DBPR_PAGE})
     out_r.sort(key=lambda r: (r['business_name'] or '').lower())
     _RC['rest'] = (out_r, out_i)
@@ -1093,12 +1100,101 @@ def _restaurant_rows():
 _RC = {}
 
 
+def _fmt_day(d):
+    import datetime as dt
+    return dt.date.fromisoformat(d).strftime('%b %-d, %Y')
+
+
+def _rest_visit(x):
+    t = x['inspection_type'].replace(' - Food', '').replace('Food-Licensing Inspection', 'Licensing inspection').replace('Complaint Full', 'Complaint').replace('Complaint Partial', 'Complaint (partial)')
+    return 'Follow-up visit' if x['visit_number'] > 1 else t
+
+
+def restaurant_summary(name, hist, today):
+    """One plain paragraph about a restaurant's record (hist: its inspections, newest first). Shown at the top of its
+    page on the site and on the apps' restaurant screen (the summary column of the restaurants dataset)."""
+    import datetime as dt
+    plural = lambda n, w: f'{n:,} {w}{"" if n == 1 else "s"}'
+    times = lambda n: 'once' if n == 1 else 'twice' if n == 2 else f'{n} times'
+    year_ago = (today - dt.timedelta(days=365)).isoformat()
+    if not hist:
+        return f'{name} has no inspections on file since 2016 yet. New licenses are inspected soon after they open.'
+    last = hist[0]
+    first = next((x for x in hist if x['visit_number'] == 1), last)
+    res = last['result']
+    res = res[0].lower() + res[1:] if res[0].isupper() and res[1:2].islower() else res
+    out = [f'Last inspected {_fmt_day(last["date"])}: {res}.']
+    if last is not first and first['result_level'] != 'ok':
+        out.append(f'That was a follow-up to a {_rest_visit(first).lower()} on {_fmt_day(first["date"])} that found {plural(first["high_priority"], "high-priority violation")}.')
+    elif last['visit_number'] == 1 and last['total_violations']:
+        out.append(f'The inspector found {plural(last["high_priority"], "high-priority violation")}, {last["intermediate"]} intermediate and {last["basic"]} basic.')
+    clo = [x for x in hist if x['result_level'] == 'closed' and x['disposition'] == 'Emergency order recommended']
+    clo_year = [x for x in clo if x['date'] >= year_ago]
+    if clo_year:
+        out.append(f'The state closed it {times(len(clo_year))} in the last 12 months (most recently {_fmt_day(clo_year[0]["date"])}).')
+    elif clo:
+        out.append(f'It was last closed by the state on {_fmt_day(clo[0]["date"])}.')
+    else:
+        out.append('It has never been closed by the state since 2016.')
+    out.append(f'{plural(len(hist), "inspection")} since {hist[-1]["date"][:4]}.')
+    return ' '.join(out)
+
+
 def restaurants():
     return _restaurant_rows()[0]
 
 
 def restaurant_inspections():
     return _restaurant_rows()[1]
+
+
+def restaurant_weeks():
+    """Inspections countywide in 7-day weeks counted back from the newest inspection (so the first row is the latest
+    full week of data), since 2016: inspections, places, follow-ups set, emergency closures and how many first routine
+    inspections met standards. The site's and apps' "this week" line and the 12-month figures (the last 52 rows)."""
+    import datetime as dt
+    from place import PLACE_ID
+    I = restaurant_inspections()
+    if not I:
+        return []
+    end = dt.date.fromisoformat(max(x['date'] for x in I))
+    first = dt.date(cutoff.FIRST_YEAR, 1, 1)
+    by = {}
+    for x in I:
+        k = (end - dt.date.fromisoformat(x['date'])).days // 7
+        by.setdefault(k, []).append(x)
+    out, k = [], 0
+    while end - dt.timedelta(days=7 * k) >= first:
+        we = end - dt.timedelta(days=7 * k)
+        ws = max(we - dt.timedelta(days=6), first)
+        v = by.get(k, [])
+        routine = [x for x in v if x['inspection_type'].startswith('Routine') and x['visit_number'] == 1]
+        out.append({'place_id': PLACE_ID, 'week_start': ws.isoformat(), 'week_end': we.isoformat(), 'weeks_ago': k,
+                    'inspections': len(v), 'places': len({x['license_number'] for x in v}),
+                    'follow_ups': sum(1 for x in v if x['result_level'] in ('warning', 'fine')),
+                    'closures': sum(1 for x in v if x['disposition'] == 'Emergency order recommended'),
+                    'routine_inspections': len(routine), 'routine_met': sum(1 for x in routine if x['result_level'] == 'ok'),
+                    'source_url': DBPR_PAGE})
+        k += 1
+    return out
+
+
+def restaurant_problems():
+    """How often each violation item was cited in the last 52 weeks (restaurant_weeks), first visits only (not
+    follow-ups), most cited first: the "Common problems" list on the site and in the apps."""
+    from collections import Counter
+    from place import PLACE_ID
+    W = restaurant_weeks()[:52]
+    if not W:
+        return []
+    start, end = W[-1]['week_start'], W[0]['week_end']
+    firsts = [x for x in restaurant_inspections() if start <= x['date'] <= end and x['visit_number'] == 1]
+    n = Counter(p.split(':')[0] for x in firsts for p in (x.get('violation_codes') or '').split('; ') if ':' in p)
+    return [{'place_id': PLACE_ID, 'rank': i + 1, 'violation_code': c, 'violation': VIOLATION.get(c, 'Item ' + c),
+             'fire_safety': VIOLATION.get(c, '').endswith('(reported to fire officials)'),
+             'inspections_cited': k, 'first_visits': len(firsts), 'share': round(k / len(firsts) * 100, 1),
+             'period_start': start, 'period_end': end, 'source_url': DBPR_PAGE}
+            for i, (c, k) in enumerate(sorted(n.items(), key=lambda t: (-t[1], t[0])))]
 
 
 FILING_TYPE = {'FLAL': 'Florida LLC', 'DOMP': 'Florida corporation', 'DOMNP': 'Florida nonprofit corporation', 'DOMLP': 'Florida limited partnership',
@@ -2277,8 +2373,10 @@ DATASETS = [
     ('utility-rates', 'Utilities: rates', "Monthly charges set by each public utility, one row per charge: water and sewer base and usage charges (inside and outside the city, senior rates, meter sizes), garbage and stormwater on the city bill, franchise fees and utility taxes, landfill fees, and a typical monthly bill at 5,000 gallons with its arithmetic in notes, plus the same bill split into water and sewer, garbage and other charges. effective says which rate schedule the row comes from.", utility_rates),
     ('trash-pickup', 'Trash pickup: routes and days', "Garbage, yard waste and bulk pickup in each city: one row per route with its usual pickup days, or the rule where a city has no route map (for example a private hauler sets the day). lookup_layer is the public map layer that holds the routes, zone_field the route field and day_field the day field; /api/v1/utilities?lat=&lon= reads them at an address. zone_area describes a route in words where there is no map.", trash_pickup),
     ('trash-holidays', 'Trash pickup: holiday changes', "How each city's garbage and yard waste pickup changes on holidays, as the city or its hauler publishes it: the holiday, when it falls, and what happens to garbage and yard waste pickup.", trash_holidays),
-    ('restaurants', 'Restaurants and food service', "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.", restaurants),
+    ('restaurants', 'Restaurants and food service', "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first), the latest emergency closure's reopening date (last_closure_reopened, blank while it has no passing reopening visit), high-priority count and violation items, a plain-language summary of its record (summary, the same words its page and the apps show) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.", restaurants),
     ('restaurant-inspections', 'Restaurant inspections', "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.", restaurant_inspections),
+    ('restaurant-weeks', 'Restaurant inspections by week', "Food safety inspections in the county in 7-day weeks counted back from the newest inspection on file (weeks_ago 0 is the latest week), since 2016: inspections, places inspected, follow-ups set (a warning or a recommended fine), emergency closures, and first routine inspections and how many met standards. The last 52 rows are the last 12 months. From the Florida DBPR Division of Hotels and Restaurants.", restaurant_weeks),
+    ('restaurant-problems', 'Most common restaurant violations', "How often each food safety violation item was cited in the county in the last 52 weeks of inspections (period_start to period_end), counting first visits only, not follow-ups: inspections that cited it, all first visits, and the share. Fire safety items (fire_safety) are reported to fire officials. From the Florida DBPR Division of Hotels and Restaurants.", restaurant_problems),
     ('new-businesses', 'New businesses', "Every company, nonprofit and partnership filed with the Florida Division of Corporations (Sunbiz) since 2016 whose main address is in the county, newest first: name, type, filing date, whether it is still active, city and ZIP (street addresses are left out because many small companies list a home), its latest annual report, its profile id, any restaurant it holds a license for, and a link to its state record, which names its officers and registered agent. Out-of-state companies count from the day they registered to do business in Florida. Updated when the state publishes its quarterly corporate file.", new_businesses),
     ('weekly-roundup', 'This week in Bay County', "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.", weekly_roundup),
     ('military-installations', 'Military installations', "One row per military base in the county: branch, host unit, commander (with the change-of-command story that names them), mission, main tenant commands, size and history, its website and DVIDS page, and how many news stories are on file. Hand-checked from the units' own stories and public base histories; commanders change every two to three years.", military_installations),

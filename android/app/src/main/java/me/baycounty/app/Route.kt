@@ -47,6 +47,7 @@ sealed class Route {
     object Military : Route()
     object Restaurants : Route()
     data class Restaurant(val license: String) : Route()
+    object RestaurantsAbout : Route()
     object MyHome : Route()
     object AccountSettings : Route()
     data class GovBudget(val id: String) : Route()
