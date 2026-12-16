@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -22,7 +21,6 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -33,10 +31,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import me.baycounty.app.Route
@@ -44,22 +44,25 @@ import me.baycounty.app.ui.*
 import me.baycounty.kit.Format
 
 private enum class LifeMoment(val label: String) {
-    ALL("All chapters"), MOVED("Just moved"), STORM("Storm prep"), VOTING("Voting")
+    ALL("All topics"), MOVED("Just moved"), STORM("Storm prep"), VOTING("Voting")
 }
 
-private data class ChapterAction(val label: String, val route: Route)
+private data class TopicAction(val label: String, val route: Route)
 
-private data class Chapter(
+private data class EverydayTopic(
     val title: String,
     val subtitle: String,
-    val code: String,
+    val iconKind: CivicIconKind,
     val badge: String,
     val tone: Color,
-    val actions: List<ChapterAction>,
+    val actions: List<TopicAction>,
     val moments: Set<LifeMoment>,
 )
 
-/** Civic Ledger 4-Chapter Explore hub replacing long menu lists while preserving every record route. */
+/**
+ * Civic Ledger Calm Explore hub: 5 plain-English everyday topics with custom editorial icons,
+ * plus a dedicated Layer 3 Public Records Library card for journalists and researchers.
+ */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CivicExploreScreen() {
@@ -67,61 +70,62 @@ fun CivicExploreScreen() {
     val nav = LocalNav.current
     var moment by rememberSaveable { mutableStateOf(LifeMoment.ALL) }
 
-    val voteCount = store.catalog?.datasets?.firstOrNull { it.id == "votes" }?.rows
-    val restaurantCount = store.catalog?.datasets?.firstOrNull { it.id == "restaurants" }?.rows ?: 875
-    val roadCount = store.catalog?.datasets?.firstOrNull { it.id == "road-contracts" }?.rows ?: 17
-    val datasetCount = store.catalog?.datasets?.size ?: 100
+    val restaurantCount = store.catalog?.datasets?.firstOrNull { it.id == "restaurants" }?.rows ?: 1445
+    val datasetCount = store.catalog?.datasets?.size ?: 160
 
-    val chapters = listOf(
-        Chapter(
-            "Your Money & Taxes",
-            "Tax bills, city budgets, contracts & CRAs",
-            "$", "45 records", Brand.salmon,
+    val topics = listOf(
+        EverydayTopic(
+            "Home, Utilities & Trash",
+            "Pickup days, water/sewer rates & alerts",
+            CivicIconKind.HOME, "Everyday", Brand.good,
             listOf(
-                ChapterAction("Tax bill", Route.TaxBill()),
-                ChapterAction("Tax calculator", Route.TaxCalculator()),
-                ChapterAction("Budgets", Route.BudgetCompare()),
-                ChapterAction("Contracts", Route.Dataset("contracts")),
-                ChapterAction("All money →", Route.MoneyHub),
+                TopicAction("Trash and utilities", Route.Utilities(store.home)),
+                TopicAction("Storms and alerts", Route.Emergency),
+                TopicAction("Hurricane prep", Route.HurricanePrep),
+            ),
+            setOf(LifeMoment.ALL, LifeMoment.MOVED, LifeMoment.STORM),
+        ),
+        EverydayTopic(
+            "Property Taxes & Bills",
+            "Your bill slider, exemptions & Amendment 3",
+            CivicIconKind.TAX, "FY2027", Brand.salmon,
+            listOf(
+                TopicAction("Tax bill", Route.TaxBill()),
+                TopicAction("Tax calculator", Route.TaxCalculator()),
+                TopicAction("All money →", Route.MoneyHub),
             ),
             setOf(LifeMoment.ALL, LifeMoment.MOVED),
         ),
-        Chapter(
-            "Outdoors, Dining & Schools",
-            "Beach flags, restaurants, parks & school zones",
-            "OD", "$restaurantCount spots", Brand.good,
+        EverydayTopic(
+            "Beaches, Parks & Dining",
+            "Daily flags, parks & restaurant inspections",
+            CivicIconKind.BEACH, "${Format.number(restaurantCount.toDouble())} spots", Brand.blue,
             listOf(
-                ChapterAction("Restaurants", Route.Restaurants),
-                ChapterAction("Beaches", Route.Beaches),
-                ChapterAction("Parks and trails", Route.Parks),
-                ChapterAction("Schools", Route.Schools),
-                ChapterAction("Things to do", Route.Events),
+                TopicAction("Beaches", Route.Beaches),
+                TopicAction("Restaurants", Route.Restaurants),
+                TopicAction("Parks and trails", Route.Parks),
+                TopicAction("Things to do", Route.Events),
             ),
             setOf(LifeMoment.ALL, LifeMoment.MOVED),
         ),
-        Chapter(
-            "Storms, Roads & Safety",
-            "Evacuation zones, $roadCount FDOT jobs, utilities & police",
-            "EM", "Live status", Brand.amber,
+        EverydayTopic(
+            "Schools & Local Meetings",
+            "School zones, grades & agendas this week",
+            CivicIconKind.SCHOOLS, "Calendars", Brand.amber,
             listOf(
-                ChapterAction("Storms and alerts", Route.Emergency),
-                ChapterAction("Hurricane prep", Route.HurricanePrep),
-                ChapterAction("Trash and utilities", Route.Utilities(store.home)),
-                ChapterAction("Police, fire & Sheriff", Route.PublicSafety),
-                ChapterAction("Road projects", Route.Dataset("road-contracts")),
+                TopicAction("Schools", Route.Schools),
+                TopicAction("Meetings", Route.Meetings),
             ),
-            setOf(LifeMoment.ALL, LifeMoment.STORM, LifeMoment.MOVED),
+            setOf(LifeMoment.ALL, LifeMoment.MOVED, LifeMoment.VOTING),
         ),
-        Chapter(
-            "Who Decides & Elections",
-            "Officials, recorded votes, donors & 2026 ballots",
-            "GV", voteCount?.let { "${Format.number(it.toDouble())} votes" } ?: "11,812 votes", Brand.blue,
+        EverydayTopic(
+            "Your Town & Officials",
+            "All 9 local governments & who holds seats",
+            CivicIconKind.TOWN, "9 govs", Brand.navy,
             listOf(
-                ChapterAction("Officials", Route.People),
-                ChapterAction("Meetings", Route.Meetings),
-                ChapterAction("How they voted", Route.Dataset("votes")),
-                ChapterAction("2026 candidates", Route.Dataset("candidates-2026")),
-                ChapterAction("Every government →", Route.GovernmentsHub),
+                TopicAction("Every government →", Route.GovernmentsHub),
+                TopicAction("Officials", Route.People),
+                TopicAction("2026 candidates", Route.Dataset("candidates-2026")),
             ),
             setOf(LifeMoment.ALL, LifeMoment.VOTING),
         ),
@@ -130,27 +134,31 @@ fun CivicExploreScreen() {
     LazyColumn(
         Modifier.fillMaxSize().background(Brand.canvas).statusBarsPadding(),
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 108.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(15.dp),
     ) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Text("Explore Bay County", style = T.title2.copy(fontSize = 27.sp, lineHeight = 32.sp), color = Brand.text,
-                        modifier = Modifier.weight(1f).semantics { heading() })
-                    CivicPill("$datasetCount+ datasets", Brand.navy)
+                    Text(
+                        "Explore Bay County",
+                        style = T.title2.copy(fontSize = 27.sp, lineHeight = 32.sp),
+                        color = Brand.text,
+                        modifier = Modifier.weight(1f).semantics { heading() },
+                    )
+                    CivicPill("5 Everyday Topics", Brand.good)
                 }
-                Text("Everything Civic Ledger tracks, grouped into 4 plain chapters.", style = T.subhead, color = Brand.secondary)
+                Text("Plain-English guides first. Raw datasets stay in the library below.", style = T.subhead, color = Brand.secondary)
             }
         }
         item {
             val shape = RoundedCornerShape(12.dp)
             Row(
                 Modifier.fillMaxWidth().heightIn(min = 46.dp).clip(shape).background(Brand.surface, shape)
-                    .border(1.5.dp, Brand.navy.copy(alpha = 0.85f), shape)
+                    .border(1.5.dp, Brand.navy.copy(alpha = 0.8f), shape)
                     .clickable { nav.push(Route.Search) }.padding(horizontal = 14.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-                Icon(icon("magnifyingglass"), null, tint = Brand.text, modifier = Modifier.size(18.dp))
+                CivicIcon(CivicIconKind.SEARCH, size = 17.dp)
                 Text("Search taxes, restaurants, votes, roads…", style = T.subhead, color = Brand.secondary)
             }
         }
@@ -172,26 +180,21 @@ fun CivicExploreScreen() {
                 }
             }
         }
-        items(chapters.filter { moment == LifeMoment.ALL || it.moments.contains(moment) }, key = { it.title }) { ch ->
+        items(topics.filter { moment == LifeMoment.ALL || it.moments.contains(moment) }, key = { it.title }) { topic ->
             Column(
-                Modifier.fillMaxWidth().card(16.dp).padding(15.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                Modifier.fillMaxWidth().card(16.dp).padding(14.dp),
+                verticalArrangement = Arrangement.spacedBy(11.dp),
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Box(
-                        Modifier.size(38.dp).background(ch.tone.copy(alpha = 0.14f), RoundedCornerShape(10.dp)),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text(ch.code, style = T.monoData.copy(fontSize = 13.sp), color = ch.tone)
+                    CivicIconBadge(topic.iconKind, boxSize = 38.dp, iconSize = 20.dp)
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(topic.title, style = T.serifTitle, color = Brand.text)
+                        Text(topic.subtitle, style = T.caption, color = Brand.secondary)
                     }
-                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                        Text(ch.title, style = T.serifTitle, color = Brand.text)
-                        Text(ch.subtitle, style = T.caption, color = Brand.secondary)
-                    }
-                    CivicPill(ch.badge, ch.tone)
+                    CivicPill(topic.badge, topic.tone)
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    for (a in ch.actions) {
+                    for (a in topic.actions) {
                         val chipShape = CircleShape
                         Text(
                             a.label,
@@ -208,12 +211,115 @@ fun CivicExploreScreen() {
             }
         }
         item {
-            CardList {
-                RouteRow(Route.Explore, "Browse all $datasetCount+ raw datasets", "CSV downloads & developer reference", "square.grid.2x2")
-                RowDivider(50.dp)
-                RouteRow(Route.Glossary, "Plain-English civic glossary", "Millage, CRA, homestead & public finance terms", "character.book.closed")
-                RowDivider(50.dp)
-                RouteRow(Route.About, "About Civic Ledger", "Public sources, privacy & Flux Labs", "info.circle")
+            val vaultShape = RoundedCornerShape(16.dp)
+            Column(
+                Modifier
+                    .fillMaxWidth()
+                    .clip(vaultShape)
+                    .background(Brand.navyFill, vaultShape)
+                    .clickable { nav.push(Route.RecordsLibrary) }
+                    .testTag("recordsLibraryCard")
+                    .padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        "LAYER 3 · FOR POWER USERS",
+                        style = T.monoEyebrow.copy(fontSize = 10.sp),
+                        color = Color(0xFF38C6B4),
+                        modifier = Modifier.weight(1f),
+                    )
+                    Text(
+                        "$datasetCount Datasets",
+                        style = T.caption2.copy(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold),
+                        color = Color.White,
+                        modifier = Modifier.background(Color.White.opacityOrAlpha(0.14f), CircleShape).padding(horizontal = 9.dp, vertical = 4.dp),
+                    )
+                }
+                Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    CivicIcon(CivicIconKind.LIBRARY, size = 24.dp, monoWhite = true)
+                    Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                        Text("Public Records Library", style = T.serifTitle.copy(fontSize = 18.sp), color = Color.White)
+                        Text(
+                            "Audits, CRA spending, Money Map, donor links, Accountability & raw CSVs →",
+                            style = T.caption,
+                            color = Color.White.copy(alpha = 0.8f),
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun Color.opacityOrAlpha(a: Float): Color = copy(alpha = a)
+
+private data class LibraryToolTile(
+    val title: String,
+    val detail: String,
+    val iconKind: CivicIconKind,
+    val route: Route,
+)
+
+/** Layer 3 Public Records Library: all investigative tools, accountability & 160 raw datasets separated from daily views. */
+@Composable
+fun PublicRecordsLibraryScreen() {
+    val store = LocalStore.current
+    val nav = LocalNav.current
+    val count = store.catalog?.datasets?.size ?: 160
+    val tools = listOf(
+        LibraryToolTile("Money Map", "Contracts & grants", CivicIconKind.TAX, Route.MoneyMap),
+        LibraryToolTile("Donor Links", "Campaign overlaps", CivicIconKind.TOWN, Route.DonorContracts),
+        LibraryToolTile("CRA Increment", "Tax diversions", CivicIconKind.ALERTS, Route.CRAIncrement),
+        LibraryToolTile("Audit Findings", "Repeat citations", CivicIconKind.LIBRARY, Route.Dataset("audit-findings")),
+        LibraryToolTile("Budget Diff", "Multi-year diffs", CivicIconKind.MEETINGS, Route.BudgetCompare()),
+        LibraryToolTile("Accountability", "Promises & status", CivicIconKind.SCHOOLS, Route.Accountability),
+    )
+
+    Screen("Public Records Library", spacing = 18) {
+        item {
+            val shape = RoundedCornerShape(16.dp)
+            Column(
+                Modifier.fillMaxWidth().clip(shape).background(Brand.navyFill, shape).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                Text("ZERO DATA REMOVED · CLEANLY SEPARATED", style = T.monoEyebrow.copy(fontSize = 10.sp), color = Color(0xFF38C6B4))
+                Text("Every dataset, audit & investigative tool", style = T.serifTitle.copy(fontSize = 20.sp), color = Color.White)
+                Text("Journalists, commissioners and researchers get full depth here without cluttering the daily home screen.", style = T.caption, color = Color.White.copy(alpha = 0.82f))
+            }
+        }
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                EyebrowHeader("Investigative tools")
+                Grid2(tools) { t, m ->
+                    Row(
+                        m.card(13.dp).clickable { nav.push(t.route) }.padding(12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        CivicIcon(t.iconKind, size = 19.dp)
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(t.title, style = T.subheadBold, color = Brand.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(t.detail, style = T.caption2, color = Brand.secondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        }
+                    }
+                }
+            }
+        }
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                EyebrowHeader("All archives & civic action")
+                CardList {
+                    RouteRow(Route.Explore, "All $count raw datasets", "Filter, search & download CSV/JSON", "square.grid.2x2")
+                    RowDivider(50.dp)
+                    RouteRow(Route.Vendors, "Companies & vendors", "Top paid contractors countywide", "building")
+                    RowDivider(50.dp)
+                    RouteRow(Route.Dataset("votes"), "How they voted", "Every recorded roll call", "checkmark.rectangle")
+                    RowDivider(50.dp)
+                    RouteRow(Route.Glossary, "Plain-English civic glossary", "Millage, CRA, homestead & finance terms", "character.book.closed")
+                    RowDivider(50.dp)
+                    RouteRow(Route.About, "About Civic Ledger", "Public sources, privacy & Flux Labs", "info.circle")
+                }
             }
         }
     }

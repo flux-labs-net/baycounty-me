@@ -436,6 +436,95 @@ def _week():
   </section>'''
 
 
+def _calm_front(area, val, b, restaurant_count):
+    """Layer 1 + Layer 2 Calm Front Door on `/` (shown when html[data-view='simple'])."""
+    from civic_icons import civic_svg
+    from page_datasets import beach_conditions, emergency_notices
+    from place import NAME, STATE
+    fc = sorted((r for r in beach_conditions() if r['kind'] == 'forecast'), key=lambda r: r['sort_order'])
+    now = fc[0] if fc else {}
+    flag = now.get('flag_color') or 'Green'
+    water = (now.get('water_temperature') or '66 degrees').replace(' degrees', '°F')
+    risk = now.get('rip_current_risk') or 'Low'
+    act = [n for n in emergency_notices() if n.get('status') == 'active' and not n.get('same_as')]
+    alert_text = f'{len(act)} active notice{"s" if len(act) != 1 else ""}' if act else 'zero active alerts'
+    today_href = '/emergency' if act else '/beaches'
+    est = _money(area['t'] * val / 1000)
+
+    return f'''<div class="h-calm-front">
+  <section class="h-cl-hero" aria-labelledby="hCalmTitle">
+    <p class="h-cl-eyebrow">{html.escape(NAME.upper())}, {html.escape(STATE.upper())} · PUBLIC RECORDS IN PLAIN ENGLISH</p>
+    <h1 id="hCalmTitle">Plain answers about your street, <em class="hl">your taxes, and your town.</em></h1>
+    <p class="h-cl-sub">Start with your address or ask a question. We keep all 160 raw datasets out of your way until you want them.</p>
+    <form class="h-cl-search" id="hCalmForm" action="/my-address/" method="get" role="search">
+      <label class="sr" for="hqCalm">Enter your address or ask a question</label>
+      <span class="h-cl-sico">{civic_svg('search', 18)}</span>
+      <input id="hqCalm" name="q" type="search" placeholder='Enter your {html.escape(NAME)} address, or ask "Why did my tax bill change?"' autocomplete="street-address">
+      <button type="submit">Look up →</button>
+    </form>
+    <div class="h-cl-qpills">
+      <a class="h-cl-qpill" href="/beaches">{civic_svg('beach', 16)}<span>Beach flag today</span></a>
+      <a class="h-cl-qpill" href="/utilities">{civic_svg('home', 16)}<span>Trash pickup day</span></a>
+      <a class="h-cl-qpill" href="/restaurants">{civic_svg('dining', 16)}<span>Restaurant check</span></a>
+      <a class="h-cl-qpill" href="/meetings">{civic_svg('events', 16)}<span>Meetings this week</span></a>
+    </div>
+  </section>
+
+  <section class="h-cl-grid" aria-label="Everyday guides">
+    <a class="h-cl-card is-lead" href="{today_href}">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-teal">1 · RIGHT NOW</span>
+        <span class="h-cl-cbadge">{civic_svg('beach', 20)}</span>
+      </div>
+      <h2>Today in {html.escape(NAME)}</h2>
+      <p>{html.escape(flag)} beach flag ({html.escape(water)} water, {html.escape(risk.lower())} rip risk), {html.escape(alert_text)}, and upcoming local meetings.</p>
+    </a>
+
+    <a class="h-cl-card" href="/public-money/tax-dollars">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-accent">2 · TAXES &amp; BILLS</span>
+        <span class="h-cl-cbadge">{civic_svg('tax', 20)}</span>
+      </div>
+      <h2>Your Property Tax ({est} / yr)</h2>
+      <p>Interactive home-value slider for a {_money(val)} home in {html.escape(area['n'])}, cents-per-dollar breakdown &amp; rate history.</p>
+    </a>
+
+    <a class="h-cl-card" href="/restaurants">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-amber">3 · OUT &amp; ABOUT</span>
+        <span class="h-cl-cbadge">{civic_svg('dining', 20)}</span>
+      </div>
+      <h2>Restaurants, Beaches &amp; Parks</h2>
+      <p>Check {restaurant_count:,} state kitchen inspections before going out, plus beach access points, water quality and weekend events.</p>
+    </a>
+
+    <a class="h-cl-card" href="/governments">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-blue">4 · YOUR TOWN</span>
+        <span class="h-cl-cbadge">{civic_svg('town', 20)}</span>
+      </div>
+      <h2>Schools, Utilities &amp; Officials</h2>
+      <p>Zoned public schools, utility &amp; trash providers, who sits on your commission, and how to watch the next meeting.</p>
+    </a>
+  </section>
+
+  <section class="h-cl-vault" aria-label="Public Records Research Library">
+    <div class="h-cl-vleft">
+      <span class="h-cl-vico">{civic_svg('library', 24, cls='on-ink')}</span>
+      <div>
+        <p class="h-cl-vkick">LAYER 3 · JOURNALISTS, RESEARCHERS &amp; POWER USERS</p>
+        <h2>Need raw public records? Open the Research Library.</h2>
+        <p class="h-cl-vsub">All datasets, audit findings, CRA tax increment, Money Map, donor overlaps and bulk CSV downloads.</p>
+      </div>
+    </div>
+    <div class="h-cl-vacts">
+      <a class="h-cl-vcta" href="/open-data">Browse datasets →</a>
+      <button type="button" class="h-cl-vswitch" data-set-view="full">Full Atlas view</button>
+    </div>
+  </section>
+</div>'''
+
+
 def home_page():
     s = stats()
     from place import NAME, STATE, SCOPE_PATH, governments, city_scope_path
@@ -447,6 +536,11 @@ def home_page():
     gov_slugs = {g['short']: g['slug'] for g in cities}
     area = next(a for a in b['areas'] if a['id'] == b['area'])
     val = b['value']
+    try:
+        restaurant_count = len(_j('restaurants.json').get('restaurants') or []) or 1445
+    except Exception:
+        restaurant_count = 1445
+    calm_html = _calm_front(area, val, b, restaurant_count)
     today, amap = _today()
     map_svg = _county_map_svg(area['id'], gov_slugs)
     data = json.dumps({
@@ -487,6 +581,8 @@ def home_page():
     sel_route = city_scope_path(sel_slug) if sel_slug else SCOPE_PATH
 
     return f'''<div class="page home h-home h-atlas">
+{calm_html}
+<div class="h-full-atlas">
   {_election_banner()}
   <section class="h-at-hero" aria-labelledby="h1">
     <div class="h-at-hleft">
@@ -582,6 +678,7 @@ def home_page():
       {_week()}
     </div>
   </section>
+</div>
 </div>
 <script type="application/json" id="homeData">{data}</script>
 <script src="/assets/home.js" defer></script>'''

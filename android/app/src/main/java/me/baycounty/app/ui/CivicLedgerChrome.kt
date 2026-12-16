@@ -91,6 +91,8 @@ fun CivicMasthead(
     placeLabel: String,
     hasAlerts: Boolean,
     signedIn: Boolean,
+    simpleMode: Boolean? = null,
+    onToggleMode: (() -> Unit)? = null,
     onBrandTap: () -> Unit,
     onPlaceTap: () -> Unit,
     onAlertsTap: () -> Unit,
@@ -126,7 +128,7 @@ fun CivicMasthead(
                     .clickable(onClick = onAlertsTap).semantics { contentDescription = "Emergencies and alerts" },
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(icon("bell"), null, tint = Brand.text, modifier = Modifier.size(18.dp))
+                CivicIcon(CivicIconKind.ALERTS, size = 17.dp)
                 if (hasAlerts) Box(Modifier.align(Alignment.TopEnd).padding(6.dp).size(8.dp).background(Brand.salmon, CircleShape))
             }
             Box(
@@ -140,6 +142,46 @@ fun CivicMasthead(
             }
         }
         Box(Modifier.fillMaxWidth().height(1.5.dp).background(Brand.navy.copy(alpha = 0.85f)))
+        if (simpleMode != null && onToggleMode != null) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    if (simpleMode) "CALM VIEW · 4 EVERYDAY ANSWERS" else "FULL VIEW · ALL CARDS & EVENTS",
+                    style = T.caption2.copy(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp),
+                    color = Brand.secondary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
+                )
+                Row(
+                    Modifier
+                        .clip(CircleShape)
+                        .background(Brand.sunken, CircleShape)
+                        .border(1.dp, Brand.hairline, CircleShape)
+                        .clickable(role = Role.Button, onClick = onToggleMode)
+                        .testTag("viewModeToggle")
+                        .padding(2.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    Text(
+                        "Simple",
+                        style = T.caption2.copy(fontWeight = FontWeight.Bold, fontSize = 10.5.sp),
+                        color = if (simpleMode) Color.White else Brand.secondary,
+                        modifier = Modifier
+                            .background(if (simpleMode) Brand.good else Color.Transparent, CircleShape)
+                            .padding(horizontal = 8.dp, vertical = 4.dp),
+                    )
+                    Text(
+                        "Full",
+                        style = T.caption2.copy(fontWeight = FontWeight.Bold, fontSize = 10.5.sp),
+                        color = if (!simpleMode) Color.White else Brand.secondary,
+                        modifier = Modifier
+                            .background(if (!simpleMode) Brand.navyFill else Color.Transparent, CircleShape)
+                            .padding(horizontal = 8.dp, vertical = 4.dp),
+                    )
+                }
+            }
+        }
     }
 }
 
@@ -161,7 +203,7 @@ fun CivicFloatingDock(selected: Tab, onSelect: (Tab) -> Unit, modifier: Modifier
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        DockTabItem(Tab.HOME, "My Street", "house.fill", selected == Tab.HOME, Modifier.weight(1f).testTag("dock-home")) { onSelect(Tab.HOME) }
+        DockTabItem(Tab.HOME, "My Street", CivicIconKind.HOME, selected == Tab.HOME, Modifier.weight(1f).testTag("dock-home")) { onSelect(Tab.HOME) }
         val askSelected = selected == Tab.SEARCH
         Row(
             Modifier
@@ -172,19 +214,19 @@ fun CivicFloatingDock(selected: Tab, onSelect: (Tab) -> Unit, modifier: Modifier
                 .clickable(role = Role.Tab) { onSelect(Tab.SEARCH) }
                 .testTag("dock-ask")
                 .semantics { this.selected = askSelected }
-                .padding(horizontal = 20.dp),
+                .padding(horizontal = 18.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
-            Icon(icon("bubble.left.and.text.bubble.right"), null, tint = Color.White, modifier = Modifier.size(16.dp))
+            CivicIcon(CivicIconKind.ASK, size = 16.dp, monoWhite = true)
             Text("Ask", style = T.subheadBold, color = Color.White, maxLines = 1)
         }
-        DockTabItem(Tab.LIVING, "Explore", "square.grid.2x2", selected == Tab.LIVING, Modifier.weight(1f).testTag("dock-explore")) { onSelect(Tab.LIVING) }
+        DockTabItem(Tab.LIVING, "Explore", CivicIconKind.EXPLORE, selected == Tab.LIVING, Modifier.weight(1f).testTag("dock-explore")) { onSelect(Tab.LIVING) }
     }
 }
 
 @Composable
-private fun DockTabItem(tab: Tab, label: String, symbol: String, active: Boolean, modifier: Modifier, onClick: () -> Unit) {
+private fun DockTabItem(tab: Tab, label: String, iconKind: CivicIconKind, active: Boolean, modifier: Modifier, onClick: () -> Unit) {
     Row(
         modifier
             .heightIn(min = 44.dp)
@@ -196,8 +238,8 @@ private fun DockTabItem(tab: Tab, label: String, symbol: String, active: Boolean
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
     ) {
-        Icon(icon(symbol), null, tint = if (active) Color.White else Color.White.copy(alpha = 0.72f), modifier = Modifier.size(16.dp))
-        Text(label, style = T.subheadBold.copy(fontSize = 13.5.sp), color = if (active) Color.White else Color.White.copy(alpha = 0.72f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+        CivicIcon(iconKind, size = 16.dp, monoWhite = true)
+        Text(label, style = T.subheadBold.copy(fontSize = 13.5.sp), color = if (active) Color.White else Color.White.copy(alpha = 0.75f), maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 

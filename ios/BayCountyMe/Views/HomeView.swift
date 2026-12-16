@@ -13,6 +13,7 @@ struct HomeView: View {
     /// Live notices from /api/v1/emergency (the archive dataset is a day old); nil until loaded or when offline.
     @State private var liveNotices: [Row]?
     @AppStorage("taxDistrict") private var savedDistrict = ""
+    @AppStorage("civicSimpleMode") private var simpleMode = true
 
     private var today: String { Events.todayKey() }
     private var tenure: HomeTiles.Tenure { store.tenure ?? .unset }
@@ -23,8 +24,8 @@ struct HomeView: View {
     }
 
     private var placeLabel: String {
-        if let t = activeTown, !t.isEmpty { return "\(t), FL" }
-        return "Bay County, FL"
+        if let t = activeTown, !t.isEmpty { return t }
+        return "Bay County"
     }
 
     var body: some View {
@@ -35,19 +36,28 @@ struct HomeView: View {
                         placeLabel: placeLabel,
                         hasAlerts: !activeNotices.isEmpty,
                         signedIn: AccountManager.shared.signedIn,
+                        simpleMode: simpleMode,
+                        onToggleMode: { withAnimation(.snappy(duration: 0.18)) { simpleMode.toggle() } },
                         onBrandTap: { path.append(.about) },
                         onPlaceTap: { showPlaceSwitcher = true },
                         onAccountTap: { path.append(.myHome) },
                         onAlertsTap: { path.append(.emergency) }
                     )
 
-                    statusStrip
                     alertStrip
-                    leadCard
-                    tenureLeadCard
-                    conciergeRows
-                    addressCard
-                    weekendSection
+                    if simpleMode {
+                        calmTodayCard
+                        tenureLeadCard
+                        goingOutGrid
+                        calmAskCard
+                    } else {
+                        statusStrip
+                        leadCard
+                        tenureLeadCard
+                        conciergeRows
+                        addressCard
+                        weekendSection
+                    }
 
                     VStack(spacing: 6) {
                         FreshnessNote()
@@ -283,6 +293,161 @@ struct HomeView: View {
         .card(16)
     }
 
+    // MARK: - Calm Mode Cards (Simple View)
+
+    private var calmTodayCard: some View {
+        let now = beachNow
+        let flag = now?.string("flag_color") ?? "Green"
+        let risk = now?.string("rip_current_risk") ?? "Low"
+        let water = (now?.string("water_temperature") ?? "66 degrees").replacingOccurrences(of: " degrees", with: "°F")
+        let kicker = store.home.map { "1 · TODAY NEAR \($0.display.uppercased())" } ?? "1 · TODAY IN BAY COUNTY"
+        let headline: String = {
+            if let a = activeNotices.first {
+                let raw = a.string("title") ?? "Active notice in Bay County."
+                return raw.count > 68 ? "\(activeNotices.count) active notice\(activeNotices.count == 1 ? "" : "s") in Bay County." : raw
+            }
+            if flag == "Double red" || flag == "Red" { return "\(flag) beach flag today." }
+            return "Quiet weather & clear water today."
+        }()
+        let summary = "\(flag) beach flag · \(risk) rip current risk · \(activeNotices.isEmpty ? "Zero active alerts" : "\(activeNotices.count) active alerts")" +
+            (utilities != nil ? " · Next trash \(trashDayText)." : ".")
+
+        return NavigationLink(value: activeNotices.isEmpty ? Route.beaches : Route.emergency) {
+            VStack(alignment: .leading, spacing: 10) {
+                HStack {
+                    Text(kicker)
+                        .font(.system(size: 10.5, weight: .semibold, design: .monospaced))
+                        .tracking(0.8)
+                        .foregroundStyle(Brand.good)
+                        .lineLimit(1)
+                    Spacer(minLength: 8)
+                    CivicIcon(kind: .beach, size: 18)
+                }
+                Text(headline)
+                    .font(.system(size: 21, weight: .bold, design: .serif))
+                    .foregroundStyle(.primary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(summary)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                HStack(spacing: 8) {
+                    CivicPill(text: "\(flag) Flag · \(water)", tone: Brand.good)
+                    CivicPill(text: activeNotices.isEmpty ? "0 Alerts" : "\(activeNotices.count) Alerts",
+                              tone: activeNotices.isEmpty ? .secondary : Brand.salmon)
+                }
+            }
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Brand.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .strokeBorder(Brand.navy.opacity(0.72), lineWidth: 1.5)
+            }
+        }
+        .buttonStyle(PressScale())
+    }
+
+    private var goingOutGrid: some View {
+        let restaurantCount = store.catalog?.datasets.first(where: { $0.id == "restaurants" })?.rows ?? 1445
+        let eventRows = store.rows[Events.dataset] ?? []
+        let pickCount = weekendPicks(eventRows, town: AccountManager.shared.me?.home?.town).rows.count
+        return HStack(spacing: 10) {
+            NavigationLink(value: Route.restaurants) {
+                VStack(alignment: .leading, spacing: 8) {
+                    CivicIconBadge(kind: .dining, boxSize: 36, iconSize: 20)
+                    Text("Restaurants")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(.primary)
+                    Text("\(Format.number(Double(restaurantCount))) kitchens & scores")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.leading)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity, minHeight: 118, alignment: .topLeading)
+                .card(15)
+            }
+            .buttonStyle(PressScale())
+
+            NavigationLink(value: Route.events) {
+                VStack(alignment: .leading, spacing: 8) {
+                    CivicIconBadge(kind: .events, boxSize: 36, iconSize: 20)
+                    Text("This Weekend")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(.primary)
+                    Text(pickCount > 0 ? "\(pickCount) local events & markets" : "Local festivals & calendars")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.leading)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity, minHeight: 118, alignment: .topLeading)
+                .card(15)
+            }
+            .buttonStyle(PressScale())
+        }
+    }
+
+    private var calmAskCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("4 · NEED SOMETHING ELSE?")
+                .font(.system(size: 10.5, weight: .semibold, design: .monospaced))
+                .tracking(0.8)
+                .foregroundStyle(Brand.salmon)
+
+            Button { store.tab = .search } label: {
+                HStack(spacing: 10) {
+                    CivicIcon(kind: .search, size: 16)
+                    Text("Ask anything about Bay County...")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    Spacer()
+                }
+                .padding(.horizontal, 13)
+                .frame(minHeight: 44)
+                .background(Brand.canvas, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 12, style: .continuous)
+                        .strokeBorder(Brand.navy.opacity(0.75), lineWidth: 1.5)
+                }
+            }
+            .buttonStyle(.plain)
+
+            HStack(spacing: 8) {
+                NavigationLink(value: Route.beaches) {
+                    HStack(spacing: 6) {
+                        CivicIcon(kind: .beach, size: 14)
+                        Text("Beach safety")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.primary)
+                    }
+                    .padding(.horizontal, 11).padding(.vertical, 7)
+                    .background(Brand.sunken, in: Capsule())
+                }
+                .buttonStyle(.plain)
+
+                NavigationLink(value: Route.meetings) {
+                    HStack(spacing: 6) {
+                        CivicIcon(kind: .meetings, size: 14)
+                        Text("Next meeting")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.primary)
+                    }
+                    .padding(.horizontal, 11).padding(.vertical, 7)
+                    .background(Brand.sunken, in: Capsule())
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(15)
+        .card(16)
+    }
+
     // MARK: - Tenure-aware Property Tax Slice or Utilities Lead Card
 
     private var district: TaxModel.District? {
@@ -302,6 +467,7 @@ struct HomeView: View {
                             .foregroundStyle(Brand.good)
                         Spacer()
                         CivicPill(text: trashDayText, tone: Brand.good)
+                        CivicIcon(kind: .home, size: 18)
                     }
                     Text(utilities?.areaName ?? "Your water, power & pickup schedule")
                         .font(.system(size: 22, weight: .bold, design: .serif))
@@ -328,6 +494,7 @@ struct HomeView: View {
                             .foregroundStyle(Brand.salmon)
                         Spacer()
                         CivicPill(text: "\(Format.number(d.total[L])) mills", tone: .secondary)
+                        CivicIcon(kind: .tax, size: 18)
                     }
                     HStack(alignment: .firstTextBaseline) {
                         Text(Format.money(est.total))
@@ -533,7 +700,7 @@ struct HomeView: View {
             "budget": .budgetCompare(govID: "lh"), "craincrement": .craIncrement, "chambers": .chambers, "events": .events, "beaches": .beaches, "parks": .parks, "schools": .schools, "emergency": .emergency, "hurricaneprep": .hurricanePrep, "volunteer": .volunteer, "military": .military, "myhome": .myHome, "myhome:settings": .myHome, "pastelections": .dataset("campaign-history"),
             "roads": .dataset("road-contracts"), "development": .dataset("development-projects"),
             "restaurants": .restaurants, "restaurant": .restaurant("1305433"), "restaurantsabout": .restaurantsAbout, "newbusinesses": .dataset("new-businesses"),
-            "publicsafety": .publicSafety, "overlaps": .overlaps, "taxbill": .taxBill(),
+            "publicsafety": .publicSafety, "overlaps": .overlaps, "taxbill": .taxBill(), "recordslibrary": .recordsLibrary,
         ]
         if arg == "setup" { showSetup = true; return }
         if let r = simple[arg] { path = [r]; return }

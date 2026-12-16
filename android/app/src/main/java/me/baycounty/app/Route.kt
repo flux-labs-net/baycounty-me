@@ -57,6 +57,7 @@ sealed class Route {
     data class TaxBill(val districtID: String? = null) : Route()
     object MoneyHub : Route()
     object GovernmentsHub : Route()
+    object RecordsLibrary : Route()
 }
 
 /** Home, Around me (the site's Living here), Money, Government and Ask (search and the question box). */

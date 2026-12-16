@@ -186,3 +186,17 @@ window.BCTrashCard = (lookup, now = new Date()) => {
   }).catch(() => {});
   read(); timer = setInterval(read, 30000);
 })();
+
+// Calm Front Door (#hCalmForm): route natural-language questions to /ask and addresses to /my-address/.
+(() => {
+  const form = document.getElementById('hCalmForm');
+  const input = document.getElementById('hqCalm');
+  if (!form || !input) return;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const q = (input.value || '').trim();
+    if (!q) { input.focus(); return; }
+    const isQuestion = /^(why|what|when|where|who|how|is|are|can|do|does|did|should|will)\b|\?$/i.test(q);
+    location.href = (isQuestion ? '/ask?q=' : '/my-address/?q=') + encodeURIComponent(q);
+  });
+})();
