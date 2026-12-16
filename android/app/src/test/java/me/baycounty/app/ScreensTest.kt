@@ -136,7 +136,7 @@ suspend fun preload(store: AppStore, route: Route?) {
                 store.load(ids.toList())
             }
         }
-        null -> store.load("community-events")  // home: today's events
+        null -> store.load(listOf("community-events", "beach-conditions"))  // home & ask concierge: today's events + beaches
         else -> {}
     }
 }
