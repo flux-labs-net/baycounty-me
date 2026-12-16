@@ -117,7 +117,7 @@ struct SearchView: View {
                 }
             }
             .padding(.horizontal, 16)
-            .padding(.bottom, 24)
+            .padding(.bottom, 108)
         }
         .background(Brand.canvas)
         .navigationTitle("Ask or search")
