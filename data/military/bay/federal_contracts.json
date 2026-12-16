@@ -1,5 +1,5 @@
 {
-"as_of":"2026-12-08",
+"as_of":"2026-12-16",
 "county":"Bay County",
 "first_date":"2016-01-01",
 "source_url":"https://www.usaspending.gov/search",
@@ -27310,10 +27310,10 @@
 "recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
 "uei":"CPXAXLLYQYT3",
 "recipient_city":"Panama City",
-"award_amount":221725.24,
+"award_amount":438090.06,
 "description":"THE CONTRACTOR SHALL DELIVER A FULLY HOSTED CONFIGURATION MANAGEMENT PROFESSIONAL PRODUCT LIFECYCLE MANAGEMENT TOOL SOFTWARE (CMPRO) SOLUTION TO THE USCG.",
 "start_date":"2025-12-31",
-"end_date":"2027-07-19",
+"end_date":"2027-12-31",
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "award_type":"DELIVERY ORDER",
@@ -35480,8 +35480,8 @@
 "uei":"G8PZRA2W7U18",
 "recipient_city":"Panama City",
 "award_amount":13546.25,
-"description":"CDC PLAYGROUND CLEANUP ACCORDING TO THE REQUIREMENTS LISTED IN THE SOW DATED 20 MARCH 2026, AND THE QUOTE DATED 06 APRIL 2026  PRICES TO INCLUDE SHIPPING",
-"start_date":"2026-04-27",
+"description":"CDC PLAYGROUND CLEANUP ACCORDING TO THE REQUIREMENTS LISTED IN THE SOW DATED 20 MARCH 2026, AND THE QUOTE DATED 06 APRIL 2026 PRICES TO INCLUDE SHIPPING",
+"start_date":"2026-04-30",
 "end_date":"2026-05-14",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
@@ -262603,17 +262603,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_FA282326P0024_9700_-NONE-_-NONE-",
-"award_id":"FA282326P0024",
-"recipient":"LANDCURE LLC",
-"uei":"G8PZRA2W7U18",
-"date":"2026-04-24",
-"amount":13546.25,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Air Force",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_N6247826F0069_9700_N6247822D2402_9700",
 "award_id":"N6247826F0069",
 "recipient":"AKTARIUS LLC",
@@ -262820,6 +262809,17 @@
 "amount":8645.4,
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA282326P0024_9700_-NONE-_-NONE-",
+"award_id":"FA282326P0024",
+"recipient":"LANDCURE LLC",
+"uei":"G8PZRA2W7U18",
+"date":"2026-04-30",
+"amount":13546.25,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
 "mod":"0"
 },
 {
@@ -266211,17 +266211,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_FA282326P0075_9700_-NONE-_-NONE-",
-"award_id":"FA282326P0075",
-"recipient":"NANNY CAN LLC",
-"uei":"T4TNWX12G5P7",
-"date":"2026-08-17",
-"amount":10600.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Air Force",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_N6133126P0193_9700_-NONE-_-NONE-",
 "award_id":"N6133126P0193",
 "recipient":"FEDFORTRESS LLC",
@@ -266319,6 +266308,17 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"P00003"
+},
+{
+"award_key":"CONT_AWD_FA282326P0075_9700_-NONE-_-NONE-",
+"award_id":"FA282326P0075",
+"recipient":"NANNY CAN LLC",
+"uei":"T4TNWX12G5P7",
+"date":"2026-08-20",
+"amount":10600.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
 },
 {
 "award_key":"CONT_AWD_SPE4A726P3902_9700_-NONE-_-NONE-",
@@ -266913,6 +266913,17 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_70Z08426FDL930005_7008_47QTCA25D007C_4732",
+"award_id":"70Z08426FDL930005",
+"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
+"uei":"CPXAXLLYQYT3",
+"date":"2026-12-07",
+"amount":216364.82,
+"agency":"Department of Homeland Security",
+"sub_agency":"U.S. Coast Guard",
+"mod":"P00006"
 }
 ]
 }

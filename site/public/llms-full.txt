@@ -2795,7 +2795,7 @@ CSV: https://baycounty.me/downloads/crime-counts.csv · JSON: https://baycounty.
 
 ### Crimes reported by police agency, by month (crime-monthly)
 Offenses each police agency in the county reported to the FBI each month since January 2025, when Florida agencies moved to monthly incident reports (NIBRS), from the FBI Crime Data Explorer: violent and property crime totals (total_row true) and the eight main offenses, with offenses cleared. This is where this year's numbers come from before the year is over: the page compares this year so far with the same months last year, leaving out the current month and the two before it, which agencies are still adding to. A month that is missing has not been sent yet. Counts only; no person is named.
-Rows: 1,110. Columns: place_id, agency_id, agency, fbi_ori, gov_id, year, month, period, offense_code, offense, offense_group, total_row, count, cleared, source_url
+Rows: 1,140. Columns: place_id, agency_id, agency, fbi_ori, gov_id, year, month, period, offense_code, offense, offense_group, total_row, count, cleared, source_url
 CSV: https://baycounty.me/downloads/crime-monthly.csv · JSON: https://baycounty.me/downloads/crime-monthly.json
 
 ### Police staffing (police-staffing)
