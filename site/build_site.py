@@ -261,12 +261,14 @@ def nav_html(active):
     # The Spanish pages keep a way back to English; the English pages have no language link for now (Jeremy, 2026-10-24).
     cur = ' aria-current="page"' if active == '/ask' else ''
     ask = '' if es else f'<a class="ask-btn" href="/ask"{cur}>{ASK_ICON}<span>Ask</span></a>'
+    view_btn = '' if es else '<button type="button" class="view-btn" id="viewModeBtn" aria-label="Switch between Simple and Full data view" aria-pressed="false"><span class="vb-s">Simple</span><span class="vb-f">Full</span></button>'
     lang = '<a class="lang-link" href="__LANGHREF__" lang="__LANGCODE__" hreflang="__LANGCODE__">__LANGLABEL__</a>' if es else ''
     return f'''{scope_bar_html(active)}
 <header class="site-head"><div class="site-head-in">
   <a class="wordmark" href="{'/es' if es else '/'}" aria-label="{SITE} {'inicio' if es else 'home'}"><span>{wordmark_html()}</span></a>
   <nav aria-label="Main"><ul id="site-menu" class="menu">{"".join(items)}{'' if es else MENU_ACCT}</ul></nav>
   {lang}
+  {view_btn}
   {ask}
   <a class="search-btn" href="/search" aria-label="Search" aria-keyshortcuts="/ Control+K">{SEARCH_ICON}</a>
   {'' if es else ACCOUNT_BTN}
@@ -351,7 +353,19 @@ MENU_JS = '''(() => {
     if (run) run(h);
     return h;
   };
-  const root = document.documentElement, tb = document.getElementById('themeBtn');
+  const root = document.documentElement, tb = document.getElementById('themeBtn'), vb = document.getElementById('viewModeBtn');
+  const setView = v => {
+    const mode = v === 'full' ? 'full' : 'simple';
+    root.setAttribute('data-view', mode);
+    try { localStorage.setItem('bcmView', mode); } catch (e) {}
+    if (vb) { vb.dataset.mode = mode; vb.setAttribute('aria-pressed', mode === 'full' ? 'true' : 'false'); }
+  };
+  setView(root.getAttribute('data-view') || 'simple');
+  if (vb) vb.addEventListener('click', () => setView(root.getAttribute('data-view') === 'full' ? 'simple' : 'full'));
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-set-view]');
+    if (t) { setView(t.getAttribute('data-set-view')); window.scrollTo({top: 0, behavior: 'smooth'}); }
+  });
   const I = window.BCM_I18N || {}, NAMES = I.theme || {system: 'System', light: 'Light', dark: 'Dark'}, NEXT = {system: 'light', light: 'dark', dark: 'system'};
   const current = () => root.getAttribute('data-theme') || 'system';
   const show = m => { tb.dataset.mode = m; tb.querySelector('.theme-lbl').textContent = NAMES[m]; tb.setAttribute('aria-label', (I.themeLabel || 'Theme: ') + (m === 'system' ? I.themeSystem || 'match system' : NAMES[m].toLowerCase()) + (I.themeClick || '. Click to change.')); };
@@ -554,7 +568,7 @@ def _layout(title, desc, path, body, extra_head=''):
 <meta name="twitter:image:alt" content="{t}: {SITE}, public records for {PLACE_LABEL}">
 {ld}<meta name="theme-color" content="#112236" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B1118" media="(prefers-color-scheme: dark)">
-<script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
+<script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var v=localStorage.getItem('bcmView');document.documentElement.setAttribute('data-view',v==='full'?'full':'simple')}}catch(e){{document.documentElement.setAttribute('data-view','simple')}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
