@@ -40,19 +40,19 @@ data class BrandColors(
 private fun rgb(r: Double, g: Double, b: Double) = Color(r.toFloat(), g.toFloat(), b.toFloat())
 
 val LightBrand = BrandColors(
-    navy = rgb(.118, .227, .463), navyFill = rgb(.118, .227, .463), blue = rgb(.247, .435, .690),
-    salmon = rgb(.898, .337, .290), salmonFill = rgb(.761, .267, .227), amber = rgb(.659, .416, 0.0),
-    good = rgb(.122, .478, .302), canvas = rgb(.965, .973, .984), surface = Color.White,
-    sunken = rgb(.933, .949, .969), hairline = rgb(.890, .918, .953),
-    text = Color(0xFF111827), secondary = Color(0xFF5B6475), tertiary = Color(0xFFA0A7B4), dark = false,
+    navy = Color(0xFF112236), navyFill = Color(0xFF112236), blue = Color(0xFF24527A),
+    salmon = Color(0xFFBE4334), salmonFill = Color(0xFFA63528), amber = Color(0xFFB4690E),
+    good = Color(0xFF27675C), canvas = Color(0xFFF5F2EB), surface = Color(0xFFFCFBF7),
+    sunken = Color(0xFFECE7DC), hairline = Color(0xFFDAD4C6),
+    text = Color(0xFF112236), secondary = Color(0xFF5A6776), tertiary = Color(0xFF8C97A4), dark = false,
 )
 
 val DarkBrand = BrandColors(
-    navy = rgb(.616, .722, .918), navyFill = rgb(.227, .369, .659), blue = rgb(.498, .651, .855),
-    salmon = rgb(1.0, .549, .510), salmonFill = rgb(.722, .243, .208), amber = rgb(1.0, .765, .420),
-    good = rgb(.373, .827, .604), canvas = rgb(.043, .059, .082), surface = rgb(.102, .133, .188),
-    sunken = rgb(.141, .180, .243), hairline = rgb(.173, .220, .294),
-    text = Color(0xFFF2F4F8), secondary = Color(0xFFA6AFBE), tertiary = Color(0xFF6B7484), dark = true,
+    navy = Color(0xFFDCE6F2), navyFill = Color(0xFF1B2D44), blue = Color(0xFF6BB4E8),
+    salmon = Color(0xFFF07B6E), salmonFill = Color(0xFFC74B3C), amber = Color(0xFFF2C230),
+    good = Color(0xFF38C6B4), canvas = Color(0xFF0B1118), surface = Color(0xFF111A25),
+    sunken = Color(0xFF172230), hairline = Color(0xFF213042),
+    text = Color(0xFFEAF0F7), secondary = Color(0xFF93A2B4), tertiary = Color(0xFF627285), dark = true,
 )
 
 val LocalBrand = staticCompositionLocalOf { LightBrand }
@@ -60,7 +60,7 @@ val LocalBrand = staticCompositionLocalOf { LightBrand }
 /** The current palette: `Brand.navy` etc. inside composables. */
 val Brand: BrandColors @Composable get() = LocalBrand.current
 
-/** Poppins for headings, 700 for titles (never 800), 600 for small headings. */
+/** Poppins for UI labels; Serif for editorial Civic Ledger headlines; Monospace for data pills/eyebrows. */
 val Poppins = FontFamily(
     Font(R.font.poppins_regular, FontWeight.Normal),
     Font(R.font.poppins_medium, FontWeight.Medium),
@@ -70,28 +70,32 @@ val Poppins = FontFamily(
 
 private val base = Typography()
 val AppTypography = Typography(
-    displaySmall = base.displaySmall.copy(fontFamily = Poppins, fontWeight = FontWeight.Bold),
-    headlineLarge = base.headlineLarge.copy(fontFamily = Poppins, fontWeight = FontWeight.Bold),
-    headlineMedium = base.headlineMedium.copy(fontFamily = Poppins, fontWeight = FontWeight.Bold, fontSize = 26.sp),
-    headlineSmall = base.headlineSmall.copy(fontFamily = Poppins, fontWeight = FontWeight.Bold, fontSize = 22.sp, lineHeight = 28.sp),
-    titleLarge = base.titleLarge.copy(fontFamily = Poppins, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp),
+    displaySmall = base.displaySmall.copy(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold),
+    headlineLarge = base.headlineLarge.copy(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold),
+    headlineMedium = base.headlineMedium.copy(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 26.sp),
+    headlineSmall = base.headlineSmall.copy(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 22.sp, lineHeight = 28.sp),
+    titleLarge = base.titleLarge.copy(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp),
     titleMedium = base.titleMedium.copy(fontFamily = Poppins, fontWeight = FontWeight.SemiBold, fontSize = 16.sp),
     titleSmall = base.titleSmall.copy(fontFamily = Poppins, fontWeight = FontWeight.SemiBold),
 )
 
-/** Shorthand text styles used across screens (body text stays in the system font). */
+/** Shorthand text styles used across screens. */
 object T {
     val title2 @Composable get() = MaterialTheme.typography.headlineSmall
     val title3 @Composable get() = MaterialTheme.typography.titleLarge
     val headline @Composable get() = MaterialTheme.typography.titleMedium
+    val serifLead = TextStyle(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 22.sp, lineHeight = 27.sp)
+    val serifTitle = TextStyle(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 18.sp, lineHeight = 23.sp)
+    val monoEyebrow = TextStyle(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, fontSize = 10.sp, lineHeight = 14.sp, letterSpacing = 0.8.sp)
+    val monoData = TextStyle(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, fontSize = 11.5.sp, lineHeight = 15.sp)
     val body = TextStyle(fontSize = 16.sp, lineHeight = 22.sp)
     val subhead = TextStyle(fontSize = 15.sp, lineHeight = 20.sp)
     val subheadBold = TextStyle(fontSize = 15.sp, lineHeight = 20.sp, fontWeight = FontWeight.SemiBold)
     val footnote = TextStyle(fontSize = 13.sp, lineHeight = 18.sp)
     val caption = TextStyle(fontSize = 12.sp, lineHeight = 16.sp)
     val caption2 = TextStyle(fontSize = 11.sp, lineHeight = 14.sp)
-    val number = TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
-    val bigNumber = TextStyle(fontFamily = Poppins, fontWeight = FontWeight.Bold, fontSize = 26.sp, lineHeight = 32.sp)
+    val number = TextStyle(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
+    val bigNumber = TextStyle(fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 27.sp, lineHeight = 32.sp)
 }
 
 @Composable

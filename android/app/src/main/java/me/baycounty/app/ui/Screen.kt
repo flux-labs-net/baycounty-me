@@ -4,8 +4,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -58,7 +60,8 @@ fun Screen(
 ) {
     val nav = LocalNav.current
     val canGoBack = nav.stack().isNotEmpty()
-    Column(Modifier.fillMaxSize().background(Brand.canvas)) {
+    val listPad = if (canGoBack) PagePadding else PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 108.dp)
+    Column(Modifier.fillMaxSize().background(Brand.canvas).then(if (canGoBack) Modifier.navigationBarsPadding() else Modifier)) {
         TopAppBar(
             title = { Text(title, style = T.headline, maxLines = 1, overflow = TextOverflow.Ellipsis) },
             navigationIcon = {
@@ -72,7 +75,7 @@ fun Screen(
         )
         val body: @Composable () -> Unit = {
             LazyColumn(
-                Modifier.fillMaxSize(), state = listState, contentPadding = PagePadding,
+                Modifier.fillMaxSize(), state = listState, contentPadding = listPad,
                 verticalArrangement = Arrangement.spacedBy(spacing.dp), content = content,
             )
         }

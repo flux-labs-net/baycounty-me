@@ -22,6 +22,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
 import me.baycounty.app.BuildConfig
 import me.baycounty.app.ui.*
@@ -99,17 +100,42 @@ fun UpdatesScreen() {
     }
 }
 
-/** What BayCounty.me is, where the information comes from, privacy and corrections. */
+/** What Civic Ledger (built on BayCounty.me) is, where the information comes from, privacy and corrections. */
 @Composable
 fun AboutScreen() {
     val store = LocalStore.current
     val scope = rememberCoroutineScope()
     Screen("About", spacing = 20) {
         item {
-            Text(
-                "BayCounty.me is an independent, free website and app that puts Bay County, Florida public records in one place, in plain language: all nine local governments, their budgets, taxes, contracts, votes, campaign money and meetings, plus what's happening near your address. Every figure links to its public record, back to 2016. It is not run by any government.",
-                style = T.subhead, color = Brand.text, modifier = Modifier.fillMaxWidth().card(14.dp).padding(14.dp),
-            )
+            Column(
+                Modifier.fillMaxWidth().card(16.dp).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    CivicLedgerMark(size = 44.dp)
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(
+                            "Civic Ledger",
+                            style = androidx.compose.ui.text.TextStyle(
+                                fontFamily = androidx.compose.ui.text.font.FontFamily.Serif,
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 22.sp,
+                                lineHeight = 26.sp,
+                            ),
+                            color = Brand.text,
+                        )
+                        Text(
+                            "Bay County, FL · powered by BayCounty.me",
+                            style = T.caption.copy(fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace, fontWeight = FontWeight.SemiBold),
+                            color = Brand.salmon,
+                        )
+                    }
+                }
+                Text(
+                    "Civic Ledger is an independent, free app built on BayCounty.me that puts Bay County, Florida public records in one place, in plain language: all nine local governments, their budgets, taxes, contracts, votes, campaign money and meetings, plus what's happening near your street. Every figure links to its public record, back to 2016. It is not run by any government.",
+                    style = T.subhead, color = Brand.text,
+                )
+            }
         }
         item {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

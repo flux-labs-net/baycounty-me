@@ -41,10 +41,7 @@ struct GovernmentDetailView: View {
         if let g = store.government(govID) {
             PageScroll {
                 if part == nil {
-                    PageHero(kicker: "Governments", title: g.name,
-                             subtitle: g.population.map { "\(Format.number($0)) residents (2025 estimate)" }) {
-                        GovBadge(govID: govID).scaleEffect(1.2).frame(width: 48, height: 48)
-                    }
+                    dossierHeader(g)
                 }
                 if let part {
                     yearPicker
@@ -72,6 +69,89 @@ struct GovernmentDetailView: View {
         } else {
             ContentUnavailableView("Not found", systemImage: "building.columns")
         }
+    }
+
+    // MARK: Dossier Header
+
+    private func dossierHeader(_ g: Government) -> some View {
+        let yr = GovYear.row(rows("government-years"), gov: govID, year: picked)
+        let fyLabel = "FY\(String(picked))"
+        let budgetVal = yr?.number("budget_total") ?? g.budgetTotal
+        let millageVal = yr?.number("millage") ?? g.millage
+        let debtVal = yr?.number("debt_total") ?? g.debtTotal
+
+        let budgetText = budgetVal.map { Format.compactMoney($0) } ?? "No data"
+        let taxText = millageVal.map { "\(String(format: "%.4f", $0)) mills" } ?? "None"
+        let debtText = debtVal.map { $0 > 0 ? Format.compactMoney($0) : "None" } ?? "No data"
+        let popText = g.population.map { Format.number($0.rounded()) } ?? "No data"
+
+        return VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .top, spacing: 12) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("/fl/bay/\(g.slug)")
+                        .font(.system(size: 11, weight: .semibold, design: .monospaced))
+                        .foregroundStyle(Brand.salmon)
+                    Text(g.name)
+                        .font(.system(size: 26, weight: .bold, design: .serif))
+                        .foregroundStyle(.primary)
+                    Text((g.population.map { "\(Format.number($0.rounded())) residents · " } ?? "") + "Bay County, FL")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer(minLength: 8)
+                GovBadge(govID: govID)
+                    .scaleEffect(1.15)
+                    .frame(width: 44, height: 44)
+            }
+
+            Rectangle().fill(Brand.navy.opacity(0.75)).frame(height: 1.5)
+
+            VStack(spacing: 0) {
+                HStack(spacing: 0) {
+                    dossierCell(label: "ADOPTED BUDGET", value: budgetText, note: fyLabel)
+                    Rectangle().fill(Brand.hairline).frame(width: 1)
+                    dossierCell(label: "TAX RATE", value: taxText, note: "Per $1,000 taxable")
+                }
+                RowDivider()
+                HStack(spacing: 0) {
+                    dossierCell(label: "DEBT OWED", value: debtText, note: "Audited total")
+                    Rectangle().fill(Brand.hairline).frame(width: 1)
+                    dossierCell(label: "RESIDENTS", value: popText, note: "2025 estimate")
+                }
+            }
+            .background(Brand.sunken.opacity(0.55), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Brand.hairline, lineWidth: 1)
+            }
+        }
+        .padding(16)
+        .background(Brand.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .strokeBorder(Brand.navy.opacity(0.7), lineWidth: 1.5)
+        }
+    }
+
+    private func dossierCell(label: String, value: String, note: String) -> some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(label)
+                .font(.system(size: 9.5, weight: .semibold, design: .monospaced))
+                .tracking(0.6)
+                .foregroundStyle(.secondary)
+            Text(value)
+                .font(.system(size: 16, weight: .bold))
+                .monospacedDigit()
+                .foregroundStyle(.primary)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+            Text(note)
+                .font(.caption2)
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+        }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 10)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     // MARK: Year

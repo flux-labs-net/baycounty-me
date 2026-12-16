@@ -2,36 +2,45 @@ import SwiftUI
 import BayCountyKit
 
 struct GovernmentsView: View {
-    @Environment(AppStore.self) private var store
-    @State private var metric: GovMetric = .perResident
     @State private var path: [Route] = []
 
     var body: some View {
         NavigationStack(path: $path) {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
-                    if store.governments.isEmpty {
-                        if let e = store.errors["government-profiles"] {
-                            ContentUnavailableView("Couldn't load governments", systemImage: "wifi.slash", description: Text(e))
-                        } else {
-                            ProgressView().frame(maxWidth: .infinity, minHeight: 200)
-                        }
-                    } else {
-                        decidesSection
-                        compareCard
-                        governmentsSection
-                    }
-                    peopleSection
-                    FreshnessNote(key: "government-profiles")
-                }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 24)
-            }
-            .background(Brand.canvas)
-            .navigationTitle("Government")
-            .refreshable { await store.loadGovernments() }
-            .withRoutes()
+            GovernmentsContent(onOpenGov: { path.append(.government($0)) })
+                .withRoutes()
         }
+    }
+}
+
+/// Inner Governments screen shared by the tab root and the pushed Explore route.
+struct GovernmentsContent: View {
+    @Environment(AppStore.self) private var store
+    @State private var metric: GovMetric = .perResident
+    var onOpenGov: ((String) -> Void)? = nil
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                if store.governments.isEmpty {
+                    if let e = store.errors["government-profiles"] {
+                        ContentUnavailableView("Couldn't load governments", systemImage: "wifi.slash", description: Text(e))
+                    } else {
+                        ProgressView().frame(maxWidth: .infinity, minHeight: 200)
+                    }
+                } else {
+                    decidesSection
+                    compareCard
+                    governmentsSection
+                }
+                peopleSection
+                FreshnessNote(key: "government-profiles")
+            }
+            .padding(.horizontal, 16)
+            .padding(.bottom, 24)
+        }
+        .background(Brand.canvas)
+        .navigationTitle("Government")
+        .refreshable { await store.loadGovernments() }
     }
 
     /// Pick a measure, see every government ranked on it. Tapping a bar opens that government.
@@ -42,7 +51,7 @@ struct GovernmentsView: View {
                 withAnimation(.snappy) { metric = m }
             }
             CompareBars(title: metric.title, caption: metric.caption, items: items,
-                        highlight: items.first?.id, format: metric.format) { path.append(.government($0)) }
+                        highlight: items.first?.id, format: metric.format) { onOpenGov?($0) }
         }
     }
 

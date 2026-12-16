@@ -67,7 +67,7 @@ struct UpdatesView: View {
     }
 }
 
-/// What BayCounty.me is, where the information comes from, privacy and corrections.
+/// What Civic Ledger (built on BayCounty.me) is, where the information comes from, privacy and corrections.
 struct AboutView: View {
     @Environment(AppStore.self) private var store
     @AppStorage(AppUsage.enabledKey) private var shareUsage = true
@@ -75,8 +75,21 @@ struct AboutView: View {
     var body: some View {
         List {
             Section {
-                Text("BayCounty.me is an independent, free website and app that puts Bay County, Florida public records in one place, in plain language: all nine local governments, their budgets, taxes, contracts, votes, campaign money and meetings, plus what's happening near your address. Every figure links to its public record, back to 2016. It is not run by any government.")
-                    .font(.subheadline)
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(spacing: 12) {
+                        CivicLedgerMark(size: 44)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Civic Ledger")
+                                .font(.system(size: 22, weight: .bold, design: .serif))
+                            Text("Bay County, FL · powered by BayCounty.me")
+                                .font(.system(size: 11, weight: .semibold, design: .monospaced))
+                                .foregroundStyle(Brand.salmon)
+                        }
+                    }
+                    Text("Civic Ledger is an independent, free app built on BayCounty.me that puts Bay County, Florida public records in one place, in plain language: all nine local governments, their budgets, taxes, contracts, votes, campaign money and meetings, plus what's happening near your street. Every figure links to its public record, back to 2016. It is not run by any government.")
+                        .font(.subheadline)
+                }
+                .padding(.vertical, 4)
             }
             Section("What the labels mean") {
                 label("Spent", "Reported paid.")
