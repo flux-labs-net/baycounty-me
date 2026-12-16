@@ -8959,7 +8959,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 143,
+   "rows": 146,
    "columns": [
     {
      "name": "place_id",
@@ -9647,7 +9647,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-15T16:31:00+00:00"
+      "2026-12-16T09:19:00+00:00"
      ]
     },
     {
@@ -9655,10 +9655,10 @@
      "type": "string",
      "values": [
       "Friday",
-      "Rest Of Today",
       "Saturday",
+      "Sunday",
       "Thursday",
-      "Wednesday"
+      "Today"
      ]
     },
     {
@@ -9687,8 +9687,6 @@
      "name": "rip_current_risk",
      "type": "string",
      "values": [
-      "High",
-      "Low",
       "Moderate"
      ]
     },
@@ -9696,8 +9694,7 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 3 feet",
-      "Around 5 feet",
+      "Around 2 feet",
       "around 2 feet"
      ]
     },
@@ -9712,14 +9709,14 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "64 degrees"
+      "62 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 3 PM, then mostly",
+      "Mostly sunny",
       "Sunny"
      ]
     },
@@ -9728,29 +9725,29 @@
      "type": "string",
      "values": [
       "In the mid 50s",
-      "In the upper 50s"
+      "In the mid 60s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "Breezy. Northwest winds 20 to 25 mph",
-      "North winds 10 to 15 mph"
+      "East winds around 10 mph, becoming",
+      "Northeast winds 10 to 15 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:31 AM"
+      "7:31 AM",
+      "7:32 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:44 PM",
       "5:45 PM"
      ]
     },
@@ -9758,13 +9755,13 @@
      "name": "summary",
      "type": "string",
      "values": [
-      "A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
+      "...HIGH RISK OF RIP CURRENTS AT GULF COUNTY BEACHES... A lingering 7-second period westerly swell will make for a high risk of rip currents at the west-facing beaches of Gulf County until this evening with forecast surf heights around 2 ft. A moderate risk is anticipated elsewhere with overall improved beach conditions heading into the weekend.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Surf height around 2 feet. Sunny. A slight chance of showers. Highs in the mid 60s. Southeast winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Low rip current risk*. Mostly cloudy. A slight chance of showers. Highs in the upper 50s. Northeast winds around 15 mph.",
-      "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. North winds around 15 mph.",
+      "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
@@ -9792,10 +9789,10 @@
      "type": "string",
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/3d44161d-cf7f-4a2f-994c-c11f8d564962",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
+      "https://api.weather.gov/products/b34744e0-6404-4eef-b35e-09dc478ba362",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12461,7 +12458,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-15"
+      "2026-12-16"
      ]
     },
     {
@@ -14114,19 +14111,18 @@
       "2026-09-30",
       "2026-10-27",
       "2026-11-16",
-      "2026-11-18",
-      "2026-11-24",
+      "2026-11-23",
+      "2026-12-02",
       "2026-12-03",
+      "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12",
       "2026-12-14",
-      "2026-12-15",
-      "2026-12-16"
+      "2026-12-15"
      ]
     },
     {
@@ -15794,7 +15790,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 32,
+   "rows": 29,
    "columns": [
     {
      "name": "place_id",
@@ -15815,7 +15811,6 @@
      "type": "string",
      "values": [
       "event",
-      "meeting",
       "vote"
      ]
     },
@@ -15837,7 +15832,37 @@
     },
     {
      "name": "title",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "Card Club",
+      "Chess & Chat (Ages 8 – 12)",
+      "Council adopted Resolution 26-05 on a scoring policy for requests for qualifications.",
+      "Council adopted Resolution 26-06 declaring Public Works vehicles and equipment surplus to be sent to auction.",
+      "Council approved Change Order #1 for the pier project for $1,750,196.20.",
+      "Council approved Ordinance 901 on second reading, amending sanitation service rates.",
+      "Council approved Ordinance 903 on second reading, amending water and sewer rates.",
+      "Council approved a one-year contract extension with Atkins Realis.",
+      "Council approved the boat ramp lease agreement with the St Joe Company, extending the lease to September 2047 to meet FWC grant requirements.",
+      "Groundbreaking at Robert & Mary Cain Park",
+      "Help Me Grow - Playgroups",
+      "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
+      "LEGO Club (Ages 6 – 12)",
+      "M3: Mind, Movement & Music",
+      "Movie in the Park Showing The Polar Express",
+      "PC Art Club",
+      "PC Senior Living",
+      "Read & Rhyme Storytime (Ages 3 – 5 with caregiver)",
+      "Sandy Steppers - Dance Class",
+      "Sea Needles",
+      "Shelf Indulgence Book Club (Off-Site)",
+      "Teen Dungeons & Dragons (Ages 13 – 17)",
+      "The Commission approved a $500 Christmas bonus for all full-time employees with at least 90 days of service.",
+      "The Commission approved the consent agenda, which was the minutes of the November 2, 2026 meeting and the November 16, 2026 workshop.",
+      "The Commission approved the lot split at 2713 Gornall Ave.",
+      "The Commission approved the lot split for 307 Helen Ave.",
+      "The Commission approved the lot split for 3114 E. 2nd St.",
+      "The Commission approved the lot split for 3717 E. 7th St. as requested."
+     ]
     },
     {
      "name": "summary",
@@ -15864,7 +15889,6 @@
      "values": [
       "2026-10-27",
       "2026-12-07",
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
@@ -15875,8 +15899,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-15T09:00:00-06:00",
-      "2026-12-15T17:30:00-06:00",
       "2026-12-16T10:30:00",
       "2026-12-16T14:00:00",
       "2026-12-16T16:00:00",
@@ -15925,9 +15947,7 @@
      "name": "gov_id",
      "type": "string",
      "values": [
-      "county",
       "mb",
-      "parker",
       "sp"
      ]
     },
@@ -15935,9 +15955,7 @@
      "name": "government",
      "type": "string",
      "values": [
-      "Bay County",
       "Mexico Beach",
-      "Parker",
       "Springfield"
      ]
     },
@@ -15945,9 +15963,7 @@
      "name": "board",
      "type": "string",
      "values": [
-      "Bay County Board of County Commissioners",
       "Mexico Beach City Council",
-      "Parker City Council",
       "Springfield City Commission"
      ]
     },
@@ -15964,12 +15980,9 @@
      "name": "venue",
      "type": "string",
      "values": [
-      "Bay County Government Center, 840 W. 11th St., Panama City, FL",
       "Bay County Public Library",
       "Panama City Beach Public Library",
-      "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
       "Under the Palms Park",
-      "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "Wild Root Coffee & Tea"
      ]
     },
@@ -15998,11 +16011,7 @@
     },
     {
      "name": "agenda_posted",
-     "type": "boolean",
-     "values": [
-      false,
-      true
-     ]
+     "type": "string"
     },
     {
      "name": "amount",
@@ -16072,9 +16081,7 @@
       "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20consent%20agen#all",
       "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20at#all",
       "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20fo#all",
-      "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
       "https://mexicobeach.com/event/movie-in-the-park/",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
       "https://www.nwrls.com/event/chess-chat-ages-8-12/",
       "https://www.nwrls.com/event/lego-club-ages-6-12/",
       "https://www.nwrls.com/event/read-rhyme-storytime-ages-3-5-with-caregiver-3/",
@@ -16097,7 +16104,6 @@
      "type": "string",
      "values": [
       "https://baycounty.me/events",
-      "https://baycounty.me/meetings",
       "https://baycounty.me/public-money/votes"
      ]
     },
@@ -16114,9 +16120,6 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://baycountyfl.primegov.com/public/portal",
-      "https://cityofparker.com/government/agendas-minutes/",
-      "https://mexicobeachfl.gov/government/council-meetings/",
       "https://mexicobeachfl.gov/uploads/2026/09/October-27-2026-City-Council-Meeting-Minutes.pdf",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
@@ -21260,7 +21263,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 43,
+   "rows": 40,
    "columns": [
     {
      "name": "board",
@@ -21338,14 +21341,12 @@
      "name": "agenda_url",
      "type": "string",
      "values": [
-      "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1957",
       "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3215,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425",
       "https://www.springfieldfl.net/media/10991"
@@ -21355,21 +21356,18 @@
      "name": "packet_url",
      "type": "string",
      "values": [
-      "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1957&compileOutputType=1",
       "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1962&compileOutputType=1",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3192,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3216,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf"
+      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf"
      ]
     },
     {
      "name": "minutes_url",
      "type": "string",
      "values": [
-      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf",
       "https://www.springfieldfl.net/media/10976"
      ]
     },
@@ -21406,7 +21404,7 @@
      "name": "detail_url",
      "type": "string",
      "values": [
-      "https://baycountyfl.new.swagit.com/videos/411075",
+      "https://baycountyfl.new.swagit.com/videos/412724",
       "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/1072/files",
       "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
@@ -21432,7 +21430,6 @@
       "https://www.springfieldfl.net/community/meeting/commission-meeting-78",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
       "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
-      "https://youtube.com/live/MaXs9kKHOvU?feature=share",
       "https://youtube.com/live/N6DW4qprYos?feature=share",
       "https://youtube.com/live/hcw1ZwQwgQc?feature=share"
      ]

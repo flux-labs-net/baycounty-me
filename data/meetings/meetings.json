@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T23:49:43-06:00",
+  "generated": "2026-12-16T05:10:46-06:00",
   "window": {
-    "from": "2026-12-15",
-    "to": "2027-02-13"
+    "from": "2026-12-16",
+    "to": "2027-02-14"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -21,7 +21,7 @@
         "calendar (iCal cat 38)": "ok (24 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 3,
         "expected": 0
       }
@@ -237,7 +237,7 @@
       "coverage": {
         "agenda_feed": 0,
         "calendar": 0,
-        "expected": 4
+        "expected": 3
       }
     },
     {
@@ -254,7 +254,7 @@
         "Council Meetings page": "ok (86 records)"
       },
       "coverage": {
-        "agenda_feed": 1,
+        "agenda_feed": 0,
         "calendar": 0,
         "expected": 4
       }
@@ -434,30 +434,6 @@
       "past": true
     },
     {
-      "board": "county",
-      "title": "BOCC Regular Meeting",
-      "start": "2026-12-01T09:00:00-06:00",
-      "location": "Bay County Government Center, 840 W. 11th St., Panama City, FL",
-      "agenda_url": "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1957",
-      "packet_url": "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1957&compileOutputType=1",
-      "minutes_url": null,
-      "source": "PrimeGov:https://baycountyfl.primegov.com/public/portal",
-      "status": "posted",
-      "detail_url": "https://baycountyfl.new.swagit.com/videos/411075",
-      "past": true,
-      "items": [
-        {
-          "title": "Contract Administration Policy Resolution - Board approve the attached resolution relating to the county manager’s authority to enforce executory contracts.",
-          "amount": null
-        }
-      ],
-      "agenda_items": [
-        "Revenues and Expenditures - Board acknowledge receipt of the reports.",
-        "Contract Administration Policy Resolution - Board approve the attached resolution relating to the county manager’s authority to enforce executory contracts.",
-        "Personnel Policy Amendment - Board approve changes to the personnel policy language for overtime work and pay."
-      ]
-    },
-    {
       "board": "lh-planning",
       "title": "Planning Commission",
       "start": "2026-12-01T17:30:00-06:00",
@@ -517,19 +493,6 @@
         "Approval of the CRA meeting minutes from November 10, 2026",
         "CRA sidewalk project 5th St. and Pennsylvania Ave. - approval of change order #1 Resolution CRA26-12-18"
       ]
-    },
-    {
-      "board": "mb",
-      "title": "City Council Meeting",
-      "start": "2026-12-08T09:00:00-06:00",
-      "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
-      "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda.pdf",
-      "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Agenda-Packet.pdf",
-      "minutes_url": "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf",
-      "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
-      "status": "posted",
-      "detail_url": "https://youtube.com/live/MaXs9kKHOvU?feature=share",
-      "past": true
     },
     {
       "board": "pcb-planning",
@@ -593,6 +556,8 @@
       "minutes_url": null,
       "source": "PrimeGov:https://baycountyfl.primegov.com/public/portal",
       "status": "posted",
+      "detail_url": "https://baycountyfl.new.swagit.com/videos/412724",
+      "past": true,
       "items": [
         {
           "title": "FY 2027 Budget Amendment - Board adopt a resolution amending the Fiscal Year 2026-2027 Budget.",
@@ -653,19 +618,8 @@
       "minutes_url": null,
       "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
       "status": "posted",
-      "detail_url": "https://youtube.com/live/hcw1ZwQwgQc?feature=share"
-    },
-    {
-      "board": "parker",
-      "title": "Regular Meeting (expected)",
-      "start": "2026-12-15T17:30:00-06:00",
-      "location": "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "schedule:pattern observed in posted agendas (no published schedule found)",
-      "status": "expected",
-      "expected": true
+      "detail_url": "https://youtube.com/live/hcw1ZwQwgQc?feature=share",
+      "past": true
     },
     {
       "board": "sp",

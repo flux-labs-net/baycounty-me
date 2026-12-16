@@ -1,42 +1,42 @@
 {
- "fetched_at": "2026-12-16T05:56:16+00:00",
- "issued": "2026-12-15T16:31:00+00:00",
- "product_url": "https://api.weather.gov/products/3d44161d-cf7f-4a2f-994c-c11f8d564962",
+ "fetched_at": "2026-12-16T11:17:22+00:00",
+ "issued": "2026-12-16T09:19:00+00:00",
+ "product_url": "https://api.weather.gov/products/b34744e0-6404-4eef-b35e-09dc478ba362",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "A cold front crossing the region today ushers in breezy west to northwest winds in its wake that will make for a high risk of rip currents at all local beaches. Post-frontal breezes likely keeps the risk high on Wednesday. Trends then improve to close out the work week.",
+ "outlook": "...HIGH RISK OF RIP CURRENTS AT GULF COUNTY BEACHES... A lingering 7-second period westerly swell will make for a high risk of rip currents at the west-facing beaches of Gulf County until this evening with forecast surf heights around 2 ft. A moderate risk is anticipated elsewhere with overall improved beach conditions heading into the weekend.",
  "periods": [
   {
-   "period": "Rest Of Today",
-   "rip_current_risk": "High",
-   "surf_height": "Around 5 feet",
+   "period": "Today",
+   "rip_current_risk": "Moderate",
+   "surf_height": "Around 2 feet",
    "uv_index": "Moderate",
-   "water_temperature": "64 degrees",
-   "weather": "Mostly cloudy until 3 PM, then mostly",
-   "high_temperature": "In the upper 50s",
-   "winds": "Breezy. Northwest winds 20 to 25 mph",
-   "sunrise": "7:31 AM",
-   "sunset": "5:44 PM",
-   "summary": null
-  },
-  {
-   "period": "Wednesday",
-   "rip_current_risk": "High",
-   "surf_height": "Around 3 feet",
-   "uv_index": null,
-   "water_temperature": null,
+   "water_temperature": "62 degrees",
    "weather": "Sunny",
    "high_temperature": "In the mid 50s",
-   "winds": "North winds 10 to 15 mph",
+   "winds": "Northeast winds 10 to 15 mph",
    "sunrise": "7:31 AM",
    "sunset": "5:45 PM",
    "summary": null
   },
   {
    "period": "Thursday",
-   "rip_current_risk": "High",
+   "rip_current_risk": "Moderate",
+   "surf_height": "Around 2 feet",
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": "Mostly sunny",
+   "high_temperature": "In the mid 60s",
+   "winds": "East winds around 10 mph, becoming",
+   "sunrise": "7:32 AM",
+   "sunset": "5:45 PM",
+   "summary": null
+  },
+  {
+   "period": "Friday",
+   "rip_current_risk": "Moderate",
    "surf_height": "around 2 feet",
    "uv_index": null,
    "water_temperature": null,
@@ -45,10 +45,10 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Surf height around 2 feet. Sunny. A slight chance of showers. Highs in the mid 60s. Southeast winds around 15 mph."
+   "summary": "Moderate rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
   },
   {
-   "period": "Friday",
+   "period": "Saturday",
    "rip_current_risk": "Moderate",
    "surf_height": null,
    "uv_index": null,
@@ -58,11 +58,11 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
+   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. North winds around 15 mph."
   },
   {
-   "period": "Saturday",
-   "rip_current_risk": "Low",
+   "period": "Sunday",
+   "rip_current_risk": "Moderate",
    "surf_height": null,
    "uv_index": null,
    "water_temperature": null,
@@ -71,7 +71,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Low rip current risk*. Mostly cloudy. A slight chance of showers. Highs in the upper 50s. Northeast winds around 15 mph."
+   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
   }
  ],
  "alerts": [],
