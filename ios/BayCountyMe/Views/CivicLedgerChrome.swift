@@ -53,6 +53,8 @@ struct CivicMasthead: View {
     let placeLabel: String
     var hasAlerts = false
     var signedIn = false
+    var simpleMode: Bool? = nil
+    var onToggleMode: (() -> Void)? = nil
     let onBrandTap: () -> Void
     let onPlaceTap: () -> Void
     let onAccountTap: () -> Void
@@ -60,7 +62,7 @@ struct CivicMasthead: View {
 
     var body: some View {
         VStack(spacing: 10) {
-            HStack(spacing: 10) {
+            HStack(spacing: 8) {
                 Button(action: onBrandTap) {
                     HStack(spacing: 8) {
                         CivicLedgerMark(size: 26)
@@ -72,9 +74,10 @@ struct CivicMasthead: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
+                .layoutPriority(1)
                 .accessibilityLabel("About Civic Ledger")
 
-                Spacer(minLength: 6)
+                Spacer(minLength: 4)
 
                 Button(action: onPlaceTap) {
                     HStack(spacing: 6) {
@@ -82,7 +85,7 @@ struct CivicMasthead: View {
                         Text(placeLabel)
                             .font(.subheadline.weight(.semibold))
                             .lineLimit(1)
-                            .minimumScaleFactor(0.85)
+                            .truncationMode(.tail)
                         Image(systemName: "chevron.down")
                             .font(.caption2.weight(.bold))
                             .foregroundStyle(.secondary)
@@ -99,9 +102,7 @@ struct CivicMasthead: View {
 
                 Button(action: onAlertsTap) {
                     ZStack(alignment: .topTrailing) {
-                        Image(systemName: "bell")
-                            .font(.subheadline.weight(.semibold))
-                            .foregroundStyle(.primary)
+                        CivicIcon(kind: .alerts, size: 17)
                             .frame(width: 36, height: 36)
                             .background(Brand.surface, in: Circle())
                             .overlay { Circle().strokeBorder(Brand.hairline, lineWidth: 1) }
@@ -111,6 +112,7 @@ struct CivicMasthead: View {
                     }
                 }
                 .buttonStyle(.plain)
+                .layoutPriority(1)
                 .accessibilityLabel("Emergencies and alerts")
 
                 Button(action: onAccountTap) {
@@ -122,10 +124,42 @@ struct CivicMasthead: View {
                         .overlay { Circle().strokeBorder(signedIn ? Brand.navyFill : Brand.hairline, lineWidth: 1) }
                 }
                 .buttonStyle(.plain)
+                .layoutPriority(1)
                 .accessibilityLabel(signedIn ? "My home" : "Sign in")
             }
 
             Rectangle().fill(Brand.navy.opacity(0.85)).frame(height: 1.5)
+
+            if let simpleMode, let onToggleMode {
+                HStack(spacing: 8) {
+                    Text(simpleMode ? "CALM VIEW · 4 EVERYDAY ANSWERS" : "FULL VIEW · ALL CARDS & EVENTS")
+                        .font(.system(size: 10, weight: .semibold, design: .monospaced))
+                        .tracking(0.6)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                    Spacer(minLength: 6)
+                    Button(action: onToggleMode) {
+                        HStack(spacing: 2) {
+                            Text("Simple")
+                                .font(.system(size: 10.5, weight: .bold))
+                                .padding(.horizontal, 8).padding(.vertical, 4)
+                                .foregroundStyle(simpleMode ? .white : .secondary)
+                                .background(simpleMode ? Brand.good : Color.clear, in: Capsule())
+                            Text("Full")
+                                .font(.system(size: 10.5, weight: .bold))
+                                .padding(.horizontal, 8).padding(.vertical, 4)
+                                .foregroundStyle(!simpleMode ? .white : .secondary)
+                                .background(!simpleMode ? Brand.navyFill : Color.clear, in: Capsule())
+                        }
+                        .padding(2)
+                        .background(Brand.sunken, in: Capsule())
+                        .overlay { Capsule().strokeBorder(Brand.hairline, lineWidth: 1) }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("viewModeToggle")
+                    .accessibilityLabel(simpleMode ? "Simple view, tap for full view" : "Full view, tap for simple calm view")
+                }
+            }
         }
         .padding(.top, 4)
     }
@@ -143,9 +177,9 @@ struct CivicFloatingDock: View {
 
     var body: some View {
         HStack(spacing: 6) {
-            dockButton(tab: .home, title: "My Street", symbol: "house.fill", id: "dock-home")
+            dockButton(tab: .home, title: "My Street", iconKind: .home, id: "dock-home")
             askButton
-            dockButton(tab: .living, title: "Explore", symbol: "square.grid.2x2.fill", id: "dock-explore")
+            dockButton(tab: .living, title: "Explore", iconKind: .explore, id: "dock-explore")
         }
         .padding(6)
         .background(dockBg, in: Capsule())
@@ -157,14 +191,15 @@ struct CivicFloatingDock: View {
         .padding(.bottom, 8)
     }
 
-    private func dockButton(tab: AppStore.Tab, title: String, symbol: String, id: String) -> some View {
+    private func dockButton(tab: AppStore.Tab, title: String, iconKind: CivicIconKind, id: String) -> some View {
         let active = selection == tab
         return Button { onSelect(tab) } label: {
             HStack(spacing: 6) {
-                Image(systemName: symbol).font(.footnote.weight(.semibold))
+                CivicIcon(kind: iconKind, size: 15, monoWhite: true)
+                    .opacity(active ? 1.0 : 0.78)
                 Text(title).font(.subheadline.weight(.semibold)).lineLimit(1)
             }
-            .foregroundStyle(active ? Color.white : Color.white.opacity(0.72))
+            .foregroundStyle(active ? Color.white : Color.white.opacity(0.75))
             .frame(maxWidth: .infinity, minHeight: 44)
             .background(active ? Color.white.opacity(0.15) : Color.clear, in: Capsule())
             .contentShape(Capsule())
@@ -178,11 +213,11 @@ struct CivicFloatingDock: View {
         let active = selection == .search
         return Button { onSelect(.search) } label: {
             HStack(spacing: 6) {
-                Image(systemName: "bubble.left.and.text.bubble.right.fill").font(.footnote.weight(.semibold))
+                CivicIcon(kind: .ask, size: 15, monoWhite: true)
                 Text("Ask").font(.subheadline.weight(.bold)).lineLimit(1)
             }
             .foregroundStyle(.white)
-            .padding(.horizontal, 22)
+            .padding(.horizontal, 20)
             .frame(minHeight: 44)
             .background(Brand.salmon, in: Capsule())
             .overlay {

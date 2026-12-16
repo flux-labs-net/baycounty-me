@@ -28,6 +28,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -42,6 +43,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import me.baycounty.app.Account
 import me.baycounty.app.Route
+import me.baycounty.app.Tab
 import me.baycounty.app.ui.*
 import me.baycounty.kit.AlertArea
 import me.baycounty.kit.Dates
@@ -75,6 +77,7 @@ fun HomeScreen() {
     var showSetup by remember { mutableStateOf(false) }
     var showPlaceSwitcher by remember { mutableStateOf(false) }
     var liveNotices by remember { mutableStateOf<List<DataRow>?>(null) }
+    var simpleMode by rememberSaveable { mutableStateOf(true) }
 
     LaunchedEffect(Unit) {
         store.loadTax(); store.loadAmendment3(); store.load(listOf(Events.DATASET, "beach-conditions", "emergency-notices", "restaurants"))
@@ -87,7 +90,7 @@ fun HomeScreen() {
     val notices = liveNotices ?: store.rows["emergency-notices"] ?: emptyList()
     val activeNotices = notices.filter { it.string("status") == "active" }
     val activeTown = if (home == null) Account.me?.home?.town else utilities?.let { if (it.area == "county") "Bay County" else it.areaName } ?: Account.me?.home?.town
-    val placeLabel = activeTown?.takeIf { it.isNotBlank() }?.let { "$it, FL" } ?: "Bay County, FL"
+    val placeLabel = activeTown?.takeIf { it.isNotBlank() } ?: "Bay County"
 
     if (showPlaceSwitcher) {
         PlaceSwitcherSheet(
@@ -108,20 +111,29 @@ fun HomeScreen() {
                 placeLabel = placeLabel,
                 hasAlerts = activeNotices.isNotEmpty(),
                 signedIn = Account.signedIn,
+                simpleMode = simpleMode,
+                onToggleMode = { simpleMode = !simpleMode },
                 onBrandTap = { nav.push(Route.About) },
                 onPlaceTap = { showPlaceSwitcher = true },
                 onAlertsTap = { nav.push(Route.Emergency) },
                 onAccountTap = { nav.push(Route.MyHome) },
             )
         }
-        item { StatusStrip(utilities, activeNotices.size, store.rows["beach-conditions"] ?: emptyList()) }
         HomeTiles.alert(notices)?.let { a -> item { AlertStrip(a) } }
         AlertArea.firstMapped(notices)?.let { (n, area) -> item { AlertMapCard(n, area) } }
-        item { LeadEditorialCard(utilities, activeTown, activeNotices) }
-        item { TenureLeadCard(utilities) }
-        item { ConciergeRows() }
-        item { AddressCard { showSetup = true } }
-        item { WeekendSection() }
+        if (simpleMode) {
+            item { CalmTodayCard(utilities, activeNotices) }
+            item { TenureLeadCard(utilities) }
+            item { GoingOutGrid() }
+            item { CalmAskCard { nav.select(Tab.SEARCH) } }
+        } else {
+            item { StatusStrip(utilities, activeNotices.size, store.rows["beach-conditions"] ?: emptyList()) }
+            item { LeadEditorialCard(utilities, activeTown, activeNotices) }
+            item { TenureLeadCard(utilities) }
+            item { ConciergeRows() }
+            item { AddressCard { showSetup = true } }
+            item { WeekendSection() }
+        }
         item {
             Column(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 FreshnessNote()
@@ -271,9 +283,10 @@ private fun TenureLeadCard(utilities: UtilityLookup?) {
             Modifier.fillMaxWidth().card(16.dp).clickable { nav.push(Route.Utilities(store.home)) }.padding(16.dp).testTag("tile-utilities"),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("UTILITIES & TRASH DAY", style = T.monoEyebrow, color = Brand.good, modifier = Modifier.weight(1f))
                 CivicPill(trashDay.split(",").first().trim(), Brand.good)
+                CivicIcon(CivicIconKind.HOME, size = 18.dp)
             }
             Text(utilities?.areaName ?: "Your water, power & pickup schedule", style = T.serifLead, color = Brand.text)
             Text(
@@ -294,9 +307,10 @@ private fun TenureLeadCard(utilities: UtilityLookup?) {
         Modifier.fillMaxWidth().card(16.dp).clickable { nav.push(Route.TaxBill(d.id)) }.padding(16.dp).testTag("tile-tax"),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("YOUR 2026 PROPERTY TAX", style = T.monoEyebrow, color = Brand.salmon, modifier = Modifier.weight(1f))
             CivicPill("${Format.number(d.total[latest])} mills", Brand.secondary)
+            CivicIcon(CivicIconKind.TAX, size = 18.dp)
         }
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             Text(Format.money(est.total), style = T.bigNumber.copy(fontSize = 30.sp, lineHeight = 34.sp), color = Brand.text, modifier = Modifier.weight(1f))
@@ -310,6 +324,118 @@ private fun TenureLeadCard(utilities: UtilityLookup?) {
                     Text("$pct%", style = T.caption.copy(fontWeight = FontWeight.Bold), color = Brand.text)
                     Text(gname(g.group), style = T.caption, color = Brand.secondary, maxLines = 1)
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CalmTodayCard(utilities: UtilityLookup?, activeNotices: List<DataRow>) {
+    val store = LocalStore.current
+    val nav = LocalNav.current
+    val now = Outdoors.forecast(store.rows["beach-conditions"] ?: emptyList()).firstOrNull()
+    val flag = now?.string("flag_color") ?: "Green"
+    val risk = now?.string("rip_current_risk") ?: "Low"
+    val water = (now?.string("water_temperature") ?: "66 degrees").replace(" degrees", "°F")
+    val kicker = store.home?.let { "1 · TODAY NEAR ${it.display.uppercase()}" } ?: "1 · TODAY IN BAY COUNTY"
+    val headline = when {
+        activeNotices.isNotEmpty() -> {
+            val raw = activeNotices.first().string("title") ?: "Active notice in Bay County."
+            if (raw.length > 68) "${activeNotices.size} active notice${if (activeNotices.size == 1) "" else "s"} in Bay County." else raw
+        }
+        flag == "Double red" || flag == "Red" -> "$flag beach flag today."
+        else -> "Quiet weather & clear water today."
+    }
+    val trashDay = utilities?.pickup?.firstOrNull { it.service == "garbage" }?.days ?: utilities?.pickup?.firstOrNull()?.days
+    val summary = "$flag beach flag · $risk rip current risk · " +
+        (if (activeNotices.isEmpty()) "Zero active alerts" else "${activeNotices.size} active alerts") +
+        (trashDay?.let { " · Next trash ${it.split(",").first().trim()}." } ?: ".")
+    val shape = RoundedCornerShape(16.dp)
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .background(Brand.surface, shape)
+            .border(1.5.dp, Brand.navy.copy(alpha = 0.72f), shape)
+            .clickable { nav.push(if (activeNotices.isEmpty()) Route.Beaches else Route.Emergency) }
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(kicker, style = T.monoEyebrow, color = Brand.good, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            CivicIcon(CivicIconKind.BEACH, size = 18.dp)
+        }
+        Text(headline, style = T.serifLead, color = Brand.text)
+        Text(summary, style = T.subhead, color = Brand.secondary)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            CivicPill("$flag Flag · $water", Brand.good)
+            CivicPill(if (activeNotices.isEmpty()) "0 Alerts" else "${activeNotices.size} Alerts", if (activeNotices.isEmpty()) Brand.secondary else Brand.salmon)
+        }
+    }
+}
+
+@Composable
+private fun GoingOutGrid() {
+    val store = LocalStore.current
+    val nav = LocalNav.current
+    val restaurantCount = store.catalog?.datasets?.firstOrNull { it.id == "restaurants" }?.rows ?: 1445
+    val eventRows = store.rows[Events.DATASET] ?: emptyList()
+    val pickCount = TodayBrief.weekendEvents(eventRows, Events.todayKey()).ifEmpty { Events.featured(eventRows, Events.todayKey(), Events.plusDays(21)).take(4) }.size
+    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(
+            Modifier.weight(1f).fillMaxHeight().card(15.dp).clickable { nav.push(Route.Restaurants) }.padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            CivicIconBadge(CivicIconKind.DINING)
+            Text("Restaurants", style = T.subheadBold, color = Brand.text)
+            Text("${Format.number(restaurantCount.toDouble())} kitchens & scores", style = T.caption, color = Brand.secondary, maxLines = 2)
+        }
+        Column(
+            Modifier.weight(1f).fillMaxHeight().card(15.dp).clickable { nav.push(Route.Events) }.padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            CivicIconBadge(CivicIconKind.EVENTS)
+            Text("This Weekend", style = T.subheadBold, color = Brand.text)
+            Text(if (pickCount > 0) "$pickCount local events & markets" else "Local festivals & calendars", style = T.caption, color = Brand.secondary, maxLines = 2)
+        }
+    }
+}
+
+@Composable
+private fun CalmAskCard(onAskTab: () -> Unit) {
+    val nav = LocalNav.current
+    val boxShape = RoundedCornerShape(12.dp)
+    Column(Modifier.fillMaxWidth().card(16.dp).padding(15.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text("4 · NEED SOMETHING ELSE?", style = T.monoEyebrow, color = Brand.salmon)
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .height(44.dp)
+                .clip(boxShape)
+                .background(Brand.canvas, boxShape)
+                .border(1.5.dp, Brand.navy.copy(alpha = 0.75f), boxShape)
+                .clickable(onClick = onAskTab)
+                .padding(horizontal = 13.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            CivicIcon(CivicIconKind.SEARCH, size = 16.dp)
+            Text("Ask anything about Bay County...", style = T.subhead, color = Brand.secondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(
+                Modifier.clip(CircleShape).background(Brand.sunken, CircleShape).clickable { nav.push(Route.Beaches) }.padding(horizontal = 11.dp, vertical = 7.dp),
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                CivicIcon(CivicIconKind.BEACH, size = 14.dp)
+                Text("Beach safety", style = T.caption.copy(fontWeight = FontWeight.SemiBold), color = Brand.text)
+            }
+            Row(
+                Modifier.clip(CircleShape).background(Brand.sunken, CircleShape).clickable { nav.push(Route.Meetings) }.padding(horizontal = 11.dp, vertical = 7.dp),
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                CivicIcon(CivicIconKind.MEETINGS, size = 14.dp)
+                Text("Next meeting", style = T.caption.copy(fontWeight = FontWeight.SemiBold), color = Brand.text)
             }
         }
     }

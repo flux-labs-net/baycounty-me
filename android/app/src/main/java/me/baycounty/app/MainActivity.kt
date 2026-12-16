@@ -177,6 +177,7 @@ fun RouteScreen(route: Route) {
         is Route.TaxBill -> TaxBillScreen(route.districtID)
         Route.MoneyHub -> MoneyScreen()
         Route.GovernmentsHub -> PlacesScreen()
+        Route.RecordsLibrary -> PublicRecordsLibraryScreen()
         is Route.BudgetCompare -> BudgetCompareScreen(route.govID)
         is Route.TaxCalculator -> TaxCalculatorScreen(route)
         is Route.GovBudget -> GovBudgetScreen(route.id)
@@ -204,7 +205,7 @@ suspend fun openScreenshotRoute(store: AppStore, nav: Nav, arg: String) {
         "craincrement" to Route.CRAIncrement, "chambers" to Route.Chambers, "events" to Route.Events, "beaches" to Route.Beaches, "parks" to Route.Parks, "schools" to Route.Schools, "emergency" to Route.Emergency, "hurricaneprep" to Route.HurricanePrep, "utilities" to Route.Utilities(UTILITIES_SAMPLE), "volunteer" to Route.Volunteer, "military" to Route.Military, "myhome" to Route.MyHome, "pastelections" to Route.Dataset("campaign-history"),
         "roads" to Route.Dataset("road-contracts"), "development" to Route.Dataset("development-projects"),
         "restaurants" to Route.Restaurants, "restaurant" to Route.Restaurant("1305433"), "restaurantsabout" to Route.RestaurantsAbout, "newbusinesses" to Route.Dataset("new-businesses"),
-        "publicsafety" to Route.PublicSafety, "overlaps" to Route.Overlaps, "taxbill" to Route.TaxBill(),
+        "publicsafety" to Route.PublicSafety, "overlaps" to Route.Overlaps, "taxbill" to Route.TaxBill(), "recordslibrary" to Route.RecordsLibrary,
     )
     me.baycounty.app.screens.RestaurantsStart.show = null
     simple[arg]?.let { nav.replace(it); return }
