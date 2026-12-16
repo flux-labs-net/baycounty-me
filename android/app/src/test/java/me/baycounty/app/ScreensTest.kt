@@ -94,7 +94,7 @@ private val noResults = object : androidx.activity.result.ActivityResultRegistry
 suspend fun preload(store: AppStore, route: Route?) {
     store.loadGlossary()
     when (route) {
-        is Route.Gov -> store.load(listOf("officeholder-terms", "budget-years", "debt", "bonds", "audit-findings", "savings-opportunities", "cra-agencies"))
+        is Route.Gov -> store.load(listOf("officeholder-terms", "government-years", "budget-years", "debt", "bonds", "audit-findings", "savings-opportunities", "cra-agencies"))
         is Route.Person -> { store.loadDonorContracts(); store.load(me.baycounty.kit.RecordLinks.personDatasets) }
         is Route.Vendor -> { store.loadDonorContracts(); store.load(me.baycounty.kit.RecordLinks.vendorDatasets + "votes") }
         Route.DonorContracts -> store.loadDonorContracts()
