@@ -37,7 +37,7 @@ const jobs = [
     ${icon(96, 'left:72px;top:92px')}
     <div style="position:absolute;left:72px;top:218px;color:${C.paper}">
       <div class="h" style="font-size:62px">Civic Ledger</div>
-      <div class="s" style="font-size:25px;margin-top:14px;color:#C9D4E1;width:520px">Bay County, Florida public records,<br>in plain English.</div>
+      <div class="s" style="font-size:25px;margin-top:14px;color:#C9D4E1;width:520px">Local public records,<br>in plain English.</div>
       <div style="margin-top:28px">${rule(150, true)}</div></div>
     ${phone('home', 300, 'right:96px;top:46px;transform:rotate(4deg)')}`, ink],
   // Launch posts.
@@ -45,7 +45,7 @@ const jobs = [
     ${icon(84, 'left:80px;top:78px')}
     <div style="position:absolute;left:80px;top:196px;color:${C.paper};width:640px">
       <div class="eb" style="font-size:18px;color:${C.salmon}">Now on iPhone and Android</div>
-      <div class="h" style="font-size:66px;margin-top:18px">Bay County,<br>in <em style="color:${C.salmon}">plain English</em></div>
+      <div class="h" style="font-size:66px;margin-top:18px">Your county,<br>in <em style="color:${C.salmon}">plain English</em></div>
       <div class="s" style="font-size:25px;margin-top:22px;color:#C9D4E1">Your tax bill, the beach flag, trash day, meetings and restaurant inspections. Free, no ads.</div>
       <div class="eb" style="font-size:16px;margin-top:30px;color:#93A4B8">Search “Civic Ledger” in your app store</div></div>
     ${phone('taxbill', 250, 'right:250px;top:120px;transform:rotate(-5deg)')}
@@ -53,7 +53,7 @@ const jobs = [
   ['share-1080x1080.png', 1080, 1080, () => `
     <div style="position:absolute;left:0;right:0;top:92px;text-align:center;color:${C.ink}">
       <div class="eb" style="font-size:22px;color:${C.terraInk}">Now on iPhone and Android</div>
-      <div class="h" style="font-size:84px;margin-top:22px">Bay County, in<br><em style="color:${C.terra}">plain English</em></div></div>
+      <div class="h" style="font-size:84px;margin-top:22px">Your county,<br>in <em style="color:${C.terra}">plain English</em></div></div>
     ${phone('tab_search', 320, 'left:150px;top:440px;transform:rotate(-5deg)')}
     ${phone('home', 360, 'left:360px;top:372px;z-index:2')}
     ${phone('beaches', 320, 'left:610px;top:440px;transform:rotate(5deg)')}
@@ -64,7 +64,7 @@ const jobs = [
   ['share-1080x1920.png', 1080, 1920, () => `
     <div style="position:absolute;left:0;right:0;top:230px;text-align:center;color:${C.ink}">
       <div class="eb" style="font-size:26px;color:${C.terraInk}">Now on iPhone and Android</div>
-      <div class="h" style="font-size:104px;margin-top:28px">Bay County,<br>in <em style="color:${C.terra}">plain English</em></div>
+      <div class="h" style="font-size:104px;margin-top:28px">Your county,<br>in <em style="color:${C.terra}">plain English</em></div>
       <div class="s" style="font-size:36px;margin:30px auto 0;color:${C.muted};width:820px">Your tax bill, the beach flag, trash day, meetings and restaurant inspections.</div></div>
     ${phone('home', 560, 'left:260px;top:820px')}
     <div style="position:absolute;left:0;right:0;bottom:0;height:250px;background:${C.ink};display:flex;align-items:center;justify-content:center;gap:34px;z-index:3">

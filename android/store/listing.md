@@ -5,15 +5,15 @@ the project files under `store-release/google-play/`.
 
 ## App name (30 characters max)
 
-Civic Ledger: Bay County
+Civic Ledger
 
 ## Short description (80 characters max)
 
-Bay County, FL public records in plain English: taxes, beach, alerts, meetings.
+Local public records in plain English: taxes, beach, alerts, meetings.
 
 ## Full description (4,000 characters max)
 
-Civic Ledger puts Bay County, Florida public records in one place, in plain English. It's free, independent and covers all nine local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
+Civic Ledger puts your local public records in one place, in plain English. It's free and independent, and it covers Bay County, Florida and all nine of its local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
 
 MY STREET
 
@@ -73,7 +73,7 @@ and beach day; no real person or business named) and are framed by `ios/scripts/
 
 ```
 <en-US>
-Civic Ledger 1.0: Bay County, Florida public records in plain English.
+Civic Ledger 1.0: local public records in plain English, starting with Bay County, Florida.
 • My Street: beach flag, alerts, trash day and your tax bill for your address
 • Ask: plain answers from public records, with the source
 • Explore: five simple guides, from trash day to who runs your town

@@ -8,7 +8,7 @@ files under `store-release/app-store/`.
 
 | Field | Value |
 |---|---|
-| Name (30) | Civic Ledger: Bay County |
+| Name (30) | Civic Ledger |
 | Subtitle (30) | Your county, in plain English |
 | Primary category | Reference |
 | Secondary category | News |
@@ -16,22 +16,22 @@ files under `store-release/app-store/`.
 | Age rating | See "Age rating answers" below; expect 4+ |
 | Privacy policy URL | https://baycounty.me/privacy |
 
-The name on the phone's home screen is "Civic Ledger" (the bundle display name); the store name adds "Bay County" so
-people searching for the county find it, and because a bare "Civic Ledger" may already be taken. If App Store Connect
-refuses the name, "Civic Ledger - Bay County FL" (27) is the fallback.
+The store name matches the home screen name. Bay County is the first place the app covers, so the name and art
+don't say "Bay County"; the description and keywords carry it so county searches still find the app. If App Store
+Connect says "Civic Ledger" is taken, use "Civic Ledger: Public Records" (28).
 
 ## Version 1.0
 
 **Promotional text (170).** Can be changed any time without a new build.
 
 ```
-Bay County in plain English: the beach flag, alerts near your street, trash day, your tax bill, meetings and restaurant inspections. Every answer has a source.
+Your county in plain English: the beach flag, alerts near your street, trash day, your tax bill, meetings and restaurant inspections. Every answer has a source.
 ```
 
 **Description (4,000)**
 
 ```
-Civic Ledger puts Bay County, Florida public records in one place, in plain English. It's free, independent and covers all nine local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
+Civic Ledger puts your local public records in one place, in plain English. It's free and independent, and it covers Bay County, Florida and all nine of its local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
 
 MY STREET
 
@@ -67,7 +67,7 @@ Civic Ledger is built in Panama City by Flux Labs, the team behind BayCounty.me.
 **Keywords (100).** Commas, no spaces after them. Words in the name and subtitle are already indexed, so they're left out.
 
 ```
-panama city,lynn haven,callaway,florida,beach flag,restaurant,property tax,trash day,meetings,alerts
+panama city,lynn haven,callaway,bay county,florida,beach flag,property tax,trash day,meetings,alerts
 ```
 
 | Field | Value |
