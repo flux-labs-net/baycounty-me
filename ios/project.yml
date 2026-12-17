@@ -9,7 +9,7 @@ settings:
   base:
     SWIFT_VERSION: "5.9"
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "11"   # bump on every TestFlight upload (10 is the last that may have been uploaded); About shows it
+    CURRENT_PROJECT_VERSION: "15"   # bump on every TestFlight upload (14 was uploaded 2026-12-16); About shows it
     DEVELOPMENT_TEAM: Q8EM9CLKCK   # Flux Labs
     CODE_SIGN_STYLE: Automatic
 packages:
@@ -45,7 +45,7 @@ targets:
           - UIInterfaceOrientationPortrait
         LSApplicationQueriesSchemes: [maps, webcal]
         UIBackgroundModes: [remote-notification]
-        NSLocationWhenInUseUsageDescription: "BayCounty.me uses your location once, when you tap Use my location, to find your address on Bay County's public map. It isn't stored or shared."
+        NSLocationWhenInUseUsageDescription: "Civic Ledger uses your location once, when you tap Use my location, to find your address on Bay County's public map. It isn't stored or shared."
         ITSAppUsesNonExemptEncryption: false
     settings:
       base:
@@ -72,7 +72,7 @@ targets:
     info:
       path: BayCountyWatch/Info.plist
       properties:
-        CFBundleDisplayName: BayCounty.me
+        CFBundleDisplayName: Civic Ledger
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         WKApplication: true
@@ -103,7 +103,7 @@ targets:
     info:
       path: BayCountyWatchComplications/Info.plist
       properties:
-        CFBundleDisplayName: BayCounty.me
+        CFBundleDisplayName: Civic Ledger
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:

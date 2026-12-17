@@ -6,7 +6,7 @@ name: Store screenshots
 on:
   workflow_dispatch:
   pull_request:
-    paths: ["store/**", ".github/workflows/store-screenshots.yml"]
+    paths: ["store/**", "ios/store/**", ".github/workflows/store-screenshots.yml"]
 # One Mac runs every iOS job one at a time, so a new push to a pull request cancels that PR's older run
 # instead of queuing behind it. Runs on main are never cancelled.
 concurrency:
@@ -51,12 +51,16 @@ jobs:
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
           xcrun simctl install "$DEV" "$APP"
           mkdir -p shots
-          for s in home myhome tab:living restaurants restaurant beaches events tax tab:meetings; do
+          # The order and captions are in ios/store/captions.json.
+          for s in home tab:search taxbill tab:living beaches restaurant gov:lh events recordslibrary; do
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             if [ "$s" = home ]; then xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -setupSeen YES -tenure own
             else xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -screen "$s"; fi
             ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png"
           done
+      - name: Screenshot the Apple Watch app (its own made-up demo day)
+        working-directory: ios
+        run: scripts/watch_screenshots.sh shots/watch
       - run: cat demo-server.log | tail -80
         if: always()
       - name: Shut down the simulator
@@ -113,7 +117,7 @@ jobs:
           profile: pixel_6
           disable-animations: true
           # The emulator reaches this machine at 10.0.2.2.
-          script: API_BASE=http://10.0.2.2:8765 SHOTS="home tab:living restaurants restaurant beaches events tax tab:meetings" DARK_SHOTS="" bash android/scripts/emulator_shots.sh app-debug.apk store-shots
+          script: API_BASE=http://10.0.2.2:8765 SHOTS="home tab:search taxbill tab:living beaches restaurant gov:lh events" DARK_SHOTS="" bash android/scripts/emulator_shots.sh app-debug.apk store-shots
       - run: cat demo-server.log | tail -80
         if: always()
       - uses: actions/upload-artifact@v4

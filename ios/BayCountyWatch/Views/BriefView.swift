@@ -12,7 +12,7 @@ struct BriefView: View {
                     if Self.screen == "faces" { FacesPreview(brief: b) } else { list(b) }
                 } else { ProgressView() }
             }
-            .navigationTitle("BayCounty.me")
+            .navigationTitle("Civic Ledger")
             .containerBackground(WatchStyle.deep.gradient, for: .navigation)
             .onChange(of: model.brief != nil) { _, loaded in
                 // Screenshots: `-screen alerts` opens the alert list once the brief is in.

@@ -1,55 +1,54 @@
 # Google Play listing
 
-Paste these into Play Console > Grow users > Store presence > Main store listing. The images are in this folder.
+Paste these into Play Console > Grow users > Store presence > Main store listing. The images are in this folder and in
+the project files under `store-release/google-play/`.
 
 ## App name (30 characters max)
 
-BayCounty.me
+Civic Ledger: Bay County
 
 ## Short description (80 characters max)
 
-Alerts near your home, beaches, restaurants, taxes, budgets and votes, sourced.
+Bay County, FL public records in plain English: taxes, beach, alerts, meetings.
 
 ## Full description (4,000 characters max)
 
-BayCounty.me is an independent, free app that puts Bay County, Florida public records in one place, in plain language. It covers all nine local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
+Civic Ledger puts Bay County, Florida public records in one place, in plain English. It's free, independent and covers all nine local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
 
-MY HOME
+MY STREET
 
-• Save your home to see what's happening nearby: meetings, road and building projects, public notices and events.
-• Get phone alerts for emergencies and boil-water notices that reach your address.
+• Enter your address once and see what matters today: the beach flag, alerts near you, trash day and your estimated property tax.
+• Tell it whether you own or rent, and the cards change to fit.
+• Simple view shows four everyday answers. Switch to Full when you want everything.
 
-LIVING HERE
+ASK
 
-• Look up any address for its tax bill, schools, trash day, officials and nearby projects.
-• Restaurant inspections, new businesses, beaches, parks, events, government jobs, emergency alerts and hurricane prep.
+• Type a question in your own words: "Why did my tax bill change?", "Is the beach safe today?", "When is the next meeting?"
+• Answers come straight from public records, with the source attached. An AI assistant can write a longer answer from those records when you want one.
 
-YOUR MONEY
+EXPLORE
 
-• Budgets by year, tax rates and fees, contracts and vendors, CRA and sales tax spending, and Hurricane Michael recovery.
-• An accountability console that follows major projects from approval to final cost.
+• Five plain guides: home, utilities and trash; property taxes and bills; beaches, parks and dining; schools and meetings; your town and its officials.
+• Your tax bill, slice by slice: what schools, the county, your city and each district take from every dollar, and how it changed.
+• State restaurant inspections for every kitchen in the county, explained.
+• Events from every town, the library and the chambers.
 
-WHO DECIDES
+PUBLIC RECORDS LIBRARY
 
-• Every elected official and department leader, their pay, how they voted and their campaign gifts.
-• The business and nonprofit ties between people, companies and governments.
-
-ELECTIONS AND GETTING INVOLVED
-
-• Your ballot, where and when to vote, and results since 2016.
-• Meetings with agendas and minutes, one tap to your calendar, public notices and records requests.
+• For the deep dives: budgets by year, contracts and vendors, how every official voted, campaign money, audits, CRA spending and every dataset we keep, each with its source and a download.
 
 WHERE IT COMES FROM
 
-Every figure comes from a public record: budgets, audits, meeting agendas and minutes, campaign finance reports, state business filings, map layers and state inspection data. Each one links to its source, and records go back to 2016. New records are added every day, without an app update.
+Every figure comes from a public record: budgets, audits, meeting agendas and minutes, campaign finance reports, state business filings, map layers and state inspection data. Each one links to its source. New records arrive every day without an app update.
 
 INDEPENDENT AND PRIVATE
 
-BayCounty.me is built and run by Flux Labs in Panama City. It is not run by, and does not speak for, any government, and isn't paid for by any government, candidate or campaign. No ads and no tracking. An account is optional: sign in with a code sent to your email to save your home and get alerts, and delete it in the app at any time. "Use my location" is used once on your phone and never sent to us.
+Civic Ledger is built in Panama City by Flux Labs, the team behind BayCounty.me. It is not run by, and does not speak for, any government, and isn't paid for by any government, candidate or campaign. No ads and no tracking. An account is optional: sign in with a code sent to your email to save your home and get alerts, and delete it in the app at any time. "Use my location" is used once on your phone and never sent to us.
 
-## Category
+## Category and tags
 
-Education (or News & Magazines)
+- Category: News & Magazines (or Education)
+- Tags: Local news, Weather, Government (pick the closest Play offers)
 
 ## Contact details
 
@@ -60,19 +59,27 @@ Education (or News & Magazines)
 
 ## Graphics
 
-- App icon: `icon-512.png` (512 × 512)
-- Feature graphic: `feature-graphic.png` (1024 × 500)
-- Phone screenshots: `screenshots/` (8 shots, 1080 × 1920, a caption over the app). They're taken with made-up demo data by `.github/workflows/store-screenshots.yml` (restaurants, inspections and the beach day are invented; no real person or business is named) and framed with `ios/scripts/store_screenshots.js`. Upload in order; Play shows the first three most.
+- App icon: `icon-512.png` (512 x 512, full square; Play rounds it).
+- Feature graphic: `feature-graphic.png` (1024 x 500).
+- Phone screenshots: `screenshots/` (8 shots, 1080 x 1920, 9:16). Upload in order; Play shows the first three most.
+- Wear OS screenshots: `wear/` (4 shots, 384 x 384, square and unframed as Play asks). Only needed if the watch app is
+  published with this release.
+- No tablet set: the app isn't marked as designed for tablets.
 
-## Production release notes (500 characters max)
+The phone shots use made-up demo data (`.github/workflows/store-screenshots.yml`: invented restaurants, inspections
+and beach day; no real person or business named) and are framed by `ios/scripts/store_screenshots.js`.
+
+## Release notes (500 characters max)
 
 ```
 <en-US>
-BayCounty.me for Android: Bay County, Florida public records on your phone.
-• Your tax bill and every government that taxes your address
-• Upcoming meetings and agendas, with calendar links
-• Budgets, contracts, debt, audits and CRA spending
-• Officials with photos, votes and campaign money
-• Works offline with the latest data bundled
+Civic Ledger 1.0: Bay County, Florida public records in plain English.
+• My Street: beach flag, alerts, trash day and your tax bill for your address
+• Ask: plain answers from public records, with the source
+• Explore: five simple guides, from trash day to who runs your town
+• Restaurant inspections, events, meetings and every public dataset
 </en-US>
 ```
+
+Your Play account needs 12 testers opted in to Closed testing for 14 days before the first Production release, so
+this goes to the `alpha` (Closed testing) track first.
