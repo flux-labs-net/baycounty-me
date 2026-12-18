@@ -1,71 +1,73 @@
 # App Store listing
 
-Paste these into App Store Connect > BayCounty.me > App Store (iOS app, version 1.0). The screenshots are in
-`screenshots/` here. Character limits are Apple's; every field below is within them.
+Paste these into App Store Connect > Civic Ledger > App Store (iOS app, version 1.0). Every field is within Apple's
+character limit (in brackets). The images are in `screenshots/`, `watch/` and `creative/` here, and in the project
+files under `store-release/app-store/`.
 
 ## App Information (applies to every version)
 
 | Field | Value |
 |---|---|
-| Name (30) | BayCounty.me |
-| Subtitle (30) | Everything Bay County, sourced |
+| Name (30) | Civic Ledger |
+| Subtitle (30) | Your county, in plain English |
 | Primary category | Reference |
 | Secondary category | News |
 | Content rights | Yes, it shows third-party content, and you have the rights: Florida public records (Chapter 119), credited to their source |
 | Age rating | See "Age rating answers" below; expect 4+ |
 | Privacy policy URL | https://baycounty.me/privacy |
 
+The store name matches the home screen name. Bay County is the first place the app covers, so the name and art
+don't say "Bay County"; the description and keywords carry it so county searches still find the app. If App Store
+Connect says "Civic Ledger" is taken, use "Civic Ledger: Public Records" (28).
+
 ## Version 1.0
 
 **Promotional text (170).** Can be changed any time without a new build.
 
 ```
-Your home, your county: alerts near your address, beaches, parks, restaurant inspections, your tax bill, budgets, contracts, votes and meetings. Every number is sourced.
+Your county in plain English: the beach flag, alerts near your street, trash day, your tax bill, meetings and restaurant inspections. Every answer has a source.
 ```
 
 **Description (4,000)**
 
 ```
-BayCounty.me is an independent, free app that puts Bay County, Florida public records in one place, in plain language. It covers all nine local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
+Civic Ledger puts your local public records in one place, in plain English. It's free and independent, and it covers Bay County, Florida and all nine of its local governments: Bay County, Bay District Schools, Panama City, Panama City Beach, Lynn Haven, Callaway, Springfield, Parker and Mexico Beach.
 
-MY HOME
+MY STREET
 
-• Save your home to see what's happening nearby: meetings, road and building projects, public notices and events.
-• Get phone alerts for emergencies and boil-water notices that reach your address.
+• Enter your address once and see what matters today: the beach flag, alerts near you, trash day and your estimated property tax.
+• Tell it whether you own or rent, and the cards change to fit.
+• Simple view shows four everyday answers. Switch to Full when you want everything.
 
-LIVING HERE
+ASK
 
-• Look up any address for its tax bill, schools, trash day, officials and nearby projects.
-• Restaurant inspections, new businesses, beaches, parks, events, government jobs, emergency alerts and hurricane prep.
+• Type a question in your own words: "Why did my tax bill change?", "Is the beach safe today?", "When is the next meeting?"
+• Answers come straight from public records, with the source attached. An AI assistant can write a longer answer from those records when you want one.
 
-YOUR MONEY
+EXPLORE
 
-• Budgets by year, tax rates and fees, contracts and vendors, CRA and sales tax spending, and Hurricane Michael recovery.
-• An accountability console that follows major projects from approval to final cost.
+• Five plain guides: home, utilities and trash; property taxes and bills; beaches, parks and dining; schools and meetings; your town and its officials.
+• Your tax bill, slice by slice: what schools, the county, your city and each district take from every dollar, and how it changed.
+• State restaurant inspections for every kitchen in the county, explained.
+• Events from every town, the library and the chambers.
 
-WHO DECIDES
+PUBLIC RECORDS LIBRARY
 
-• Every elected official and department leader, their pay, how they voted and their campaign gifts.
-• The business and nonprofit ties between people, companies and governments.
-
-ELECTIONS AND GETTING INVOLVED
-
-• Your ballot, where and when to vote, and results since 2016.
-• Meetings with agendas and minutes, one tap to your calendar, public notices and records requests.
+• For the deep dives: budgets by year, contracts and vendors, how every official voted, campaign money, audits, CRA spending and every dataset we keep, each with its source and a download.
 
 WHERE IT COMES FROM
 
-Every figure comes from a public record: budgets, audits, meeting agendas and minutes, campaign finance reports, state business filings, map layers and state inspection data. Each one links to its source, and records go back to 2016. New records are added every day, without an app update.
+Every figure comes from a public record: budgets, audits, meeting agendas and minutes, campaign finance reports, state business filings, map layers and state inspection data. Each one links to its source. New records arrive every day without an app update.
 
 INDEPENDENT AND PRIVATE
 
-BayCounty.me is built and run by Flux Labs in Panama City. It is not run by, and does not speak for, any government, and isn't paid for by any government, candidate or campaign. No ads and no tracking. An account is optional: sign in with a code sent to your email to save your home and get alerts, and delete it in the app at any time. "Use my location" is used once on your phone and never sent to us.
+Civic Ledger is built in Panama City by Flux Labs, the team behind BayCounty.me. It is not run by, and does not speak for, any government, and isn't paid for by any government, candidate or campaign. No ads and no tracking. An account is optional: sign in with a code sent to your email to save your home and get alerts, and delete it in the app at any time. "Use my location" is used once on your phone and never sent to us.
 ```
 
-**Keywords (100).** Commas, no spaces. The name and subtitle words are already indexed, so they're left out.
+**Keywords (100).** Commas, no spaces after them. Words in the name and subtitle are already indexed, so they're left out.
 
 ```
-panama city,lynn haven,callaway,florida,alerts,beach,restaurants,property tax,contracts,parks
+panama city,lynn haven,callaway,bay county,florida,beach flag,property tax,trash day,meetings,alerts
 ```
 
 | Field | Value |
@@ -77,17 +79,17 @@ panama city,lynn haven,callaway,florida,alerts,beach,restaurants,property tax,co
 
 ## App Review information
 
-- Sign-in required: **No**. Leave "Sign-in required" unchecked: the app works fully without an account, and the optional My home account signs in with a one-time code sent to any email address (no password), so reviewers can use their own email.
+- Sign-in required: **No**. Leave "Sign-in required" unchecked: the app works fully without an account, and the optional account signs in with a one-time code sent to any email address (no password), so reviewers can use their own email.
 - Contact: Jeremy, hello@fluxlabs.net, your phone number.
 - Notes:
 
 ```
-BayCounty.me is a free, read-only guide to public records for Bay County, Florida. Everything works without an account. All data is published public records (budgets, contracts, votes, meetings, campaign finance reports) from Bay County, its cities, the school district, the Supervisor of Elections and the State of Florida; each record links to its source. The app is independent and is not affiliated with any government. An account is optional: My home > Sign in sends a one-time code to any email address, then lets you save a home address and turn on alerts for emergencies and boil-water notices near it. The account can be deleted in the app (My home > Settings > Delete account). Location is optional: "Use my location" finds the nearest address once and does not store or send it. To try address features, use 825 Ohio Ave, Lynn Haven.
+Civic Ledger is a free, read-only guide to public records for Bay County, Florida. Everything works without an account. All data is published public records (budgets, contracts, votes, meetings, campaign finance reports, state inspections) from Bay County, its cities, the school district, the Supervisor of Elections and the State of Florida; each record links to its source. The app is independent and is not affiliated with any government. The Ask tab answers from those public records; its optional longer answers are written by an AI assistant from the same records and show their sources. An account is optional: tap the person icon at the top of My Street, then Sign in, which sends a one-time code to any email address; you can then save a home address and turn on alerts for emergencies and boil-water notices near it. The account can be deleted in the app (person icon > Settings > Delete account). Location is optional: "Use my location" finds the nearest address once and does not store or send it. To try address features, use 825 Ohio Ave, Lynn Haven. The Apple Watch app shows today's alerts, trash day and beach flag for the saved home.
 ```
 
 ## App Privacy (the "nutrition label")
 
-The optional My home account and the anonymous usage counts mean the app **collects data**. Answer "Yes, we
+The optional account and the anonymous usage counts mean the app **collects data**. Answer "Yes, we
 collect data from this app", then add these four types. None is **used for tracking**.
 
 | Category | Data type | Linked to the user? | Purpose | Why |
@@ -99,7 +101,7 @@ collect data from this app", then add these four types. None is **used for track
 
 Nothing else: no location (it's used on the phone and not sent), no identifiers, diagnostics or ads.
 This matches `PrivacyInfo.xcprivacy` and https://baycounty.me/privacy. Account deletion is in the app
-(My home > Settings > Delete account), which Apple requires for any app with account sign-up.
+(person icon on My Street > Settings > Delete account), which Apple requires for any app with account sign-up.
 
 ## Age rating answers
 
@@ -120,12 +122,15 @@ Expected rating: **4+**.
 - Availability: United States is enough (it's a Bay County app); all countries is fine too.
 - Device: iPhone only (iPad runs it in iPhone mode; no iPad screenshots needed).
 
-## Screenshots
+## Screenshots and art
 
-`screenshots/` holds the 6.9" iPhone set (9 shots, 1320 × 2868), which App Store Connect scales down for every
-smaller iPhone. Upload in order; the first three show in search results.
+- `screenshots/`: 6.9" iPhone set, 9 shots, 1320 x 2868. App Store Connect scales them for every smaller iPhone, so
+  no other iPhone size is needed. Upload in order; the first three show in search results.
+- `watch/`: Apple Watch set, 4 shots, 416 x 496 (the app ships a watch app, so Apple asks for at least one).
+- `creative/app-icon-1024.png`: the icon, also built into the app (App Store Connect takes it from the build).
+- No iPad set: the app is iPhone only (an iPad runs it in iPhone mode).
 
-They're taken with made-up demo data (`.github/workflows/store-screenshots.yml` runs the app against
+The shots use made-up demo data (`.github/workflows/store-screenshots.yml` runs the app against
 `store/demo_server.py`): the restaurants, inspections and beach day are invented, and no real person or business is
-named. Events, meetings and tax rates are the live site's. Captions are in `captions.json`; frame new shots with
-`node ios/scripts/store_screenshots.js <spec.json>`.
+named. Events, meetings and tax rates are the live site's. Captions are in `captions.json`; to rebuild the framed set
+from the workflow's artifacts run `python3 store/build_assets.py <store-ios dir> <store-android dir>`.
