@@ -2,7 +2,8 @@
 """Builds every store and launch image from the raw screenshots of .github/workflows/store-screenshots.yml.
 
 Usage (repo root): python3 store/build_assets.py <store-ios dir> <store-android dir> [<wear-screens dir>]
-  store-ios      the workflow's iPhone artifact (home.png, tab_search.png, ... and watch/watch_*.png)
+  store-ios      the workflow's iPhone artifact (home.png, tab_search.png, ... and watch/watch_*.png), or - if
+                 there is none yet (then the art is drawn around the Android shots)
   store-android  the workflow's Android artifact (same names, from the Pixel emulator)
   wear-screens   optional: android.yml's wear-screens artifact, or ./gradlew :wear:testDebugUnitTest -Dfullres=<dir>
 
@@ -35,12 +36,13 @@ def frame(out, w, h, raw, shots):
         Image.open(os.path.join(out, f)).convert('RGB').save(os.path.join(out, f))
 
 
-frame(os.path.join(ROOT, 'ios/store/screenshots'), 1320, 2868, ios_raw, caps)
+if ios_raw != '-':  # '-' = no iPhone shots yet: build the Play set, and draw the art around the Android shots
+    frame(os.path.join(ROOT, 'ios/store/screenshots'), 1320, 2868, ios_raw, caps)
 frame(os.path.join(ROOT, 'android/store/screenshots'), 1080, 1920, and_raw, [c for c in caps if not c.get('ios_only')])
 
 # Apple Watch: the simulator's own size (416 x 496 on a 46 mm Series watch), flattened.
 watch = os.path.join(ROOT, 'ios/store/watch')
-if os.path.isdir(os.path.join(ios_raw, 'watch')):
+if ios_raw != '-' and os.path.isdir(os.path.join(ios_raw, 'watch')):
     shutil.rmtree(watch, ignore_errors=True); os.makedirs(watch)
     for i, n in enumerate(['brief', 'clear', 'alerts', 'faces'], 1):
         src = os.path.join(ios_raw, 'watch', f'watch_{n}.png')
@@ -56,7 +58,7 @@ if wear_raw:
 
 # Icons, feature graphic and launch posts, drawn around the iPhone shots.
 art = os.path.join(tmp, 'art')
-subprocess.run(['node', os.path.join(ROOT, 'store/creative.js'), art, ios_raw], check=True)
+subprocess.run(['node', os.path.join(ROOT, 'store/creative.js'), art, and_raw if ios_raw == '-' else ios_raw], check=True)
 creative = os.path.join(ROOT, 'ios/store/creative')
 shutil.rmtree(creative, ignore_errors=True); os.makedirs(creative)
 shutil.copy(os.path.join(art, 'app-icon-1024.png'), creative)
