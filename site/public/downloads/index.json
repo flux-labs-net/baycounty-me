@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -1296,7 +1296,7 @@
    "id": "fema-michael-projects",
    "title": "Hurricane Michael FEMA projects",
    "description": "Every FEMA Public Assistance project in Bay County for disaster DR-4399.",
-   "rows": 765,
+   "rows": 766,
    "columns": [
     {
      "name": "applicant",
@@ -1345,14 +1345,12 @@
      "type": "string",
      "values": [
       "Obligated",
-      "Pending Amendment Request Approval",
       "Pending Award",
       "Pending Closeout Award",
       "Pending Closeout Completion",
       "Pending Initial Project Development",
       "Pending Insurance Closeout Review",
       "Pending Large Project Review",
-      "Pending Obligation",
       "Pending PDMG Scope & Cost Routing",
       "Pending Project Closeout Initial Review",
       "Pending Recipient Closeout Review",
@@ -6763,7 +6761,7 @@
    "id": "entity-connections",
    "title": "Connections between people, companies and organizations",
    "description": "Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.",
-   "rows": 22860,
+   "rows": 22859,
    "columns": [
     {
      "name": "link_id",
@@ -10479,7 +10477,7 @@
    "id": "development-projects",
    "title": "Development projects",
    "description": "Development projects on each local government's public planning map: Bay County's development orders for the unincorporated county (site plans for commercial buildings, subdivisions, apartments and other projects, from application to approval) and Panama City Beach's development map. One row per project: name, what it is, size, address, status and the application, approval, building permit and occupancy dates on record. Projects with no date, or nothing since 2016, are left out. Owners and developers are not listed on the maps.",
-   "rows": 245,
+   "rows": 238,
    "columns": [
     {
      "name": "place_id",
@@ -10604,7 +10602,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-11-24"
+      "2026-12-22"
      ]
     },
     {
@@ -10982,7 +10980,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-10-27"
+      "2026-12-22"
      ]
     },
     {
@@ -11017,7 +11015,7 @@
    "id": "road-work-program",
    "title": "State road work program",
    "description": "Projects in the Florida Department of Transportation's current adopted five-year work program in the county, one row per project and phase (planning, project development and environment study, design, right of way, construction, construction inspection): what and where, the kind of work, the fiscal years the phase is funded in (July to June, named for the year it ends) and the project's status. FDOT's map layers don't carry dollar amounts; contract amounts are in road-contracts.",
-   "rows": 143,
+   "rows": 151,
    "columns": [
     {
      "name": "place_id",
@@ -11047,7 +11045,8 @@
       "5",
       "6",
       "9",
-      "C"
+      "C",
+      "L"
      ]
     },
     {
@@ -11058,6 +11057,7 @@
       "Construction",
       "Construction Support",
       "Environmental",
+      "Maintenance of Traffic",
       "PD&E",
       "Preliminary Engineering",
       "Right of Way"
@@ -11081,6 +11081,7 @@
       "Bridge repair",
       "Bridge replacement",
       "Design (preliminary engineering)",
+      "Emergency operations",
       "Fender work",
       "Interchange: add lanes",
       "Intersection improvement",
@@ -11102,13 +11103,12 @@
      "name": "project_status",
      "type": "string",
      "values": [
-      "Bids received",
+      "Awarded",
       "Buying land",
       "Construction complete",
       "Contract signed",
       "Design under way",
       "Not started",
-      "Out for bids",
       "Under construction",
       "Work in progress"
      ]
@@ -11148,7 +11148,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-10-27"
+      "2026-12-22"
      ]
     },
     {
@@ -11218,7 +11218,7 @@
      "name": "grades",
      "type": "string",
      "values": [
-      "12",
+      "14",
       "3-12",
       "6-12",
       "6-8",
@@ -11319,10 +11319,9 @@
      "type": "string",
      "values": [
       "2015-16",
-      "2017-18",
+      "2016-17",
       "2019-20",
-      "2020-21",
-      "2022-23"
+      "2021-22"
      ]
     },
     {
@@ -11939,7 +11938,7 @@
    "id": "school-enrollment",
    "title": "School enrollment by year",
    "description": "Students enrolled at each public school each school year since 2015-16 (year = the school year's end), from the U.S. Department of Education's Common Core of Data school directory.",
-   "rows": 486,
+   "rows": 240,
    "columns": [
     {
      "name": "place_id",
@@ -11966,13 +11965,8 @@
      "values": [
       "2015-16",
       "2016-17",
-      "2017-18",
-      "2018-19",
       "2019-20",
-      "2020-21",
       "2021-22",
-      "2022-23",
-      "2023-24",
       "2024-25"
      ]
     },
@@ -11986,13 +11980,8 @@
      "values": [
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2015/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2016/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2017/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2018/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2019/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2020/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2021/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2022/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2023/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2024/?fips=12&leaid=1200090"
      ]
     },
@@ -13046,7 +13035,7 @@
    "id": "rebuild-money",
    "title": "Rebuild money by ZIP code",
    "description": "Money that reached each ZIP code after storms since 2016, from OpenFEMA: FEMA housing aid to owners and renters (Individuals and Households Program: households that applied, approved, dollars, of which repair and rental help, and FEMA-inspected damage for owners) and flood insurance claims paid (NFIP, building, contents and compliance payments added). One row per ZIP, program and storm. Totals only; FEMA does not publish who received aid and neither does BayCounty.me.",
-   "rows": 198,
+   "rows": 120,
    "columns": [
     {
      "name": "place_id",
@@ -13071,8 +13060,7 @@
       "32438",
       "32444",
       "32456",
-      "32466",
-      "other"
+      "32466"
      ]
     },
     {
@@ -13085,7 +13073,6 @@
       "Mexico Beach",
       "Mexico Beach and Port St. Joe area (part in Gulf County)",
       "North Panama City, Lynn Haven area",
-      "Other ZIP codes (P.O. boxes or mailing addresses outside the county)",
       "Panama City (downtown, St. Andrews)",
       "Panama City Beach (central)",
       "Panama City Beach (east)",
@@ -13099,8 +13086,6 @@
      "name": "program",
      "type": "string",
      "values": [
-      "FEMA housing aid (owners)",
-      "FEMA housing aid (renters)",
       "Flood insurance claims (NFIP)"
      ]
     },
@@ -13120,7 +13105,6 @@
       "Hurricane Hermine",
       "Hurricane Ian",
       "Hurricane Irma",
-      "Hurricane Isaias",
       "Hurricane Michael",
       "Hurricane Milton",
       "Hurricane Sally",
@@ -13142,13 +13126,12 @@
      "name": "count_label",
      "type": "string",
      "values": [
-      "claims",
-      "households that applied"
+      "claims"
      ]
     },
     {
      "name": "approved",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "amount_paid",
@@ -13156,23 +13139,21 @@
     },
     {
      "name": "repair_amount",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "rental_amount",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "inspected_damage",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2",
-      "https://www.fema.gov/openfema-data-page/housing-assistance-program-data-owners-v2",
-      "https://www.fema.gov/openfema-data-page/housing-assistance-program-data-renters-v2"
+      "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2"
      ]
     },
     {
@@ -14014,7 +13995,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 88,
+   "rows": 72,
    "columns": [
     {
      "name": "place_id",
@@ -14068,7 +14049,34 @@
     },
     {
      "name": "department",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "A Gary Walsingham Academy",
+      "Be Advised That Unsolicited Resumes or Applications Are Not Accepted.",
+      "ESE & Pre-K Services",
+      "Emergency Services",
+      "Government Center",
+      "J R Arnold High School",
+      "Logistics",
+      "M.B. Miller County Pier",
+      "Margaret K Lewis School",
+      "Oscar Patterson Academy",
+      "Panama City, Fl",
+      "Parker Elem School",
+      "Parks, Culture & Recreation",
+      "Police - Non-Sworn",
+      "Public Works",
+      "R L Young Transportation",
+      "Roads & Bridges Facility",
+      "Star Ave - FIRE/EMS- Sta.15",
+      "Student Services",
+      "Substitute Employees",
+      "Surfside Middle School",
+      "Thomas Dr-FIRE/EMS",
+      "Tom P Haney Technical College",
+      "Tommy Smith Elem School",
+      "West Bay Elem School"
+     ]
     },
     {
      "name": "job_type",
@@ -14113,13 +14121,11 @@
       "2026-11-16",
       "2026-11-23",
       "2026-12-02",
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-15"
@@ -14129,9 +14135,6 @@
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
       "2027-01-04",
       "2027-01-06",
       "2027-04-30"
@@ -14157,9 +14160,7 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-08",
-      "2026-12-09",
       "2026-12-10",
-      "2026-12-11",
       "2026-12-12",
       "2026-12-14",
       "2026-12-15",
@@ -15790,7 +15791,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 29,
+   "rows": 19,
    "columns": [
     {
      "name": "place_id",
@@ -15803,7 +15804,7 @@
      "name": "week_of",
      "type": "string",
      "values": [
-      "2026-12-14"
+      "2026-12-21"
      ]
     },
     {
@@ -15811,7 +15812,7 @@
      "type": "string",
      "values": [
       "event",
-      "vote"
+      "meeting"
      ]
     },
     {
@@ -15834,106 +15835,82 @@
      "name": "title",
      "type": "string",
      "values": [
+      "55+ Club",
       "Card Club",
-      "Chess & Chat (Ages 8 – 12)",
-      "Council adopted Resolution 26-05 on a scoring policy for requests for qualifications.",
-      "Council adopted Resolution 26-06 declaring Public Works vehicles and equipment surplus to be sent to auction.",
-      "Council approved Change Order #1 for the pier project for $1,750,196.20.",
-      "Council approved Ordinance 901 on second reading, amending sanitation service rates.",
-      "Council approved Ordinance 903 on second reading, amending water and sewer rates.",
-      "Council approved a one-year contract extension with Atkins Realis.",
-      "Council approved the boat ramp lease agreement with the St Joe Company, extending the lease to September 2047 to meet FWC grant requirements.",
-      "Groundbreaking at Robert & Mary Cain Park",
+      "Christmas Day - County Offices will be closed.",
+      "Christmas Eve - County Offices will be closed.",
+      "Christmas Holiday",
+      "Double Dutch - Jump Rope Program",
+      "Farmers & Craft Market",
       "Help Me Grow - Playgroups",
       "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
-      "LEGO Club (Ages 6 – 12)",
-      "M3: Mind, Movement & Music",
-      "Movie in the Park Showing The Polar Express",
+      "Knifty Crafters",
+      "Lynn Haven: City Commission Meeting",
+      "Mexico Beach: Regular Meeting (expected)",
+      "Mini Makers (Ages 5 – 7)",
       "PC Art Club",
       "PC Senior Living",
-      "Read & Rhyme Storytime (Ages 3 – 5 with caregiver)",
-      "Sandy Steppers - Dance Class",
-      "Sea Needles",
-      "Shelf Indulgence Book Club (Off-Site)",
-      "Teen Dungeons & Dragons (Ages 13 – 17)",
-      "The Commission approved a $500 Christmas bonus for all full-time employees with at least 90 days of service.",
-      "The Commission approved the consent agenda, which was the minutes of the November 2, 2026 meeting and the November 16, 2026 workshop.",
-      "The Commission approved the lot split at 2713 Gornall Ave.",
-      "The Commission approved the lot split for 307 Helen Ave.",
-      "The Commission approved the lot split for 3114 E. 2nd St.",
-      "The Commission approved the lot split for 3717 E. 7th St. as requested."
+      "Springfield: Commission Workshop",
+      "VOICES - Veteran Outreach",
+      "Zumba"
      ]
     },
     {
      "name": "summary",
-     "type": "string",
-     "values": [
-      "Adopt Resolution 26-05.",
-      "Adopt Resolution 26-06.",
-      "Approve Ordinance 901.",
-      "Approve Ordinance 903.",
-      "Approve the boat ramp lease agreement with the St Joe Company.",
-      "Approve the one-year contract extension with Atkins Realis.",
-      "Approve the pier Change Order #1 for $1,750,196.20.",
-      "Motion by Commissioner Chval to approve the lot split at 2713 Gornall Ave.",
-      "Motion by Commissioner Chval to approve the lot split for 3114 E. 2nd St.",
-      "Motion by Commissioner Griffis to approve the lot split for 307 Helen Ave.",
-      "Motion by Commissioner Hamre to approve this year's annual Christmas Bonus in the amount of $500 for all full-time employees with at least 90 days of service.",
-      "Motion by Commissioner Kennington to approve the Consent Agenda.",
-      "Motion by Commissioner Kennington to approve the lot split for 3717 E. 7th St. as requested."
-     ]
+     "type": "string"
     },
     {
      "name": "date",
      "type": "string",
      "values": [
-      "2026-10-27",
-      "2026-12-07",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19"
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
      ]
     },
     {
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-16T10:30:00",
-      "2026-12-16T14:00:00",
-      "2026-12-16T16:00:00",
-      "2026-12-16T18:00:00",
-      "2026-12-17T09:00:00",
-      "2026-12-17T10:30:00",
-      "2026-12-17T15:30:00",
-      "2026-12-17T17:30:00",
-      "2026-12-17T18:00:00",
-      "2026-12-17T18:30:00",
-      "2026-12-18T10:00:00",
-      "2026-12-18T14:00:00",
-      "2026-12-18T15:30:00",
-      "2026-12-18T18:30:00",
-      "2026-12-19T14:00:00"
+      "2026-12-21T16:00:00",
+      "2026-12-21T17:00:00",
+      "2026-12-21T17:30:00",
+      "2026-12-21T17:30:00-06:00",
+      "2026-12-22T09:00:00-06:00",
+      "2026-12-22T13:30:00",
+      "2026-12-22T16:00:00",
+      "2026-12-22T17:30:00-06:00",
+      "2026-12-22T18:00:00",
+      "2026-12-23T10:30:00",
+      "2026-12-23T14:00:00",
+      "2026-12-23T16:00:00",
+      "2026-12-23T18:00:00",
+      "2026-12-24T08:00:00",
+      "2026-12-24T09:00:00",
+      "2026-12-25T08:00:00",
+      "2026-12-26T08:00:00"
      ]
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-16T11:30:00",
-      "2026-12-16T17:00:00",
-      "2026-12-16T21:00:00",
-      "2026-12-17T11:00:00",
-      "2026-12-17T13:00:00",
-      "2026-12-17T16:30:00",
-      "2026-12-17T18:30:00",
-      "2026-12-17T19:00:00",
-      "2026-12-17T22:00:00",
-      "2026-12-18T12:00:00",
-      "2026-12-18T16:00:00",
-      "2026-12-18T17:00:00",
-      "2026-12-18T19:30:00",
-      "2026-12-19T16:00:00"
+      "2026-12-21T17:00:00",
+      "2026-12-21T18:30:00",
+      "2026-12-21T19:00:00",
+      "2026-12-22T15:30:00",
+      "2026-12-22T19:00:00",
+      "2026-12-22T20:00:00",
+      "2026-12-23T11:30:00",
+      "2026-12-23T17:00:00",
+      "2026-12-23T21:00:00",
+      "2026-12-24T13:00:00",
+      "2026-12-24T17:00:00",
+      "2026-12-25T17:00:00",
+      "2026-12-26T12:00:00"
      ]
     },
     {
@@ -15947,6 +15924,7 @@
      "name": "gov_id",
      "type": "string",
      "values": [
+      "lh",
       "mb",
       "sp"
      ]
@@ -15955,6 +15933,7 @@
      "name": "government",
      "type": "string",
      "values": [
+      "Lynn Haven",
       "Mexico Beach",
       "Springfield"
      ]
@@ -15963,6 +15942,7 @@
      "name": "board",
      "type": "string",
      "values": [
+      "Lynn Haven City Commission",
       "Mexico Beach City Council",
       "Springfield City Commission"
      ]
@@ -15971,9 +15951,9 @@
      "name": "town",
      "type": "string",
      "values": [
+      "Bay County",
       "Mexico Beach",
-      "Panama City",
-      "Panama City Beach"
+      "Panama City"
      ]
     },
     {
@@ -15981,9 +15961,10 @@
      "type": "string",
      "values": [
       "Bay County Public Library",
-      "Panama City Beach Public Library",
-      "Under the Palms Park",
-      "Wild Root Coffee & Tea"
+      "Parker Park",
+      "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
+      "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
+      "Walter T. Kelley Commission Chambers, 825 Ohio Ave., Lynn Haven, FL 32444"
      ]
     },
     {
@@ -15991,14 +15972,7 @@
      "type": "string",
      "values": [
       "Community",
-      "Library",
-      "consent agenda",
-      "contract",
-      "fees",
-      "land use",
-      "personnel",
-      "property",
-      "resolution"
+      "Library"
      ]
     },
     {
@@ -16011,11 +15985,14 @@
     },
     {
      "name": "agenda_posted",
-     "type": "string"
+     "type": "boolean",
+     "values": [
+      false
+     ]
     },
     {
      "name": "amount",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "new_total",
@@ -16027,24 +16004,15 @@
     },
     {
      "name": "outcome",
-     "type": "string",
-     "values": [
-      "passed"
-     ]
+     "type": "string"
     },
     {
      "name": "tally",
-     "type": "string",
-     "values": [
-      "5-0"
-     ]
+     "type": "string"
     },
     {
      "name": "split",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "voted_no",
@@ -16070,33 +16038,24 @@
      "name": "url",
      "type": "string",
      "values": [
-      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-05%20on%20a%20sc#all",
-      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-06%20declari#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Change%20Order%20%231%20for%20the#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20901%20on%20second#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20903%20on%20second#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20a%20one-year%20contract%20ext#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20the%20boat%20ramp%20lease%20agr#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20a%20%24500%20Christmas#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20consent%20agen#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20at#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20fo#all",
-      "https://mexicobeach.com/event/movie-in-the-park/",
-      "https://www.nwrls.com/event/chess-chat-ages-8-12/",
-      "https://www.nwrls.com/event/lego-club-ages-6-12/",
-      "https://www.nwrls.com/event/read-rhyme-storytime-ages-3-5-with-caregiver-3/",
-      "https://www.nwrls.com/event/sea-needles-3/",
-      "https://www.nwrls.com/event/shelf-indulgence-book-club-off-site/",
-      "https://www.nwrls.com/event/teen-dungeons-dragons-ages-13-17-2/",
-      "https://www.panamacity.gov/Calendar.aspx?EID=6524",
-      "https://www.panamacity.gov/Calendar.aspx?EID=6714",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7156",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7350",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7500",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7501",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7722",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7729",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7759"
+      "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
+      "https://mexicobeach.com/event/farmers-market/2026-12-26/",
+      "https://www.baycountyfl.gov/Calendar.aspx?EID=1616",
+      "https://www.baycountyfl.gov/Calendar.aspx?EID=1617",
+      "https://www.nwrls.com/event/mini-makers-ages-5-7/",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6369",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6525",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6715",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6946",
+      "https://www.panamacity.gov/Calendar.aspx?EID=6997",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7157",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7351",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7352",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7502",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7517",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7718",
+      "https://www.panamacity.gov/Calendar.aspx?EID=7746",
+      "https://www.springfieldfl.net/community/meeting/commission-workshop-55"
      ]
     },
     {
@@ -16104,13 +16063,14 @@
      "type": "string",
      "values": [
       "https://baycounty.me/events",
-      "https://baycounty.me/public-money/votes"
+      "https://baycounty.me/meetings"
      ]
     },
     {
      "name": "source",
      "type": "string",
      "values": [
+      "Bay County",
       "City of Panama City",
       "Mexico Beach (visitor events)",
       "Northwest Regional Library System"
@@ -16120,20 +16080,18 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://mexicobeachfl.gov/uploads/2026/09/October-27-2026-City-Council-Meeting-Minutes.pdf",
+      "https://lynnhavenfl.portal.civicclerk.com/",
+      "https://mexicobeachfl.gov/government/council-meetings/",
+      "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
       "https://www.panamacity.gov/Calendar.aspx",
-      "https://www.springfieldfl.net/media/10976"
+      "https://www.springfieldfl.net/meetings"
      ]
     },
     {
      "name": "first_seen",
-     "type": "string",
-     "values": [
-      "2026-12-11",
-      "2026-12-13"
-     ]
+     "type": "string"
     }
    ],
    "json": "/downloads/weekly-roundup.json",
@@ -16381,7 +16339,7 @@
    "id": "federal-contracts",
    "title": "Federal contracts to local companies",
    "description": "Every federal contract with money obligated since 2016 to a company whose business address is in the county, from USAspending.gov: recipient (as registered in SAM.gov, with its city, never its street address), the agency and branch that signed it, what it buys (description, industry and product codes), start and end dates, and obligated, the money obligated from 2016 on (modifications and cuts included, so it can be negative). award_amount is USAspending's lifetime total, which can include earlier years. defense is true for Department of Defense contracts. recipient_entity_id links to the company's profile; recipient_match says how it was joined to other records (blank: by its own name only).",
-   "rows": 6465,
+   "rows": 6503,
    "columns": [
     {
      "name": "place_id",
@@ -16564,7 +16522,7 @@
    "id": "federal-contract-years",
    "title": "Federal contracts to local companies by year",
    "description": "Money obligated each calendar year since 2016 on federal contracts to companies based in the county, per company and signing agency, from USAspending.gov contract transactions: obligated dollars, number of contract actions and number of contracts.",
-   "rows": 1437,
+   "rows": 1440,
    "columns": [
     {
      "name": "place_id",
@@ -18356,7 +18314,7 @@
    "id": "development-companies",
    "title": "Development projects and the businesses behind them",
    "description": "Development projects on the county and city planning maps whose name is exactly the name of one active Bay County business filing (Sunbiz), with that business's payments from the same government and campaign gifts from it or its owners to that government's officials. The maps don't list owners or developers, so only projects named after their business are matched.",
-   "rows": 11,
+   "rows": 10,
    "columns": [
     {
      "name": "place_id",
@@ -18402,7 +18360,6 @@
       "2022-07-28",
       "2022-09-14",
       "2023-01-27",
-      "2023-04-13",
       "2024-03-14",
       "2024-04-22",
       "2024-11-15",
@@ -18417,7 +18374,6 @@
       "2020-05-22",
       "2022-08-19",
       "2022-09-06",
-      "2023-11-13",
       "2023-12-22",
       "2024-06-03",
       "2024-08-21",

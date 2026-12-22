@@ -2295,7 +2295,7 @@ CSV: https://baycounty.me/downloads/audit-findings.csv · JSON: https://baycount
 
 ### Hurricane Michael FEMA projects (fema-michael-projects)
 Every FEMA Public Assistance project in Bay County for disaster DR-4399.
-Rows: 765. Columns: applicant, project, title, category, federal_share, eligible_amount, first_obligated, last_obligated, status, size, gov_id
+Rows: 766. Columns: applicant, project, title, category, federal_share, eligible_amount, first_obligated, last_obligated, status, size, gov_id
 CSV: https://baycounty.me/downloads/fema-michael-projects.csv · JSON: https://baycounty.me/downloads/fema-michael-projects.json
 
 ### Half-cent sales tax projects (sales-tax-projects)
@@ -2460,7 +2460,7 @@ CSV: https://baycounty.me/downloads/entity-profiles.csv · JSON: https://baycoun
 
 ### Connections between people, companies and organizations (entity-connections)
 Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.
-Rows: 22,860. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
+Rows: 22,859. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
 CSV: https://baycounty.me/downloads/entity-connections.csv · JSON: https://baycounty.me/downloads/entity-connections.json
 
 ### Officeholders by year (officeholder-terms)
@@ -2580,7 +2580,7 @@ CSV: https://baycounty.me/downloads/trails.csv · JSON: https://baycounty.me/dow
 
 ### Development projects (development-projects)
 Development projects on each local government's public planning map: Bay County's development orders for the unincorporated county (site plans for commercial buildings, subdivisions, apartments and other projects, from application to approval) and Panama City Beach's development map. One row per project: name, what it is, size, address, status and the application, approval, building permit and occupancy dates on record. Projects with no date, or nothing since 2016, are left out. Owners and developers are not listed on the maps.
-Rows: 245. Columns: place_id, project_id, gov_id, government, name, case_number, description, size, location, status, applied_date, approved_date, permit_date, occupancy_date, plans_url, lat, lng, source, source_page, fetched, source_url
+Rows: 238. Columns: place_id, project_id, gov_id, government, name, case_number, description, size, location, status, applied_date, approved_date, permit_date, occupancy_date, plans_url, lat, lng, source, source_page, fetched, source_url
 CSV: https://baycounty.me/downloads/development-projects.csv · JSON: https://baycounty.me/downloads/development-projects.json
 
 ### New homes permitted (housing-permits)
@@ -2595,7 +2595,7 @@ CSV: https://baycounty.me/downloads/road-contracts.csv · JSON: https://baycount
 
 ### State road work program (road-work-program)
 Projects in the Florida Department of Transportation's current adopted five-year work program in the county, one row per project and phase (planning, project development and environment study, design, right of way, construction, construction inspection): what and where, the kind of work, the fiscal years the phase is funded in (July to June, named for the year it ends) and the project's status. FDOT's map layers don't carry dollar amounts; contract amounts are in road-contracts.
-Rows: 143. Columns: place_id, agency, project_id, phase_code, phase, description, description_fdot, work_type, project_status, length_miles, district, source_url, fiscal_years, first_fiscal_year, last_fiscal_year, fetched, gov_id
+Rows: 151. Columns: place_id, agency, project_id, phase_code, phase, description, description_fdot, work_type, project_status, length_miles, district, source_url, fiscal_years, first_fiscal_year, last_fiscal_year, fetched, gov_id
 CSV: https://baycounty.me/downloads/road-work-program.csv · JSON: https://baycounty.me/downloads/road-work-program.json
 
 ### Public schools (schools)
@@ -2625,7 +2625,7 @@ CSV: https://baycounty.me/downloads/school-spending.csv · JSON: https://baycoun
 
 ### School enrollment by year (school-enrollment)
 Students enrolled at each public school each school year since 2015-16 (year = the school year's end), from the U.S. Department of Education's Common Core of Data school directory.
-Rows: 486. Columns: place_id, school_id, school, year, school_year, enrollment, source_url, gov_id
+Rows: 240. Columns: place_id, school_id, school, year, school_year, enrollment, source_url, gov_id
 CSV: https://baycounty.me/downloads/school-enrollment.csv · JSON: https://baycounty.me/downloads/school-enrollment.json
 
 ### School district calendar (school-calendar)
@@ -2670,7 +2670,7 @@ CSV: https://baycounty.me/downloads/disaster-declarations.csv · JSON: https://b
 
 ### Rebuild money by ZIP code (rebuild-money)
 Money that reached each ZIP code after storms since 2016, from OpenFEMA: FEMA housing aid to owners and renters (Individuals and Households Program: households that applied, approved, dollars, of which repair and rental help, and FEMA-inspected damage for owners) and flood insurance claims paid (NFIP, building, contents and compliance payments added). One row per ZIP, program and storm. Totals only; FEMA does not publish who received aid and neither does BayCounty.me.
-Rows: 198. Columns: place_id, zip, area_name, program, disaster_number, event, year, count, count_label, approved, amount_paid, repair_amount, rental_amount, inspected_damage, source_url, gov_id
+Rows: 120. Columns: place_id, zip, area_name, program, disaster_number, event, year, count, count_label, approved, amount_paid, repair_amount, rental_amount, inspected_damage, source_url, gov_id
 CSV: https://baycounty.me/downloads/rebuild-money.csv · JSON: https://baycounty.me/downloads/rebuild-money.json
 
 ### Elections since 2016 (elections)
@@ -2700,7 +2700,7 @@ CSV: https://baycounty.me/downloads/public-notices.csv · JSON: https://baycount
 
 ### Government job openings (job-openings)
 Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 88. Columns: place_id, job_id, board, gov_id, employer, title, department, job_type, pay, posted, closes, ref, url, first_seen, source_url, same_as, first_posted
+Rows: 72. Columns: place_id, job_id, board, gov_id, employer, title, department, job_type, pay, posted, closes, ref, url, first_seen, source_url, same_as, first_posted
 CSV: https://baycounty.me/downloads/job-openings.csv · JSON: https://baycounty.me/downloads/job-openings.json
 
 ### Government job boards (job-boards)
@@ -2755,7 +2755,7 @@ CSV: https://baycounty.me/downloads/new-businesses.csv · JSON: https://baycount
 
 ### This week in Bay County (weekly-roundup)
 This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.
-Rows: 29. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
+Rows: 19. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
 CSV: https://baycounty.me/downloads/weekly-roundup.csv · JSON: https://baycounty.me/downloads/weekly-roundup.json
 
 ### Military installations (military-installations)
@@ -2770,12 +2770,12 @@ CSV: https://baycounty.me/downloads/military-news.csv · JSON: https://baycounty
 
 ### Federal contracts to local companies (federal-contracts)
 Every federal contract with money obligated since 2016 to a company whose business address is in the county, from USAspending.gov: recipient (as registered in SAM.gov, with its city, never its street address), the agency and branch that signed it, what it buys (description, industry and product codes), start and end dates, and obligated, the money obligated from 2016 on (modifications and cuts included, so it can be negative). award_amount is USAspending's lifetime total, which can include earlier years. defense is true for Department of Defense contracts. recipient_entity_id links to the company's profile; recipient_match says how it was joined to other records (blank: by its own name only).
-Rows: 6,465. Columns: place_id, award_key, award_id, recipient, recipient_uei, recipient_city, recipient_entity_id, recipient_url, recipient_match, agency, sub_agency, agency_entity_id, defense, award_type, description, naics, naics_description, psc, psc_description, start_date, end_date, first_action_date, last_action_date, actions, obligated, award_amount, performance_city, performance_county, performance_state, source_url, gov_id
+Rows: 6,503. Columns: place_id, award_key, award_id, recipient, recipient_uei, recipient_city, recipient_entity_id, recipient_url, recipient_match, agency, sub_agency, agency_entity_id, defense, award_type, description, naics, naics_description, psc, psc_description, start_date, end_date, first_action_date, last_action_date, actions, obligated, award_amount, performance_city, performance_county, performance_state, source_url, gov_id
 CSV: https://baycounty.me/downloads/federal-contracts.csv · JSON: https://baycounty.me/downloads/federal-contracts.json
 
 ### Federal contracts to local companies by year (federal-contract-years)
 Money obligated each calendar year since 2016 on federal contracts to companies based in the county, per company and signing agency, from USAspending.gov contract transactions: obligated dollars, number of contract actions and number of contracts.
-Rows: 1,437. Columns: place_id, year, recipient, recipient_entity_id, recipient_url, agency, sub_agency, agency_entity_id, defense, obligated, actions, awards, source_url, gov_id
+Rows: 1,440. Columns: place_id, year, recipient, recipient_entity_id, recipient_url, agency, sub_agency, agency_entity_id, defense, obligated, actions, awards, source_url, gov_id
 CSV: https://baycounty.me/downloads/federal-contract-years.csv · JSON: https://baycounty.me/downloads/federal-contract-years.json
 
 ### Tax districts (tax-districts)
@@ -2835,7 +2835,7 @@ CSV: https://baycounty.me/downloads/agenda-parties.csv · JSON: https://baycount
 
 ### Development projects and the businesses behind them (development-companies)
 Development projects on the county and city planning maps whose name is exactly the name of one active Bay County business filing (Sunbiz), with that business's payments from the same government and campaign gifts from it or its owners to that government's officials. The maps don't list owners or developers, so only projects named after their business are matched.
-Rows: 11. Columns: place_id, project_id, project, gov_id, description, status, applied_date, approved_date, company, company_id, company_url, sunbiz_doc_number, match, paid_by_this_government, gave_to_members, gave_to, source_url
+Rows: 10. Columns: place_id, project_id, project, gov_id, description, status, applied_date, approved_date, company, company_id, company_url, sunbiz_doc_number, match, paid_by_this_government, gave_to_members, gave_to, source_url
 CSV: https://baycounty.me/downloads/development-companies.csv · JSON: https://baycounty.me/downloads/development-companies.json
 
 ### Bids from notice to award (bid-trail)
