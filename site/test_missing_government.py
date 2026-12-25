@@ -17,7 +17,9 @@ class OfficeToGovernment(unittest.TestCase):
         self.assertEqual(gov('Mexico Beach Mayor / Council Member Group 1'), 'mb')
 
     def test_two_governments_or_none_stay_unknown(self):
-        for office in ('Panama City / Lynn Haven', 'Panama City / Mayor of Lynn Haven', 'Panama City / Gulf County', 'State Representative, District 6'):
+        for office in ('Panama City / Lynn Haven', 'Panama City / Mayor of Lynn Haven', 'Panama City / Gulf County', 'State Representative, District 6',
+                       'Gulf County / Mayor of Lynn Haven', 'Port St. Joe / Mayor, Mexico Beach', 'County Commissioner / Mayor of Parker',
+                       'Panama City Mayor / Commissioner, Gulf County'):
             self.assertIsNone(gov(office), office)
 
 

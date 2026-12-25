@@ -215,7 +215,7 @@ def gov_id(*values, contains=False):
                 return alias[t]
         if contains:
             # 'Mexico Beach Mayor / Council Member Group 1' is one office with two titles, not two governments
-            if re.search(r' / (?!(mayor|commissioner|council ?(member|man|woman))\b)', s) or ' and city of ' in s:
+            if re.search(r' / (?!(mayor|commissioner|council ?(member|man|woman))(,? (seat|district|ward|group) (\d+|[a-z]))?$)', s) or ' and city of ' in s:
                 continue  # two governments named: leave it to a person
             found = [(n, gid) for n, gid in names if re.search(r'(^|\W)' + re.escape(n) + r'($|\W)', s)]
             # 'Panama City Beach' contains 'Panama City': a name inside a longer matched name doesn't count
