@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # Simulator helpers for the Mac CI jobs. Source it: `. scripts/ci_sim.sh` (from ios/).
 #
 # ci_device [pattern]  prints this job's booted simulator ("CI <runner name>").
