@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 OUT="${1:-watch-shots}"; mkdir -p "$OUT"
+. scripts/ci_sim.sh
 scripts/ensure_watchos.sh
 
 RUNTIME=$(xcrun simctl list runtimes -j | python3 -c 'import json,sys; r=[x for x in json.load(sys.stdin)["runtimes"] if x["isAvailable"] and x["platform"]=="watchOS"]; print(r[-1]["identifier"])')
@@ -23,14 +24,13 @@ xcrun simctl install "$DEV" "$APP"
 
 BUNDLE=me.baycounty.app.watchkitapp
 shoot() {
-  local name=$1; shift
+  local name=$1 expected=$2; shift 2
   xcrun simctl terminate "$DEV" "$BUNDLE" >/dev/null 2>&1 || true
   xcrun simctl launch "$DEV" "$BUNDLE" "$@" >/dev/null
-  sleep 8
-  xcrun simctl io "$DEV" screenshot "$OUT/watch_$name.png"
+  CI_SHOT_MIN=16 CI_SHOT_MAX=45 ci_shot "$DEV" "$OUT/watch_$name.png" "$expected"
 }
-shoot brief -demo
-shoot clear -demo-clear
-shoot alerts -demo -screen alerts
-shoot faces -demo -screen faces
+shoot brief "2 active alerts" -demo
+shoot clear "No active alerts" -demo-clear
+shoot alerts "Sample Ave" -demo -screen alerts
+shoot faces "10:09" -demo -screen faces
 ls -la "$OUT"

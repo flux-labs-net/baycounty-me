@@ -12,15 +12,21 @@ on:
   pull_request:
     paths: ["ios/BayCountyMe/**", "ios/BayCountyKit/Sources/**", "ios/BayCountyStaff/**",
             ".github/workflows/ios-screenshots.yml", ".github/scripts/app_screens.py", ".github/actions/pick-screens/**"]
-# One Mac runs every iOS job one at a time, so a new push to a pull request cancels that PR's older run
-# instead of queuing behind it. Runs on main are never cancelled.
+permissions:
+  contents: read
+# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
 jobs:
   # Picks the screens on a cheap Linux runner, so the Mac only starts when there is something to screenshot.
   plan:
     runs-on: blacksmith-4vcpu-ubuntu-2404
+    permissions:
+      contents: read
+      pull-requests: read
     timeout-minutes: 5
     outputs:
       ios: ${{ steps.pick.outputs.ios }}
@@ -32,6 +38,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: .github
+          persist-credentials: false
       - id: pick
         uses: ./.github/actions/pick-screens
         with:
@@ -40,20 +47,19 @@ jobs:
   screenshots:
     needs: plan
     if: needs.plan.outputs.any_ios == 'true'
-    runs-on: [self-hosted, macOS]
-    timeout-minutes: 30
-    env:
-      # Builds live outside the checkout (which is wiped each job), in the runner's own work folder, so a job only
-      # recompiles what changed.
-      DERIVED: ${{ github.workspace }}/../derived
+    runs-on: macos-26
+    # A full release set takes 90 captures. Leave time after capture for the upload.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
         run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build for the simulator
@@ -61,8 +67,9 @@ jobs:
         run: |
           xcodegen
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyMe \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build -quiet
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot the picked screens, light and dark
+        timeout-minutes: 50
         working-directory: ios
         env:
           LIGHT: ${{ needs.plan.outputs.ios }}
@@ -72,13 +79,18 @@ jobs:
           . scripts/ci_sim.sh
           DEV=$(ci_device); echo "DEV=$DEV" >> "$GITHUB_ENV"
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 || true
-          APP=$(find "$DERIVED/Build/Products" -name "BayCountyMe.app" -maxdepth 3 | head -1)
+          APP=$(find "$RUNNER_TEMP/derived/Build/Products" -name "BayCountyMe.app" -maxdepth 3 | head -1)
           xcrun simctl install "$DEV" "$APP"
           mkdir -p shots
           # shot <file name> <screen> [more launch arguments]. "home:rent" is the Home tab for a renter, "setup" the
           # first-launch setup screen; anything else opens with -screen (an "_" in the name stands for a space).
           shot() {
-            n=$1; s=$2; shift 2
+            local n=$1 s=$2 expected mode="" min=6 max=30
+            shift 2
+            expected=$(ci_phone_screen_text "$s")
+            if [ -z "$expected" ]; then mode="away-from-home"; fi
+            # The app scrolls charts six seconds after the destination appears.
+            if [ "${1:-}" = -scrollTo ]; then min=15; max=40; fi
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             case "$s" in
               home) xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure own ;;
@@ -86,7 +98,7 @@ jobs:
               setup) xcrun simctl launch "$DEV" me.baycounty.app -setupSeen NO ;;
               *) xcrun simctl launch "$DEV" me.baycounty.app -screen "${s//_/ }" "$@" ;;
             esac
-            ci_shot "$DEV" "shots/$n.png"
+            CI_SHOT_MIN=$min CI_SHOT_MAX=$max ci_shot "$DEV" "shots/$n.png" "$expected" "$mode"
           }
           name() { echo "$1" | tr ':' '_'; }
           xcrun simctl ui "$DEV" appearance light
@@ -102,6 +114,7 @@ jobs:
         if: always()
         run: '[ -z "$DEV" ] || xcrun simctl shutdown "$DEV" || true'
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: screenshots
           path: ios/shots
@@ -110,20 +123,18 @@ jobs:
   staff:
     needs: plan
     if: needs.plan.outputs.staff == 'true'
-    runs-on: [self-hosted, macOS]
+    runs-on: macos-26
     timeout-minutes: 30
-    env:
-      # Builds live outside the checkout (which is wiped each job), in the runner's own work folder, so a job only
-      # recompiles what changed.
-      DERIVED: ${{ github.workspace }}/../derived
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
         run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build the staff app for the simulator
@@ -131,46 +142,49 @@ jobs:
         run: |
           xcodegen
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyStaff -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build -quiet
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot each screen, light and dark
+        timeout-minutes: 24
         working-directory: ios
         run: |
           . scripts/ci_sim.sh
           DEV=$(ci_device); echo "DEV=$DEV" >> "$GITHUB_ENV"
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 || true
-          APP=$(find "$DERIVED/Build/Products" -name "BayCountyStaff.app" -maxdepth 3 | head -1)
+          APP=$(find "$RUNNER_TEMP/derived/Build/Products" -name "BayCountyStaff.app" -maxdepth 3 | head -1)
           xcrun simctl install "$DEV" "$APP"
           mkdir -p staff-shots
-          shot() {  # name, then launch arguments
-            n=$1; shift
+          shot() {  # name, expected text, then launch arguments
+            local n=$1 expected=$2
+            shift 2
             xcrun simctl terminate "$DEV" me.baycounty.staff 2>/dev/null || true
             xcrun simctl launch "$DEV" me.baycounty.staff -demo "$@"
-            CI_SHOT_MIN=2 ci_shot "$DEV" "staff-shots/$n.png"
+            CI_SHOT_MIN=10 CI_SHOT_MAX=24 ci_shot "$DEV" "staff-shots/$n.png" "$expected"
           }
           for mode in light dark; do
             xcrun simctl ui "$DEV" appearance "$mode"
-            shot "owner-overview_$mode" -screen overview
-            shot "owner-flags_$mode" -screen flags
-            shot "owner-flag_$mode" -screen flag
-            shot "city-home_$mode" -asStaff -screen home
-            shot "city-alerts_$mode" -asStaff -screen alerts
-            shot "city-alert_$mode" -asStaff -screen alert
-            shot "city-send_$mode" -asStaff -screen send
-            shot "city-notices_$mode" -asStaff -screen notices
-            shot "city-notice_$mode" -asStaff -screen notice
-            shot "city-records_$mode" -asStaff -screen records
-            shot "city-send-file_$mode" -asStaff -screen send-file
-            shot "city-send-file-preview_$mode" -asStaff -screen send-file-preview
-            shot "more_$mode" -screen more
-            shot "official-board_$mode" -asOfficial -screen board
-            shot "official-votes_$mode" -asOfficial -screen votes
+            shot "owner-overview_$mode" "Staff in 9 governments" -screen overview
+            shot "owner-flags_$mode" "Flags to answer Open" -screen flags
+            shot "owner-flag_$mode" "Where it comes from" -screen flag
+            shot "city-home_$mode" "Notices you posted" -asStaff -screen home
+            shot "city-alerts_$mode" "Hwy 390 closed at the bridge" -asStaff -screen alerts
+            shot "city-alert_$mode" "Where it applies" -asStaff -screen alert
+            shot "city-send_$mode" "How serious" -asStaff -screen send
+            shot "city-notices_$mode" "Posted here" -asStaff -screen notices
+            shot "city-notice_$mode" "Notice text" -asStaff -screen notice
+            shot "city-records_$mode" "Email files to" -asStaff -screen records
+            shot "city-send-file_$mode" "What are you sending" -asStaff -screen send-file
+            shot "city-send-file-preview_$mode" "Rows to publish" -asStaff -screen send-file-preview
+            shot "more_$mode" "Open the full workspace" -screen more
+            shot "official-board_$mode" "Votes on record" -asOfficial -screen board
+            shot "official-votes_$mode" "Latest votes" -asOfficial -screen votes
           done
           xcrun simctl ui "$DEV" appearance light
-          shot signin -screen signin
-          shot signin-code -screen signin-code
-          shot locked -screen locked
+          shot signin "Email me a code" -screen signin
+          shot signin-code "Send a new code" -screen signin-code
+          shot locked "Staff is locked" -screen locked
           xcrun simctl uninstall "$DEV" me.baycounty.staff || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: staff-screenshots
           path: ios/staff-shots
