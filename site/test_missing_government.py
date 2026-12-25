@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.join(HERE, '..', 'data', 'emergency'))
 import entity_graph as EG  # noqa: E402
 import correlations  # noqa: E402
 import fetch_fema  # noqa: E402
+import people_pages  # noqa: E402
 
 gov = lambda office: EG.ids.gov_id(office, contains=True)
 
@@ -55,6 +56,12 @@ class RoleWithoutGovernment(unittest.TestCase):
         self.assertFalse([k for k in G.links if k[0] == 'person:test-person'])
         for text in ('Test Person (person:test-person)', 'Test Seat', 'Test Member', 'Test Project'):
             self.assertIn(text, log.getvalue())
+
+    def test_the_people_directory_does_not_guess_a_government(self):
+        role = {'role': '2027 candidate: Panama City / Mayor of Lynn Haven', 'source': 'finance_2026'}
+        person = {'id': 'test-person', 'name': 'Test Person', 'gov_ids': [], 'roles': [role]}
+        with mock.patch.dict(EG.build().ents, {'person:test-person': {'subtitle': EG.person_title(person)}}):
+            self.assertEqual(people_pages.directory_order([person])['test-person'][0], '')
 
 
 class FemaMoney(unittest.TestCase):

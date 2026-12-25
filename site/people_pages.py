@@ -485,7 +485,7 @@ def directory_order(people=None):
         best = min(parts, key=title_rank)
         rank = title_rank(best)
         gids = [g for g in (p.get('gov_ids') or []) if g]
-        gov = next((k for k, n in by_len if n in best and k in gids), None) or next((k for k, n in by_len if n in best), None) or (gids[0] if gids else '')
+        gov = next((k for k, n in by_len if n in best and k in gids), None) or next((k for k, n in by_len if gids and n in best), None) or (gids[0] if gids else '')
         last = last_name(p['name'])
         gpos = GOV_ORDER.index(gov) if gov in GOV_ORDER else len(GOV_ORDER)
         keys.append(((gpos, govs.get(gov, gov), rank, last, p['name'].lower()), p['id'], gov, rank))
