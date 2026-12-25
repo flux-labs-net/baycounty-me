@@ -14,9 +14,12 @@ struct BriefView: View {
             }
             .navigationTitle("Civic Ledger")
             .containerBackground(WatchStyle.deep.gradient, for: .navigation)
-            .onChange(of: model.brief != nil) { _, loaded in
-                // Screenshots: `-screen alerts` opens the alert list once the brief is in.
-                if loaded, Self.screen == "alerts" { showAlerts = true }
+            .task(id: model.brief != nil) {
+                // Screenshots: `-screen alerts` opens the alert list once the brief is in. A task (not onChange) so it
+                // also runs when the demo brief is already there on first draw, and waits a beat for the stack to settle.
+                guard model.brief != nil, Self.screen == "alerts", !showAlerts else { return }
+                try? await Task.sleep(for: .milliseconds(600))
+                showAlerts = true
             }
             .navigationDestination(isPresented: $showAlerts) {
                 if let b = model.brief { AlertsView(brief: b) }
