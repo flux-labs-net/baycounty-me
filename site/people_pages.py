@@ -473,7 +473,8 @@ def last_name(name):
 
 def directory_order(people=None):
     """{person id: (gov id, title rank, position)} for every person: grouped by their main government (the one their
-    top title is for), governments in GOV_ORDER then by name, then TITLE_RANKS, then last and first name.
+    top title is for; when a role has no known government, one from their gov_ids or none, never a guess),
+    governments in GOV_ORDER then by name, then TITLE_RANKS, then last and first name.
     The site, the apps (people.json) and the people-directory dataset all use this one order."""
     G = EG.build()
     govs = {k[4:]: v['name'] for k, v in G.ents.items() if k.startswith('gov:')}
@@ -485,7 +486,8 @@ def directory_order(people=None):
         best = min(parts, key=title_rank)
         rank = title_rank(best)
         gids = [g for g in (p.get('gov_ids') or []) if g]
-        gov = next((k for k, n in by_len if n in best and k in gids), None) or next((k for k, n in by_len if n in best), None) or (gids[0] if gids else '')
+        all_known = gids and all(r.get('gov_id') for r in p.get('roles') or [])
+        gov = next((k for k, n in by_len if n in best and k in gids), None) or next((k for k, n in by_len if all_known and n in best), None) or (gids[0] if gids else '')
         last = last_name(p['name'])
         gpos = GOV_ORDER.index(gov) if gov in GOV_ORDER else len(GOV_ORDER)
         keys.append(((gpos, govs.get(gov, gov), rank, last, p['name'].lower()), p['id'], gov, rank))
