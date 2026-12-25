@@ -63,8 +63,15 @@ jobs:
             else xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -screen "$s"; fi
             expected=""
             case "$s" in
-              restaurants) expected="Restaurant inspections" ;;
+              home) expected="Civic Ledger" ;;
+              myhome) expected="Today near 825 Ohio Ave" ;;
+              tab:living) expected="Explore Bay County" ;;
+              restaurants) expected="Restaurant, owner or street" ;;
               restaurant) expected="Sea Turtle Social" ;;
+              beaches) expected="Today at the beach" ;;
+              events) expected="Events in Bay County" ;;
+              tax) expected="Tax Dollars" ;;
+              tab:meetings) expected="Meetings All" ;;
             esac
             CI_SHOT_MIN=15 CI_SHOT_MAX=45 ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png" "$expected"
           done

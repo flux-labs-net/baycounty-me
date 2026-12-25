@@ -84,15 +84,16 @@ jobs:
           # shot <file name> <screen> [more launch arguments]. "home:rent" is the Home tab for a renter, "setup" the
           # first-launch setup screen; anything else opens with -screen (an "_" in the name stands for a space).
           shot() {
-            n=$1; s=$2; shift 2
+            local n=$1 s=$2 expected=""
+            shift 2
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             case "$s" in
-              home) xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure own ;;
-              home:*) xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure "${s#home:}" ;;
-              setup) xcrun simctl launch "$DEV" me.baycounty.app -setupSeen NO ;;
+              home) expected="Civic Ledger"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure own ;;
+              home:*) expected="Civic Ledger"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure "${s#home:}" ;;
+              setup) expected="Where do you live"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen NO ;;
               *) xcrun simctl launch "$DEV" me.baycounty.app -screen "${s//_/ }" "$@" ;;
             esac
-            ci_shot "$DEV" "shots/$n.png"
+            CI_SHOT_MIN=6 ci_shot "$DEV" "shots/$n.png" "$expected"
           }
           name() { echo "$1" | tr ':' '_'; }
           xcrun simctl ui "$DEV" appearance light
@@ -138,7 +139,7 @@ jobs:
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyStaff -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot each screen, light and dark
-        timeout-minutes: 22
+        timeout-minutes: 24
         working-directory: ios
         run: |
           . scripts/ci_sim.sh
@@ -147,40 +148,35 @@ jobs:
           APP=$(find "$RUNNER_TEMP/derived/Build/Products" -name "BayCountyStaff.app" -maxdepth 3 | head -1)
           xcrun simctl install "$DEV" "$APP"
           mkdir -p staff-shots
-          shot() {  # name, then launch arguments
-            local n=$1 expected=""
-            shift
-            case "$n" in
-              city-home_*) expected="Notices you posted" ;;
-              city-send-file_*) expected="What are you sending" ;;
-              owner-flag_*) expected="Where it comes from" ;;
-            esac
+          shot() {  # name, expected text, then launch arguments
+            local n=$1 expected=$2
+            shift 2
             xcrun simctl terminate "$DEV" me.baycounty.staff 2>/dev/null || true
             xcrun simctl launch "$DEV" me.baycounty.staff -demo "$@"
             CI_SHOT_MIN=10 CI_SHOT_MAX=24 ci_shot "$DEV" "staff-shots/$n.png" "$expected"
           }
           for mode in light dark; do
             xcrun simctl ui "$DEV" appearance "$mode"
-            shot "owner-overview_$mode" -screen overview
-            shot "owner-flags_$mode" -screen flags
-            shot "owner-flag_$mode" -screen flag
-            shot "city-home_$mode" -asStaff -screen home
-            shot "city-alerts_$mode" -asStaff -screen alerts
-            shot "city-alert_$mode" -asStaff -screen alert
-            shot "city-send_$mode" -asStaff -screen send
-            shot "city-notices_$mode" -asStaff -screen notices
-            shot "city-notice_$mode" -asStaff -screen notice
-            shot "city-records_$mode" -asStaff -screen records
-            shot "city-send-file_$mode" -asStaff -screen send-file
-            shot "city-send-file-preview_$mode" -asStaff -screen send-file-preview
-            shot "more_$mode" -screen more
-            shot "official-board_$mode" -asOfficial -screen board
-            shot "official-votes_$mode" -asOfficial -screen votes
+            shot "owner-overview_$mode" "Staff in 9 governments" -screen overview
+            shot "owner-flags_$mode" "Flags to answer" -screen flags
+            shot "owner-flag_$mode" "Where it comes from" -screen flag
+            shot "city-home_$mode" "Notices you posted" -asStaff -screen home
+            shot "city-alerts_$mode" "Hwy 390 closed at the bridge" -asStaff -screen alerts
+            shot "city-alert_$mode" "Where it applies" -asStaff -screen alert
+            shot "city-send_$mode" "How serious" -asStaff -screen send
+            shot "city-notices_$mode" "Posted here" -asStaff -screen notices
+            shot "city-notice_$mode" "Notice text" -asStaff -screen notice
+            shot "city-records_$mode" "Email files to" -asStaff -screen records
+            shot "city-send-file_$mode" "What are you sending" -asStaff -screen send-file
+            shot "city-send-file-preview_$mode" "Rows to publish" -asStaff -screen send-file-preview
+            shot "more_$mode" "Open the full workspace" -screen more
+            shot "official-board_$mode" "Votes on record" -asOfficial -screen board
+            shot "official-votes_$mode" "Voting record" -asOfficial -screen votes
           done
           xcrun simctl ui "$DEV" appearance light
-          shot signin -screen signin
-          shot signin-code -screen signin-code
-          shot locked -screen locked
+          shot signin "Email me a code" -screen signin
+          shot signin-code "Send a new code" -screen signin-code
+          shot locked "Staff is locked" -screen locked
           xcrun simctl uninstall "$DEV" me.baycounty.staff || true
       - uses: actions/upload-artifact@v4
         if: always()

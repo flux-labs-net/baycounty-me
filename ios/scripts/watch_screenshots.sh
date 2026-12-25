@@ -29,7 +29,7 @@ shoot() {
   xcrun simctl launch "$DEV" "$BUNDLE" "$@" >/dev/null
   CI_SHOT_MIN=16 CI_SHOT_MAX=45 ci_shot "$DEV" "$OUT/watch_$name.png" "$expected"
 }
-shoot brief "" -demo
+shoot brief "2 active alerts" -demo
 shoot clear "No active alerts" -demo-clear
 shoot alerts "Sample Ave" -demo -screen alerts
 shoot faces "10:09" -demo -screen faces
