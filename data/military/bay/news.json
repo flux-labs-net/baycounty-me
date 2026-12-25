@@ -1,14 +1,27 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-25",
  "fetched": {
-  "325fw": "2026-12-16T11:23:23+00:00",
-  "601aoc": "2026-12-16T11:23:23+00:00",
-  "nsapc": "2026-12-16T11:23:23+00:00",
-  "nswc-pcd": "2026-12-16T11:23:23+00:00",
-  "nedu": "2026-12-16T11:23:23+00:00"
+  "325fw": "2026-12-25T22:04:18+00:00",
+  "601aoc": "2026-12-25T22:04:18+00:00",
+  "nsapc": "2026-12-25T22:04:18+00:00",
+  "nswc-pcd": "2026-12-25T22:04:19+00:00",
+  "nedu": "2026-12-25T22:04:19+00:00"
  },
  "errors": [],
  "stories": [
+  {
+   "news_id": "dvids:581834",
+   "installation_id": "tyndall-afb",
+   "unit": "325th Fighter Wing",
+   "unit_id": "325fw",
+   "title": "Tyndall unifies enlisted education under Airey PME Center",
+   "summary": "The 325th Fighter Wing officially recognized the establishment of the Airey Professional Military Education Center at Tyndall Air Force Base, Florida, during a ceremony on December 17. Effective January 1, 2027, this change consolidates Tyndall's PME assets into a unified command structure to modernize enlisted development in alignment with Air Force-wide initiatives.",
+   "published": "2026-12-18T14:23",
+   "author": "Staff Sgt. Zachary Nordheim",
+   "url": "https://www.dvidshub.net/news/581834/tyndall-unifies-enlisted-education-under-airey-pme-center",
+   "image_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10168373/250w_q95.jpg",
+   "source_url": "https://www.dvidshub.net/unit/325FWPA"
+  },
   {
    "news_id": "dvids:579525",
    "installation_id": "nsa-panama-city",

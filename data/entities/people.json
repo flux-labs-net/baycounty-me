@@ -7823,6 +7823,11 @@
      "source": "campaign"
     },
     {
+     "role": "2027 candidate: Mexico Beach Mayor / Council Member Group 1",
+     "gov_id": "mb",
+     "source": "finance_2026"
+    },
+    {
      "role": "2025 candidate: Mexico Beach Mayor",
      "gov_id": "mb",
      "office": "Mexico Beach Mayor",

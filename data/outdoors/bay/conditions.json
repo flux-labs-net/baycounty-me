@@ -1,42 +1,42 @@
 {
- "fetched_at": "2026-12-16T11:17:22+00:00",
- "issued": "2026-12-16T09:19:00+00:00",
- "product_url": "https://api.weather.gov/products/b34744e0-6404-4eef-b35e-09dc478ba362",
+ "fetched_at": "2026-12-25T22:00:21+00:00",
+ "issued": "2026-12-25T16:15:00+00:00",
+ "product_url": "https://api.weather.gov/products/3523eb76-b161-482f-b759-951f3d12efa9",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "...HIGH RISK OF RIP CURRENTS AT GULF COUNTY BEACHES... A lingering 7-second period westerly swell will make for a high risk of rip currents at the west-facing beaches of Gulf County until this evening with forecast surf heights around 2 ft. A moderate risk is anticipated elsewhere with overall improved beach conditions heading into the weekend.",
+ "outlook": "Despite northerly offshore winds today, there is still enough lingering surf from Wednesdays stormy weather to keep a high risk of rip currents going today, though the risk will be trending downward throughout the day today. Light winds Saturday will lead to low surf and a merely moderate rip risk. A brief increase is expected Sunday due to increased winds and seas with a reinforcing cold frontal passage. The rip risk will settle down again on Monday and Tuesday.",
  "periods": [
   {
-   "period": "Today",
-   "rip_current_risk": "Moderate",
+   "period": "Rest Of Today",
+   "rip_current_risk": "High",
    "surf_height": "Around 2 feet",
    "uv_index": "Moderate",
-   "water_temperature": "62 degrees",
+   "water_temperature": "59 degrees",
    "weather": "Sunny",
-   "high_temperature": "In the mid 50s",
-   "winds": "Northeast winds 10 to 15 mph",
-   "sunrise": "7:31 AM",
-   "sunset": "5:45 PM",
+   "high_temperature": "Around 50",
+   "winds": "North winds 10 to 15 mph",
+   "sunrise": "7:36 AM",
+   "sunset": "5:49 PM",
    "summary": null
   },
   {
-   "period": "Thursday",
+   "period": "Saturday",
    "rip_current_risk": "Moderate",
-   "surf_height": "Around 2 feet",
+   "surf_height": "Around 1 foot",
    "uv_index": null,
    "water_temperature": null,
-   "weather": "Mostly sunny",
-   "high_temperature": "In the mid 60s",
-   "winds": "East winds around 10 mph, becoming",
-   "sunrise": "7:32 AM",
-   "sunset": "5:45 PM",
+   "weather": "Sunny",
+   "high_temperature": "In the upper 50s",
+   "winds": "East winds 10 to 15 mph",
+   "sunrise": "7:36 AM",
+   "sunset": "5:49 PM",
    "summary": null
   },
   {
-   "period": "Friday",
-   "rip_current_risk": "Moderate",
+   "period": "Sunday",
+   "rip_current_risk": "High",
    "surf_height": "around 2 feet",
    "uv_index": null,
    "water_temperature": null,
@@ -45,10 +45,10 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
+   "summary": "High rip current risk*. Surf height around 2 feet. Sunny. Showers likely. Highs in the mid 60s. West winds around 15 mph."
   },
   {
-   "period": "Saturday",
+   "period": "Monday",
    "rip_current_risk": "Moderate",
    "surf_height": null,
    "uv_index": null,
@@ -58,10 +58,10 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. North winds around 15 mph."
+   "summary": "Moderate rip current risk*. Sunny. Highs in the upper 50s. North winds around 10 mph."
   },
   {
-   "period": "Sunday",
+   "period": "Tuesday",
    "rip_current_risk": "Moderate",
    "surf_height": null,
    "uv_index": null,
@@ -71,10 +71,18 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. Northeast winds around 10 mph."
+   "summary": "Moderate rip current risk*. Sunny. Highs around 60. Northwest winds around 10 mph."
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "event": "Rip Current Statement",
+   "headline": "Rip Current Statement issued December 25 at 2:10AM EST until December 25 at 10:00PM EST by NWS Tallahassee FL",
+   "starts": "2026-12-25T02:10:00-05:00",
+   "ends": "2026-12-25T22:00:00-05:00",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebceffe331e146f8d405b6eac0c9fe734dc6eaf4.001.1"
+  }
+ ],
  "flag_history": [
   {
    "date": "2026-10-27",
