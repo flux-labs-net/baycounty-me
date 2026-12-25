@@ -33,6 +33,10 @@ ci_phone_screen_text() {
     events) echo "Events in Bay County" ;;
     tax) echo "Tax Dollars" ;;
     tab:meetings) echo "Meetings All" ;;
+    tab:search) echo "Plain answers" ;;
+    taxbill) echo "Your tax bill" ;;
+    gov:lh) echo "Lynn Haven" ;;
+    recordslibrary) echo "Every dataset" ;;
   esac
 }
 
