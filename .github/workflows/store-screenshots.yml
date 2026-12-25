@@ -7,8 +7,9 @@ on:
   workflow_dispatch:
   pull_request:
     paths: ["store/**", ".github/workflows/store-screenshots.yml"]
-# One Mac runs every iOS job one at a time, so a new push to a pull request cancels that PR's older run
-# instead of queuing behind it. Runs on main are never cancelled.
+# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
+permissions:
+  contents: read
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -16,16 +17,18 @@ env:
   API: http://127.0.0.1:8765
 jobs:
   ios:
-    runs-on: [self-hosted, macOS]
+    runs-on: macos-26
     timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
-        run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
+        run: xcodebuild -version
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build for the simulator

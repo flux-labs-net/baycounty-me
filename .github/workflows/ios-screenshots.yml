@@ -12,15 +12,21 @@ on:
   pull_request:
     paths: ["ios/BayCountyMe/**", "ios/BayCountyKit/Sources/**", "ios/BayCountyStaff/**",
             ".github/workflows/ios-screenshots.yml", ".github/scripts/app_screens.py", ".github/actions/pick-screens/**"]
-# One Mac runs every iOS job one at a time, so a new push to a pull request cancels that PR's older run
-# instead of queuing behind it. Runs on main are never cancelled.
+# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
+permissions:
+  contents: read
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
 jobs:
   # Picks the screens on a cheap Linux runner, so the Mac only starts when there is something to screenshot.
   plan:
     runs-on: blacksmith-4vcpu-ubuntu-2404
+    permissions:
+      contents: read
+      pull-requests: read
     timeout-minutes: 5
     outputs:
       ios: ${{ steps.pick.outputs.ios }}
@@ -32,6 +38,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: .github
+          persist-credentials: false
       - id: pick
         uses: ./.github/actions/pick-screens
         with:
@@ -40,20 +47,16 @@ jobs:
   screenshots:
     needs: plan
     if: needs.plan.outputs.any_ios == 'true'
-    runs-on: [self-hosted, macOS]
+    runs-on: macos-26
     timeout-minutes: 30
-    env:
-      # Builds live outside the checkout (which is wiped each job), in the runner's own work folder, so a job only
-      # recompiles what changed.
-      DERIVED: ${{ github.workspace }}/../derived
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
-        run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
+        run: xcodebuild -version
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build for the simulator
@@ -61,7 +64,7 @@ jobs:
         run: |
           xcodegen
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyMe \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build -quiet
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot the picked screens, light and dark
         working-directory: ios
         env:
@@ -72,7 +75,7 @@ jobs:
           . scripts/ci_sim.sh
           DEV=$(ci_device); echo "DEV=$DEV" >> "$GITHUB_ENV"
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 || true
-          APP=$(find "$DERIVED/Build/Products" -name "BayCountyMe.app" -maxdepth 3 | head -1)
+          APP=$(find "$RUNNER_TEMP/derived/Build/Products" -name "BayCountyMe.app" -maxdepth 3 | head -1)
           xcrun simctl install "$DEV" "$APP"
           mkdir -p shots
           # shot <file name> <screen> [more launch arguments]. "home:rent" is the Home tab for a renter, "setup" the
@@ -110,20 +113,16 @@ jobs:
   staff:
     needs: plan
     if: needs.plan.outputs.staff == 'true'
-    runs-on: [self-hosted, macOS]
+    runs-on: macos-26
     timeout-minutes: 30
-    env:
-      # Builds live outside the checkout (which is wiped each job), in the runner's own work folder, so a job only
-      # recompiles what changed.
-      DERIVED: ${{ github.workspace }}/../derived
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
-        run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
+        run: xcodebuild -version
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build the staff app for the simulator
@@ -131,14 +130,14 @@ jobs:
         run: |
           xcodegen
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyStaff -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build -quiet
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot each screen, light and dark
         working-directory: ios
         run: |
           . scripts/ci_sim.sh
           DEV=$(ci_device); echo "DEV=$DEV" >> "$GITHUB_ENV"
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 || true
-          APP=$(find "$DERIVED/Build/Products" -name "BayCountyStaff.app" -maxdepth 3 | head -1)
+          APP=$(find "$RUNNER_TEMP/derived/Build/Products" -name "BayCountyStaff.app" -maxdepth 3 | head -1)
           xcrun simctl install "$DEV" "$APP"
           mkdir -p staff-shots
           shot() {  # name, then launch arguments
