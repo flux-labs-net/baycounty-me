@@ -103,7 +103,8 @@ can include a line such as `Screens: home, staff, watch` to choose captures expl
 Screenshot steps wait for frames to settle. Staff, store, and Watch captures wait longer after launch,
 and selected routes wait for text that identifies the screen. A blank frame is retried once. A second
 blank fails the step and names the picture. Capture steps have their own time limits, leaving time
-for the upload steps to save any finished images.
+for the upload steps to save any finished images. The full 90-image iPhone set has up to 50 minutes
+for capture inside its 60-minute job.
 
 A new push cancels older runs for that pull request. Closing or merging a pull request cancels its
 unfinished runs.

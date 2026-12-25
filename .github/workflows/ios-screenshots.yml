@@ -48,7 +48,8 @@ jobs:
     needs: plan
     if: needs.plan.outputs.any_ios == 'true'
     runs-on: macos-26
-    timeout-minutes: 30
+    # A full release set takes 90 captures. Leave time after capture for the upload.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,7 +69,7 @@ jobs:
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyMe \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot the picked screens, light and dark
-        timeout-minutes: 22
+        timeout-minutes: 50
         working-directory: ios
         env:
           LIGHT: ${{ needs.plan.outputs.ios }}
@@ -84,7 +85,7 @@ jobs:
           # shot <file name> <screen> [more launch arguments]. "home:rent" is the Home tab for a renter, "setup" the
           # first-launch setup screen; anything else opens with -screen (an "_" in the name stands for a space).
           shot() {
-            local n=$1 s=$2 expected=""
+            local n=$1 s=$2 expected="" mode=""
             shift 2
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             case "$s" in
@@ -101,11 +102,16 @@ jobs:
                   record:contract) expected="Contract" ;;
                   restaurants|restaurants:*) expected="Restaurant, owner or street" ;;
                   myhome) expected="Alerts for your home" ;;
+                  beaches) expected="Today at the beach" ;;
+                  events) expected="Events in Bay County" ;;
+                  tax) expected="Tax Dollars" ;;
+                  tab:meetings) expected="Meetings All" ;;
+                  *) mode="away-from-home" ;;
                 esac
                 xcrun simctl launch "$DEV" me.baycounty.app -screen "${s//_/ }" "$@"
                 ;;
             esac
-            CI_SHOT_MIN=6 CI_SHOT_MAX=30 ci_shot "$DEV" "shots/$n.png" "$expected"
+            CI_SHOT_MIN=6 CI_SHOT_MAX=30 ci_shot "$DEV" "shots/$n.png" "$expected" "$mode"
           }
           name() { echo "$1" | tr ':' '_'; }
           xcrun simctl ui "$DEV" appearance light

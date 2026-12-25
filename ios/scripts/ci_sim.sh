@@ -2,15 +2,15 @@
 #
 # ci_device [pattern]  prints this job's booted simulator ("CI <runner name>").
 #                      pattern picks the iPhone model (default: the newest "iPhone NN Pro").
-# ci_shot <dev> <png> [text]  saves a screenshot once the screen has stopped changing:
+# ci_shot <dev> <png> [text] [away-from-home]  saves a screenshot once the screen stops changing:
 #                      at least CI_SHOT_MIN seconds (default 3), then as soon as the screen has looked the same
 #                      for 2 seconds (three matching pictures 1 second apart), at most CI_SHOT_MAX seconds
 #                      (default 16). Retry a blank capture once. If text is given,
 #                      wait for it to appear on the requested screen.
 
 ci_check_xcode() {
-  if [ ! -x "${DEVELOPER_DIR:-}/usr/bin/xcodebuild" ]; then
-    printf '::error::Xcode 26.6 is missing. Update DEVELOPER_DIR in this workflow to an installed Xcode with iOS and watchOS simulators.\n'
+  if [ -z "${DEVELOPER_DIR:-}" ] || [ ! -x "$DEVELOPER_DIR/usr/bin/xcodebuild" ]; then
+    printf '::error::Pinned Xcode is missing at %s. Update DEVELOPER_DIR in this workflow to an installed Xcode with iOS and watchOS simulators.\n' "${DEVELOPER_DIR:-<unset>}"
     return 1
   fi
   xcodebuild -version
@@ -47,7 +47,7 @@ print(t[-1]["identifier"])' "$pattern")
 }
 
 ci_shot() {
-  local dev=$1 out=$2 expected=${3:-} min=${CI_SHOT_MIN:-3} max=${CI_SHOT_MAX:-16}
+  local dev=$1 out=$2 expected=${3:-} mode=${4:-} min=${CI_SHOT_MIN:-3} max=${CI_SHOT_MAX:-16}
   local work status=0
   if [ -z "${CI_SCREENSHOT_CHECK:-}" ]; then
     local checker_dir
@@ -56,16 +56,16 @@ ci_shot() {
     CI_SCREENSHOT_CHECK="$checker_dir/check"
   fi
   work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ci-shot.XXXXXX") || return 1
-  ci_capture "$dev" "$work" "$min" "$max" "$expected" || status=$?
+  ci_capture "$dev" "$work" "$min" "$max" "$expected" "$mode" || status=$?
   if [ "$status" -eq 10 ]; then
     printf 'Blank screenshot, retrying %s\n' "$out" >&2
     status=0
-    ci_capture "$dev" "$work" 10 "$max" "$expected" || status=$?
+    ci_capture "$dev" "$work" 10 "$max" "$expected" "$mode" || status=$?
   fi
   case "$status" in
     0) mv -f "$work/current.png" "$out" || status=$? ;;
     10) printf '::error::Blank screenshot after retry: %s\n' "$out" >&2 ;;
-    11) printf '::error::Screenshot %s did not show "%s"\n' "$out" "$expected" >&2 ;;
+    11) printf '::error::Screenshot %s did not show "%s"\n' "$out" "${expected:-the requested screen}" >&2 ;;
     *) printf '::error::Could not capture or check screenshot: %s\n' "$out" >&2 ;;
   esac
   rm -rf "$work"
@@ -73,7 +73,7 @@ ci_shot() {
 }
 
 ci_capture() {
-  local dev=$1 work=$2 min=$3 max=$4 expected=$5
+  local dev=$1 work=$2 min=$3 max=$4 expected=$5 mode=$6
   local current="$work/current.png" prev="$work/previous.png" waited=$min same=0
   local status
   rm -f "$current" "$prev"
@@ -83,7 +83,7 @@ ci_capture() {
     if cmp -s "$current" "$prev"; then same=$((same + 1)); else same=0; fi
     if [ "$same" -ge 2 ] || [ "$waited" -ge "$max" ]; then
       status=0
-      "$CI_SCREENSHOT_CHECK" "$current" "$expected" || status=$?
+      "$CI_SCREENSHOT_CHECK" "$current" "$expected" "$mode" || status=$?
       # An old screen can hold still while its destination is loading.
       if [ "$status" -ne 11 ] || [ "$waited" -ge "$max" ]; then return "$status"; fi
       same=0

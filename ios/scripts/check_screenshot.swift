@@ -5,6 +5,7 @@ import Vision
 
 let path = CommandLine.arguments[1]
 let expected = CommandLine.arguments[2]
+let awayFromHome = CommandLine.arguments.dropFirst(3).first == "away-from-home"
 guard let source = CGImageSourceCreateWithURL(URL(fileURLWithPath: path) as CFURL, nil),
       let image = CGImageSourceCreateImageAtIndex(source, 0, nil) else {
     exit(2)
@@ -36,7 +37,7 @@ for row in (height / 8)..<(height * 7 / 8) {
 }
 guard zip(highest, lowest).contains(where: { $0.0 - $0.1 > 12 }) else { exit(10) }
 
-if !expected.isEmpty {
+if !expected.isEmpty || awayFromHome {
     let request = VNRecognizeTextRequest()
     request.recognitionLevel = .accurate
     do {
@@ -54,5 +55,8 @@ if !expected.isEmpty {
     let text = (request.results ?? [])
         .compactMap { $0.topCandidates(1).first?.string }
         .joined(separator: " ")
-    guard text.localizedCaseInsensitiveContains(expected) else { exit(11) }
+    if awayFromHome && ["Calm view", "Full view", "Everyday answers"].contains(where: text.localizedCaseInsensitiveContains) {
+        exit(11)
+    }
+    if !expected.isEmpty && !text.localizedCaseInsensitiveContains(expected) { exit(11) }
 }
