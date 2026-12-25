@@ -6,9 +6,10 @@ name: Store screenshots
 on:
   workflow_dispatch:
   pull_request:
-    paths: ["store/**", "ios/store/**", ".github/workflows/store-screenshots.yml"]
-# One Mac runs every iOS job one at a time, so a new push to a pull request cancels that PR's older run
-# instead of queuing behind it. Runs on main are never cancelled.
+    paths: ["store/**", ".github/workflows/store-screenshots.yml"]
+permissions:
+  contents: read
+# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -16,16 +17,20 @@ env:
   API: http://127.0.0.1:8765
 jobs:
   ios:
-    runs-on: [self-hosted, macOS]
+    runs-on: macos-26
     timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
-      - name: Use the full Xcode, not the Command Line Tools
+        with:
+          persist-credentials: false
+      - name: Check the selected Xcode
         run: |
-          if [ -d /Applications/Xcode.app ]; then echo "DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer" >> "$GITHUB_ENV"
-          else echo "::error::Xcode isn't installed on this Mac (only the Command Line Tools, which have no simulator). Install Xcode from the App Store."; exit 1; fi
-      - name: Install XcodeGen (once; the Mac keeps it)
-        run: command -v xcodegen >/dev/null || brew install xcodegen
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
+      - name: Install XcodeGen
+        run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
         run: ios/scripts/ensure_watchos.sh
       - name: Build for the simulator
@@ -40,6 +45,7 @@ jobs:
           for i in 1 2 3 4 5 6 7 8 9 10; do curl -sf -m 5 "$API/downloads/beach-conditions.json" > /dev/null && break; sleep 2; done
           curl -sf -m 5 "$API/downloads/beach-conditions.json" > /dev/null
       - name: Screenshot the store screens
+        timeout-minutes: 22
         working-directory: ios
         run: |
           APP=$(find build/Build/Products -name "BayCountyMe.app" -maxdepth 3 | head -1)
@@ -51,22 +57,21 @@ jobs:
           xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
           xcrun simctl install "$DEV" "$APP"
           mkdir -p shots
-          # The order and captions are in ios/store/captions.json.
-          for s in home tab:search taxbill tab:living beaches restaurant gov:lh events recordslibrary; do
+          for s in home myhome tab:living restaurants restaurant beaches events tax tab:meetings; do
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             if [ "$s" = home ]; then xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -setupSeen YES -tenure own
             else xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -screen "$s"; fi
-            ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png"
+            expected=$(ci_phone_screen_text "$s")
+            if [ "$s" = restaurant ]; then expected="Sea Turtle Social"; fi
+            CI_SHOT_MIN=15 CI_SHOT_MAX=45 ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png" "$expected"
           done
-      - name: Screenshot the Apple Watch app (its own made-up demo day)
-        working-directory: ios
-        run: scripts/watch_screenshots.sh shots/watch
       - run: cat demo-server.log | tail -80
         if: always()
       - name: Shut down the simulator
         if: always()
         run: '[ -z "$DEV" ] || xcrun simctl shutdown "$DEV" || true'
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: store-ios
           path: ios/shots
@@ -76,6 +81,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: useblacksmith/checkout@v1
+        with:
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -96,6 +103,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: useblacksmith/checkout@v1
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: store-apk
@@ -117,7 +126,7 @@ jobs:
           profile: pixel_6
           disable-animations: true
           # The emulator reaches this machine at 10.0.2.2.
-          script: API_BASE=http://10.0.2.2:8765 SHOTS="home tab:search taxbill tab:living beaches restaurant gov:lh events" DARK_SHOTS="" bash android/scripts/emulator_shots.sh app-debug.apk store-shots
+          script: API_BASE=http://10.0.2.2:8765 SHOTS="home tab:living restaurants restaurant beaches events tax tab:meetings" DARK_SHOTS="" bash android/scripts/emulator_shots.sh app-debug.apk store-shots
       - run: cat demo-server.log | tail -80
         if: always()
       - uses: actions/upload-artifact@v4

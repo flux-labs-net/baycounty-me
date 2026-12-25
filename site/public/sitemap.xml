@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://baycounty.me/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/"/>
@@ -21,11 +21,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/beaches</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/chambers</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/compare</loc>
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/connections/overlaps</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/connections/shared-owners</loc>
@@ -61,19 +61,19 @@
   </url>
   <url>
     <loc>https://baycounty.me/data-sources</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/developers</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/development</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/elections</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/elections"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/elecciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/elections"/>
@@ -88,15 +88,15 @@
   </url>
   <url>
     <loc>https://baycounty.me/elections/results</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/elections/voting</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/emergency</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/es</loc>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/es/elecciones</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/elections"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/elecciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/elections"/>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/es/reuniones</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/meetings"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/reuniones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/meetings"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/events</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/events/ironman-florida</loc>
@@ -182,11 +182,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/governments</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/bay-county</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/bay-district-schools</loc>
@@ -198,46 +198,46 @@
   </url>
   <url>
     <loc>https://baycounty.me/governments/lynn-haven</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/mexico-beach</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/panama-city</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/panama-city-beach</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/parker</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/governments/springfield</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/hurricane-prep</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/jobs</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/meetings</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://baycounty.me/meetings"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://baycounty.me/es/reuniones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baycounty.me/meetings"/>
   </url>
   <url>
     <loc>https://baycounty.me/military</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/my-address</loc>
@@ -248,15 +248,15 @@
   </url>
   <url>
     <loc>https://baycounty.me/new-businesses</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/notices</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/open-data</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/parks</loc>
@@ -264,7 +264,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/adrian-welle</loc>
@@ -516,7 +516,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/corey-langford</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/dale-robitaille</loc>
@@ -552,7 +552,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/dave-lowery</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/david-agosta</loc>
@@ -644,7 +644,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/erik-fosshage</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/ethan-register</loc>
@@ -780,7 +780,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/jamie-warrick</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/janette-smith</loc>
@@ -1048,11 +1048,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/linda-hamilton</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/lisa-logan</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/lynne-schneider</loc>
@@ -1216,7 +1216,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/pat-perno</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/patricia-fousek</loc>
@@ -1284,7 +1284,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/richard-wolff</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/rick-anglin</loc>
@@ -1340,7 +1340,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/sam-peebles</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/scott-chandler</loc>
@@ -1396,7 +1396,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/people/steve-cox</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/people/steve-george</loc>
@@ -1685,11 +1685,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/barge</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/baskerville-donovan</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/bay-county-chamber-commerce</loc>
@@ -1801,11 +1801,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/cwr-contracting</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/dag-architects</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/davison</loc>
@@ -1821,7 +1821,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/dewberry</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/disposal-services</loc>
@@ -1833,7 +1833,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/ecsc</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/empire-pipe</loc>
@@ -1877,11 +1877,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/gcuc</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/gortemoller</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/grand-slam-sports-tournaments</loc>
@@ -1905,7 +1905,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/halff</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/hall-contracting</loc>
@@ -2017,7 +2017,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/mr-fence</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/ncmc</loc>
@@ -2113,7 +2113,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/rj-gorman-contracting</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/rj-gorman-marine</loc>
@@ -2177,7 +2177,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/tetra-tech</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/timmins-consulting</loc>
@@ -2201,7 +2201,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/volkert</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-money/vendors/waste-pro</loc>
@@ -2229,7 +2229,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/public-money/votes</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/public-safety</loc>
@@ -2248,7 +2248,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/15th-street-flea-market-1305290</loc>
@@ -2400,7 +2400,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/applebees-neighborhood-grill-bar-1303951</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/applebees-neighborhood-grill-bar-1304644</loc>
@@ -2480,7 +2480,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/back-porch-bay-1305297</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/back-porch-bbq-1350258</loc>
@@ -2608,7 +2608,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/beach-cow-creamery-pcb-2-1305781</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/beach-drive-social-1306085</loc>
@@ -2628,7 +2628,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/beach-time-grill-and-grayton-landing-strip-1305443</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/beach-treats-1305655</loc>
@@ -2699,6 +2699,10 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://baycounty.me/restaurants/beignets-brew-1306142</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://baycounty.me/restaurants/belgi-m-bob-1306071</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -2724,7 +2728,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/bethany-food-service-1304665</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/between-brewery-1306132</loc>
@@ -2764,7 +2768,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/big-mamas-on-the-bayou-1305469</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/big-mamas-pcb-1304649</loc>
@@ -2876,7 +2880,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/break-room-1305811</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/breathe-easy-farm-1305072</loc>
@@ -2908,7 +2912,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/brown-boys-bbq-and-seafood-1305137</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/brusters-ice-cream-1305235</loc>
@@ -2920,7 +2924,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/bubbas-pizza-1305455</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/buffalo-wild-wings-1305305</loc>
@@ -2932,7 +2936,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/bun-lab-1305607</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/buns-by-the-bay-1350203</loc>
@@ -2988,7 +2992,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/burger-king-1305977</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/burger-king-16406-1305330</loc>
@@ -3044,7 +3048,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/cahalls-deli-1305940</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/cain-griffin-concession-1305867</loc>
@@ -3100,11 +3104,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/captain-ds-3778-1301190</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/captain-ds-3780-1302572</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/captain-jacks-seafood-buffet-1304735</loc>
@@ -3180,7 +3184,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/charlie-corams-place-1306007</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/charlie-corams-place-in-bayou-george-1305329</loc>
@@ -3299,8 +3303,12 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://baycounty.me/restaurants/chocolate-monkey-1306141</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://baycounty.me/restaurants/chopsticks-oriental-food-1303862</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/chow-time-grill-buffet-1305382</loc>
@@ -3388,7 +3396,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/colombian-grill-house-1305778</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/comfort-inn-and-suites-1305250</loc>
@@ -3520,7 +3528,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/culvers-of-parker-1306041</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/curbside-cravings-1350372</loc>
@@ -3632,7 +3640,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/dicks-last-resort-1305392</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/diegos-burrito-factory-1305401</loc>
@@ -3644,7 +3652,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/diegos-burrito-factory-1306047</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/dippin-dots-1304741</loc>
@@ -3672,11 +3680,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/dive-1305827</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://baycounty.me/restaurants/dive-1350287</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/djs-smokin-bbq-1350379</loc>
@@ -3856,7 +3860,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/dustys-oyster-bar-1304014</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/eat-my-pasty-1350249</loc>
@@ -3884,7 +3888,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/el-jalisco-1304208</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/el-jalisco-lynn-haven-llc-1305584</loc>
@@ -3912,11 +3916,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/el-weirdo-1305980</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/el-weirdo-1350311</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/embassy-suites-by-hilton-panama-city-beach-resort-1305989</loc>
@@ -3928,7 +3932,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/emerald-coast-pub-1305442</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/emerald-hub-1305922</loc>
@@ -4012,7 +4016,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/fins-japanese-sushi-grill-1305477</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/fire-dog-canteen-no-1-1350264</loc>
@@ -4020,7 +4024,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/firefly-1305281</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/firehouse-subs-1305118</loc>
@@ -4048,7 +4052,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/first-watch-6027-1305527</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/fish-house-restaurant-1300250</loc>
@@ -4132,7 +4136,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/forist-johnston-1305067</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/fork-function-llc-1305132</loc>
@@ -4336,7 +4340,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/gulfside-food-service-1304504</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/gulfside-grill-1305999</loc>
@@ -4360,7 +4364,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/gypsy-kitchen-catering-3-1305985</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/gyro-cafe-1303828</loc>
@@ -4436,7 +4440,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/harrisons-kitchen-bar-1305969</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hathaway-inn-breakfast-bar-1304930</loc>
@@ -4484,7 +4488,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hilton-garden-inn-panama-city-1305261</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/history-class-brewing-company-1305853</loc>
@@ -4500,7 +4504,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/holi-indian-grill-1305515</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/holi-indian-restaurants-1350296</loc>
@@ -4520,7 +4524,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/holiday-inn-restaurant-1302575</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/holy-joe-coffee-plus-more-1350517</loc>
@@ -4608,7 +4612,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hungry-howies-272-1303081</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hungry-howies-pizza-subs-261-1304241</loc>
@@ -4624,7 +4628,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hunt-gather-raw-bar-1305888</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hunts-oyster-bar-1305233</loc>
@@ -4636,7 +4640,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/hyatt-place-1305963</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/ice-cream-machine-1350503</loc>
@@ -4664,7 +4668,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/indigo-hotel-restaurant-1305995</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/inezs-place-1350202</loc>
@@ -4680,7 +4684,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/island-boy-coffee-1350491</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/island-catering-concession-1305021</loc>
@@ -4736,7 +4740,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jakes-wayback-burgers-1305631</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jamaican-food-store-caf-1301611</loc>
@@ -4748,7 +4752,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jamaican-soul-food-1350362</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/janices-kitchen-1350437</loc>
@@ -4780,7 +4784,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jersey-mikes-sub-shop-1305832</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jersey-mikes-subs-1305692</loc>
@@ -4796,7 +4800,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jimmy-buffetts-margaritaville-1305306</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jimmy-johns-gourmet-sandwiches-1305263</loc>
@@ -4836,7 +4840,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jinjin-88-ii-1305945</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jireh-food-1350402</loc>
@@ -4852,7 +4856,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/joysticks-1305724</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/jrs-rib-shack-1304425</loc>
@@ -4976,7 +4980,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/krystal-pcbf01-1305423</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/krystal-restaurant-pcb001-1305402</loc>
@@ -5072,7 +5076,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/laguna-grill-1304130</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/laketown-grill-and-bar-1305408</loc>
@@ -5136,7 +5140,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/little-caesars-1304646</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/little-caesars-1305239</loc>
@@ -5144,7 +5148,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/little-caesars-1305938</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/little-caesars-pizza-1253-0001-1305489</loc>
@@ -5224,7 +5228,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/los-rancheros-mexican-grill-bar-1305881</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/los-rancheros-mexican-restaurant-1302946</loc>
@@ -5292,7 +5296,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mama-ann-restaurant-1306068</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mama-merls-kitchen-1350480</loc>
@@ -5360,7 +5364,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/marthas-food-service-1305296</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/martys-ship-shack-1350241</loc>
@@ -5396,7 +5400,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-1302509</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-1304962</loc>
@@ -5404,11 +5408,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-1305591</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-1306005</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-1306059</loc>
@@ -5416,7 +5420,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-14489-1304303</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mcdonalds-2403-1304310</loc>
@@ -5480,7 +5484,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mexico-beach-sweets-1305930</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mi-cocina-latina-1305900</loc>
@@ -5524,7 +5528,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/moes-original-bbq-1305593</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/moes-southwest-grill-1305154</loc>
@@ -5568,7 +5572,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mr-bgs-diner-1305158</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mr-griffs-cheesesteaks-1305976</loc>
@@ -5592,7 +5596,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mr-pho-1305960</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/mr-puffs-1305790</loc>
@@ -5804,7 +5808,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/old-mexico-llc-1304951</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/old-mexico-of-parker-inc-1305384</loc>
@@ -5856,7 +5860,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/outback-steakhouse-1036-1304439</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/outlaws-bar-b-q-1301790</loc>
@@ -5892,7 +5896,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/panama-city-coffee-1306100</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/panama-city-coffee-co-1306130</loc>
@@ -5952,7 +5956,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/papa-johns-5436-1306053</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/papa-johns-pizza-1304438</loc>
@@ -6144,7 +6148,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pizza-hut-1305580</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pizza-hut-2046-1303199</loc>
@@ -6216,7 +6220,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/point-break-pizza-1350408</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/pompano-joes-bay-county-1305348</loc>
@@ -6232,7 +6236,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/popeyes-chicken-1302035</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/popeyes-chicken-1302425</loc>
@@ -6320,7 +6324,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/raices-latin-food-llc-1306105</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/ramada-1305386</loc>
@@ -6340,11 +6344,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/rc-hospitality-solutions-tidewater-waves-bar-grill-1305390</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/re-rack-sports-bar-1305882</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/real-latin-food-1350447</loc>
@@ -6356,7 +6360,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/red-lobster-6315-1305174</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/red-robin-gourmet-burgers-1305383</loc>
@@ -6364,7 +6368,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/red-star-chinese-one-inc-1305433</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/redroof-inn-1305333</loc>
@@ -6460,7 +6464,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/runaway-island-bar-and-grill-1305578</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/russell-joye-1306091</loc>
@@ -6472,7 +6476,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sabora-cart-1305117</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sabrosos-tacos-corp-1350259</loc>
@@ -6492,7 +6496,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sake-house-ii-1305399</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sakura-sushi-grill-lynn-haven-1305412</loc>
@@ -6608,7 +6612,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/schooners-1302323</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/scoop-station-1306070</loc>
@@ -6644,7 +6648,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/senor-frogs-mexican-food-and-fiesta-1306012</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/senor-frogs-mexican-food-fiesta-1305829</loc>
@@ -6664,7 +6668,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/shan-kishi-cuisine-inc-1305378</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/shanes-rib-shack-1305462</loc>
@@ -6900,7 +6904,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sola-1305946</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sombrero-restaurant-1300055</loc>
@@ -6924,7 +6928,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sonic-drive-in-1237-1303797</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sonic-drive-in-5408-1305260</loc>
@@ -6948,7 +6952,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sonnys-real-pit-bbq-1305493</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/sons-1936-smokehouse-1350252</loc>
@@ -7028,7 +7032,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/st-andrews-slice-house-1305786</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/st-andys-disembarked-1350298</loc>
@@ -7100,11 +7104,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/subway-35784-1305410</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/subway-58640-1305544</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/subway-996-1304901</loc>
@@ -7312,11 +7316,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/taco-bell-1305783</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/taco-casas-mexican-cafe-1305311</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/taco-doctors-1350323</loc>
@@ -7408,7 +7412,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/tatas-food-truck-1350446</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/tater-nation-llc-1350214</loc>
@@ -7432,7 +7436,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/techspresso-1306049</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/techspresso-1306065</loc>
@@ -7484,7 +7488,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/thai-me-now-llc-1350363</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/that-island-chicken-1350405</loc>
@@ -7497,6 +7501,10 @@
   <url>
     <loc>https://baycounty.me/restaurants/the-british-eatery-1350235</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://baycounty.me/restaurants/the-dive-1350287</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/the-front-porch-1305754</loc>
@@ -7720,7 +7728,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/twisted-fork-culinary-classroom-1306028</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/uncle-ernies-bayfront-grill-brew-house-1304274</loc>
@@ -7728,7 +7736,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/under-the-boardwalk-bar-grill-1305185</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/upizza-1306042</loc>
@@ -7788,7 +7796,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-house-1929-1305452</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-house-1953-1305475</loc>
@@ -7800,7 +7808,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-house-68-1304905</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-house-988-1304289</loc>
@@ -7816,7 +7824,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-shoppe-1301775</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/waffle-shoppe-1303681</loc>
@@ -7836,7 +7844,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/walker-subway-997r-1305667</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/watagwan-cuisine-1350412</loc>
@@ -7872,7 +7880,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wendys-old-fashioned-hamburgers-1305169</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wharf-seafood-buffet-1305743</loc>
@@ -7892,7 +7900,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/whataburger-1272-1305970</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wheelhouse-sandwich-and-deli-1305727</loc>
@@ -7928,7 +7936,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/wild-root-dt-1306060</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/willows-caf-and-tea-room-1305756</loc>
@@ -7976,7 +7984,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/ws-crab-house-1306038</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/restaurants/ws-wings-shrimp-crab-house-1305927</loc>
@@ -8036,11 +8044,11 @@
   </url>
   <url>
     <loc>https://baycounty.me/roads</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/schools</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/search</loc>
@@ -8048,7 +8056,7 @@
   </url>
   <url>
     <loc>https://baycounty.me/this-week</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://baycounty.me/updates</loc>
@@ -8064,6 +8072,6 @@
   </url>
   <url>
     <loc>https://baycounty.me/volunteer</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

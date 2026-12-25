@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T11:17:20+00:00",
+ "fetched_at": "2026-12-25T22:00:12+00:00",
  "sites": [
   {
    "site_id": "Bay12",
@@ -586,6 +586,17 @@
    "site": "Bay County Public Beach Access 96",
    "sample_number": "1325",
    "date": "2026-12-07",
+   "enterococcus": 10.0,
+   "reported": "10",
+   "advisory": false,
+   "rating": "Good",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=BAY+COUNTY+PUBLIC+BEACH+ACCESS+96&SPNo=&SPLat=30.26048935&SPLong=-85.97525055"
+  },
+  {
+   "site_id": "Bay1",
+   "site": "Bay County Public Beach Access 96",
+   "sample_number": "1327",
+   "date": "2026-12-21",
    "enterococcus": 10.0,
    "reported": "10",
    "advisory": false,
@@ -2551,6 +2562,17 @@
    "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=8TH+STREET&SPNo&SPLat=29.93689167&SPLong=-85.40334143"
   },
   {
+   "site_id": "Bay12",
+   "site": "8th Street",
+   "sample_number": "1327",
+   "date": "2026-12-21",
+   "enterococcus": 122.0,
+   "reported": "122",
+   "advisory": true,
+   "rating": "Poor",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=8TH+STREET&SPNo&SPLat=29.93689167&SPLong=-85.40334143"
+  },
+  {
    "site_id": "Bay13",
    "site": "Mexico Beach 1st St",
    "sample_number": "1281",
@@ -2984,6 +3006,17 @@
    "site": "Mexico Beach 1st St",
    "sample_number": "1325",
    "date": "2026-12-07",
+   "enterococcus": 10.0,
+   "reported": "10",
+   "advisory": false,
+   "rating": "Good",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=MEXICO+BEACH+1st+STREET&SPNo=&SPLat=29.92927677&SPLong=-85.39425042"
+  },
+  {
+   "site_id": "Bay13",
+   "site": "Mexico Beach 1st St",
+   "sample_number": "1327",
+   "date": "2026-12-21",
    "enterococcus": 10.0,
    "reported": "10",
    "advisory": false,
@@ -4542,6 +4575,17 @@
    "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=SUNSET+PARK&SPNo&SPLat=29.9422004&SPLong=-85.4107167"
   },
   {
+   "site_id": "Bay377",
+   "site": "Sunset Park",
+   "sample_number": "1327",
+   "date": "2026-12-21",
+   "enterococcus": 10.0,
+   "reported": "10",
+   "advisory": false,
+   "rating": "Good",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=SUNSET+PARK&SPNo&SPLat=29.9422004&SPLong=-85.4107167"
+  },
+  {
    "site_id": "Bay4",
    "site": "Bid-a-wee Beach",
    "sample_number": "1191",
@@ -5543,6 +5587,17 @@
    "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=LESLIE+PORTER+WAYSIDE+PARK&SPNo=&SPLat=30.254081&SPLong=-85.646434"
   },
   {
+   "site_id": "Bay403",
+   "site": "Leslie Porter Wayside Park",
+   "sample_number": "1327",
+   "date": "2026-12-21",
+   "enterococcus": 86.0,
+   "reported": "86",
+   "advisory": true,
+   "rating": "Poor",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=LESLIE+PORTER+WAYSIDE+PARK&SPNo=&SPLat=30.254081&SPLong=-85.646434"
+  },
+  {
    "site_id": "Bay404",
    "site": "37th St Public Access",
    "sample_number": "1281",
@@ -5978,6 +6033,17 @@
    "date": "2026-12-07",
    "enterococcus": 10.0,
    "reported": "10",
+   "advisory": false,
+   "rating": "Good",
+   "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=37th STREET PUBLIC ACCESS&SPNo=&SPLat=29.948784&SPLong=-85.424798"
+  },
+  {
+   "site_id": "Bay404",
+   "site": "37th St Public Access",
+   "sample_number": "1327",
+   "date": "2026-12-21",
+   "enterococcus": 30.0,
+   "reported": "30",
    "advisory": false,
    "rating": "Good",
    "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=37th STREET PUBLIC ACCESS&SPNo=&SPLat=29.948784&SPLong=-85.424798"

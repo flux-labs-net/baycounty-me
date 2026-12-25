@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-25",
  "about": "Records request drafts for sources whose newest official record is older than the source’s usual schedule. Seeded into corr.records_requests and sent only from /admin after review.",
  "requests": [
   {
@@ -111,6 +111,18 @@
      "last_result": "rated Good (10 enterococci per 100 mL)",
      "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=SPYGLASS+DRIVE&SPNo=&SPLat=30.13704533&SPLong=-85.7504149",
      "need": "Healthy Beaches samples at Spyglass Drive after October 26, 2026"
+    },
+    {
+     "gap_id": "beach-water:Bay9:2026-11-09",
+     "location": "Carl Gray Park",
+     "listed_as": null,
+     "site_id": "Bay9",
+     "epa_beach_id": "FL311193",
+     "last_record": "2026-11-09",
+     "expected_every_days": 14,
+     "last_result": "rated Good (10 enterococci per 100 mL)",
+     "source_url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/beach-water-quality/beach-detail/?County=Bay&SPLocation=CARL+GRAY+PARK&SPNo=&SPLat=30.18776747&SPLong=-85.72827545",
+     "need": "Healthy Beaches samples at Carl Gray Park after November 9, 2026"
     }
    ]
   },
@@ -607,6 +619,22 @@
      "headline": "Approved $645,849 to enclose Waller Elementary PE pavilion",
      "source_url": "https://go.boarddocs.com/fl/bcsdfl/Board.nsf/goto?open&id=DE3S4B70CF26",
      "need": "Contract, purchase orders and payments for the 2025-02-25 award to Reliant South"
+    },
+    {
+     "gap_id": "award-follow-up:bds-board:2026-06-23:m25411:vendor:tetra-tech",
+     "custodian": "schools",
+     "gov_id": "schools",
+     "location": "Tetra Tech, Inc., awarded 2026-06-23",
+     "company": "Tetra Tech, Inc.",
+     "entity_id": "vendor:tetra-tech",
+     "award_date": "2026-06-23",
+     "last_record": "2026-06-23",
+     "amount": null,
+     "bid_numbers": null,
+     "board": "Bay District School Board",
+     "headline": "The board approved the Tetra Tech environmental baseline survey proposal for the existing Tyndall Academy site.",
+     "source_url": "https://go.boarddocs.com/fl/bcsdfl/Board.nsf/goto?open&id=DSFQJM68F5BD",
+     "need": "Contract, purchase orders and payments for the 2026-06-23 award to Tetra Tech, Inc."
     },
     {
      "gap_id": "award-follow-up:bds-board:2025-11-18:m25595:text:bailey-education-group",

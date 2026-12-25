@@ -3,15 +3,15 @@
  "files": [
   {
    "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/6fdinspi.csv",
-   "rows": 728,
-   "read": "2026-12-16T11:16:09Z"
+   "rows": 793,
+   "read": "2026-12-25T21:59:08Z"
   },
   {
    "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/hrfood6.csv",
-   "rows": 879,
-   "read": "2026-12-16T11:16:09Z"
+   "rows": 877,
+   "read": "2026-12-25T21:59:08Z"
   }
  ],
- "inspections": 17367,
- "latest_inspection": "2026-12-14"
+ "inspections": 17432,
+ "latest_inspection": "2026-12-22"
 }

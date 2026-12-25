@@ -1,5 +1,5 @@
 {
-"as_of":"2026-12-16",
+"as_of":"2026-12-22",
 "county":"Bay County",
 "first_date":"2016-01-01",
 "source_url":"https://www.usaspending.gov/search",
@@ -472,9 +472,9 @@
 "recipient":"IAP WORLDWIDE SERVICES, INC",
 "uei":"LL1KNVNNGLA4",
 "recipient_city":"Panama City",
-"award_amount":10077114.0,
-"description":"LINE HAUL, HEAVY LIFT (HL) AND PERSONNEL TRANSPORTATION SERVICES THROUGHOUT KUWAIT, IRAQ, AND SAUDI ARABIA IN SUPPORT OF THE THEATER TRANSPORTATION MISSION MEETING THE GUARANTEE MINIMUM OF $10,000,000.00",
-"start_date":"2011-05-12",
+"award_amount":75921.0,
+"description":"ADDING ASSETS TO THE ORDER, CHANGE THE CAGE CODE",
+"start_date":"2011-06-21",
 "end_date":"2018-04-18",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
@@ -5528,6 +5528,27 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_0015_9700_W900KK12D0005_9700",
+"award_id":"0015",
+"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
+"uei":"PLXPJBCX84H5",
+"recipient_city":"Panama City",
+"award_amount":2379960.42,
+"description":"1:12 AND 1:4 CALL FOR FIRE TRAINER RETROFITS",
+"start_date":"2014-09-17",
+"end_date":"2019-07-31",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"award_type":"DELIVERY ORDER",
+"naics":"333319",
+"naics_description":"OTHER COMMERCIAL AND SERVICE INDUSTRY MACHINERY MANUFACTURING",
+"psc":"6930",
+"psc_description":"OPERATION TRAINING DEVICES",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_0016_9700_SPE30015D9238_9700",
 "award_id":"0016",
 "recipient":"BUFFALO ROCK COMPANY",
@@ -6751,7 +6772,7 @@
 "recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
 "uei":"PLXPJBCX84H5",
 "recipient_city":"Panama City",
-"award_amount":7852383.72,
+"award_amount":7939838.0,
 "description":"CFFT III, JTAC TRAINERS AND MAINTENANCE SUPPORT, DELIVERY ORDER 0021",
 "start_date":"2015-09-21",
 "end_date":"2019-09-23",
@@ -7045,7 +7066,7 @@
 "recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
 "uei":"PLXPJBCX84H5",
 "recipient_city":"Panama City",
-"award_amount":7180429.47,
+"award_amount":6450020.88,
 "description":"ADAPTIVE FULL-SPECTRUM MODULE, ADAPTIVE FULL-SPECTRUM MODULE RETROFIT, URBAN TERRAIN MODULE RETROFIT, RISK MANAGEMENT FRAMEWORK, AND SYSTEM TECHNICAL SUPPORT.",
 "start_date":"2017-06-13",
 "end_date":"2020-01-13",
@@ -15025,7 +15046,7 @@
 "recipient":"ACRO CONSTRUCTION, LLC",
 "uei":"EERXQPG9J2W7",
 "recipient_city":"Panama City",
-"award_amount":431770.0,
+"award_amount":449770.0,
 "description":"REPLACE COOLING TOWER USP LEE",
 "start_date":"2026-09-30",
 "end_date":"2027-03-10",
@@ -19123,7 +19144,7 @@
 "award_amount":3113892.64,
 "description":"CLASSIFICATION SURGE SUPPORT TO ASSIST IN DEVELOPING ONTOLOGICAL MODELS THAT MAP JOB ROLES, COMPETENCIES, AND TASKS TO SUPPORT THE INTEGRATION OF VALIDATED TECHNICAL AND GENERAL SKILLS INTO CLASSIFICATION, QUALIFICATION, AND ASSESSMENT POLICIES.",
 "start_date":"2025-09-29",
-"end_date":"2026-12-28",
+"end_date":"2027-03-28",
 "agency":"General Services Administration",
 "sub_agency":"Federal Acquisition Service",
 "award_type":"DELIVERY ORDER",
@@ -26872,7 +26893,7 @@
 "award_amount":873350.0,
 "description":"RECONFIGURE EMERGENCY POWER AT USCG BASE NEW ORLEANS, LA. PNUM 5866091",
 "start_date":"2026-10-09",
-"end_date":"2027-01-07",
+"end_date":"2027-03-09",
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "award_type":"DELIVERY ORDER",
@@ -27268,7 +27289,7 @@
 "recipient":"HULL'S ENVIRONMENTAL SERVICES, INC",
 "uei":"KHWXRT9AM555",
 "recipient_city":"Panama City",
-"award_amount":20000.0,
+"award_amount":10238.02,
 "description":"UCGPN26026 PROVIDE LABOR, MATERIALS AND EQUIPMENT TO MITIGATE THE HARMFUL AFFECT OF OIL SPILL OR HAZARDOUS CHEMICAL INCIDENT, AS DIRECTED BY THE FEDERAL ON SCENE COORDINATOR REPRESENTATIVE. MODIFICATION P00001 ISSUED TO INCREASE FUNDING.",
 "start_date":"2026-05-25",
 "end_date":"2026-07-25",
@@ -36356,6 +36377,90 @@
 "performance_state":"MS"
 },
 {
+"award_key":"CONT_AWD_FA302226F0009_9700_FA302219DA002_9700",
+"award_id":"FA302226F0009",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"recipient_city":"Panama City",
+"award_amount":344614.43,
+"description":"THE CONTRACTOR SHALL PROVIDE ALL PLANT, LABOR, EQUIPMENT, TRANSPORTATION, AND TOOLS NECESSARY TO REMOVE RUBBER FROM THE FIRST 2,000 FEET OF EACH END OF THE CENTER RUNWAY AND REPAINT DESIGNATED RUNWAY MARKINGS AT EACH END OF THE CENTER RUNWAY.",
+"start_date":"2026-09-01",
+"end_date":"2026-10-01",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DELIVERY ORDER",
+"naics":"237310",
+"naics_description":"HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
+"psc":"Z2LB",
+"psc_description":"REPAIR OR ALTERATION OF HIGHWAYS/ROADS/STREETS/BRIDGES/RAILWAYS",
+"performance_city":"Columbus",
+"performance_county":"Lowndes",
+"performance_state":"MS"
+},
+{
+"award_key":"CONT_AWD_FA302226F0010_9700_FA302219DA002_9700",
+"award_id":"FA302226F0010",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"recipient_city":"Panama City",
+"award_amount":78365.88,
+"description":"THE CONTRACTOR SHALL PROVIDE ALL PLANT, LABOR, EQUIPMENT, TRANSPORTATION, AND TOOLS NECESSARY TO OBLITERATE\\NAND REPAINT THE COMPASS CALIBRATION PAD AT COLUMBUS AFB, MS.",
+"start_date":"2026-09-01",
+"end_date":"2026-10-01",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DELIVERY ORDER",
+"naics":"237310",
+"naics_description":"HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
+"psc":"Z2LB",
+"psc_description":"REPAIR OR ALTERATION OF HIGHWAYS/ROADS/STREETS/BRIDGES/RAILWAYS",
+"performance_city":"Columbus",
+"performance_county":"Lowndes",
+"performance_state":"MS"
+},
+{
+"award_key":"CONT_AWD_FA302226F0011_9700_FA302219DA002_9700",
+"award_id":"FA302226F0011",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"recipient_city":"Panama City",
+"award_amount":223668.22,
+"description":"THE CONTRACTOR SHALL PROVIDE ALL PLANS, LABOR, EQUIPMENT, TRANSPORTATION, AND TOOLS NECESSARY TO REMOVE AND REPLACE MULTIPLE WATER MAIN ISOLATION VALVES AT COLUMBUS AFB, MS.",
+"start_date":"2026-09-15",
+"end_date":"2026-12-14",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DELIVERY ORDER",
+"naics":"237310",
+"naics_description":"HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
+"psc":"Z2NE",
+"psc_description":"REPAIR OR ALTERATION OF WATER SUPPLY FACILITIES",
+"performance_city":"Columbus",
+"performance_county":"Lowndes",
+"performance_state":"MS"
+},
+{
+"award_key":"CONT_AWD_FA302226F0012_9700_FA302219DA002_9700",
+"award_id":"FA302226F0012",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"recipient_city":"Panama City",
+"award_amount":148316.55,
+"description":"THE CONTRACTOR SHALL PROVIDE ALL PLANT, LABOR, EQUIPMENT, TRANSPORTATION, AND TOOLS NECESSARY TO RESURFACE EXISTING TENNIS COURT AREA, INSTALL NEW NETS, INSTALL FENCING COURT BARRIERS, PAINT LINES AND PLAYABLE AREAS FOR SIX COURTS.",
+"start_date":"2026-10-15",
+"end_date":"2026-12-17",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DELIVERY ORDER",
+"naics":"237310",
+"naics_description":"HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
+"psc":"Z2AZ",
+"psc_description":"REPAIR OR ALTERATION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+"performance_city":"Columbus",
+"performance_county":"Lowndes",
+"performance_state":"MS"
+},
+{
 "award_key":"CONT_AWD_FA330014C0013_9700_-NONE-_-NONE-",
 "award_id":"FA330014C0013",
 "recipient":"COQUI DISPOSAL SERVICES, LLC",
@@ -37315,6 +37420,48 @@
 "award_type":"DELIVERY ORDER",
 "naics":"238320",
 "naics_description":"PAINTING AND WALL COVERING CONTRACTORS",
+"psc":"Z2JZ",
+"psc_description":"REPAIR OR ALTERATION OF MISCELLANEOUS BUILDINGS",
+"performance_city":"Hurlburt Field",
+"performance_county":"Okaloosa",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_FA441726F0189_9700_FA441725D0001_9700",
+"award_id":"FA441726F0189",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"recipient_city":"Panama City Beach",
+"award_amount":6204.78,
+"description":"FY26 - DDR FM9 PAINT REFRESH B90320",
+"start_date":"2026-08-31",
+"end_date":"2026-09-18",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DELIVERY ORDER",
+"naics":"238320",
+"naics_description":"PAINTING AND WALL COVERING CONTRACTORS",
+"psc":"Z2JZ",
+"psc_description":"REPAIR OR ALTERATION OF MISCELLANEOUS BUILDINGS",
+"performance_city":"Hurlburt Field",
+"performance_county":"Okaloosa",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_FA441726P0119_9700_-NONE-_-NONE-",
+"award_id":"FA441726P0119",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"recipient_city":"Panama City Beach",
+"award_amount":336932.0,
+"description":"1SOFSS BOWLING CENTER DECK REPLACEMENT",
+"start_date":"2026-09-01",
+"end_date":"2027-03-30",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"PURCHASE ORDER",
+"naics":"236220",
+"naics_description":"COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION",
 "psc":"Z2JZ",
 "psc_description":"REPAIR OR ALTERATION OF MISCELLANEOUS BUILDINGS",
 "performance_city":"Hurlburt Field",
@@ -42005,6 +42152,90 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_FA481926C0033_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0033",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"recipient_city":"Panama City Beach",
+"award_amount":2048954.52,
+"description":"REPAIR MARINA FLOATING DOCK",
+"start_date":"2026-09-04",
+"end_date":"2027-09-30",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DEFINITIVE CONTRACT",
+"naics":"236220",
+"naics_description":"COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION",
+"psc":"Z1PA",
+"psc_description":"MAINTENANCE OF RECREATION FACILITIES (NON-BUILDING)",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_FA481926C0035_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0035",
+"recipient":"MR. FENCE OF FLORIDA, INC.",
+"uei":"R6N7FKNGNZA3",
+"recipient_city":"Panama City",
+"award_amount":98716.5,
+"description":"MODIFY GATE BARRIERS WITH ANTI TERRORISM FORCE PROTECTION FENCING",
+"start_date":"2026-09-14",
+"end_date":"2026-12-23",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DEFINITIVE CONTRACT",
+"naics":"238160",
+"naics_description":"ROOFING CONTRACTORS",
+"psc":"Z1AZ",
+"psc_description":"MAINTENANCE OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_FA481926C0036_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0036",
+"recipient":"MR. FENCE OF FLORIDA, INC.",
+"uei":"R6N7FKNGNZA3",
+"recipient_city":"Panama City",
+"award_amount":67800.0,
+"description":"CONSTRUCT FENCE SOUTH SIDE OF 9700 AREA IN ACCORDANCE WITH THE STATEMENT OF WORK",
+"start_date":"2026-09-14",
+"end_date":"2026-12-13",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DEFINITIVE CONTRACT",
+"naics":"238990",
+"naics_description":"ALL OTHER SPECIALTY TRADE CONTRACTORS",
+"psc":"Z1AZ",
+"psc_description":"MAINTENANCE OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_FA481926C0039_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0039",
+"recipient":"ROBOTICS FABRICATION INC.",
+"uei":"TE63BDUSWGZ9",
+"recipient_city":"Panama City",
+"award_amount":93035.07,
+"description":"CONCRETE CRUSHING",
+"start_date":"2026-09-17",
+"end_date":"2026-12-16",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"DEFINITIVE CONTRACT",
+"naics":"212319",
+"naics_description":"OTHER CRUSHED AND BROKEN STONE MINING AND QUARRYING",
+"psc":"P500",
+"psc_description":"SALVAGE- DEMOLITION OF STRUCTURES/FACILITIES (OTHER THAN BUILDINGS)",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_FA481926F0003_9700_FA481921D0001_9700",
 "award_id":"FA481926F0003",
 "recipient":"PETTIBONE CONCRETE CONSTRUCTION INC",
@@ -42089,6 +42320,27 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_FA481926P0069_9700_-NONE-_-NONE-",
+"award_id":"FA481926P0069",
+"recipient":"ALL SERVICES, LLC",
+"uei":"S9XLLBZ5X5C3",
+"recipient_city":"Youngstown",
+"award_amount":16930.4,
+"description":"CARPET TILE INSTALLATION",
+"start_date":"2026-09-16",
+"end_date":"2026-12-15",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"award_type":"PURCHASE ORDER",
+"naics":"314110",
+"naics_description":"CARPET AND RUG MILLS",
+"psc":"S214",
+"psc_description":"HOUSEKEEPING- CARPET LAYING/CLEANING",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_FA483016C0001_9700_-NONE-_-NONE-",
 "award_id":"FA483016C0001",
 "recipient":"COQUI DISPOSAL SERVICES, LLC",
@@ -42157,10 +42409,10 @@
 "recipient":"DETECT INC",
 "uei":"LKJEXKMNX1K3",
 "recipient_city":"Panama City",
-"award_amount":446022.6,
+"award_amount":892045.2,
 "description":"FY25 F30B1 3001D0 SAFETY FM9 AF BIRD RADAR LEASE",
 "start_date":"2025-09-30",
-"end_date":"2026-09-29",
+"end_date":"2027-09-29",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "award_type":"PURCHASE ORDER",
@@ -46441,7 +46693,7 @@
 "recipient":"DETECT INC",
 "uei":"LKJEXKMNX1K3",
 "recipient_city":"Panama City",
-"award_amount":2845598.38,
+"award_amount":2800619.38,
 "description":"BIRD AVOIDANCE MODEL/AVIAN HAZARD ADVISORY SYSTEM",
 "start_date":"2021-03-29",
 "end_date":"2026-09-28",
@@ -49439,6 +49691,27 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_M6700426P1011_9700_-NONE-_-NONE-",
+"award_id":"M6700426P1011",
+"recipient":"ADVENT SVCS LLC",
+"uei":"UUMJWAZJJPZ2",
+"recipient_city":"Lynn Haven",
+"award_amount":70419.46,
+"description":"WATERCRAFT MAINTENANCE SPECIALIST PROVIDES TECHNICAL GUIDANCE SERVICES FOR WATERCRAFT MAINTENANCE (ORGANIZATIONAL, INTERMEDIATE AND DEPOT LEVEL) THROUGHOUT THE MAINTENANCE MODEL.",
+"start_date":"2026-09-15",
+"end_date":"2027-09-20",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"PURCHASE ORDER",
+"naics":"561499",
+"naics_description":"ALL OTHER BUSINESS SUPPORT SERVICES",
+"psc":"R799",
+"psc_description":"SUPPORT- MANAGEMENT: OTHER",
+"performance_city":"Jacksonville",
+"performance_county":"Duval",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_M6740018P0117_9700_-NONE-_-NONE-",
 "award_id":"M6740018P0117",
 "recipient":"B&C TECHNOLOGIES LLC",
@@ -51103,10 +51376,10 @@
 "recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
 "uei":"CPXAXLLYQYT3",
 "recipient_city":"Panama City",
-"award_amount":94052.01,
+"award_amount":182708.53,
 "description":"CMPRO",
 "start_date":"2026-01-15",
-"end_date":"2026-01-15",
+"end_date":"2026-10-01",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"PURCHASE ORDER",
@@ -54148,10 +54421,10 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":765071.62,
+"award_amount":729376.73,
 "description":"UNDER THIS TASK ORDER, THE CONTRACTOR SHALL PROVIDE ESPC INDUSTRY EXPERTISE SUPPORT TO THE NAVFAC ESPC TEAM MEMBERS.",
 "start_date":"2025-08-11",
-"end_date":"2026-08-13",
+"end_date":"2026-08-11",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"DELIVERY ORDER",
@@ -54705,6 +54978,27 @@
 "naics_description":"PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
 "psc":"Z2FC",
 "psc_description":"REPAIR OR ALTERATION OF TROOP HOUSING FACILITIES",
+"performance_city":"Great Lakes",
+"performance_county":"Lake",
+"performance_state":"IL"
+},
+{
+"award_key":"CONT_AWD_N4008526F1591_9700_N4008524D0121_9700",
+"award_id":"N4008526F1591",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":452809.0,
+"description":"OY2 FUNDING FOR SCADA MAINTENANCE UEM (CNIC-ST) BOILER MOD ONBOARD NAVAL STATION GREAT LAKES, ILLINOIS",
+"start_date":"2026-09-25",
+"end_date":"2027-09-24",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"238210",
+"naics_description":"ELECTRICAL CONTRACTORS AND OTHER WIRING INSTALLATION CONTRACTORS",
+"psc":"Z1NB",
+"psc_description":"MAINTENANCE OF HEATING AND COOLING PLANTS",
 "performance_city":"Great Lakes",
 "performance_county":"Lake",
 "performance_state":"IL"
@@ -56374,7 +56668,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "recipient_city":"Panama City",
-"award_amount":6923254.46,
+"award_amount":6993254.46,
 "description":"AIRBORNE MINE COUNTERMEASURES (AMCM) IN-SERVICE ENGINEERING AGENT (ISEA) SUPPORT",
 "start_date":"2018-09-09",
 "end_date":"2023-08-03",
@@ -56395,7 +56689,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "recipient_city":"Panama City",
-"award_amount":13729839.49,
+"award_amount":-1784.52,
 "description":"ENGINEERING AND TECHNICAL SUPPORT FOR THE IN-SERVICE MINES, MINE COUNTERMEASURES (MCM) TARGETS AND MINE IMPROVEMENTS PROGRAM",
 "start_date":"2018-05-05",
 "end_date":"2024-06-05",
@@ -58789,7 +59083,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "recipient_city":"Panama City",
-"award_amount":29471475.57,
+"award_amount":29313414.21,
 "description":"MINE WARFARE AND SURFACE MINE COUNTERMEASURES (SMCM) DESIGN AGENT (DA), TECHNICAL DIRECTION AGENT (TDA), IN-SERVICE ENGINEERING AGENT (ISEA) AND FOREIGN MILITARY SALES (FMS) SUPPORT",
 "start_date":"2021-09-17",
 "end_date":"2027-09-16",
@@ -59482,7 +59776,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "recipient_city":"Panama City",
-"award_amount":4842117.15,
+"award_amount":13954272.29,
 "description":"EXPEDITIONARY MANEUVER PROGRAM SUPPORT",
 "start_date":"2022-03-28",
 "end_date":"2027-03-27",
@@ -62627,6 +62921,48 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_N6133126F0146_9700_N6133123D0001_9700",
+"award_id":"N6133126F0146",
+"recipient":"COASTAL HELICOPTERS, INC.",
+"uei":"TC5CANUY72M9",
+"recipient_city":"Panama City",
+"award_amount":36428.85,
+"description":"EGLIN AIR FORCE BASE FLIGHT TEST SUPPORT",
+"start_date":"2026-09-16",
+"end_date":"2026-12-31",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"488190",
+"naics_description":"OTHER SUPPORT ACTIVITIES FOR AIR TRANSPORTATION",
+"psc":"H215",
+"psc_description":"EQUIPMENT AND MATERIALS TESTING- AIRCRAFT AND AIRFRAME STRUCTURAL COMPONENTS",
+"performance_city":"Eglin Afb",
+"performance_county":"Okaloosa",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_N6133126F0156_9700_N6133124D0001_9700",
+"award_id":"N6133126F0156",
+"recipient":"ROBBINS METAL FAB LLC",
+"uei":"CV9ZHRPFHUA2",
+"recipient_city":"Panama City",
+"award_amount":188580.0,
+"description":"FABRICATION OF MINE COUNTERMEASURES TARGETS.",
+"start_date":"2026-09-08",
+"end_date":"2027-03-15",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"332710",
+"naics_description":"MACHINE SHOPS",
+"psc":"1350",
+"psc_description":"UNDERWATER MINE AND COMPONENTS, INERT",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_N6133126F3001_9700_N0017819D7838_9700",
 "award_id":"N6133126F3001",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -62866,7 +63202,7 @@
 "award_amount":1040.22,
 "description":"COMPRESSED GAS FOR NEDU",
 "start_date":"2026-07-07",
-"end_date":"2026-08-19",
+"end_date":"2027-07-06",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"PURCHASE ORDER",
@@ -62959,6 +63295,27 @@
 "psc":"DJ01",
 "psc_description":"IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
 "performance_city":"Panama City Beach",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_N6133126P0215_9700_-NONE-_-NONE-",
+"award_id":"N6133126P0215",
+"recipient":"ROBBINS METAL FAB LLC",
+"uei":"CV9ZHRPFHUA2",
+"recipient_city":"Panama City",
+"award_amount":104800.0,
+"description":"750 CCF HELIUM",
+"start_date":"2026-09-08",
+"end_date":"2026-09-22",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"PURCHASE ORDER",
+"naics":"325120",
+"naics_description":"INDUSTRIAL GAS MANUFACTURING",
+"psc":"6830",
+"psc_description":"GASES: COMPRESSED AND LIQUEFIED",
+"performance_city":"Panama City",
 "performance_county":"Bay",
 "performance_state":"FL"
 },
@@ -65782,10 +66139,10 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":6399930.0,
+"award_amount":6109123.55,
 "description":"THE PURPOSE OF THIS TASK ORDER IS TO PROCEED WORK IN ACCORDANCE WITH THE ASSOCIATED ELINS UNDER THIS TASK ORDER PURSUANT OF THE TWO CLAUSES 52.232-18 AND 252.232-7998",
 "start_date":"2025-10-10",
-"end_date":"2026-10-04",
+"end_date":"2026-09-15",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"DELIVERY ORDER",
@@ -65824,7 +66181,7 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":843767.28,
+"award_amount":828241.28,
 "description":"OY3 FUNDING (10/14/2025-1/31/2026)",
 "start_date":"2025-12-19",
 "end_date":"2026-09-30",
@@ -65866,10 +66223,10 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":4638291.0,
+"award_amount":4425702.67,
 "description":"MCBH K-BAY AND CAMP SMITH FUNDING ON CLIN 0007",
 "start_date":"2026-01-29",
-"end_date":"2026-10-04",
+"end_date":"2026-09-15",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"DELIVERY ORDER",
@@ -65992,7 +66349,7 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":183001.0,
+"award_amount":127780.6,
 "description":"B-88 FUNDING (13 APRIL 2026 - 4 OCTOBER 2026)",
 "start_date":"2026-03-23",
 "end_date":"2026-10-04",
@@ -66034,7 +66391,7 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":175133.0,
+"award_amount":219221.0,
 "description":"B654 REPAIR INTERNAL VFD SYSTEM",
 "start_date":"2026-04-01",
 "end_date":"2026-09-28",
@@ -66563,6 +66920,111 @@
 "description":"B-7220 AND B-7221 VFD REPLACEMENT",
 "start_date":"2026-08-13",
 "end_date":"2027-02-09",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"238220",
+"naics_description":"PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
+"psc":"J041",
+"psc_description":"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",
+"performance_city":"Pearl Harbor",
+"performance_county":"Honolulu",
+"performance_state":"HI"
+},
+{
+"award_key":"CONT_AWD_N6247826F0180_9700_N6247822D2402_9700",
+"award_id":"N6247826F0180",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":1119682.0,
+"description":"B-250 CHILLER #1 AND #2 REPLACEMENTS",
+"start_date":"2026-09-04",
+"end_date":"2027-03-03",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"238220",
+"naics_description":"PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
+"psc":"J041",
+"psc_description":"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",
+"performance_city":"Pearl Harbor",
+"performance_county":"Honolulu",
+"performance_state":"HI"
+},
+{
+"award_key":"CONT_AWD_N6247826F0182_9700_N6247822D2402_9700",
+"award_id":"N6247826F0182",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":1715100.25,
+"description":"CONTRACT NO. N62478-22-D-2402, AIR CONDITIONING EQUIPMENT AND DIRECT DIGITAL CONTROL (DDC) SYSTEMS MAINTENANCE AND REPAIRS AT VARIOUS LOCATIONS, OAHU, HAWAII OPTION PERIOD 4 FUNDING, 3 MONTHS (9/16/26-12/16/26)",
+"start_date":"2026-09-16",
+"end_date":"2026-12-16",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"238220",
+"naics_description":"PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
+"psc":"J041",
+"psc_description":"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",
+"performance_city":"Pearl Harbor",
+"performance_county":"Honolulu",
+"performance_state":"HI"
+},
+{
+"award_key":"CONT_AWD_N6247826F0186_9700_N6247822D2500_9700",
+"award_id":"N6247826F0186",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":221250.12,
+"description":"CONTRACT NO. N62478-22-D-2500, MAINTENANCE, REPAIR, OPERATIONS OR OVERHAUL SERVICES FOR THE ADMIRAL CLAREY (FORD ISLAND) BRIDGE FACILITY, PEARL HARBOR, HAWAII  N62478-22-D-2500 OPTION PERIOD 4 FUNDING, 3 MONTHS (9/16/26-12/16/26)",
+"start_date":"2026-09-16",
+"end_date":"2026-12-16",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"488490",
+"naics_description":"OTHER SUPPORT ACTIVITIES FOR ROAD TRANSPORTATION",
+"psc":"Z1LB",
+"psc_description":"MAINTENANCE OF HIGHWAYS/ROADS/STREETS/BRIDGES/RAILWAYS",
+"performance_city":"Pearl Harbor",
+"performance_county":"Honolulu",
+"performance_state":"HI"
+},
+{
+"award_key":"CONT_AWD_N6247826F0189_9700_N6247822D2402_9700",
+"award_id":"N6247826F0189",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":1208771.5,
+"description":"CONTRACT NO. N62478-22-D-2402, AIR CONDITIONING EQUIPMENT AND DIRECT DIGITAL CONTROL (DDC) SYSTEMS MAINTENANCE AND REPAIRS AT VARIOUS LOCATIONS, OAHU, HAWAII OPTION PERIOD 4 FUNDING, 3 MONTHS (9/16/26-12/16/26)",
+"start_date":"2026-09-16",
+"end_date":"2026-12-16",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"238220",
+"naics_description":"PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
+"psc":"J041",
+"psc_description":"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",
+"performance_city":"Pearl Harbor",
+"performance_county":"Honolulu",
+"performance_state":"HI"
+},
+{
+"award_key":"CONT_AWD_N6247826F0190_9700_N6247822D2402_9700",
+"award_id":"N6247826F0190",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"recipient_city":"Panama City",
+"award_amount":93873.0,
+"description":"CONTRACT NO. N62478-22-D-2402, A/C EQUIPMENT AND DIRECT DIGITAL CONTROL (DDC) SYSTEMS MAINTENANCE AND REPAIR SERVICES, VARIOUS LOCATIONS, OAHU, HI TASK ORDER NO. N6247826F0190, REPAIR COOLING TOWER #2 AT MARINE CORPS. BASE HAWAII, OAHU, HI",
+"start_date":"2026-09-21",
+"end_date":"2027-03-20",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"DELIVERY ORDER",
@@ -67919,6 +68381,27 @@
 "performance_state":"RI"
 },
 {
+"award_key":"CONT_AWD_N6660426F0280_9700_47QTCA25D007C_4732",
+"award_id":"N6660426F0280",
+"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
+"uei":"CPXAXLLYQYT3",
+"recipient_city":"Panama City",
+"award_amount":220667.8,
+"description":"CMPRO MAINTENANCE AND SUPPORT",
+"start_date":"2026-09-18",
+"end_date":"2030-09-30",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"award_type":"DELIVERY ORDER",
+"naics":"541511",
+"naics_description":"CUSTOM COMPUTER PROGRAMMING SERVICES",
+"psc":"DA10",
+"psc_description":"IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+"performance_city":"Newport",
+"performance_county":"Newport",
+"performance_state":"RI"
+},
+{
 "award_key":"CONT_AWD_N6852021F0019_9700_GS35F0473S_4730",
 "award_id":"N6852021F0019",
 "recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
@@ -68449,10 +68932,10 @@
 "recipient":"DETECT INC",
 "uei":"LKJEXKMNX1K3",
 "recipient_city":"Panama City",
-"award_amount":217200.0,
+"award_amount":271500.0,
 "description":"BIRD STRIKE DATA SYSTEM SERVICES",
 "start_date":"2024-09-21",
-"end_date":"2026-09-20",
+"end_date":"2027-03-20",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"PURCHASE ORDER",
@@ -68515,7 +68998,7 @@
 "award_amount":76657.2,
 "description":"MATERIAL COORDINATOR SERVICES AT NAVAL AIR STATION (NAS) JACKSONVILLE, BLDG. 919 WAREHOUSE. THIS POSITION DIRECTLY SUPPORTS OPERATIONAL READINESS BY MANAGING INVENTORY, COORDINATING LOGISTICS, AND MATERIALS CRUCIAL TO MISSION SUCCESS.",
 "start_date":"2025-11-01",
-"end_date":"2026-10-31",
+"end_date":"2027-10-31",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "award_type":"PURCHASE ORDER",
@@ -76991,6 +77474,90 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_SPE30026F2J8D_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2J8D",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"recipient_city":"Panama City",
+"award_amount":820.36,
+"description":"4572788461!SPORTS DRINK, FIERCE GRAPE,",
+"start_date":"2026-08-24",
+"end_date":"2026-08-27",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"311812",
+"naics_description":"COMMERCIAL BAKERIES",
+"psc":"8960",
+"psc_description":"BEVERAGES, NONALCOHOLIC",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE30026F2NG0_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2NG0",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"recipient_city":"Panama City",
+"award_amount":798.18,
+"description":"4572867934!SPORTS DRINK, FIERCE GRAPE,",
+"start_date":"2026-08-31",
+"end_date":"2026-09-03",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"311812",
+"naics_description":"COMMERCIAL BAKERIES",
+"psc":"8960",
+"psc_description":"BEVERAGES, NONALCOHOLIC",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE30026F2VAQ_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2VAQ",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"recipient_city":"Panama City",
+"award_amount":911.06,
+"description":"4572994414!SPORTS DRINK, FIERCE GRAPE,",
+"start_date":"2026-09-10",
+"end_date":"2026-09-14",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"311812",
+"naics_description":"COMMERCIAL BAKERIES",
+"psc":"8960",
+"psc_description":"BEVERAGES, NONALCOHOLIC",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE30026F3042_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F3042",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"recipient_city":"Panama City",
+"award_amount":1120.68,
+"description":"4573086573!SPORTS DRINK, FIERCE GRAPE,",
+"start_date":"2026-09-17",
+"end_date":"2026-09-21",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"311812",
+"naics_description":"COMMERCIAL BAKERIES",
+"psc":"8960",
+"psc_description":"BEVERAGES, NONALCOHOLIC",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_SPE30026FWMML_9700_SPE30021A9427_9700",
 "award_id":"SPE30026FWMML",
 "recipient":"BUFFALO ROCK COMPANY",
@@ -83908,7 +84475,7 @@
 "award_amount":21544.08,
 "description":"8511818961!CABLE ASSEMBLY,SPEC",
 "start_date":"2025-12-22",
-"end_date":"2026-08-03",
+"end_date":"2026-12-15",
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "award_type":"PURCHASE ORDER",
@@ -84126,6 +84693,27 @@
 "naics_description":"BALL AND ROLLER BEARING MANUFACTURING",
 "psc":"3120",
 "psc_description":"BEARINGS, PLAIN, UNMOUNTED",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE4A626V296E_9700_-NONE-_-NONE-",
+"award_id":"SPE4A626V296E",
+"recipient":"U D T, INC.",
+"uei":"CMGNUD917V75",
+"recipient_city":"Panama City",
+"award_amount":19050.0,
+"description":"8512291766!NUT,PLAIN,ROUND",
+"start_date":"2026-08-11",
+"end_date":"2026-10-20",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"332722",
+"naics_description":"BOLT, NUT, SCREW, RIVET, AND WASHER MANUFACTURING",
+"psc":"5310",
+"psc_description":"NUTS AND WASHERS",
 "performance_city":"Panama City",
 "performance_county":"Bay",
 "performance_state":"FL"
@@ -96479,6 +97067,48 @@
 "performance_state":"NC"
 },
 {
+"award_key":"CONT_AWD_SPE4A726F056Z_9700_SPE4A723D5549_9700",
+"award_id":"SPE4A726F056Z",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":14447.2,
+"description":"8512381127!FILTER,FLUID",
+"start_date":"2026-09-17",
+"end_date":"2027-09-13",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"336413",
+"naics_description":"OTHER AIRCRAFT PARTS AND AUXILIARY EQUIPMENT MANUFACTURING",
+"psc":"1650",
+"psc_description":"AIRCRAFT HYDRAULIC, VACUUM, AND DE-ICING SYSTEM COMPONENTS",
+"performance_city":"Greensboro",
+"performance_county":"Guilford",
+"performance_state":"NC"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F061P_9700_SPE4A723D0244_9700",
+"award_id":"SPE4A726F061P",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":9743.49,
+"description":"8512381548!FILTER ELEMENT,FLUID",
+"start_date":"2026-09-17",
+"end_date":"2027-09-13",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"336413",
+"naics_description":"OTHER AIRCRAFT PARTS AND AUXILIARY EQUIPMENT MANUFACTURING",
+"psc":"1650",
+"psc_description":"AIRCRAFT HYDRAULIC, VACUUM, AND DE-ICING SYSTEM COMPONENTS",
+"performance_city":"Greensboro",
+"performance_county":"Guilford",
+"performance_state":"NC"
+},
+{
 "award_key":"CONT_AWD_SPE4A726F0732_9700_SPE4A723D5130_9700",
 "award_id":"SPE4A726F0732",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -96498,6 +97128,48 @@
 "performance_city":"Panama City",
 "performance_county":"Bay",
 "performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F079H_9700_SPE4A722D5281_9700",
+"award_id":"SPE4A726F079H",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":13630.22,
+"description":"8512388656!FILTER ELEMENT,FLUID",
+"start_date":"2026-09-21",
+"end_date":"2027-07-02",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"336412",
+"naics_description":"AIRCRAFT ENGINE AND ENGINE PARTS MANUFACTURING",
+"psc":"2915",
+"psc_description":"ENGINE FUEL SYSTEM COMPONENTS, AIRCRAFT AND MISSILE PRIME MOVERS",
+"performance_city":"Greensboro",
+"performance_county":"Guilford",
+"performance_state":"NC"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F080E_9700_SPE4A724D5522_9700",
+"award_id":"SPE4A726F080E",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":25021.1,
+"description":"8512388761!FILTER ELEMENT,FLUID",
+"start_date":"2026-09-21",
+"end_date":"2027-08-17",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"DELIVERY ORDER",
+"naics":"336412",
+"naics_description":"AIRCRAFT ENGINE AND ENGINE PARTS MANUFACTURING",
+"psc":"2945",
+"psc_description":"ENGINE AIR AND OIL FILTERS, CLEANERS, AIRCRAFT PRIME MOVING",
+"performance_city":"Greensboro",
+"performance_county":"Guilford",
+"performance_state":"NC"
 },
 {
 "award_key":"CONT_AWD_SPE4A726F1166_9700_SPE4A725D5222_9700",
@@ -97781,6 +98453,27 @@
 "performance_state":"TX"
 },
 {
+"award_key":"CONT_AWD_SPE4A726PC580_9700_-NONE-_-NONE-",
+"award_id":"SPE4A726PC580",
+"recipient":"ENIGMA AEROSPACE & CONSULTING L.L.C.",
+"uei":"L5RBF2V2QLV3",
+"recipient_city":"Panama City",
+"award_amount":18198.72,
+"description":"8512175595!FAIRING,AIRCRAFT",
+"start_date":"2026-07-30",
+"end_date":"2026-11-30",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"336413",
+"naics_description":"OTHER AIRCRAFT PARTS AND AUXILIARY EQUIPMENT MANUFACTURING",
+"psc":"1560",
+"psc_description":"AIRFRAME STRUCTURAL COMPONENTS",
+"performance_city":"Fort Worth",
+"performance_county":"Tarrant",
+"performance_state":"TX"
+},
+{
 "award_key":"CONT_AWD_SPE4A726PD596_9700_-NONE-_-NONE-",
 "award_id":"SPE4A726PD596",
 "recipient":"U D T, INC.",
@@ -97818,6 +98511,27 @@
 "naics_description":"ALL OTHER MISCELLANEOUS GENERAL PURPOSE MACHINERY MANUFACTURING",
 "psc":"1650",
 "psc_description":"AIRCRAFT HYDRAULIC, VACUUM, AND DE-ICING SYSTEM COMPONENTS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE4A726PG566_9700_-NONE-_-NONE-",
+"award_id":"SPE4A726PG566",
+"recipient":"MARITECH MACHINE, INC.",
+"uei":"MGFUDSXK9DR8",
+"recipient_city":"Panama City",
+"award_amount":18865.2,
+"description":"8512364497!SPACER,PLATE",
+"start_date":"2026-09-11",
+"end_date":"2026-11-10",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"332510",
+"naics_description":"HARDWARE MANUFACTURING",
+"psc":"5365",
+"psc_description":"BUSHINGS, RINGS, SHIMS, AND SPACERS",
 "performance_city":"Panama City",
 "performance_county":"Bay",
 "performance_state":"FL"
@@ -110738,6 +111452,27 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_SPE7L726P2899_9700_-NONE-_-NONE-",
+"award_id":"SPE7L726P2899",
+"recipient":"DMR CONSULTING, INC.",
+"uei":"HX6PP597DG69",
+"recipient_city":"Panama City Beach",
+"award_amount":13157.09,
+"description":"8512230492!RETAINER BATTERY",
+"start_date":"2026-09-08",
+"end_date":"2027-08-02",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"335311",
+"naics_description":"POWER, DISTRIBUTION, AND SPECIALTY TRANSFORMER MANUFACTURING",
+"psc":"6160",
+"psc_description":"MISCELLANEOUS BATTERY RETAINING FIXTURES, LINERS AND ANCILLARY ITEMS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_SPE7LX19F4837_9700_SPE7MX16D0052_9700",
 "award_id":"SPE7LX19F4837",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -118618,7 +119353,7 @@
 "recipient":"GIGLI ENTERPRISES, INC.",
 "uei":"ELRJA5VU2TC4",
 "recipient_city":"Panama City",
-"award_amount":125360.04,
+"award_amount":125138.36,
 "description":"8511586266!FILTER ELEMENT,FLUI",
 "start_date":"2025-08-20",
 "end_date":"2026-08-17",
@@ -118991,6 +119726,27 @@
 "performance_state":"FL"
 },
 {
+"award_key":"CONT_AWD_SPE7M126P5053_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126P5053",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":11400.0,
+"description":"8511981591!SLEEVE,SHAFT,PUMP",
+"start_date":"2026-09-03",
+"end_date":"2027-02-01",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"333914",
+"naics_description":"MEASURING, DISPENSING, AND OTHER PUMPING EQUIPMENT MANUFACTURING",
+"psc":"4320",
+"psc_description":"POWER AND HAND PUMPS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
 "award_key":"CONT_AWD_SPE7M126P5575_9700_-NONE-_-NONE-",
 "award_id":"SPE7M126P5575",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -119133,6 +119889,48 @@
 "naics_description":"ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING",
 "psc":"4720",
 "psc_description":"HOSE AND FLEXIBLE TUBING",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE7M126V119D_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126V119D",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":11550.0,
+"description":"8512346548!FILTER ELEMENT,FLUI",
+"start_date":"2026-09-02",
+"end_date":"2026-10-02",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"333998",
+"naics_description":"ALL OTHER MISCELLANEOUS GENERAL PURPOSE MACHINERY MANUFACTURING",
+"psc":"4330",
+"psc_description":"CENTRIFUGALS, SEPARATORS, AND PRESSURE AND VACUUM FILTERS",
+"performance_city":"Panama City",
+"performance_county":"Bay",
+"performance_state":"FL"
+},
+{
+"award_key":"CONT_AWD_SPE7M126V133F_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126V133F",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"recipient_city":"Panama City",
+"award_amount":27722.28,
+"description":"8512368242!IMPELLER,PUMP,CENTR",
+"start_date":"2026-09-14",
+"end_date":"2027-05-24",
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"award_type":"PURCHASE ORDER",
+"naics":"333996",
+"naics_description":"FLUID POWER PUMP AND MOTOR MANUFACTURING",
+"psc":"4320",
+"psc_description":"POWER AND HAND PUMPS",
 "performance_city":"Panama City",
 "performance_county":"Bay",
 "performance_state":"FL"
@@ -119314,7 +120112,7 @@
 "award_amount":16995.0,
 "description":"8512055198!FILTER ELEMENT,FLUI",
 "start_date":"2026-09-02",
-"end_date":"2027-02-09",
+"end_date":"2027-09-17",
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "award_type":"PURCHASE ORDER",
@@ -128509,7 +129307,7 @@
 "recipient":"GIGLI ENTERPRISES, INC.",
 "uei":"ELRJA5VU2TC4",
 "recipient_city":"Panama City",
-"award_amount":3960.0,
+"award_amount":0.0,
 "description":"8511501818!KIT,SERVICE",
 "start_date":"2025-07-15",
 "end_date":"2026-03-02",
@@ -133675,9 +134473,9 @@
 "recipient":"CURB APPEAL SERVICES INC",
 "uei":"NRAPZM7MPWB5",
 "recipient_city":"Panama City Beach",
-"award_amount":24715.0,
-"description":"IGF::OT::IGF  GROUNDS MAINTENANCE SERVICES IN CULPEPER, VA IN SUPPORT OF THE 99TH REGIONAL SUPPORT COMMAND.",
-"start_date":"2015-09-24",
+"award_amount":19200.0,
+"description":"IGF::OT::IGF",
+"start_date":"2017-03-26",
 "end_date":"2020-03-25",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
@@ -133696,7 +134494,7 @@
 "recipient":"CURB APPEAL SERVICES INC",
 "uei":"NRAPZM7MPWB5",
 "recipient_city":"Panama City Beach",
-"award_amount":46250.0,
+"award_amount":36250.0,
 "description":"IGF::OT::IGF GROUNDS MAINTENANCE NEWARK (DE007)",
 "start_date":"2016-06-10",
 "end_date":"2021-06-09",
@@ -133717,9 +134515,9 @@
 "recipient":"CURB APPEAL SERVICES INC",
 "uei":"NRAPZM7MPWB5",
 "recipient_city":"Panama City Beach",
-"award_amount":27052.0,
-"description":"BASE - MOWING - WV016 IGF::OT::IGF",
-"start_date":"2016-06-30",
+"award_amount":21052.0,
+"description":"IGF::OT::IGF  EXERCISE OY1 FOR GROUNDS MAINTENANCE IN BIG BEND, WV.",
+"start_date":"2017-09-01",
 "end_date":"2021-08-31",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
@@ -133738,9 +134536,9 @@
 "recipient":"CURB APPEAL SERVICES INC",
 "uei":"NRAPZM7MPWB5",
 "recipient_city":"Panama City Beach",
-"award_amount":19870.0,
-"description":"IGF::OT::IGF  BASE - MOWING/EDGING/TRIMMING GALAX - VA033",
-"start_date":"2016-08-12",
+"award_amount":11374.0,
+"description":"IGF::OT::IGF GROUNDS GALAX VA033 ADMIN MOD TO REVISE RFOS AND WAWF CLAUSE",
+"start_date":"2016-11-29",
 "end_date":"2021-08-11",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
@@ -133846,7 +134644,7 @@
 "award_amount":40422.0,
 "description":"MOTOR TO OPEN AND CLOSE MAIN ENTRY GATE WITH REMOTE OPERATION",
 "start_date":"2026-08-24",
-"end_date":"2026-12-31",
+"end_date":"2026-12-01",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
 "award_type":"PURCHASE ORDER",
@@ -133854,6 +134652,27 @@
 "naics_description":"ALL OTHER SPECIALTY TRADE CONTRACTORS",
 "psc":"5660",
 "psc_description":"FENCING, FENCES, GATES AND COMPONENTS",
+"performance_city":"Gulfport",
+"performance_county":"Harrison",
+"performance_state":"MS"
+},
+{
+"award_key":"CONT_AWD_W50S7K26PA016_9700_-NONE-_-NONE-",
+"award_id":"W50S7K26PA016",
+"recipient":"BASS - BUSINESS ADMINISTRATION SUPPORT SPECIALISTS LLC",
+"uei":"FGW3FAV4EZ12",
+"recipient_city":"Panama City",
+"award_amount":5522.0,
+"description":"REACH-IN COOLER REPAIR",
+"start_date":"2026-10-01",
+"end_date":"2026-11-30",
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"award_type":"PURCHASE ORDER",
+"naics":"811310",
+"naics_description":"COMMERCIAL AND INDUSTRIAL MACHINERY AND EQUIPMENT (EXCEPT AUTOMOTIVE AND ELECTRONIC) REPAIR AND MAINTENANCE",
+"psc":"J041",
+"psc_description":"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",
 "performance_city":"Gulfport",
 "performance_county":"Harrison",
 "performance_state":"MS"
@@ -136090,7 +136909,7 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":776880.81,
+"award_amount":976880.81,
 "description":"9TH MISSION SUPPORT COMMAND (MSC) PREVENTIVE MAINTENANCE SUPPORT UNITED STATES ARMY RESERVE CENTERS (USARC) ON OAHU AND MAUI",
 "start_date":"2025-09-28",
 "end_date":"2026-09-27",
@@ -136426,7 +137245,7 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":6318363.32,
+"award_amount":6618363.32,
 "description":"NEW AWARD",
 "start_date":"2024-02-22",
 "end_date":"2027-02-21",
@@ -137140,10 +137959,10 @@
 "recipient":"AKTARIUS LLC",
 "uei":"ZE98MPEDJD37",
 "recipient_city":"Panama City",
-"award_amount":84912.7,
+"award_amount":102321.53,
 "description":"ADDITIONAL INSTRUCTIONS:",
 "start_date":"2026-07-13",
-"end_date":"2026-10-12",
+"end_date":"2026-11-11",
 "agency":"Department of Defense",
 "sub_agency":"Department of the Army",
 "award_type":"DELIVERY ORDER",
@@ -139282,17 +140101,6 @@
 "mod":"2"
 },
 {
-"award_key":"CONT_AWD_0019_9700_W900KK12D0005_9700",
-"award_id":"0019",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2016-02-03",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"1"
-},
-{
 "award_key":"CONT_AWD_SPE8E816V0651_9700_-NONE-_-NONE-",
 "award_id":"SPE8E816V0651",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -140668,17 +141476,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W15QKN15P1224_9700_-NONE-_-NONE-",
-"award_id":"W15QKN15P1224",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2016-03-14",
-"amount":6400.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00001"
-},
-{
 "award_key":"CONT_AWD_0008_9700_N6133114D0002_9700",
 "award_id":"0008",
 "recipient":"L3HARRIS TECHNOLOGIES, INC.",
@@ -141084,17 +141881,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_W15QKN15P1224_9700_-NONE-_-NONE-",
-"award_id":"W15QKN15P1224",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2016-03-21",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00002"
 },
 {
 "award_key":"CONT_AWD_0030_9700_SPE7MX14D0109_9700",
@@ -146003,17 +146789,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W15QKN16P1131_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1131",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2016-06-30",
-"amount":6000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"0"
-},
-{
 "award_key":"CONT_AWD_0037_9700_FA481914A0006_9700",
 "award_id":"0037",
 "recipient":"FF4819 325 FSS FSRL",
@@ -146342,17 +147117,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_W15QKN16P1131_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1131",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2016-07-08",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_W900KK14C0017_9700_-NONE-_-NONE-",
@@ -147969,17 +148733,6 @@
 "amount":7991.4,
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
-"mod":"0"
-},
-{
-"award_key":"CONT_AWD_W15QKN16P1138_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1138",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2016-08-11",
-"amount":4248.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
 "mod":"0"
 },
 {
@@ -160160,17 +160913,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_W15QKN16P1102_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1102",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2017-06-08",
-"amount":10000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00001"
-},
-{
 "award_key":"CONT_AWD_0015_9700_SPM4A614D0003_9700",
 "award_id":"0015",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -160741,17 +161483,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_W15QKN16P1131_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1131",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2017-06-23",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00002"
 },
 {
 "award_key":"CONT_AWD_0035_9700_SPE30015D9238_9700",
@@ -161863,17 +162594,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00003"
-},
-{
-"award_key":"CONT_AWD_W15QKN16P1138_9700_-NONE-_-NONE-",
-"award_id":"W15QKN16P1138",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2017-07-27",
-"amount":4248.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00002"
 },
 {
 "award_key":"CONT_AWD_W911SF17P0148_9700_-NONE-_-NONE-",
@@ -165330,17 +166050,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_0021_9700_W900KK12D0005_9700",
-"award_id":"0021",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2017-09-28",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"10"
-},
-{
 "award_key":"CONT_AWD_DJD15011K17D002_1524_DJD15K0011_1524",
 "award_id":"DJD15011K17D002",
 "recipient":"NRC GULF ENVIRONMENTAL SERVICES INC",
@@ -168729,17 +169438,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_0021_9700_W900KK12D0005_9700",
-"award_id":"0021",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2018-01-08",
-"amount":10000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"12"
-},
-{
 "award_key":"CONT_AWD_12421E18P0107_12E3_-NONE-_-NONE-",
 "award_id":"12421E18P0107",
 "recipient":"BROWNE APPRAISAL INC",
@@ -168870,28 +169568,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00003"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-01-12",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-01-12",
-"amount":15000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_SPE4A618V6142_9700_-NONE-_-NONE-",
@@ -171578,17 +172254,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W900KK14C0017_9700_-NONE-_-NONE-",
-"award_id":"W900KK14C0017",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2018-03-22",
-"amount":1238654.32,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00017"
-},
-{
 "award_key":"CONT_AWD_15DDH018P00000043_1524_-NONE-_-NONE-",
 "award_id":"15DDH018P00000043",
 "recipient":"BAY COUNTY BOARD OF COUNTY COMMISIONERS",
@@ -173195,17 +173860,6 @@
 "mod":"P00004"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-05-09",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00002"
-},
-{
 "award_key":"CONT_AWD_SPE7M818V1437_9700_-NONE-_-NONE-",
 "award_id":"SPE7M818V1437",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -173910,17 +174564,6 @@
 "mod":"1"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-06-08",
-"amount":505567.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00003"
-},
-{
 "award_key":"CONT_AWD_N6133118P0048_9700_-NONE-_-NONE-",
 "award_id":"N6133118P0048",
 "recipient":"DIVEBASE INTERNATIONAL INC",
@@ -174315,17 +174958,6 @@
 "agency":"Department of State",
 "sub_agency":"Department of State",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-06-19",
-"amount":928166.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00004"
 },
 {
 "award_key":"CONT_AWD_70Z04018PP3053500_7008_-NONE-_-NONE-",
@@ -175481,17 +176113,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-07-25",
-"amount":565543.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00005"
 },
 {
 "award_key":"CONT_AWD_SPE4A618V385Y_9700_-NONE-_-NONE-",
@@ -176836,17 +177457,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W900KK14C0017_9700_-NONE-_-NONE-",
-"award_id":"W900KK14C0017",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2018-08-28",
-"amount":3355949.96,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00018"
-},
-{
 "award_key":"CONT_AWD_DJD15001K17D005_1524_DJD15K0001_1524",
 "award_id":"DJD15001K17D005",
 "recipient":"NRC GULF ENVIRONMENTAL SERVICES INC",
@@ -177120,17 +177730,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-09-04",
-"amount":410827.47,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00006"
 },
 {
 "award_key":"CONT_AWD_SPE30018FT5NZ_9700_SPE30015D9238_9700",
@@ -178134,17 +178733,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-09-20",
-"amount":10508.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00007"
-},
-{
 "award_key":"CONT_AWD_0021_9700_W900KK12D0005_9700",
 "award_id":"0021",
 "recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
@@ -178222,17 +178810,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_0021_9700_W900KK12D0005_9700",
-"award_id":"0021",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2018-09-24",
-"amount":-97454.28,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"15"
-},
-{
 "award_key":"CONT_AWD_FA282318F5154_9700_FA282318D4002_9700",
 "award_id":"FA282318F5154",
 "recipient":"ALL SERVICES, LLC",
@@ -178286,17 +178863,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_0023_9700_W900KK12D0005_9700",
-"award_id":"0023",
-"recipient":"NOVA TECHNOLOGIES AN EMPLOYEE-OWNED ENGINEERING COMPANY",
-"uei":"PLXPJBCX84H5",
-"date":"2018-09-25",
-"amount":730408.59,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"1"
 },
 {
 "award_key":"CONT_AWD_FA282318F5156_9700_FA282318D4002_9700",
@@ -181203,17 +181769,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2018-12-21",
-"amount":147000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00008"
-},
-{
 "award_key":"CONT_AWD_N6133119F0026_9700_N6133119D0001_9700",
 "award_id":"N6133119F0026",
 "recipient":"ROBBINS METAL FAB LLC",
@@ -182125,17 +182680,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-01-17",
-"amount":293500.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00009"
 },
 {
 "award_key":"CONT_AWD_SPE4A619F9067_9700_SPM4A614D0003_9700",
@@ -184228,17 +184772,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-03-12",
-"amount":75000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00010"
-},
-{
 "award_key":"CONT_AWD_N6133119P0077_9700_-NONE-_-NONE-",
 "award_id":"N6133119P0077",
 "recipient":"EPS CORPORATION",
@@ -185966,17 +186499,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-05-06",
-"amount":-78972.67,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00011"
-},
-{
 "award_key":"CONT_AWD_N6133119F0029_9700_N6133119D0002_9700",
 "award_id":"N6133119F0029",
 "recipient":"DMR CONSULTING, INC.",
@@ -186736,17 +187258,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-05-31",
-"amount":968554.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00012"
-},
-{
 "award_key":"CONT_AWD_SPE4A419V6892_9700_-NONE-_-NONE-",
 "award_id":"SPE4A419V6892",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -187075,17 +187586,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-06-12",
-"amount":-345771.66,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00013"
 },
 {
 "award_key":"CONT_AWD_SPE30019F5WJN_9700_SPE30015D9238_9700",
@@ -187856,17 +188356,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00002"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-07-02",
-"amount":107400.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00014"
 },
 {
 "award_key":"CONT_AWD_SPE7M319V5097_9700_-NONE-_-NONE-",
@@ -188758,17 +189247,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-07-29",
-"amount":224763.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00015"
 },
 {
 "award_key":"CONT_AWD_SPE7M019V9559_9700_-NONE-_-NONE-",
@@ -189783,17 +190261,6 @@
 "mod":"P00005"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-08-26",
-"amount":239849.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00016"
-},
-{
 "award_key":"CONT_AWD_FA486118FA070_9700_FA486117DA300_9700",
 "award_id":"FA486118FA070",
 "recipient":"ECSC LLC",
@@ -190639,17 +191106,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-09-16",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00017"
 },
 {
 "award_key":"CONT_AWD_SPE5E919V5815_9700_-NONE-_-NONE-",
@@ -194513,17 +194969,6 @@
 "mod":"P00003"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2019-12-20",
-"amount":149600.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00018"
-},
-{
 "award_key":"CONT_AWD_W15QKN18F0034_9700_GS35F0473S_4730",
 "award_id":"W15QKN18F0034",
 "recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
@@ -196150,17 +196595,6 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"P00046"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-02-26",
-"amount":219000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00019"
 },
 {
 "award_key":"CONT_AWD_FA486120F0057_9700_FA486117DA300_9700",
@@ -197890,17 +198324,6 @@
 "mod":"P00021"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-04-17",
-"amount":213969.48,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00020"
-},
-{
 "award_key":"CONT_AWD_SPE4A620PF539_9700_-NONE-_-NONE-",
 "award_id":"SPE4A620PF539",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -198317,17 +198740,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"36"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-04-28",
-"amount":32500.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00021"
 },
 {
 "award_key":"CONT_AWD_SPE5EM20V4111_9700_-NONE-_-NONE-",
@@ -199309,17 +199721,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-05-22",
-"amount":40700.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00022"
-},
-{
 "award_key":"CONT_AWD_W911YN20P1217_9700_-NONE-_-NONE-",
 "award_id":"W911YN20P1217",
 "recipient":"DEREK LANGFORD CATERING LLC",
@@ -199494,17 +199895,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"57"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-05-29",
-"amount":809531.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00023"
 },
 {
 "award_key":"CONT_AWD_FA302220F0015_9700_FA302219DA002_9700",
@@ -199769,17 +200159,6 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-06-11",
-"amount":350000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00024"
 },
 {
 "award_key":"CONT_AWD_SPMYM220F0171_9700_GS35F0473S_4730",
@@ -201278,17 +201657,6 @@
 "mod":"58"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-07-22",
-"amount":-178387.6,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00025"
-},
-{
 "award_key":"CONT_AWD_N6945020F1734_9700_N6945020A0001_9700",
 "award_id":"N6945020F1734",
 "recipient":"SERVPRO OF BAY COUNTY, INC.",
@@ -201705,17 +202073,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00008"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-08-03",
-"amount":364748.1,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00026"
 },
 {
 "award_key":"CONT_AWD_SPE7MC20P4787_9700_-NONE-_-NONE-",
@@ -202477,17 +202834,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_W15QKN15P1224_9700_-NONE-_-NONE-",
-"award_id":"W15QKN15P1224",
-"recipient":"CURB APPEAL SERVICES INC",
-"uei":"NRAPZM7MPWB5",
-"date":"2020-08-26",
-"amount":-4885.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Army",
-"mod":"P00007"
-},
-{
 "award_key":"CONT_AWD_75D30120P09362_7523_-NONE-_-NONE-",
 "award_id":"75D30120P09362",
 "recipient":"MINE SURVIVAL INC.",
@@ -202706,17 +203052,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-09-01",
-"amount":85040.5,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00027"
 },
 {
 "award_key":"CONT_AWD_SPE4A620V154U_9700_-NONE-_-NONE-",
@@ -203445,17 +203780,6 @@
 "mod":"P00057"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-09-18",
-"amount":64787.11,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00028"
-},
-{
 "award_key":"CONT_AWD_SPE30020F7DX2_9700_SPE30016D9420_9700",
 "award_id":"SPE30020F7DX2",
 "recipient":"BUFFALO ROCK COMPANY",
@@ -204004,17 +204328,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-09-28",
-"amount":31322.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00029"
 },
 {
 "award_key":"CONT_AWD_SPE5E920V4914_9700_-NONE-_-NONE-",
@@ -205194,17 +205507,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-10-23",
-"amount":350875.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00030"
-},
-{
 "award_key":"CONT_AWD_N6133121P0010_9700_-NONE-_-NONE-",
 "award_id":"N6133121P0010",
 "recipient":"SERVPRO OF BAY COUNTY, INC.",
@@ -206094,17 +206396,6 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"Federal Emergency Management Agency",
 "mod":"P00008"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-11-19",
-"amount":113588.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00031"
 },
 {
 "award_key":"CONT_AWD_SPE4A621P4454_9700_-NONE-_-NONE-",
@@ -207183,17 +207474,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2020-12-18",
-"amount":108500.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00032"
 },
 {
 "award_key":"CONT_AWD_N6133121P0040_9700_-NONE-_-NONE-",
@@ -208351,17 +208631,6 @@
 "mod":"66"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-01-28",
-"amount":186746.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00033"
-},
-{
 "award_key":"CONT_AWD_SPE7L321F7106_9700_SPE7L420D61QF_9700",
 "award_id":"SPE7L321F7106",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -209253,17 +209522,6 @@
 "mod":"P00013"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-03-01",
-"amount":20000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00034"
-},
-{
 "award_key":"CONT_AWD_N6133120F3007_9700_N0017819D7838_9700",
 "award_id":"N6133120F3007",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -209698,7 +209956,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2021-03-16",
-"amount":-63177.81,
+"amount":6822.19,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00014"
@@ -209977,17 +210235,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"68"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-03-25",
-"amount":212000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00035"
 },
 {
 "award_key":"CONT_AWD_N6133121F0039_9700_N6133119D0002_9700",
@@ -211013,17 +211260,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-04-28",
-"amount":71000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00036"
-},
-{
 "award_key":"CONT_AWD_SPE30021F45JU_9700_SPE30016D9420_9700",
 "award_id":"SPE30021F45JU",
 "recipient":"BUFFALO ROCK COMPANY",
@@ -211838,17 +212074,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-05-26",
-"amount":1390853.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00037"
-},
-{
 "award_key":"CONT_AWD_SPE7L321P4718_9700_-NONE-_-NONE-",
 "award_id":"SPE7L321P4718",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -212597,17 +212822,6 @@
 "mod":"71"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-06-25",
-"amount":19000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00038"
-},
-{
 "award_key":"CONT_AWD_SPE4A721PA942_9700_-NONE-_-NONE-",
 "award_id":"SPE4A721PA942",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -213255,17 +213469,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-07-21",
-"amount":-181047.46,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00039"
 },
 {
 "award_key":"CONT_AWD_SPE30021F5XVA_9700_SPE30020D9102_9700",
@@ -214137,17 +214340,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-08-25",
-"amount":166751.7,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00040"
-},
-{
 "award_key":"CONT_AWD_SPE30021F6PD3_9700_SPE30020D9102_9700",
 "award_id":"SPE30021F6PD3",
 "recipient":"BUFFALO ROCK COMPANY",
@@ -214841,17 +215033,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-09-16",
-"amount":80575.41,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00041"
-},
-{
 "award_key":"CONT_AWD_6973GH21C00079_6920_-NONE-_-NONE-",
 "award_id":"6973GH21C00079",
 "recipient":"ACRO CONSTRUCTION, LLC",
@@ -214971,17 +215152,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-09-22",
-"amount":50376.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00042"
 },
 {
 "award_key":"CONT_AWD_SPE30021F79R5_9700_SPE30020D9102_9700",
@@ -216733,17 +216903,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2021-11-19",
-"amount":85000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00043"
-},
-{
 "award_key":"CONT_AWD_N6133120F3007_9700_N0017819D7838_9700",
 "award_id":"N6133120F3007",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -218130,17 +218289,6 @@
 "mod":"P00002"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-01-25",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00044"
-},
-{
 "award_key":"CONT_AWD_W15QKN21F0110_9700_GS35F0473S_4730",
 "award_id":"W15QKN21F0110",
 "recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
@@ -218370,17 +218518,6 @@
 "agency":"Department of Veterans Affairs",
 "sub_agency":"Department of Veterans Affairs",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-02-04",
-"amount":74000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00045"
 },
 {
 "award_key":"CONT_AWD_N6133122F0045_9700_N6133119D0002_9700",
@@ -219008,17 +219145,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-02-28",
-"amount":48000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00046"
 },
 {
 "award_key":"CONT_AWD_SPE7LX21F49P6_9700_SPE7LX19D0135_9700",
@@ -219800,17 +219926,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-03-24",
-"amount":100000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00047"
 },
 {
 "award_key":"CONT_AWD_N6133121F3008_9700_N0017819D7838_9700",
@@ -220647,17 +220762,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00008"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-04-26",
-"amount":22000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00048"
 },
 {
 "award_key":"CONT_AWD_SPE7MC22P2797_9700_-NONE-_-NONE-",
@@ -221551,17 +221655,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-06-02",
-"amount":1004704.18,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00049"
-},
-{
 "award_key":"CONT_AWD_N6133122P0172_9700_-NONE-_-NONE-",
 "award_id":"N6133122P0172",
 "recipient":"ROBBINS METAL FAB LLC",
@@ -222134,17 +222227,6 @@
 "mod":"P00001"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-06-24",
-"amount":242766.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00050"
-},
-{
 "award_key":"CONT_AWD_N6133121F3005_9700_N0017819D7838_9700",
 "award_id":"N6133121F3005",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -222385,17 +222467,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-06-30",
-"amount":-235821.43,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00051"
 },
 {
 "award_key":"CONT_AWD_N6133122P0198_9700_-NONE-_-NONE-",
@@ -222871,17 +222942,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-07-25",
-"amount":323000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00052"
-},
-{
 "award_key":"CONT_AWD_N6133121F3005_9700_N0017819D7838_9700",
 "award_id":"N6133121F3005",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -223331,17 +223391,6 @@
 "agency":"Department of Veterans Affairs",
 "sub_agency":"Department of Veterans Affairs",
 "mod":"P00002"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-08-08",
-"amount":0.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00053"
 },
 {
 "award_key":"CONT_AWD_N6133122F0023_9700_N6133117D0007_9700",
@@ -223815,17 +223864,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-08-22",
-"amount":490821.75,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00054"
 },
 {
 "award_key":"CONT_AWD_SPE3SE22P0809_9700_-NONE-_-NONE-",
@@ -226710,17 +226748,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2022-11-15",
-"amount":300000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00055"
-},
-{
 "award_key":"CONT_AWD_SPE7M423V0524_9700_-NONE-_-NONE-",
 "award_id":"SPE7M423V0524",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -227907,17 +227934,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-01-18",
-"amount":22000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00056"
 },
 {
 "award_key":"CONT_AWD_15DDHQ22P00000872_1524_-NONE-_-NONE-",
@@ -230934,17 +230950,6 @@
 "mod":"P00003"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-04-19",
-"amount":75985.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00057"
-},
-{
 "award_key":"CONT_AWD_N6945022C0056_9700_-NONE-_-NONE-",
 "award_id":"N6945022C0056",
 "recipient":"AKTARIUS LLC",
@@ -231361,17 +231366,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00002"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-05-09",
-"amount":1345502.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00058"
 },
 {
 "award_key":"CONT_AWD_SPE30023FCV0N_9700_SPE30023D9208_9700",
@@ -231867,17 +231861,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-05-22",
-"amount":130150.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00059"
 },
 {
 "award_key":"CONT_AWD_FA481922P0037_9700_-NONE-_-NONE-",
@@ -233189,17 +233172,6 @@
 "mod":"1A"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-07-10",
-"amount":-16398.52,
-"agency":"Department of Defense",
-"sub_agency":"Defense Contract Management Agency",
-"mod":"A00001"
-},
-{
 "award_key":"CONT_AWD_1305M322PNFFN0340_1330_-NONE-_-NONE-",
 "award_id":"1305M322PNFFN0340",
 "recipient":"COMPLETE AIR CONDITIONING & REFRIGERATION INC",
@@ -233319,17 +233291,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-07-13",
-"amount":120349.95,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00060"
 },
 {
 "award_key":"CONT_AWD_SPE7L123F9148_9700_SPE7L323D61SB_9700",
@@ -234463,17 +234424,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00003"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-08-16",
-"amount":91838.28,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00061"
 },
 {
 "award_key":"CONT_AWD_N6133123P0131_9700_-NONE-_-NONE-",
@@ -236054,7 +236004,7 @@
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
 "uei":"SCAKQLA3PUP5",
 "date":"2023-09-26",
-"amount":25000.0,
+"amount":8601.48,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00062"
@@ -236676,17 +236626,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-10-18",
-"amount":68000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00063"
-},
-{
 "award_key":"CONT_AWD_N6133124P0011_9700_-NONE-_-NONE-",
 "award_id":"N6133124P0011",
 "recipient":"IFERD'S AUTO REPAIR CENTER INC.",
@@ -237235,17 +237174,6 @@
 "agency":"Department of Justice",
 "sub_agency":"Drug Enforcement Administration",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-11-15",
-"amount":70000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00064"
 },
 {
 "award_key":"CONT_AWD_N6945023C0066_9700_-NONE-_-NONE-",
@@ -238282,17 +238210,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2023-12-21",
-"amount":824362.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00065"
-},
-{
 "award_key":"CONT_AWD_N6133121F3008_9700_N0017819D7838_9700",
 "award_id":"N6133121F3008",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -239028,17 +238945,6 @@
 "agency":"Department of Justice",
 "sub_agency":"Drug Enforcement Administration",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2024-01-22",
-"amount":250000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00066"
 },
 {
 "award_key":"CONT_AWD_N6852023F0175_9700_GS35F0473S_4730",
@@ -240592,17 +240498,6 @@
 "mod":"P00003"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2024-03-19",
-"amount":59637.55,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00067"
-},
-{
 "award_key":"CONT_AWD_N6133124P0091_9700_-NONE-_-NONE-",
 "award_id":"N6133124P0091",
 "recipient":"DMR CONSULTING, INC.",
@@ -241890,17 +241785,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2024-05-02",
-"amount":60000.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00068"
-},
-{
 "award_key":"CONT_AWD_N6247824F4121_9700_N6247822D2402_9700",
 "award_id":"N6247824F4121",
 "recipient":"AKTARIUS LLC",
@@ -242746,17 +242630,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"P00001"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2024-05-30",
-"amount":-228106.68,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00069"
 },
 {
 "award_key":"CONT_AWD_N6247824F4006_9700_N6247822D2402_9700",
@@ -244440,17 +244313,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Air Force",
 "mod":"P00004"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2024-07-26",
-"amount":-428118.47,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00070"
 },
 {
 "award_key":"CONT_AWD_SPE7L324P7140_9700_-NONE-_-NONE-",
@@ -250347,17 +250209,6 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"0"
-},
-{
-"award_key":"CONT_AWD_N6133118F3006_9700_N0017804D4068_9700",
-"award_id":"N6133118F3006",
-"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
-"uei":"SCAKQLA3PUP5",
-"date":"2025-03-07",
-"amount":-23407.5,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Navy",
-"mod":"P00071"
 },
 {
 "award_key":"CONT_AWD_N6247825F4022_9700_N6247822D2402_9700",
@@ -262691,17 +262542,6 @@
 "mod":"0"
 },
 {
-"award_key":"CONT_AWD_FA940121C0003_9700_-NONE-_-NONE-",
-"award_id":"FA940121C0003",
-"recipient":"DETECT INC",
-"uei":"LKJEXKMNX1K3",
-"date":"2026-04-28",
-"amount":44979.0,
-"agency":"Department of Defense",
-"sub_agency":"Department of the Air Force",
-"mod":"P00013"
-},
-{
 "award_key":"CONT_AWD_SPE4A626PP429_9700_-NONE-_-NONE-",
 "award_id":"SPE4A626PP429",
 "recipient":"ENIGMA AEROSPACE & CONSULTING L.L.C.",
@@ -265815,6 +265655,17 @@
 "mod":"0"
 },
 {
+"award_key":"CONT_AWD_SPE4A726PC580_9700_-NONE-_-NONE-",
+"award_id":"SPE4A726PC580",
+"recipient":"ENIGMA AEROSPACE & CONSULTING L.L.C.",
+"uei":"L5RBF2V2QLV3",
+"date":"2026-07-30",
+"amount":18198.72,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
 "award_key":"CONT_AWD_N3943025F0140_9700_N3943021D2206_9700",
 "award_id":"N3943025F0140",
 "recipient":"AKTARIUS LLC",
@@ -266098,6 +265949,17 @@
 "amount":341467.93,
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A626V296E_9700_-NONE-_-NONE-",
+"award_id":"SPE4A626V296E",
+"recipient":"U D T, INC.",
+"uei":"CMGNUD917V75",
+"date":"2026-08-11",
+"amount":19050.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
 "mod":"0"
 },
 {
@@ -266398,6 +266260,28 @@
 "mod":"P00001"
 },
 {
+"award_key":"CONT_AWD_SPE30026F2J8D_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2J8D",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"date":"2026-08-24",
+"amount":820.36,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA441726F0189_9700_FA441725D0001_9700",
+"award_id":"FA441726F0189",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"date":"2026-08-25",
+"amount":6204.78,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
 "award_key":"CONT_AWD_N6133126P0147_9700_-NONE-_-NONE-",
 "award_id":"N6133126P0147",
 "recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
@@ -266519,6 +266403,17 @@
 "mod":"0"
 },
 {
+"award_key":"CONT_AWD_0003_9700_FA805115D0005_9700",
+"award_id":"0003",
+"recipient":"READINESS MANAGEMENT SUPPORT LC",
+"uei":"LDCNMEBNGMG4",
+"date":"2026-08-31",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"11"
+},
+{
 "award_key":"CONT_AWD_36C24821C0067_3600_-NONE-_-NONE-",
 "award_id":"36C24821C0067",
 "recipient":"ACRO CONSTRUCTION, LLC",
@@ -266539,6 +266434,17 @@
 "agency":"Department of Defense",
 "sub_agency":"Department of the Navy",
 "mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_SPE30026F2NG0_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2NG0",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"date":"2026-08-31",
+"amount":798.18,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
 },
 {
 "award_key":"CONT_AWD_W9128A26PA010_9700_-NONE-_-NONE-",
@@ -266618,6 +266524,17 @@
 "mod":"0"
 },
 {
+"award_key":"CONT_AWD_SPE7M126V119D_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126V119D",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-02",
+"amount":11550.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
 "award_key":"CONT_AWD_SPE7M126V8292_9700_-NONE-_-NONE-",
 "award_id":"SPE7M126V8292",
 "recipient":"GIGLI ENTERPRISES, INC.",
@@ -266627,6 +266544,72 @@
 "agency":"Department of Defense",
 "sub_agency":"Defense Logistics Agency",
 "mod":"0"
+},
+{
+"award_key":"CONT_AWD_N0016726P1024_9700_-NONE-_-NONE-",
+"award_id":"N0016726P1024",
+"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
+"uei":"CPXAXLLYQYT3",
+"date":"2026-09-03",
+"amount":88656.52,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_N4008526F1591_9700_N4008524D0121_9700",
+"award_id":"N4008526F1591",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-03",
+"amount":452809.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6883625PS076_9700_-NONE-_-NONE-",
+"award_id":"N6883625PS076",
+"recipient":"ADVENT SVCS LLC",
+"uei":"UUMJWAZJJPZ2",
+"date":"2026-09-03",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00003"
+},
+{
+"award_key":"CONT_AWD_SPE7M125PA099_9700_-NONE-_-NONE-",
+"award_id":"SPE7M125PA099",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-03",
+"amount":-221.68,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_SPE7M126P5053_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126P5053",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-03",
+"amount":11400.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_W50S7K26PA013_9700_-NONE-_-NONE-",
+"award_id":"W50S7K26PA013",
+"recipient":"BASS - BUSINESS ADMINISTRATION SUPPORT SPECIALISTS LLC",
+"uei":"FGW3FAV4EZ12",
+"date":"2026-09-03",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_70Z02926PNEWO0135_7008_-NONE-_-NONE-",
@@ -266640,6 +266623,105 @@
 "mod":"0"
 },
 {
+"award_key":"CONT_AWD_FA481926C0033_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0033",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"date":"2026-09-04",
+"amount":2048954.52,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6133121F3005_9700_N0017819D7838_9700",
+"award_id":"N6133121F3005",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2026-09-04",
+"amount":-158061.36,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00081"
+},
+{
+"award_key":"CONT_AWD_N6247826F0180_9700_N6247822D2402_9700",
+"award_id":"N6247826F0180",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-04",
+"amount":1119682.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6133126F0156_9700_N6133124D0001_9700",
+"award_id":"N6133126F0156",
+"recipient":"ROBBINS METAL FAB LLC",
+"uei":"CV9ZHRPFHUA2",
+"date":"2026-09-08",
+"amount":188580.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6133126P0215_9700_-NONE-_-NONE-",
+"award_id":"N6133126P0215",
+"recipient":"ROBBINS METAL FAB LLC",
+"uei":"CV9ZHRPFHUA2",
+"date":"2026-09-08",
+"amount":104800.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6247826F0065_9700_N6247822D2402_9700",
+"award_id":"N6247826F0065",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-08",
+"amount":44088.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_SPE7L726P2899_9700_-NONE-_-NONE-",
+"award_id":"SPE7L726P2899",
+"recipient":"DMR CONSULTING, INC.",
+"uei":"HX6PP597DG69",
+"date":"2026-09-08",
+"amount":13157.09,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE7M126V8292_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126V8292",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-08",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_FA481926C0035_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0035",
+"recipient":"MR. FENCE OF FLORIDA, INC.",
+"uei":"R6N7FKNGNZA3",
+"date":"2026-09-09",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
 "award_key":"CONT_AWD_HSCG2314CAPC002_7008_-NONE-_-NONE-",
 "award_id":"HSCG2314CAPC002",
 "recipient":"EASTERN SHIPBUILDING GROUP, INC.",
@@ -266649,6 +266731,61 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"P00130"
+},
+{
+"award_key":"CONT_AWD_FA481926C0035_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0035",
+"recipient":"MR. FENCE OF FLORIDA, INC.",
+"uei":"R6N7FKNGNZA3",
+"date":"2026-09-10",
+"amount":98716.5,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_N3943025F0143_9700_N3943021D2206_9700",
+"award_id":"N3943025F0143",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-10",
+"amount":-35694.89,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_SPE30026F2VAQ_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F2VAQ",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"date":"2026-09-10",
+"amount":911.06,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A626P9968_9700_-NONE-_-NONE-",
+"award_id":"SPE4A626P9968",
+"recipient":"DMR CONSULTING, INC.",
+"uei":"HX6PP597DG69",
+"date":"2026-09-10",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_W9128A26PA010_9700_-NONE-_-NONE-",
+"award_id":"W9128A26PA010",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-10",
+"amount":200000.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"P00001"
 },
 {
 "award_key":"CONT_AWD_15B20826P00000066_1540_-NONE-_-NONE-",
@@ -266684,6 +266821,325 @@
 "mod":"P00016"
 },
 {
+"award_key":"CONT_AWD_FA460023C0009_9700_-NONE-_-NONE-",
+"award_id":"FA460023C0009",
+"recipient":"BROOKS ENVIRONMENTAL SOLUTIONS LLC",
+"uei":"MXB8X8VSKZP8",
+"date":"2026-09-11",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"P00006"
+},
+{
+"award_key":"CONT_AWD_SPE4A726PG566_9700_-NONE-_-NONE-",
+"award_id":"SPE4A726PG566",
+"recipient":"MARITECH MACHINE, INC.",
+"uei":"MGFUDSXK9DR8",
+"date":"2026-09-11",
+"amount":18865.2,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA481926C0036_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0036",
+"recipient":"MR. FENCE OF FLORIDA, INC.",
+"uei":"R6N7FKNGNZA3",
+"date":"2026-09-14",
+"amount":67800.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA481926P0069_9700_-NONE-_-NONE-",
+"award_id":"FA481926P0069",
+"recipient":"ALL SERVICES, LLC",
+"uei":"S9XLLBZ5X5C3",
+"date":"2026-09-14",
+"amount":16930.4,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA485525P0081_9700_-NONE-_-NONE-",
+"award_id":"FA485525P0081",
+"recipient":"DETECT INC",
+"uei":"LKJEXKMNX1K3",
+"date":"2026-09-14",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_SPE7M126V133F_9700_-NONE-_-NONE-",
+"award_id":"SPE7M126V133F",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-14",
+"amount":27722.28,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA302226F0011_9700_FA302219DA002_9700",
+"award_id":"FA302226F0011",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"date":"2026-09-15",
+"amount":223668.22,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_M6700426P1011_9700_-NONE-_-NONE-",
+"award_id":"M6700426P1011",
+"recipient":"ADVENT SVCS LLC",
+"uei":"UUMJWAZJJPZ2",
+"date":"2026-09-15",
+"amount":70419.46,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6247826F0004_9700_N6247822D2402_9700",
+"award_id":"N6247826F0004",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":-290806.45,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00008"
+},
+{
+"award_key":"CONT_AWD_N6247826F0012_9700_N6247822D2500_9700",
+"award_id":"N6247826F0012",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":-15526.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00004"
+},
+{
+"award_key":"CONT_AWD_N6247826F0034_9700_N6247822D2402_9700",
+"award_id":"N6247826F0034",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":-212588.33,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_N6247826F0057_9700_N6247822D2402_9700",
+"award_id":"N6247826F0057",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":-55220.4,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_N6247826F0182_9700_N6247822D2402_9700",
+"award_id":"N6247826F0182",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":1715100.25,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6247826F0186_9700_N6247822D2500_9700",
+"award_id":"N6247826F0186",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":221250.12,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6247826F0189_9700_N6247822D2402_9700",
+"award_id":"N6247826F0189",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":1208771.5,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_W912HQ26FA141_9700_W912HQ24D0001_9700",
+"award_id":"W912HQ26FA141",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-15",
+"amount":17408.83,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_N6133126F0146_9700_N6133123D0001_9700",
+"award_id":"N6133126F0146",
+"recipient":"COASTAL HELICOPTERS, INC.",
+"uei":"TC5CANUY72M9",
+"date":"2026-09-16",
+"amount":36428.85,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_W912DY24C0016_9700_-NONE-_-NONE-",
+"award_id":"W912DY24C0016",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-16",
+"amount":250048.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"P00011"
+},
+{
+"award_key":"CONT_AWD_W912DY24C0016_9700_-NONE-_-NONE-",
+"award_id":"W912DY24C0016",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-16",
+"amount":49952.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"P00012"
+},
+{
+"award_key":"CONT_AWD_FA441726P0119_9700_-NONE-_-NONE-",
+"award_id":"FA441726P0119",
+"recipient":"SHORE MANAGEMENT SOLUTIONS LLC",
+"uei":"RD6EPH4TKVT9",
+"date":"2026-09-17",
+"amount":336932.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA481926C0039_9700_-NONE-_-NONE-",
+"award_id":"FA481926C0039",
+"recipient":"ROBOTICS FABRICATION INC.",
+"uei":"TE63BDUSWGZ9",
+"date":"2026-09-17",
+"amount":93035.07,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6133122F3003_9700_N0017819D7838_9700",
+"award_id":"N6133122F3003",
+"recipient":"INNOVATIVE PROFESSIONAL SOLUTIONS, INC.",
+"uei":"SCAKQLA3PUP5",
+"date":"2026-09-17",
+"amount":9112155.14,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00055"
+},
+{
+"award_key":"CONT_AWD_N6133126P0154_9700_-NONE-_-NONE-",
+"award_id":"N6133126P0154",
+"recipient":"AIRGAS USA, LLC",
+"uei":"M5VNF84RRUF8",
+"date":"2026-09-17",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_N6247826F0069_9700_N6247822D2402_9700",
+"award_id":"N6247826F0069",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-17",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_SPE30026F3042_9700_SPE30026DB015_9700",
+"award_id":"SPE30026F3042",
+"recipient":"BUFFALO ROCK COMPANY",
+"uei":"K6VFL7A5FEG5",
+"date":"2026-09-17",
+"amount":1120.68,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F056Z_9700_SPE4A723D5549_9700",
+"award_id":"SPE4A726F056Z",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-17",
+"amount":14447.2,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F061P_9700_SPE4A723D0244_9700",
+"award_id":"SPE4A726F061P",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-17",
+"amount":9743.49,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE7L726P2899_9700_-NONE-_-NONE-",
+"award_id":"SPE7L726P2899",
+"recipient":"DMR CONSULTING, INC.",
+"uei":"HX6PP597DG69",
+"date":"2026-09-17",
+"amount":0.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_SPE8E525P1320_9700_-NONE-_-NONE-",
+"award_id":"SPE8E525P1320",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-17",
+"amount":-3960.0,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"P00001"
+},
+{
 "award_key":"CONT_AWD_70Z08226FCEUM0035_7008_70Z08219DPMV11600_7008",
 "award_id":"70Z08226FCEUM0035",
 "recipient":"INLAND CONSTRUCTION & ENGINEERING INC",
@@ -266692,6 +267148,105 @@
 "amount":873350.0,
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6660426F0280_9700_47QTCA25D007C_4732",
+"award_id":"N6660426F0280",
+"recipient":"PROFESSIONAL SYSTEMS ASSOCIATES, INC.",
+"uei":"CPXAXLLYQYT3",
+"date":"2026-09-18",
+"amount":220667.8,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_N6883624P0103_9700_-NONE-_-NONE-",
+"award_id":"N6883624P0103",
+"recipient":"DETECT INC",
+"uei":"LKJEXKMNX1K3",
+"date":"2026-09-18",
+"amount":54300.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"P00004"
+},
+{
+"award_key":"CONT_AWD_W50S7K26PA016_9700_-NONE-_-NONE-",
+"award_id":"W50S7K26PA016",
+"recipient":"BASS - BUSINESS ADMINISTRATION SUPPORT SPECIALISTS LLC",
+"uei":"FGW3FAV4EZ12",
+"date":"2026-09-18",
+"amount":5522.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Army",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA302226F0009_9700_FA302219DA002_9700",
+"award_id":"FA302226F0009",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"date":"2026-09-21",
+"amount":344614.43,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA302226F0012_9700_FA302219DA002_9700",
+"award_id":"FA302226F0012",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"date":"2026-09-21",
+"amount":148316.55,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_FA485525P0081_9700_-NONE-_-NONE-",
+"award_id":"FA485525P0081",
+"recipient":"DETECT INC",
+"uei":"LKJEXKMNX1K3",
+"date":"2026-09-21",
+"amount":446022.6,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"P00003"
+},
+{
+"award_key":"CONT_AWD_N6247826F0190_9700_N6247822D2402_9700",
+"award_id":"N6247826F0190",
+"recipient":"AKTARIUS LLC",
+"uei":"ZE98MPEDJD37",
+"date":"2026-09-21",
+"amount":93873.0,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Navy",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F079H_9700_SPE4A722D5281_9700",
+"award_id":"SPE4A726F079H",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-21",
+"amount":13630.22,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
+"mod":"0"
+},
+{
+"award_key":"CONT_AWD_SPE4A726F080E_9700_SPE4A724D5522_9700",
+"award_id":"SPE4A726F080E",
+"recipient":"GIGLI ENTERPRISES, INC.",
+"uei":"ELRJA5VU2TC4",
+"date":"2026-09-21",
+"amount":25021.1,
+"agency":"Department of Defense",
+"sub_agency":"Defense Logistics Agency",
 "mod":"0"
 },
 {
@@ -266704,6 +267259,17 @@
 "agency":"Department of Commerce",
 "sub_agency":"National Oceanic and Atmospheric Administration",
 "mod":"P26008"
+},
+{
+"award_key":"CONT_AWD_FA302226F0010_9700_FA302219DA002_9700",
+"award_id":"FA302226F0010",
+"recipient":"ECSC LLC",
+"uei":"X9MKR1JXEKF3",
+"date":"2026-09-22",
+"amount":78365.88,
+"agency":"Department of Defense",
+"sub_agency":"Department of the Air Force",
+"mod":"0"
 },
 {
 "award_key":"CONT_AWD_1305M424C0001_1330_-NONE-_-NONE-",
@@ -266924,6 +267490,50 @@
 "agency":"Department of Homeland Security",
 "sub_agency":"U.S. Coast Guard",
 "mod":"P00006"
+},
+{
+"award_key":"CONT_AWD_47QACA25F0365_4732_47QRCA25DA369_4732",
+"award_id":"47QACA25F0365",
+"recipient":"ADVENT SVCS LLC",
+"uei":"UUMJWAZJJPZ2",
+"date":"2026-12-16",
+"amount":0.0,
+"agency":"General Services Administration",
+"sub_agency":"Federal Acquisition Service",
+"mod":"P00002"
+},
+{
+"award_key":"CONT_AWD_70Z08226FCEUM0035_7008_70Z08219DPMV11600_7008",
+"award_id":"70Z08226FCEUM0035",
+"recipient":"INLAND CONSTRUCTION & ENGINEERING INC",
+"uei":"MG6FCPMUWYW3",
+"date":"2026-12-16",
+"amount":0.0,
+"agency":"Department of Homeland Security",
+"sub_agency":"U.S. Coast Guard",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_70Z08426FATCM0026_7008_70Z08423GN0009100_7008",
+"award_id":"70Z08426FATCM0026",
+"recipient":"HULL'S ENVIRONMENTAL SERVICES, INC",
+"uei":"KHWXRT9AM555",
+"date":"2026-12-16",
+"amount":-9761.98,
+"agency":"Department of Homeland Security",
+"sub_agency":"U.S. Coast Guard",
+"mod":"P00001"
+},
+{
+"award_key":"CONT_AWD_15BBNF26C11700001_1540_-NONE-_-NONE-",
+"award_id":"15BBNF26C11700001",
+"recipient":"ACRO CONSTRUCTION, LLC",
+"uei":"EERXQPG9J2W7",
+"date":"2026-12-17",
+"amount":18000.0,
+"agency":"Department of Justice",
+"sub_agency":"Federal Prison System / Bureau of Prisons",
+"mod":"P00001"
 }
 ]
 }

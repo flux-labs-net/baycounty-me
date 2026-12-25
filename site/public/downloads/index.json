@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-16",
+ "updated": "2026-12-25",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -132,7 +132,7 @@
    "id": "votes",
    "title": "Recorded votes",
    "description": "Votes by the County Commission, School Board, city commissions and CRA boards since 2016, with how each member voted: hand-researched money votes plus every motion read from the official minutes.",
-   "rows": 11839,
+   "rows": 11862,
    "columns": [
     {
      "name": "date",
@@ -352,7 +352,7 @@
    "id": "member-votes",
    "title": "Votes by member",
    "description": "One row per member per vote (long format), for tallying individual records.",
-   "rows": 57347,
+   "rows": 57462,
    "columns": [
     {
      "name": "date",
@@ -1296,7 +1296,7 @@
    "id": "fema-michael-projects",
    "title": "Hurricane Michael FEMA projects",
    "description": "Every FEMA Public Assistance project in Bay County for disaster DR-4399.",
-   "rows": 765,
+   "rows": 766,
    "columns": [
     {
      "name": "applicant",
@@ -1345,14 +1345,12 @@
      "type": "string",
      "values": [
       "Obligated",
-      "Pending Amendment Request Approval",
       "Pending Award",
       "Pending Closeout Award",
       "Pending Closeout Completion",
       "Pending Initial Project Development",
       "Pending Insurance Closeout Review",
       "Pending Large Project Review",
-      "Pending Obligation",
       "Pending PDMG Scope & Cost Routing",
       "Pending Project Closeout Initial Review",
       "Pending Recipient Closeout Review",
@@ -6457,7 +6455,7 @@
    "id": "business-officers",
    "title": "Business officers",
    "description": "Officers, managers, members and the registered agent of each registered business that has a profile on BayCounty.me (a company paid by a local government, a campaign donor, a federal contractor, a restaurant license holder and others), as filed with the Florida Division of Corporations (Sunbiz). One row per person or company and title; names and titles only, never addresses. officer_entity_id links an officer who already has a profile tied to that business (a nonprofit board member or a business owner who gave to a campaign); entity_id is the business's profile.",
-   "rows": 13575,
+   "rows": 13571,
    "columns": [
     {
      "name": "place_id",
@@ -6645,7 +6643,7 @@
    "id": "entity-profiles",
    "title": "Profiles: people, companies and organizations",
    "description": "Every company, elected official, candidate, nonprofit, nonprofit board member, registered business, committee and government named in BayCounty.me records, one row each, with its profile page and how many documented connections it has. entity_id (kind:key) joins entity-connections. Board members are named as their nonprofits' public filings list them; individual campaign donors are included only when they run a registered business (owner-gifts).",
-   "rows": 16722,
+   "rows": 16724,
    "columns": [
     {
      "name": "entity_id",
@@ -6763,7 +6761,7 @@
    "id": "entity-connections",
    "title": "Connections between people, companies and organizations",
    "description": "Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.",
-   "rows": 22860,
+   "rows": 22875,
    "columns": [
     {
      "name": "link_id",
@@ -8718,7 +8716,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 37,
+   "rows": 39,
    "columns": [
     {
      "name": "place_id",
@@ -8833,8 +8831,10 @@
      "type": "string",
      "values": [
       "2026-12-31T18:30:00",
+      "2026-12-31T21:30:00",
       "2026-12-31T23:59:59",
       "2027-01-01T01:00:00",
+      "2027-01-01T02:00:00",
       "2027-01-15T09:00:00",
       "2027-01-23T21:00:00",
       "2027-01-28T18:30:00",
@@ -8880,13 +8880,16 @@
       "McKenize Park",
       "National Peanut Festival",
       "Panama Country Club",
-      "Pier Park"
+      "Pier Park",
+      "Rock’it Lanes",
+      "Tyndall Bridge Food Truck Court"
      ]
     },
     {
      "name": "city",
      "type": "string",
      "values": [
+      "Callaway",
       "Dothan",
       "Lynn Haven",
       "Panama City",
@@ -8959,7 +8962,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 146,
+   "rows": 152,
    "columns": [
     {
      "name": "place_id",
@@ -8977,6 +8980,7 @@
      "type": "string",
      "values": [
       "bay-county",
+      "callaway",
       "destination-pc",
       "library",
       "mexico-beach",
@@ -8989,6 +8993,7 @@
      "type": "string",
      "values": [
       "Bay County",
+      "City of Callaway",
       "City of Panama City",
       "Destination Panama City",
       "Mexico Beach (visitor events)",
@@ -9001,6 +9006,7 @@
      "type": "string",
      "values": [
       "county",
+      "cw",
       "pc"
      ]
     },
@@ -9009,6 +9015,7 @@
      "type": "string",
      "values": [
       "Bay County",
+      "Callaway",
       "Lynn Haven",
       "Mexico Beach",
       "Panama City",
@@ -9045,6 +9052,7 @@
       "Dave & Buster’s",
       "Diadem Emerald Coast",
       "Historic St. Andrews",
+      "Lyndell Conference Center",
       "Mexico Beach Boat Ramp",
       "Mexico Beach Welcome Center",
       "Panama City Beach Public Library",
@@ -9052,7 +9060,8 @@
       "Parker Park",
       "Parker Public Library",
       "Pier Park",
-      "Under the Palms Park",
+      "Rock’it Lanes",
+      "Tyndall Bridge Food Truck Court",
       "Wild Root Coffee & Tea"
      ]
     },
@@ -9091,6 +9100,7 @@
      "values": [
       "https://pcbeach.org/local-events/",
       "https://www.baycountyfl.gov/Calendar.aspx",
+      "https://www.cityofcallaway.com/Calendar.aspx",
       "https://www.destinationpanamacity.com/events/",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
@@ -9110,6 +9120,7 @@
      "type": "string",
      "values": [
       "county",
+      "cw",
       "pc"
      ]
     }
@@ -9429,7 +9440,7 @@
      "values": [
       "2026-10-26",
       "2026-11-09",
-      "2026-12-07"
+      "2026-12-21"
      ]
     },
     {
@@ -9448,7 +9459,8 @@
      "name": "latest_advisory",
      "type": "boolean",
      "values": [
-      false
+      false,
+      true
      ]
     },
     {
@@ -9505,7 +9517,7 @@
    "id": "beach-water-samples",
    "title": "Beach water quality: samples",
    "description": "Every published Healthy Beaches sample at each site: date, enterococcus count per 100 mL, the state's rating and whether a health advisory was issued. The state's lookup shows the latest 50 samples per site; samples are kept here as they come in, so history grows from 2026 on.",
-   "rows": 751,
+   "rows": 757,
    "columns": [
     {
      "name": "place_id",
@@ -9623,7 +9635,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -9647,18 +9659,19 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-16T09:19:00+00:00"
+      "2026-12-25T16:15:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
-      "Friday",
+      "Monday",
+      "Rest Of Today",
+      "Rip Current Statement",
       "Saturday",
       "Sunday",
-      "Thursday",
-      "Today"
+      "Tuesday"
      ]
     },
     {
@@ -9687,6 +9700,7 @@
      "name": "rip_current_risk",
      "type": "string",
      "values": [
+      "High",
       "Moderate"
      ]
     },
@@ -9694,6 +9708,7 @@
      "name": "surf_height",
      "type": "string",
      "values": [
+      "Around 1 foot",
       "Around 2 feet",
       "around 2 feet"
      ]
@@ -9709,14 +9724,13 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "62 degrees"
+      "59 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly sunny",
       "Sunny"
      ]
     },
@@ -9724,45 +9738,45 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the mid 50s",
-      "In the mid 60s"
+      "Around 50",
+      "In the upper 50s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "East winds around 10 mph, becoming",
-      "Northeast winds 10 to 15 mph"
+      "East winds 10 to 15 mph",
+      "North winds 10 to 15 mph"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:31 AM",
-      "7:32 AM"
+      "7:36 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:45 PM"
+      "5:49 PM"
      ]
     },
     {
      "name": "summary",
      "type": "string",
      "values": [
-      "...HIGH RISK OF RIP CURRENTS AT GULF COUNTY BEACHES... A lingering 7-second period westerly swell will make for a high risk of rip currents at the west-facing beaches of Gulf County until this evening with forecast surf heights around 2 ft. A moderate risk is anticipated elsewhere with overall improved beach conditions heading into the weekend.",
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
+      "Despite northerly offshore winds today, there is still enough lingering surf from Wednesdays stormy weather to keep a high risk of rip currents going today, though the risk will be trending downward throughout the day today. Light winds Saturday will lead to low surf and a merely moderate rip risk. A brief increase is expected Sunday due to increased winds and seas with a reinforcing cold frontal passage. The rip risk will settle down again on Monday and Tuesday.",
+      "High rip current risk*. Surf height around 2 feet. Sunny. Showers likely. Highs in the mid 60s. West winds around 15 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. North winds around 15 mph.",
-      "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
-      "Moderate rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Sunny. Highs around 60. Northwest winds around 10 mph.",
+      "Moderate rip current risk*. Sunny. Highs in the upper 50s. North winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
+      "Rip Current Statement issued December 25 at 2:10AM EST until December 25 at 10:00PM EST by NWS Tallahassee FL",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9773,12 +9787,16 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-25T02:10:00-05:00"
      ]
     },
     {
      "name": "ends",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-25T22:00:00-05:00"
+     ]
     },
     {
      "name": "sort_order",
@@ -9788,11 +9806,12 @@
      "name": "source_url",
      "type": "string",
      "values": [
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebceffe331e146f8d405b6eac0c9fe734dc6eaf4.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/3523eb76-b161-482f-b759-951f3d12efa9",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/b34744e0-6404-4eef-b35e-09dc478ba362",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -9800,6 +9819,7 @@
      "name": "kind",
      "type": "string",
      "values": [
+      "alert",
       "flag",
       "forecast",
       "legend"
@@ -10479,7 +10499,7 @@
    "id": "development-projects",
    "title": "Development projects",
    "description": "Development projects on each local government's public planning map: Bay County's development orders for the unincorporated county (site plans for commercial buildings, subdivisions, apartments and other projects, from application to approval) and Panama City Beach's development map. One row per project: name, what it is, size, address, status and the application, approval, building permit and occupancy dates on record. Projects with no date, or nothing since 2016, are left out. Owners and developers are not listed on the maps.",
-   "rows": 245,
+   "rows": 238,
    "columns": [
     {
      "name": "place_id",
@@ -10604,7 +10624,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-11-24"
+      "2026-12-22"
      ]
     },
     {
@@ -10982,7 +11002,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-10-27"
+      "2026-12-22"
      ]
     },
     {
@@ -11017,7 +11037,7 @@
    "id": "road-work-program",
    "title": "State road work program",
    "description": "Projects in the Florida Department of Transportation's current adopted five-year work program in the county, one row per project and phase (planning, project development and environment study, design, right of way, construction, construction inspection): what and where, the kind of work, the fiscal years the phase is funded in (July to June, named for the year it ends) and the project's status. FDOT's map layers don't carry dollar amounts; contract amounts are in road-contracts.",
-   "rows": 143,
+   "rows": 151,
    "columns": [
     {
      "name": "place_id",
@@ -11047,7 +11067,8 @@
       "5",
       "6",
       "9",
-      "C"
+      "C",
+      "L"
      ]
     },
     {
@@ -11058,6 +11079,7 @@
       "Construction",
       "Construction Support",
       "Environmental",
+      "Maintenance of Traffic",
       "PD&E",
       "Preliminary Engineering",
       "Right of Way"
@@ -11081,6 +11103,7 @@
       "Bridge repair",
       "Bridge replacement",
       "Design (preliminary engineering)",
+      "Emergency operations",
       "Fender work",
       "Interchange: add lanes",
       "Intersection improvement",
@@ -11102,13 +11125,12 @@
      "name": "project_status",
      "type": "string",
      "values": [
-      "Bids received",
+      "Awarded",
       "Buying land",
       "Construction complete",
       "Contract signed",
       "Design under way",
       "Not started",
-      "Out for bids",
       "Under construction",
       "Work in progress"
      ]
@@ -11148,7 +11170,7 @@
      "name": "fetched",
      "type": "string",
      "values": [
-      "2026-10-27"
+      "2026-12-22"
      ]
     },
     {
@@ -11218,7 +11240,7 @@
      "name": "grades",
      "type": "string",
      "values": [
-      "12",
+      "14",
       "3-12",
       "6-12",
       "6-8",
@@ -11319,10 +11341,9 @@
      "type": "string",
      "values": [
       "2015-16",
-      "2017-18",
+      "2016-17",
       "2019-20",
-      "2020-21",
-      "2022-23"
+      "2021-22"
      ]
     },
     {
@@ -11939,7 +11960,7 @@
    "id": "school-enrollment",
    "title": "School enrollment by year",
    "description": "Students enrolled at each public school each school year since 2015-16 (year = the school year's end), from the U.S. Department of Education's Common Core of Data school directory.",
-   "rows": 486,
+   "rows": 240,
    "columns": [
     {
      "name": "place_id",
@@ -11966,13 +11987,8 @@
      "values": [
       "2015-16",
       "2016-17",
-      "2017-18",
-      "2018-19",
       "2019-20",
-      "2020-21",
       "2021-22",
-      "2022-23",
-      "2023-24",
       "2024-25"
      ]
     },
@@ -11986,13 +12002,8 @@
      "values": [
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2015/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2016/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2017/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2018/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2019/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2020/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2021/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2022/?fips=12&leaid=1200090",
-      "https://educationdata.urban.org/api/v1/schools/ccd/directory/2023/?fips=12&leaid=1200090",
       "https://educationdata.urban.org/api/v1/schools/ccd/directory/2024/?fips=12&leaid=1200090"
      ]
     },
@@ -12458,7 +12469,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-16"
+      "2026-12-25"
      ]
     },
     {
@@ -12607,7 +12618,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 182,
+   "rows": 265,
    "columns": [
     {
      "name": "notice_id",
@@ -12690,18 +12701,30 @@
       "If outdoors, consider seeking shelter inside a building.",
       "If you have any information on the whereabouts of this child please contact the New Smyrna Beach Police Department at 386-424-2000 or 911. #FLAMBER.",
       "If you have any information on the whereabouts of this child please contact the Tallahassee Police Department at 850-606-5800 or 911. #FLAMBER.",
+      "If you have any information on the whereabouts of this child, please contact the St Lucie County Sheriff's Office at 772-465-5770, or 911. #FL AMBER.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
       "Inexperienced swimmers should remain out of the water due to dangerous surf conditions. Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
+      "Monitor the weather situation closely and be alert for threatening weather conditions. Torrential rainfall is also occurring with these storms and may lead to flash flooding. Do not drive your vehicle through flooded roadways.",
+      "Move to an interior room on the lowest floor of a well-built building away from windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Heavy rainfall is hiding this tornado. Do not wait to see or hear the tornado. Take cover now! Torrential rainfall is also occurring with this storm and may lead to flash flooding. Do not drive your vehicle through flooded roadways.",
+      "Move to an interior room on the lowest floor of a well-built building away from windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Heavy rainfall is hiding this tornado. Do not wait to see or hear the tornado. Take cover now! Torrential rainfall is also occurring with this storm and may lead to flash flooding. Do not drive your vehicle through flooded roadways. Report severe weather to your nearest law enforcement agency or the National Weather Service office in Tallahassee FL.",
       "People are urged to secure loose objects that could be blown around or damaged by the wind.",
+      "Seek shelter inside a well-built structure and stay away from windows. These storms are capable of producing damaging winds. A Tornado Watch remains in effect until 900 PM EST /800 PM CST/ for portions of southeast Alabama, Florida, and southwest Georgia.",
+      "Seek shelter inside a well-built structure and stay away from windows. These storms are capable of producing damaging winds. Tornadoes can develop quickly from severe thunderstorms. Seek shelter immediately in an interior room on the lowest floor of a well-built structure. Torrential rainfall is also occurring with these storms and may lead to flash flooding. Do not drive your vehicle through flooded roadways. A Tornado Watch remains in effect until 1200 PM CST Wednesday for a portion of Panhandle Florida.",
+      "Seek shelter inside a well-built structure and stay away from windows. These storms are capable of producing damaging winds. Tornadoes can develop quickly from severe thunderstorms. Seek shelter immediately in an interior room on the lowest floor of a well-built structure. Torrential rainfall is also occurring with these storms and may lead to flash flooding. Do not drive your vehicle through flooded roadways. Report severe weather to your nearest law enforcement agency or the National Weather Service office in Tallahassee FL. A Tornado Watch remains in effect until 1200 PM CST Wednesday for a portion of Panhandle Florida.",
+      "Seek shelter inside a well-built structure and stay away from windows. These storms are capable of producing damaging winds. Wind damage with these storms will occur before any rain or lightning. Do not wait for the sound of thunder before taking cover. Seek shelter immediately inside a sturdy structure and stay away from windows. A Tornado Watch remains in effect until 600 PM CST Wednesday for a portion of Panhandle Florida.",
+      "Seek shelter inside a well-built structure and stay away from windows. This storm is capable of producing damaging winds. Tornadoes can develop quickly from severe thunderstorms. Seek shelter immediately in an interior room on the lowest floor of a well-built structure. Torrential rainfall is also occurring with this storm and may lead to flash flooding. Do not drive your vehicle through flooded roadways. Report severe weather to your nearest law enforcement agency or the National Weather Service office in Tallahassee FL. A Tornado Watch remains in effect until 1200 PM CST Wednesday for a portion of Panhandle Florida.",
       "Swim near a lifeguard. If caught in a rip current, relax and float. Don't swim against the current. If able, swim in a direction following the shoreline. If unable to escape, face the shore and call or wave for help.",
       "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building. Avoid windows. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris.",
       "Take steps now to protect tender plants from the cold.",
       "Take steps now to protect tender plants from the cold. To prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
       "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles. Be aware of your surroundings and do not drive on flooded roads. Please report observed flooding to local emergency services or law enforcement and request they pass this information to the National Weather Service when you can do so safely.",
+      "Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves. Keep pets indoors as much as possible. Make frequent checks on older family, friends, and neighbors. Ensure portable heaters are used correctly. Do not use generators or grills inside. Take steps now to protect tender plants from the cold. To prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
       "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
       "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution. Secure outdoor objects.",
-      "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop."
+      "You should monitor later forecasts and be alert for possible Flood Warnings. Those living in areas prone to flooding should be prepared to take action should flooding develop.",
+      "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
+      "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued. If you encounter ongoing flooding, turn around don't drown."
      ]
     },
     {
@@ -12721,18 +12744,22 @@
       "Boil-water notice",
       "Child Abduction Emergency",
       "Closure",
+      "Cold Weather Advisory",
       "Dense Fog Advisory",
       "Flash Flood Warning",
       "Flood Advisory",
       "Flood Watch",
       "Freeze Warning",
+      "Freeze Watch",
       "Frost Advisory",
       "High Surf Advisory",
       "High Wind Warning",
       "Incident",
       "Rip Current Statement",
+      "Severe Thunderstorm Warning",
       "Special Weather Statement",
       "Tornado Warning",
+      "Tornado Watch",
       "Wind Advisory"
      ]
     },
@@ -12780,6 +12807,7 @@
      "name": "roadway",
      "type": "string",
      "values": [
+      "SR-77",
       "US-231",
       "US-98"
      ]
@@ -12806,6 +12834,7 @@
      "values": [
       "alert:county:Activation-Information?activeLiveTab=widgets",
       "alert:lh:144",
+      "alert:lh:48c9fa075f",
       "news:pcb:storm"
      ]
     },
@@ -12815,7 +12844,8 @@
      "values": [
       "2026-10-07T17:19:52.000Z",
       "2026-10-08T12:03:43.000Z",
-      "2026-10-23T13:42:27.000Z"
+      "2026-10-23T13:42:27.000Z",
+      "2026-12-23T18:20:00.000Z"
      ]
     }
    ],
@@ -13046,7 +13076,7 @@
    "id": "rebuild-money",
    "title": "Rebuild money by ZIP code",
    "description": "Money that reached each ZIP code after storms since 2016, from OpenFEMA: FEMA housing aid to owners and renters (Individuals and Households Program: households that applied, approved, dollars, of which repair and rental help, and FEMA-inspected damage for owners) and flood insurance claims paid (NFIP, building, contents and compliance payments added). One row per ZIP, program and storm. Totals only; FEMA does not publish who received aid and neither does BayCounty.me.",
-   "rows": 198,
+   "rows": 199,
    "columns": [
     {
      "name": "place_id",
@@ -13749,7 +13779,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 192,
+   "rows": 207,
    "columns": [
     {
      "name": "place_id",
@@ -13841,39 +13871,7 @@
     },
     {
      "name": "pdf_url",
-     "type": "string",
-     "values": [
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/77byaPYZHrVOozDoHCeO/cfd2./cropped-789.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/ADBXQgLshDTcue64CIED/1e7d./cropped-026.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/ECG5sGMiJfgXdDy25NLb/cb22./cropped-752.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/FWn1lKy0wNoqUYXUyBZS/d907./cropped-396.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/IWs6mUXnnBJ2jDJa89W4/ac60./cropped-698.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/Nc7tQmbT94sUg6TzK0Wo/dcd3./cropped-467.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/OPP7CXXmXdnDma4jOnA4/1279./cropped-530.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/QY05qL69fHX8REEHkR8r/02b4./cropped-041.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/S7f3hpLR5JJ4lv2ZRpPU/1fcd./cropped-040.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/T66hGuJYdx02lVMM6rWT/c1d9./cropped-969.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/UMX3wC6UPG1etGBKTVM9/ccbf./cropped-847.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/VeWabPeG03Kf0uFQceYJ/0ccc./cropped-208.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/Vk8Ezs16PjUpMLJkZwYJ/fa36./cropped-007.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/XvEqLdNqllAzJJaTBax4/6569./cropped-367.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/cpDASFgvl7rNFiwwZJHT/8d29./cropped-026.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/e2102y9kG2b6qMkC863b/3fef./cropped-322.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/eDtCd6G38jQ78Aa9t16b/bb33./cropped-816.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/f8e1amlBGN8HsnuaFixM/a601./cropped-235.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/fVpPl6iXiXDSxDnuB1YA/9d55./cropped-395.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/fpVQpbPwReLj0eIEORUk/d519./cropped-668.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/fsNphCPoWUMkcos8Yyew/9af0./cropped-752.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/hmuQ24fLQknOBXJPMYrC/1da5./cropped-383.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/jwNtuNJuKFjPXNPVcU44/dd7b./cropped-135.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/mlwyHIF8RUrB6T3Ot2Df/d59b./cropped-510.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/rjT1OFJfXXrXftFnvvLM/cc6a./cropped-001.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/u9jEs5DLlXfxDVU8fpbk/22d7./cropped-315.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/ubbtWJbCLCwAynktGtIJ/91ea./cropped-729.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/vTRrMPSA0xFut5Wk3QPA/1c8d./cropped-728.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/vji28BvaPG4UNufZGc0N/be71./cropped-699.pdf",
-      "https://res.cloudinary.com/dgqq2xsfd/image/upload/enotice-production/notice_exports/vzOzLgOSaoelqKdhPxx7/50aa./cropped-142.pdf"
-     ]
+     "type": "string"
     },
     {
      "name": "publication",
@@ -13895,6 +13893,7 @@
      "values": [
       "pn:592cfc86f14e",
       "pn:5cb38a6ba13e",
+      "pn:65aaaf11b055",
       "pn:790b0e1e3c16",
       "pn:8b900805578b",
       "pn:91c2fdb7224f",
@@ -13903,6 +13902,7 @@
       "pn:a8f408fe0ef5",
       "pn:ac9fa459b78a",
       "pn:accece2b1ab5",
+      "pn:b2d014910686",
       "pn:d5679ca35528",
       "pn:d91e9775060f",
       "pn:e06a9499b3a6",
@@ -13928,7 +13928,9 @@
       "2026-11-18",
       "2026-11-20",
       "2026-11-23",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-10",
+      "2026-12-25"
      ]
     },
     {
@@ -13991,6 +13993,7 @@
       "https://panamacity.bonfirehub.com/portal/?tab=openOpportunities; https://www.panamacity.gov/bids.aspx; https://www.panamacity.gov/DocumentCenter/View/12277/Purchasing-Manual---Oct-28-2025?bidId=; SAM.gov; https://www.e-verify.gov/",
       "https://panamacity.bonfirehub.com/portal/?tab=openOpportunities; https://www.panamacity.gov/bids/aspx; https://www.panamacity.gov/DocumentCenter/View/12277/Purchasing-Manual---Oct-28-2025?bidId=",
       "https://procurement.opengov.com/signup",
+      "https://publicnoticesbaycountyfl.gov/; www.cityoflynnhaven.com",
       "lynnhavenfl.portal.civicclerk.com",
       "www.CITYOFCALLAWAY.COM",
       "www.cityoflynnhaven.com",
@@ -14014,7 +14017,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 88,
+   "rows": 90,
    "columns": [
     {
      "name": "place_id",
@@ -14080,8 +14083,8 @@
       "Full- Time",
       "Instructional",
       "Licensed",
-      "Oscar patterson academy",
       "Part time",
+      "Part-Time",
       "Substitutes",
       "Support"
      ]
@@ -14090,8 +14093,8 @@
      "name": "pay",
      "type": "string",
      "values": [
+      "$16.07 Hourly",
       "$33,425.60 Annually",
-      "$34,756.80 Annually",
       "$36,150.40 Annually",
       "$37,585.60 Annually",
       "$39,104.00 Annually",
@@ -14109,10 +14112,9 @@
       "2026-07-13",
       "2026-07-17",
       "2026-09-30",
+      "2026-10-08",
       "2026-10-27",
-      "2026-11-16",
-      "2026-11-23",
-      "2026-12-02",
+      "2026-11-25",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -14122,18 +14124,22 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-18",
+      "2026-12-20",
+      "2026-12-23"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
       "2027-01-04",
+      "2027-01-05",
       "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
       "2027-04-30"
      ]
     },
@@ -14152,18 +14158,16 @@
       "2026-10-27",
       "2026-10-30",
       "2026-11-16",
-      "2026-11-19",
       "2026-11-24",
       "2026-12-03",
-      "2026-12-04",
       "2026-12-08",
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-25"
      ]
     },
     {
@@ -14256,7 +14260,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-16"
+      "2026-12-25"
      ]
     }
    ],
@@ -15119,7 +15123,7 @@
    "id": "restaurants",
    "title": "Restaurants and food service",
    "description": "One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first), the latest emergency closure's reopening date (last_closure_reopened, blank while it has no passing reopening visit), high-priority count and violation items, a plain-language summary of its record (summary, the same words its page and the apps show) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.",
-   "rows": 1446,
+   "rows": 1448,
    "columns": [
     {
      "name": "place_id",
@@ -15284,6 +15288,7 @@
       "Follow-up visit: more time given",
       "Follow-up visit: not fixed, fine recommended",
       "Met inspection standards",
+      "Ordered closed (emergency order)",
       "Stayed closed: more time given",
       "Warning, follow-up visit set"
      ]
@@ -15379,7 +15384,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17362,
+   "rows": 17427,
    "columns": [
     {
      "name": "place_id",
@@ -15543,7 +15548,7 @@
    "id": "restaurant-weeks",
    "title": "Restaurant inspections by week",
    "description": "Food safety inspections in the county in 7-day weeks counted back from the newest inspection on file (weeks_ago 0 is the latest week), since 2016: inspections, places inspected, follow-ups set (a warning or a recommended fine), emergency closures, and first routine inspections and how many met standards. The last 52 rows are the last 12 months. From the Florida DBPR Division of Hotels and Restaurants.",
-   "rows": 572,
+   "rows": 573,
    "columns": [
     {
      "name": "place_id",
@@ -15653,14 +15658,14 @@
      "name": "period_start",
      "type": "string",
      "values": [
-      "2025-12-16"
+      "2025-12-24"
      ]
     },
     {
      "name": "period_end",
      "type": "string",
      "values": [
-      "2026-12-14"
+      "2026-12-22"
      ]
     },
     {
@@ -15790,7 +15795,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 29,
+   "rows": 3,
    "columns": [
     {
      "name": "place_id",
@@ -15803,15 +15808,14 @@
      "name": "week_of",
      "type": "string",
      "values": [
-      "2026-12-14"
+      "2026-12-21"
      ]
     },
     {
      "name": "section",
      "type": "string",
      "values": [
-      "event",
-      "vote"
+      "event"
      ]
     },
     {
@@ -15822,7 +15826,6 @@
      "name": "featured",
      "type": "boolean",
      "values": [
-      false,
       true
      ]
     },
@@ -15832,108 +15835,26 @@
     },
     {
      "name": "title",
-     "type": "string",
-     "values": [
-      "Card Club",
-      "Chess & Chat (Ages 8 – 12)",
-      "Council adopted Resolution 26-05 on a scoring policy for requests for qualifications.",
-      "Council adopted Resolution 26-06 declaring Public Works vehicles and equipment surplus to be sent to auction.",
-      "Council approved Change Order #1 for the pier project for $1,750,196.20.",
-      "Council approved Ordinance 901 on second reading, amending sanitation service rates.",
-      "Council approved Ordinance 903 on second reading, amending water and sewer rates.",
-      "Council approved a one-year contract extension with Atkins Realis.",
-      "Council approved the boat ramp lease agreement with the St Joe Company, extending the lease to September 2047 to meet FWC grant requirements.",
-      "Groundbreaking at Robert & Mary Cain Park",
-      "Help Me Grow - Playgroups",
-      "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
-      "LEGO Club (Ages 6 – 12)",
-      "M3: Mind, Movement & Music",
-      "Movie in the Park Showing The Polar Express",
-      "PC Art Club",
-      "PC Senior Living",
-      "Read & Rhyme Storytime (Ages 3 – 5 with caregiver)",
-      "Sandy Steppers - Dance Class",
-      "Sea Needles",
-      "Shelf Indulgence Book Club (Off-Site)",
-      "Teen Dungeons & Dragons (Ages 13 – 17)",
-      "The Commission approved a $500 Christmas bonus for all full-time employees with at least 90 days of service.",
-      "The Commission approved the consent agenda, which was the minutes of the November 2, 2026 meeting and the November 16, 2026 workshop.",
-      "The Commission approved the lot split at 2713 Gornall Ave.",
-      "The Commission approved the lot split for 307 Helen Ave.",
-      "The Commission approved the lot split for 3114 E. 2nd St.",
-      "The Commission approved the lot split for 3717 E. 7th St. as requested."
-     ]
+     "type": "string"
     },
     {
      "name": "summary",
-     "type": "string",
-     "values": [
-      "Adopt Resolution 26-05.",
-      "Adopt Resolution 26-06.",
-      "Approve Ordinance 901.",
-      "Approve Ordinance 903.",
-      "Approve the boat ramp lease agreement with the St Joe Company.",
-      "Approve the one-year contract extension with Atkins Realis.",
-      "Approve the pier Change Order #1 for $1,750,196.20.",
-      "Motion by Commissioner Chval to approve the lot split at 2713 Gornall Ave.",
-      "Motion by Commissioner Chval to approve the lot split for 3114 E. 2nd St.",
-      "Motion by Commissioner Griffis to approve the lot split for 307 Helen Ave.",
-      "Motion by Commissioner Hamre to approve this year's annual Christmas Bonus in the amount of $500 for all full-time employees with at least 90 days of service.",
-      "Motion by Commissioner Kennington to approve the Consent Agenda.",
-      "Motion by Commissioner Kennington to approve the lot split for 3717 E. 7th St. as requested."
-     ]
+     "type": "string"
     },
     {
      "name": "date",
-     "type": "string",
-     "values": [
-      "2026-10-27",
-      "2026-12-07",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19"
-     ]
+     "type": "string"
     },
     {
      "name": "starts",
-     "type": "string",
-     "values": [
-      "2026-12-16T10:30:00",
-      "2026-12-16T14:00:00",
-      "2026-12-16T16:00:00",
-      "2026-12-16T18:00:00",
-      "2026-12-17T09:00:00",
-      "2026-12-17T10:30:00",
-      "2026-12-17T15:30:00",
-      "2026-12-17T17:30:00",
-      "2026-12-17T18:00:00",
-      "2026-12-17T18:30:00",
-      "2026-12-18T10:00:00",
-      "2026-12-18T14:00:00",
-      "2026-12-18T15:30:00",
-      "2026-12-18T18:30:00",
-      "2026-12-19T14:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-16T11:30:00",
-      "2026-12-16T17:00:00",
-      "2026-12-16T21:00:00",
-      "2026-12-17T11:00:00",
-      "2026-12-17T13:00:00",
-      "2026-12-17T16:30:00",
-      "2026-12-17T18:30:00",
-      "2026-12-17T19:00:00",
-      "2026-12-17T22:00:00",
-      "2026-12-18T12:00:00",
-      "2026-12-18T16:00:00",
-      "2026-12-18T17:00:00",
-      "2026-12-18T19:30:00",
-      "2026-12-19T16:00:00"
+      "2026-12-25T17:00:00",
+      "2026-12-26T12:00:00"
      ]
     },
     {
@@ -15945,60 +15866,32 @@
     },
     {
      "name": "gov_id",
-     "type": "string",
-     "values": [
-      "mb",
-      "sp"
-     ]
+     "type": "string"
     },
     {
      "name": "government",
-     "type": "string",
-     "values": [
-      "Mexico Beach",
-      "Springfield"
-     ]
+     "type": "string"
     },
     {
      "name": "board",
-     "type": "string",
-     "values": [
-      "Mexico Beach City Council",
-      "Springfield City Commission"
-     ]
+     "type": "string"
     },
     {
      "name": "town",
-     "type": "string",
-     "values": [
-      "Mexico Beach",
-      "Panama City",
-      "Panama City Beach"
-     ]
+     "type": "string"
     },
     {
      "name": "venue",
      "type": "string",
      "values": [
-      "Bay County Public Library",
-      "Panama City Beach Public Library",
-      "Under the Palms Park",
-      "Wild Root Coffee & Tea"
+      "Parker Park"
      ]
     },
     {
      "name": "category",
      "type": "string",
      "values": [
-      "Community",
-      "Library",
-      "consent agenda",
-      "contract",
-      "fees",
-      "land use",
-      "personnel",
-      "property",
-      "resolution"
+      "Community"
      ]
     },
     {
@@ -16015,7 +15908,7 @@
     },
     {
      "name": "amount",
-     "type": "number"
+     "type": "string"
     },
     {
      "name": "new_total",
@@ -16027,24 +15920,15 @@
     },
     {
      "name": "outcome",
-     "type": "string",
-     "values": [
-      "passed"
-     ]
+     "type": "string"
     },
     {
      "name": "tally",
-     "type": "string",
-     "values": [
-      "5-0"
-     ]
+     "type": "string"
     },
     {
      "name": "split",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "voted_no",
@@ -16068,72 +15952,26 @@
     },
     {
      "name": "url",
-     "type": "string",
-     "values": [
-      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-05%20on%20a%20sc#all",
-      "https://baycounty.me/public-money/votes?q=Council%20adopted%20Resolution%2026-06%20declari#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Change%20Order%20%231%20for%20the#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20901%20on%20second#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20Ordinance%20903%20on%20second#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20a%20one-year%20contract%20ext#all",
-      "https://baycounty.me/public-money/votes?q=Council%20approved%20the%20boat%20ramp%20lease%20agr#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20a%20%24500%20Christmas#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20consent%20agen#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20at#all",
-      "https://baycounty.me/public-money/votes?q=The%20Commission%20approved%20the%20lot%20split%20fo#all",
-      "https://mexicobeach.com/event/movie-in-the-park/",
-      "https://www.nwrls.com/event/chess-chat-ages-8-12/",
-      "https://www.nwrls.com/event/lego-club-ages-6-12/",
-      "https://www.nwrls.com/event/read-rhyme-storytime-ages-3-5-with-caregiver-3/",
-      "https://www.nwrls.com/event/sea-needles-3/",
-      "https://www.nwrls.com/event/shelf-indulgence-book-club-off-site/",
-      "https://www.nwrls.com/event/teen-dungeons-dragons-ages-13-17-2/",
-      "https://www.panamacity.gov/Calendar.aspx?EID=6524",
-      "https://www.panamacity.gov/Calendar.aspx?EID=6714",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7156",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7350",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7500",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7501",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7722",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7729",
-      "https://www.panamacity.gov/Calendar.aspx?EID=7759"
-     ]
+     "type": "string"
     },
     {
      "name": "page_url",
      "type": "string",
      "values": [
-      "https://baycounty.me/events",
-      "https://baycounty.me/public-money/votes"
+      "https://baycounty.me/events"
      ]
     },
     {
      "name": "source",
-     "type": "string",
-     "values": [
-      "City of Panama City",
-      "Mexico Beach (visitor events)",
-      "Northwest Regional Library System"
-     ]
+     "type": "string"
     },
     {
      "name": "source_url",
-     "type": "string",
-     "values": [
-      "https://mexicobeachfl.gov/uploads/2026/09/October-27-2026-City-Council-Meeting-Minutes.pdf",
-      "https://www.mexicobeach.com/events/",
-      "https://www.nwrls.com/events",
-      "https://www.panamacity.gov/Calendar.aspx",
-      "https://www.springfieldfl.net/media/10976"
-     ]
+     "type": "string"
     },
     {
      "name": "first_seen",
-     "type": "string",
-     "values": [
-      "2026-12-11",
-      "2026-12-13"
-     ]
+     "type": "string"
     }
    ],
    "json": "/downloads/weekly-roundup.json",
@@ -16264,7 +16102,7 @@
    "id": "military-news",
    "title": "Military news from the bases",
    "description": "News stories published by the public affairs offices of the units at Tyndall Air Force Base and Naval Support Activity Panama City (325th Fighter Wing, 601st Air and Space Operations Center, NSA Panama City, Naval Surface Warfare Center Panama City Division, Navy Experimental Diving Unit), read daily from each unit's DVIDS feed: title, summary, date (Central time), author and the story's own link. Story text and photos stay on DVIDS. 2016 and later.",
-   "rows": 45,
+   "rows": 46,
    "columns": [
     {
      "name": "place_id",
@@ -16345,6 +16183,7 @@
       "Re-Essa Buckels",
       "Senior Airman Amanda Alvarez",
       "Shauna Love-vonKnoblauch",
+      "Staff Sgt. Zachary Nordheim",
       "Tech. Sgt. Charles Welty",
       "Zachary Harris"
      ]
@@ -16381,7 +16220,7 @@
    "id": "federal-contracts",
    "title": "Federal contracts to local companies",
    "description": "Every federal contract with money obligated since 2016 to a company whose business address is in the county, from USAspending.gov: recipient (as registered in SAM.gov, with its city, never its street address), the agency and branch that signed it, what it buys (description, industry and product codes), start and end dates, and obligated, the money obligated from 2016 on (modifications and cuts included, so it can be negative). award_amount is USAspending's lifetime total, which can include earlier years. defense is true for Department of Defense contracts. recipient_entity_id links to the company's profile; recipient_match says how it was joined to other records (blank: by its own name only).",
-   "rows": 6465,
+   "rows": 6503,
    "columns": [
     {
      "name": "place_id",
@@ -16564,7 +16403,7 @@
    "id": "federal-contract-years",
    "title": "Federal contracts to local companies by year",
    "description": "Money obligated each calendar year since 2016 on federal contracts to companies based in the county, per company and signing agency, from USAspending.gov contract transactions: obligated dollars, number of contract actions and number of contracts.",
-   "rows": 1437,
+   "rows": 1440,
    "columns": [
     {
      "name": "place_id",
@@ -17448,7 +17287,7 @@
    "id": "volunteer-needs",
    "title": "Volunteer needs",
    "description": "Open volunteer needs in the county, read every day from public volunteer boards (United Way of Northwest Florida's volunteer center and Idealist): what volunteers do, the organization, a plain cause, when (ongoing, one day or shifts), the city and ZIP, and the board's sign-up link. nonprofit_id and organization_entity_id link to the local nonprofit's profile where the name matches. No street addresses or contact details.",
-   "rows": 22,
+   "rows": 20,
    "columns": [
     {
      "name": "place_id",
@@ -17473,10 +17312,8 @@
       "AnB Education",
       "Bay Education Foundation",
       "Boys & Girls Clubs of Bay County",
-      "Emerald Coast Hospice - Panama City",
       "LEAD Coalition of Bay County, Inc",
       "NorthWest Student Exchange",
-      "Rebuild Bay County, Inc",
       "United Way of Northwest Florida",
       "VITAS Healthcare of Pensacola"
      ]
@@ -17488,8 +17325,7 @@
       "np-590863698",
       "np-591114292",
       "np-592987826",
-      "np-812636147",
-      "np-833817372"
+      "np-812636147"
      ]
     },
     {
@@ -17499,8 +17335,7 @@
       "nonprofit:np-590863698",
       "nonprofit:np-591114292",
       "nonprofit:np-592987826",
-      "nonprofit:np-812636147",
-      "nonprofit:np-833817372"
+      "nonprofit:np-812636147"
      ]
     },
     {
@@ -17510,8 +17345,7 @@
       "/profile/nonprofit/np-590863698",
       "/profile/nonprofit/np-591114292",
       "/profile/nonprofit/np-592987826",
-      "/profile/nonprofit/np-812636147",
-      "/profile/nonprofit/np-833817372"
+      "/profile/nonprofit/np-812636147"
      ]
     },
     {
@@ -17530,7 +17364,6 @@
      "values": [
       "Education",
       "Finance",
-      "Food Prep",
       "Physical Labor"
      ]
     },
@@ -17538,16 +17371,14 @@
      "name": "schedule",
      "type": "string",
      "values": [
-      "Ongoing",
-      "Shifts"
+      "Ongoing"
      ]
     },
     {
      "name": "when_text",
      "type": "string",
      "values": [
-      "Is Ongoing",
-      "Multiple Shifts Available"
+      "Is Ongoing"
      ]
     },
     {
@@ -17565,20 +17396,19 @@
       "2025-07-16",
       "2026-05-05",
       "2026-05-28",
-      "2026-10-01",
-      "2026-12-08"
+      "2026-12-16"
      ]
     },
     {
      "name": "closes",
      "type": "string",
      "values": [
-      "2027-03-30",
       "2027-03-31",
       "2027-05-23",
       "2027-05-24",
       "2027-06-06",
-      "2027-06-07"
+      "2027-06-07",
+      "2027-06-14"
      ]
     },
     {
@@ -17588,8 +17418,7 @@
       "2026-10-27",
       "2026-11-24",
       "2026-11-25",
-      "2026-12-08",
-      "2026-12-14"
+      "2026-12-25"
      ]
     },
     {
@@ -17603,13 +17432,11 @@
       "Do you want to make a difference in a young person's life while you learn about another culture, create and build friendships and make ever-lasting memories? Do you have a caring heart and extra space in your home? AnB Education is looking for you! Make a difference today and host an international student! All our students need is: A bedroom (can be shared with host sibling) 3 meals a day Transportation to and from school, if there are no school buses provided A welcoming family! All other expenses (activity fees, personal items, etc.) are paid for by the student and their natural parents.…",
       "For many in our communities, taxes can feel like a burden. VITA volunteers work to help lift that burden by offering low income families free tax preparation. Tax refunds give these families a springboard for the future by putting their hard-earned money back into their pockets. It's a simple way to offer a sense of hope. The United Way of Northwest Florida VITA program is now being offered in Bay, Calhoun, Gulf, Holmes, Jackson & Washington Counties. We need volunteers like you to help these families! Why Volunteer with VITA? Learn a New Skill - No experience is necessary. As a volunteer…",
       "Glenwood Marketplace is looking for volunteers to help with set up and break down. Set up starts at 7am, breakdown starts at 2pm. We will be doing heavy lifting, pulling, and walking. Every Saturday the Marketplace will be open. For more details call .",
-      "Listen, Read, Sing Hold a hand Make gifts for patients Run Errands or perform light housekeeping Share a gift or baked goods Veteran-to-veteran Support",
       "Mentoring is not rocket science. Check in and connect with a kid at the Club. It's that simple. We are in need of mentors who want to help young readers improve reading scores. Time on task in reading, site words, comprehension skills are so simple to lead, even a caveman can do it. Well almost...",
       "PLACEMENT PURPOSE Assist the American Red Cross Mission by education community members, organizations and agencies to prevent and prepare for emergencies. OPEN TIME DAYS Flexible Commitment will depend on scheduling of community preparedness education opportunities and availability of volunteers Approximately 2 to 4 hours per presentation or booth event Suggested minimum of 4 times a year REQUIRED TRAINING Red Cross Orientation One on one training Learn local disaster hazards and history Community Disaster Education",
       "ReadingPals is a statewide early literacy initiative that provides volunteer mentors for students from Pre-K to 3rd grade who may need extra help, utilizing one-on-one or small group settings. In Bay & Washington Counties, ReadingPals volunteers help elementary students build strong early literacy skills necessary for success. Being a ReadingPals volunteer means becoming a real-life superhero in a child’s story—someone who sparks imagination, builds confidence, and opens doors to a lifetime of possibilities through the power of reading. As a ReadingPal, you’re more than a volunteer; you’re a…",
       "Represent the Red Cross in your community at fairs, festivals, and other special events. Educate the public about our lifesaving work and share ways individuals can get involved.",
       "Seven times a day, someone in this country dies in a home fire. The American Red Cross has launched a nationwide campaign to reduce this number and our volunteers can help save lives and prevent injuries. There are many ways you can be involved: Go door-to door and speak with residents about the importance of smoke alarms and promote the free smoke alarm installation service. Organize canvassing events and help residents develop a fire escape plan and complete a fire-safety checklist. Install smoke alarms and teach residents how to test and maintain their smoke alarms.",
-      "The A.D. Harris Food Pantry provides nutritious food and essential grocery items to individuals and families facing food insecurity. Through regular distributions, food rescue, community partnerships, and volunteer support, the pantry helps ensure that Bay County residents have reliable access to food and other critical resources. Volunteers needed for receiving, stocking and driving (Tues/Fri), and distribution (Tues, Sat).",
       "The Bay Education Foundation is seeking caring adult volunteers to serve as mentors for students in the Take Stock in Children program. Mentors meet with their student just twice permonth during the school year, providing encouragement, guidance, and a positive role model as the student works toward graduation and a college scholarship provided by Bay Education Foundation. No special expertise is required, just a willingness to listen, support, and help a young person believe in their future. One hour a month can truly change a student’s life. If you’re interested in making a lasting…",
       "The Volunteer Services Team Member will oversee the utilization and access to our volunteering platform; Volunteer Connection, the official American Red Cross volunteer engagement online system. Key Responsibilities: Provide expert support and guidance to the region and/or chapter Establish an ongoing system training calendar Conduct system training, using official American Red Cross training materials for volunteers and volunteer supervisors Serve as a champion of our volunteer system Time commitment: Approximately 4 hours per week, working remotely and/or on-site",
       "VITAS Healthcare(r) is looking for people who love to sew who are able to share their skills with hospice patients and families. A Memory Bear, sewn by a volunteer with compassion and love, is a forever friend who can ease a hurting heart after the death of a VITAS hospice patient. Sewn from a favorite pair of PJ's, a pullover top, dress, bathrobe or nightgown, a Memory Bear may recall the closeness of a loved one, bring a smile to someone in distress, or offer a sense of security to a child who feels alone after the loss of a parent or sibling. This is a great opportunity for you to give…",
@@ -17623,8 +17450,7 @@
       "18 and older; Is Not Family Friendly; Is Not Outdoors; Is Wheelchair Accessible",
       "18 and older; Virtual Need",
       "Is Family Friendly; Is Outdoors; Is Wheelchair Accessible; Please wear closed-toe shoes.",
-      "Is Not Outdoors; Is Wheelchair Accessible; Please specify which county you would like to volunteer in the",
-      "Team Size: 2 - 15 members per team; Is Outdoors"
+      "Is Not Outdoors; Is Wheelchair Accessible; Please specify which county you would like to volunteer in the"
      ]
     },
     {
@@ -17633,8 +17459,7 @@
      "values": [
       "Lynn Haven",
       "Panama City",
-      "Panama City Beach",
-      "Youngstown"
+      "Panama City Beach"
      ]
     },
     {
@@ -17674,7 +17499,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-16"
+      "2026-12-25"
      ]
     },
     {
@@ -17698,7 +17523,7 @@
    "id": "volunteer-orgs",
    "title": "Nonprofits that use volunteers",
    "description": "Local nonprofits that reported volunteers on their latest IRS Form 990 (Part I line 6, the organization's own estimate, which can cover more than this county) or that have a volunteer need open now: what each does, a plain cause, website, volunteers and employees reported, revenue, and open needs. Homeowner associations, chambers and private foundations are left out unless they post a need.",
-   "rows": 75,
+   "rows": 74,
    "columns": [
     {
      "name": "place_id",
@@ -17729,7 +17554,6 @@
      "values": [
       "Animals",
       "Arts and culture",
-      "Disaster and emergency",
       "Environment",
       "Faith",
       "Food and basic needs",
@@ -17760,7 +17584,6 @@
       "Other nonprofit",
       "Philanthropy and grantmaking",
       "Public and societal benefit",
-      "Public safety and disaster",
       "Recreation and sports",
       "Youth development"
      ]
@@ -17839,7 +17662,7 @@
    "id": "vote-mentions",
    "title": "Votes that name a company or organization",
    "description": "One row per recorded vote and each company, nonprofit or registered business its motion names, matched by name from the minutes (hand-researched votes and every vote read from minutes since 2016): the vote, the organization and its profile (entity_id), the words that matched, the roll call (roll_call, 'Name: vote' pairs) and the members' profile ids (member_ids). A match means the minutes name the organization in that motion; consent agendas name many items in one vote.",
-   "rows": 1375,
+   "rows": 1376,
    "columns": [
     {
      "name": "place_id",
@@ -18198,7 +18021,7 @@
    "id": "agenda-parties",
    "title": "Companies and organizations on agendas",
    "description": "One row per company, organization or government named on a board's agenda (agenda items read from the published agenda packets), linked to its profile where the name matches, with any campaign gifts from it (or from the owners who run it) to people who serve that government (gave_to_members, gave_to). rezoning is true for rezoning and land-use items.",
-   "rows": 633,
+   "rows": 714,
    "columns": [
     {
      "name": "place_id",
@@ -18356,7 +18179,7 @@
    "id": "development-companies",
    "title": "Development projects and the businesses behind them",
    "description": "Development projects on the county and city planning maps whose name is exactly the name of one active Bay County business filing (Sunbiz), with that business's payments from the same government and campaign gifts from it or its owners to that government's officials. The maps don't list owners or developers, so only projects named after their business are matched.",
-   "rows": 11,
+   "rows": 10,
    "columns": [
     {
      "name": "place_id",
@@ -18402,7 +18225,6 @@
       "2022-07-28",
       "2022-09-14",
       "2023-01-27",
-      "2023-04-13",
       "2024-03-14",
       "2024-04-22",
       "2024-11-15",
@@ -18417,7 +18239,6 @@
       "2020-05-22",
       "2022-08-19",
       "2022-09-06",
-      "2023-11-13",
       "2023-12-22",
       "2024-06-03",
       "2024-08-21",
@@ -18481,7 +18302,7 @@
    "id": "bid-trail",
    "title": "Bids from notice to award",
    "description": "Each bid or proposal request in the public notices, followed by its bid number to the recorded votes and contract records (awards, change orders, emergency purchases) at the same government that carry the same number: one row per step (stage notice, vote, award, change order), oldest notice last.",
-   "rows": 26,
+   "rows": 27,
    "columns": [
     {
      "name": "place_id",
@@ -18500,6 +18321,7 @@
      "values": [
       "Bid 27-01",
       "Bid PC27-005",
+      "Bid PC27-009",
       "Bid PC27-019",
       "Bid PCB26-32",
       "Bid PCB27-02",
@@ -18561,7 +18383,8 @@
       "2026-11-20",
       "2026-11-30",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-21"
      ]
     },
     {
@@ -18586,7 +18409,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2027-01-04"
+      "2027-01-04",
+      "2027-01-27"
      ]
     },
     {
@@ -18654,7 +18478,8 @@
       "2026-11-20",
       "2026-11-30",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-21"
      ]
     },
     {
@@ -19364,7 +19189,7 @@
    "id": "contract-vote-dollars",
    "title": "Contract votes and their dollar figures",
    "description": "Every recorded vote since 2016 on a contract, purchase, change order or task order, or on a consent agenda, with the dollar figure it approved and whether that figure is counted in the officials' contract-dollar totals. counted false gives not_counted_reason: no figure in the record of the vote, several figures (which one passed is not clear), a consent agenda (many items in one vote), not new spending (a credit, sale, lease, fee, payment on work already approved, grant received, rate or new total), or the same item voted on again (same_item_as is the vote that is counted). amount_from says where the figure came from: the vote summary, the motion text, or a contract record tied to the vote (contract_record_ids). up_to marks a not-to-exceed ceiling; per_year marks one year's price. Rules: site/vote_dollars.py.",
-   "rows": 3576,
+   "rows": 3582,
    "columns": [
     {
      "name": "vote_id",
@@ -19619,7 +19444,7 @@
    "id": "member-contract-dollars",
    "title": "Contract dollars by member vote",
    "description": "One row per board member per counted contract vote (counted true in contract-vote-dollars): how the member voted (yes, no, absent, abstain) on that dollar figure. Sum amount where vote is yes and outcome is passed for the dollars a member voted to approve.",
-   "rows": 4322,
+   "rows": 4332,
    "columns": [
     {
      "name": "vote_id",
@@ -19867,7 +19692,7 @@
    "id": "contract-minutes-check",
    "title": "Contract votes checked against the contract list",
    "description": "Every passed contract vote read from the minutes since October 2022 (consent agendas and votes that approve no spending, such as mutual aid, interlocal agreements, terminations and rejected bids, left out), checked against the contracts dataset. status: in_list (tied to a contract, change order or emergency purchase there, contract_record_ids), under_threshold (the vote's one clear figure is below list_threshold, the smallest award the list collects for that government), after_review (the meeting is after list_reviewed_through, the last meeting date read into the list), no_amount (the minutes give no single clear dollar figure), or missing (at or above the threshold, before the review date, and not in the list). amount is the vote's one clear figure from contract-vote-dollars. checked_note explains a vote looked at by hand (for example, the minutes don't name the seller). Rules: site/contract_coverage.py.",
-   "rows": 713,
+   "rows": 716,
    "columns": [
     {
      "name": "vote_id",
@@ -20028,7 +19853,7 @@
    "id": "award-follow-up",
    "title": "Contract awards and what came after",
    "description": "Every passed contract award read from the minutes since 2016 (consent agendas, votes that approve no spending, and change orders, amendments and renewals left out), one row per award and company named, checked for any later record at the same government that names the same company or carries the same bid number: later votes and agenda items, contract records and change orders, check register, tourist tax and CRA payments, and project histories. status: followed_up (later_records found; later_kinds says which, first_later_* is the first one), no_follow_up (no later record by flag_after, six months after the award), too_soon (not yet six months), as_needed (no later record, but the award is a standing or on-call agreement used only when work is ordered), cant_check (the minutes name no company). company_from says whether the company matched a profile (entity_id) or is the name as the motion writes it. A no_follow_up row is a question for the government, not a finding: the work may be recorded in files the site doesn't hold. Rules: site/award_followup.py.",
-   "rows": 1496,
+   "rows": 1499,
    "columns": [
     {
      "name": "vote_id",
@@ -20669,7 +20494,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-16"
+      "2026-12-25"
      ]
     },
     {
@@ -20780,7 +20605,7 @@
    "id": "planning-board-members",
    "title": "Planning and zoning board members",
    "description": "Who sits on each planning and zoning board: name, role (chair, vice chair, member, alternate), seat and term end where the city lists them, and who appoints the board. Members are public appointees, named because the government publishes them; no addresses, phone numbers or emails. From the city's own board page where there is one (Mexico Beach, Parker), otherwise the roll call in the board's latest posted minutes (as_of is that meeting's date). Only full names are listed. person_entity_id links to the member's profile; person_match is 'official' when the member is also a local official.",
-   "rows": 34,
+   "rows": 35,
    "columns": [
     {
      "name": "board_id",
@@ -20891,7 +20716,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-16"
+      "2026-12-25"
      ]
     },
     {
@@ -21263,7 +21088,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 40,
+   "rows": 48,
    "columns": [
     {
      "name": "board",
@@ -21290,7 +21115,9 @@
      "name": "title",
      "type": "string",
      "values": [
-      "12/14/26 Special Commission Meeting",
+      "01/12/27 CRA Board Meeting",
+      "01/15/27 Budget FY'28 Discussion Workshop",
+      "12/22/26 Special Commission Meeting",
       "12/8/26 CRA Meetings",
       "BOCC Regular Meeting",
       "Bay County Board of County Commissioners Meeting",
@@ -21321,6 +21148,7 @@
       "1311 Balboa Ave, Panama City, FL 32401",
       "825 Ohio Ave, Lynn Haven",
       "825 Ohio Avenue, Lynn Haven",
+      "Bay County Government Center - 840 W 11th St. Panama City FL 32401",
       "Bay County Government Center, 840 W. 11th St., Panama City, FL",
       "Bay County Government Center, 840 W. 11th St., Panama City, FL 32401",
       "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
@@ -21344,12 +21172,11 @@
       "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3215,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3229,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
       "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=424",
-      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425",
-      "https://www.springfieldfl.net/media/10991"
+      "https://pcbgov.granicus.com/AgendaViewer.php?view_id=1&clip_id=425"
      ]
     },
     {
@@ -21359,17 +21186,14 @@
       "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1962&compileOutputType=1",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3192,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
-      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3216,plainText=false)",
+      "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3230,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
       "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf"
      ]
     },
     {
      "name": "minutes_url",
-     "type": "string",
-     "values": [
-      "https://www.springfieldfl.net/media/10976"
-     ]
+     "type": "string"
     },
     {
      "name": "source",
@@ -21402,37 +21226,7 @@
     },
     {
      "name": "detail_url",
-     "type": "string",
-     "values": [
-      "https://baycountyfl.new.swagit.com/videos/412724",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1071/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1072/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1095/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/1096/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2133/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2134/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/2137/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/3155/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/4161/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/5161/files",
-      "https://lynnhavenfl.portal.civicclerk.com/event/5162/files",
-      "https://www.bay.k12.fl.us/school-board-meetings",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1713",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1714",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1715",
-      "https://www.baycountyfl.gov/calendar.aspx?EID=1751",
-      "https://www.cityofcallaway.com/calendar.aspx?EID=2331",
-      "https://www.panamacity.gov/calendar.aspx?EID=7549",
-      "https://www.panamacity.gov/calendar.aspx?EID=7554",
-      "https://www.panamacity.gov/calendar.aspx?EID=7656",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-76",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-77",
-      "https://www.springfieldfl.net/community/meeting/commission-meeting-78",
-      "https://www.springfieldfl.net/community/meeting/commission-workshop-50",
-      "https://www.springfieldfl.net/community/meeting/commission-workshop-55",
-      "https://youtube.com/live/N6DW4qprYos?feature=share",
-      "https://youtube.com/live/hcw1ZwQwgQc?feature=share"
-     ]
+     "type": "string"
     },
     {
      "name": "past",

@@ -192,10 +192,19 @@ def _gov(G, gid):
     return G.ent('gov:' + gid, g['short'], {'county': 'County government', 'city': 'City', 'schools': 'School district'}.get(g['kind'], g['kind'].replace('_', ' ').capitalize()), gid)
 
 
+def no_gov(name, what, source):
+    """Say in the build log which record has no government. It is left out of the government links; the build goes on.
+    Goes to stderr because the refresh workflows send stdout to /dev/null."""
+    print(f'::warning title=Record without a government::{name}: "{what}" ({source}) matches no government, so no link to one is shown',
+          file=sys.stderr)
+
+
 def person_title(p):
     """'Mayor, Panama City · 2026 candidate for Panama City Commission, Ward 2' from people.json roles."""
     roles = p.get('roles') or []
-    short = lambda g: (ids.gov(g or '') or {}).get('short', g or '')
+    # a role whose government is unknown has no gov_id (build_entities drops empty fields): leave the government out
+    short = lambda r: (ids.gov(r.get('gov_id') or '') or {}).get('short', r.get('gov_id') or '')
+    at = lambda text, r: f'{text}, {short(r)}' if short(r) and short(r).lower() not in text.lower() else text
     def first(src, pre=None):
         for r in roles:
             if r.get('source') == src and (pre is None or (r.get('role') or '').startswith(pre)):
@@ -203,18 +212,18 @@ def person_title(p):
     t = None
     r = first('salaries') or first('officials-pay')
     if r:
-        t = f"{r['role']}, {short(r['gov_id'])}" if short(r['gov_id']).lower() not in r['role'].lower() else r['role']
+        t = at(r['role'], r)
     elif first('campaign', 'officeholder'):
         t = first('campaign', 'officeholder')['role'].split(':', 1)[1].strip()
     elif first('officeholders'):  # an elected seat since 2016 (officeholder-terms): more exact than the vote records' member lists
         oh = [x for x in roles if x.get('source') == 'officeholders']
         r = next((x for x in oh if not x['role'].startswith('former')), oh[-1])  # the seat held now, else the latest one
-        t = r['role'][:1].upper() + r['role'][1:] + f', {short(r["gov_id"])}'
+        t = r['role'][:1].upper() + r['role'][1:] + (f', {short(r)}' if short(r) else '')
     elif first('votes', 'board member'):
         r = first('votes', 'board member')
-        t = f"Board member, {short(r['gov_id'])}" + (f" ({r['seat']})" if r.get('seat') and not str(r['seat']).isdigit() else '')
+        t = at('Board member', r) + (f" ({r['seat']})" if r.get('seat') and not str(r['seat']).isdigit() else '')
     elif first('votes', 'former'):
-        t = f"Former board member, {short(first('votes', 'former')['gov_id'])}"
+        t = at('Former board member', first('votes', 'former'))
     past = [r for r in roles if r.get('source') == 'campaign_history']
     if past and not t:  # someone known here only from a past campaign (campaign-history): their latest race
         r = max(past, key=lambda r: r.get('year') or 0)
@@ -222,8 +231,8 @@ def person_title(p):
     c, yr = _cand_role(roles)
     if c:
         race = _race(c['role'], c.get('gov_id')) if ':' in c['role'] else ''
-        race = f'{race}, {short(c["gov_id"])}' if race and short(c['gov_id']).lower() not in race.lower() else race or short(c['gov_id'])
-        again = t and _seat(race) and _seat(race) == _seat(t) and short(c['gov_id']).lower() in t.lower()
+        race = at(race, c) if race else short(c) or 'local office'
+        again = t and short(c) and _seat(race) and _seat(race) == _seat(t) and short(c).lower() in t.lower()
         if yr == '2026' and p.get('id') not in on_ballot_ids():  # filed in 2026 but is not on the Nov 3 ballot
             t = t if t else f'Ran for {race} in 2026'
         else:
@@ -348,6 +357,9 @@ def build():
     for p in (ids._load('people.json') or {'people': []})['people']:
         roles = p.get('roles') or []
         sub = person_title(p)
+        for r in roles:
+            if not r.get('gov_id'):
+                no_gov(f"{p['name']} (person:{p['id']})", r.get('role'), r.get('source'))
         G.ent('person:' + p['id'], p['name'], sub, (p.get('gov_ids') or [None])[0], aliases=p.get('aliases'))
 
     # one "serves" row per person and government, with every role from every source folded in (pay records, elected
@@ -355,6 +367,9 @@ def build():
     terms = defaultdict(list)
     for t in _ds('officeholder-terms'):
         if t.get('person_id') and 'person:' + t['person_id'] in G.ents:
+            if not t.get('gov_id'):
+                no_gov('person:' + t['person_id'], t.get('seat'), 'officeholder-terms')
+                continue
             terms[(t['person_id'], t['gov_id'])].append(t)
     for p in (ids._load('people.json') or {'people': []})['people']:
         pid = 'person:' + p['id']
@@ -555,8 +570,9 @@ def build():
     # planning and zoning boards: members appointed by a city or the county (planning-board-members: the city's own
     # board page, or the roll call in the board's latest posted minutes)
     for r in _ds('planning-board-members'):
-        pid, gid = r['person_entity_id'], 'gov:' + r['gov_id']
+        pid, gid = r['person_entity_id'], f"gov:{r.get('gov_id')}"
         if gid not in G.ents:
+            no_gov(r['name'], r['board'], 'planning-board-members')
             continue
         if pid.startswith('member:'):
             G.ent(pid, r['name'], r['board'] + (' alternate' if r['role'] == 'Alternate' else ' member'), r['gov_id'])
