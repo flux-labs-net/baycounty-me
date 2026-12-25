@@ -1,5 +1,5 @@
 """A record without a government must not stop the site build, and FEMA money must not vanish without an error."""
-import contextlib, io, os, sys, unittest
+import contextlib, io, json, os, sys, tempfile, unittest
 from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,14 +67,47 @@ class RoleWithoutGovernment(unittest.TestCase):
 
 
 class FemaMoney(unittest.TestCase):
-    def test_no_housing_aid_at_all_stops_before_the_file_is_written(self):
-        storm = {'disasterNumber': 4399, 'declarationTitle': 'HURRICANE MICHAEL', 'declarationDate': '2018-10-11T00:00:00', 'incidentType': 'Hurricane',
-                 'declarationType': 'DR', 'ihProgramDeclared': True}
-        with mock.patch.object(fetch_fema, 'get', lambda path, params: [storm] if 'Declarations' in path else []), \
-                mock.patch.object(fetch_fema.json, 'dump') as dump, mock.patch('builtins.open', mock.mock_open()):
-            with self.assertRaisesRegex(SystemExit, 'No FEMA housing aid'):
-                fetch_fema.main()
-        dump.assert_not_called()
+    """fetch_fema.main() against a stand-in for OpenFEMA that answers with these records and the count it names."""
+    storm = {'disasterNumber': 4399, 'declarationTitle': 'HURRICANE MICHAEL', 'declarationDate': '2018-10-11T00:00:00', 'incidentType': 'Hurricane',
+             'declarationType': 'DR', 'ihProgramDeclared': True}
+
+    def fetch(self, folder, owners, renters, counts=None):
+        data = {'DisasterDeclarationsSummaries': [self.storm], 'HousingAssistanceOwners': owners, 'HousingAssistanceRenters': renters, 'NfipClaims': []}
+
+        def answer(req, timeout=None):
+            name = req.full_url.split('?')[0].rsplit('/', 1)[1]
+            return io.StringIO(json.dumps({'metadata': {'count': (counts or {}).get(name, len(data[name]))}, name: data[name]}))
+        os.makedirs(os.path.join(folder, 'bay'), exist_ok=True)
+        with mock.patch.object(fetch_fema, 'HERE', folder), mock.patch.object(fetch_fema.urllib.request, 'urlopen', answer), \
+                contextlib.redirect_stdout(io.StringIO()):
+            fetch_fema.main()
+
+    def read(self, folder):
+        with open(os.path.join(folder, 'bay', 'rebuild.json')) as f:
+            return f.read()
+
+    aid = staticmethod(lambda z, paid: {'zipCode': z, 'validRegistrations': 2, 'totalApprovedIhpAmount': paid})
+
+    def test_a_zip_outside_the_county_counts_in_other(self):
+        with tempfile.TemporaryDirectory() as folder:
+            self.fetch(folder, [self.aid('32401', 100.0), self.aid('34201', 7.5)], [self.aid('', 1.25)])
+            rows = json.loads(self.read(folder))['by_zip']
+        self.assertEqual({(r['zip'], r['count'], r['amount_paid']) for r in rows}, {('32401', 2, 100.0), ('other', 2, 7.5), ('other', 2, 1.25)})
+
+    def test_a_partial_answer_leaves_the_file_unchanged(self):
+        owners, renters = [self.aid('32401', 100.0), self.aid('32404', 50.0)], [self.aid('32401', 20.0)]
+        with tempfile.TemporaryDirectory() as folder:
+            self.fetch(folder, owners, renters)
+            before = self.read(folder)
+            for what, args, line in (('a program is gone', (owners, []), r'renters\), Hurricane Michael'),
+                                     ('fewer records than FEMA counts', (owners[:1], renters, {'HousingAssistanceOwners': 2}), '1 records arrived, FEMA counts 2')):
+                with self.subTest(what):
+                    try:
+                        with self.assertRaisesRegex(SystemExit, line):
+                            self.fetch(folder, *args)
+                    finally:
+                        self.assertEqual(self.read(folder), before)
+                    self.assertEqual(os.listdir(os.path.join(folder, 'bay')), ['rebuild.json'])
 
 
 if __name__ == '__main__':

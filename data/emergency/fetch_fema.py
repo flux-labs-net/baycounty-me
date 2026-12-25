@@ -10,7 +10,7 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIRST_YEAR = 2016
-PLACES = {'fl-bay': {'state': 'FL', 'fips': '12005', 'county_fips': '005', 'fema_county': 'Bay County', 'zip_prefix': ('324',),
+PLACES = {'fl-bay': {'state': 'FL', 'fips': '12005', 'county_fips': '005', 'fema_county': 'Bay County',
                      # One name per ZIP (FEMA's city field varies row to row). ZIPs that cross a county line say so.
                      'zip_names': {'32401': 'Panama City (downtown, St. Andrews)', '32403': 'Tyndall Air Force Base', '32404': 'East Panama City, Callaway, Springfield, Parker',
                                    '32405': 'North Panama City, Lynn Haven area', '32407': 'Panama City Beach (east)', '32408': 'Panama City Beach (central)',
@@ -22,7 +22,7 @@ API = 'https://www.fema.gov/api/open'
 def get(path, params):
     rows, skip = [], 0
     while True:
-        q = urllib.parse.urlencode({**params, '$top': 1000, '$skip': skip}, safe="$,'() ")
+        q = urllib.parse.urlencode({**params, '$count': 'true', '$top': 1000, '$skip': skip}, safe="$,'() ")
         req = urllib.request.Request(f'{API}/{path}?{q}'.replace(' ', '%20'), headers={'User-Agent': 'BayCounty.me (hello@baycounty.me)'})
         for attempt in range(4):
             try:
@@ -35,6 +35,8 @@ def get(path, params):
         key = [k for k in d if k != 'metadata'][0]
         rows += d[key]
         if len(d[key]) < 1000:
+            if len(rows) != d['metadata'].get('count'):
+                sys.exit(f"OpenFEMA {path}: {len(rows)} records arrived, FEMA counts {d['metadata'].get('count')}. Keeping the last file.")
             return rows
         skip += 1000
 
@@ -58,9 +60,9 @@ def main(place='fl-bay'):
         if not d['individual_aid'] or d['kind'] != 'Major disaster':
             continue
         for ds, who in (('v2/HousingAssistanceOwners', 'owners'), ('v2/HousingAssistanceRenters', 'renters')):
-            for r in get(ds, {'$filter': f"disasterNumber eq {d['disaster_number']} and county eq '{P['fema_county']}'"}):
+            for r in get(ds, {'$filter': f"disasterNumber eq {d['disaster_number']} and state eq '{P['state']}' and county eq '{P['fema_county']}'"}):
                 z = str(r.get('zipCode') or '')
-                if not z.startswith(P['zip_prefix']) or not r.get('validRegistrations'):
+                if not r.get('validRegistrations'):
                     continue
                 rows.append({'zip': z, 'area_name': (r.get('city') or '').title(), 'program': f'FEMA housing aid ({who})', 'disaster_number': d['disaster_number'],
                              'event': d['title'], 'year': int(d['declared'][:4]), 'count': r['validRegistrations'], 'count_label': 'households that applied',
@@ -69,17 +71,11 @@ def main(place='fl-bay'):
                              'inspected_damage': round(r.get('totalDamage') or 0, 2) if who == 'owners' else None,
                              'source_url': f"https://www.fema.gov/openfema-data-page/housing-assistance-program-data-{who}-v2"})
 
-    if not rows and any(d['individual_aid'] for d in declarations):
-        # On 2026-12-22 FEMA had renamed 'Bay (County)' to 'Bay County': the filter matched nothing and all housing aid was lost.
-        sys.exit(f"No FEMA housing aid rows for {P['fema_county']!r}, though storms here had household aid. Did FEMA rename the county? Keeping the last file.")
-
     claims = get('v3/NfipClaims', {'$filter': f"countyCode eq '{P['fips']}' and yearOfLoss ge {FIRST_YEAR}",
                                    '$select': 'yearOfLoss,reportedZipCode,floodEvent,amountPaidOnBuildingClaim,amountPaidOnContentsClaim,amountPaidOnIncreasedCostOfComplianceClaim,nfipCommunityName'})
     agg = defaultdict(lambda: {'count': 0, 'paid': 0.0, 'communities': defaultdict(int)})
     for c in claims:
         z = str(c.get('reportedZipCode') or '')
-        if not z.startswith(P['zip_prefix']):
-            continue
         paid = sum(float(c.get(k) or 0) for k in ('amountPaidOnBuildingClaim', 'amountPaidOnContentsClaim', 'amountPaidOnIncreasedCostOfComplianceClaim'))
         a = agg[(z, c['yearOfLoss'], c.get('floodEvent') or 'Other flooding')]
         a['count'] += 1
@@ -111,9 +107,18 @@ def main(place='fl-bay'):
                 m[f] = round((m.get(f) or 0) + r[f], 2)
     rows = list(merged.values())
     rows.sort(key=lambda r: (-r['year'], r['zip'], r['program']))
-    json.dump({'_about': 'Written by data/emergency/fetch_fema.py from OpenFEMA. Totals per ZIP code; FEMA does not publish who received aid and neither do we.',
-               'checked': time.strftime('%Y-%m-%d'), 'declarations': declarations, 'by_zip': rows},
-              open(os.path.join(out_dir, 'rebuild.json'), 'w'), indent=1)
+    path = os.path.join(out_dir, 'rebuild.json')
+    if os.path.exists(path):
+        # On 2026-12-22 FEMA had renamed 'Bay (County)' to 'Bay County': the filter matched nothing and all housing aid was lost.
+        storms = lambda by_zip: {(r['program'], r['event']) for r in by_zip}
+        with open(path) as f:
+            gone = storms(json.load(f)['by_zip']) - storms(rows)
+        if gone:
+            sys.exit(f"OpenFEMA no longer returns {'; '.join(f'{p}, {ev}' for p, ev in sorted(gone))}. Did FEMA rename the county or a storm? Keeping the last file.")
+    with open(path + '.new', 'w') as f:
+        json.dump({'_about': 'Written by data/emergency/fetch_fema.py from OpenFEMA. Totals per ZIP code; FEMA does not publish who received aid and neither do we.',
+                   'checked': time.strftime('%Y-%m-%d'), 'declarations': declarations, 'by_zip': rows}, f, indent=1)
+    os.replace(path + '.new', path)
     print(f'{len(declarations)} declarations, {len(rows)} ZIP rows ({len(claims)} flood claims)')
 
 

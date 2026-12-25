@@ -127,7 +127,7 @@ def hurricane_prep_page(out_dir=None):
 
     # rebuild money, compact rows for the chart (p: f = FEMA housing aid, n = flood insurance)
     rows = [{'z': r['zip'], 'n': r['area_name'], 'p': 'f' if r['program'].startswith('FEMA') else 'n', 'e': r['event'], 'y': r['year'],
-             'c': r['count'] or 0, 'a': round(r['amount_paid'] or 0)} for r in M]
+             'c': r['count'] or 0, 'a': r['amount_paid'] or 0} for r in M]
     total = sum(r['a'] for r in rows)
     fema = sum(r['a'] for r in rows if r['p'] == 'f')
     flood = total - fema
