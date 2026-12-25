@@ -92,7 +92,7 @@ def main(place='fl-bay'):
                      'inspected_damage': None, 'source_url': 'https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2'})
     merged = {}
     for r in rows:
-        # ZIPs outside the list (P.O. boxes, typos, mailing addresses in nearby counties) are added up as one row.
+        # ZIPs outside the list (P.O. boxes, typos, mailing addresses outside the county) are added up as one row.
         if r['zip'] not in P['zip_names']:
             r['zip'], r['area_name'] = 'other', 'Other ZIP codes (P.O. boxes or mailing addresses outside the county)'
         else:
