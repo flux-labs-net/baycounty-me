@@ -58,5 +58,8 @@ if !expected.isEmpty || awayFromHome {
     if awayFromHome && ["Calm view", "Full view", "Everyday answers"].contains(where: text.localizedCaseInsensitiveContains) {
         exit(11)
     }
-    if !expected.isEmpty && !text.localizedCaseInsensitiveContains(expected) { exit(11) }
+    if !expected.isEmpty && !text.localizedCaseInsensitiveContains(expected) {
+        FileHandle.standardError.write("Screen text: \(text)\n".data(using: .utf8)!)
+        exit(11)
+    }
 }

@@ -89,7 +89,8 @@ ci_shot() {
   case "$status" in
     0) mv -f "$work/current.png" "$out" || status=$? ;;
     10) printf '::error::Blank screenshot after retry: %s\n' "$out" >&2 ;;
-    11) printf '::error::Screenshot %s did not show "%s"\n' "$out" "${expected:-the requested screen}" >&2 ;;
+    11) printf '::error::Screenshot %s did not show "%s"\n' "$out" "${expected:-the requested screen}" >&2
+        cp -f "$work/current.png" "${out%.png}.failed.png" 2>/dev/null || true ;;
     *) printf '::error::Could not capture or check screenshot: %s\n' "$out" >&2 ;;
   esac
   rm -rf "$work"
