@@ -12,9 +12,9 @@ on:
   pull_request:
     paths: ["ios/BayCountyMe/**", "ios/BayCountyKit/Sources/**", "ios/BayCountyStaff/**",
             ".github/workflows/ios-screenshots.yml", ".github/scripts/app_screens.py", ".github/actions/pick-screens/**"]
-# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
 permissions:
   contents: read
+# A new push cancels the older run for the same pull request. Runs on main are never cancelled.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
