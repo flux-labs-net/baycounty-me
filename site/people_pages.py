@@ -473,7 +473,8 @@ def last_name(name):
 
 def directory_order(people=None):
     """{person id: (gov id, title rank, position)} for every person: grouped by their main government (the one their
-    top title is for), governments in GOV_ORDER then by name, then TITLE_RANKS, then last and first name.
+    top title is for; when a role has no known government, one from their gov_ids or none, never a guess),
+    governments in GOV_ORDER then by name, then TITLE_RANKS, then last and first name.
     The site, the apps (people.json) and the people-directory dataset all use this one order."""
     G = EG.build()
     govs = {k[4:]: v['name'] for k, v in G.ents.items() if k.startswith('gov:')}
