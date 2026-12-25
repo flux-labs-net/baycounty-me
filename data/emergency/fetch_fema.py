@@ -10,7 +10,7 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIRST_YEAR = 2016
-PLACES = {'fl-bay': {'state': 'FL', 'fips': '12005', 'county_fips': '005', 'fema_county': 'Bay (County)', 'zip_prefix': ('324',),
+PLACES = {'fl-bay': {'state': 'FL', 'fips': '12005', 'county_fips': '005', 'fema_county': 'Bay County', 'zip_prefix': ('324',),
                      # One name per ZIP (FEMA's city field varies row to row). ZIPs that cross a county line say so.
                      'zip_names': {'32401': 'Panama City (downtown, St. Andrews)', '32403': 'Tyndall Air Force Base', '32404': 'East Panama City, Callaway, Springfield, Parker',
                                    '32405': 'North Panama City, Lynn Haven area', '32407': 'Panama City Beach (east)', '32408': 'Panama City Beach (central)',
@@ -68,6 +68,10 @@ def main(place='fl-bay'):
                              'repair_amount': round((r.get('repairReplaceAmount') or 0) if who == 'owners' else 0, 2), 'rental_amount': round(r.get('rentalAmount') or 0, 2),
                              'inspected_damage': round(r.get('totalDamage') or 0, 2) if who == 'owners' else None,
                              'source_url': f"https://www.fema.gov/openfema-data-page/housing-assistance-program-data-{who}-v2"})
+
+    if not rows and any(d['individual_aid'] for d in declarations):
+        # On 2026-12-22 FEMA had renamed 'Bay (County)' to 'Bay County': the filter matched nothing and all housing aid was lost.
+        sys.exit(f"No FEMA housing aid rows for {P['fema_county']!r}, though storms here had household aid. Did FEMA rename the county? Keeping the last file.")
 
     claims = get('v3/NfipClaims', {'$filter': f"countyCode eq '{P['fips']}' and yearOfLoss ge {FIRST_YEAR}",
                                    '$select': 'yearOfLoss,reportedZipCode,floodEvent,amountPaidOnBuildingClaim,amountPaidOnContentsClaim,amountPaidOnIncreasedCostOfComplianceClaim,nfipCommunityName'})

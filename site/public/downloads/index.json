@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -13035,7 +13035,7 @@
    "id": "rebuild-money",
    "title": "Rebuild money by ZIP code",
    "description": "Money that reached each ZIP code after storms since 2016, from OpenFEMA: FEMA housing aid to owners and renters (Individuals and Households Program: households that applied, approved, dollars, of which repair and rental help, and FEMA-inspected damage for owners) and flood insurance claims paid (NFIP, building, contents and compliance payments added). One row per ZIP, program and storm. Totals only; FEMA does not publish who received aid and neither does BayCounty.me.",
-   "rows": 120,
+   "rows": 198,
    "columns": [
     {
      "name": "place_id",
@@ -13060,7 +13060,8 @@
       "32438",
       "32444",
       "32456",
-      "32466"
+      "32466",
+      "other"
      ]
     },
     {
@@ -13073,6 +13074,7 @@
       "Mexico Beach",
       "Mexico Beach and Port St. Joe area (part in Gulf County)",
       "North Panama City, Lynn Haven area",
+      "Other ZIP codes (P.O. boxes or mailing addresses outside the county)",
       "Panama City (downtown, St. Andrews)",
       "Panama City Beach (central)",
       "Panama City Beach (east)",
@@ -13086,6 +13088,8 @@
      "name": "program",
      "type": "string",
      "values": [
+      "FEMA housing aid (owners)",
+      "FEMA housing aid (renters)",
       "Flood insurance claims (NFIP)"
      ]
     },
@@ -13105,6 +13109,7 @@
       "Hurricane Hermine",
       "Hurricane Ian",
       "Hurricane Irma",
+      "Hurricane Isaias",
       "Hurricane Michael",
       "Hurricane Milton",
       "Hurricane Sally",
@@ -13126,12 +13131,13 @@
      "name": "count_label",
      "type": "string",
      "values": [
-      "claims"
+      "claims",
+      "households that applied"
      ]
     },
     {
      "name": "approved",
-     "type": "string"
+     "type": "number"
     },
     {
      "name": "amount_paid",
@@ -13139,21 +13145,23 @@
     },
     {
      "name": "repair_amount",
-     "type": "string"
+     "type": "number"
     },
     {
      "name": "rental_amount",
-     "type": "string"
+     "type": "number"
     },
     {
      "name": "inspected_damage",
-     "type": "string"
+     "type": "number"
     },
     {
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2"
+      "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2",
+      "https://www.fema.gov/openfema-data-page/housing-assistance-program-data-owners-v2",
+      "https://www.fema.gov/openfema-data-page/housing-assistance-program-data-renters-v2"
      ]
     },
     {
