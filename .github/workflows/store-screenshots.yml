@@ -61,18 +61,8 @@ jobs:
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             if [ "$s" = home ]; then xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -setupSeen YES -tenure own
             else xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -screen "$s"; fi
-            expected=""
-            case "$s" in
-              home) expected="Civic Ledger" ;;
-              myhome) expected="Alerts for your home" ;;
-              tab:living) expected="Explore Bay County" ;;
-              restaurants) expected="Restaurant, owner or street" ;;
-              restaurant) expected="Sea Turtle Social" ;;
-              beaches) expected="Today at the beach" ;;
-              events) expected="Events in Bay County" ;;
-              tax) expected="Tax Dollars" ;;
-              tab:meetings) expected="Meetings All" ;;
-            esac
+            expected=$(ci_phone_screen_text "$s")
+            if [ "$s" = restaurant ]; then expected="Sea Turtle Social"; fi
             CI_SHOT_MIN=15 CI_SHOT_MAX=45 ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png" "$expected"
           done
       - run: cat demo-server.log | tail -80

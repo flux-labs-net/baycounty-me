@@ -16,6 +16,25 @@ ci_check_xcode() {
   xcodebuild -version
 }
 
+ci_phone_screen_text() {
+  case "$1" in
+    home|home:*) echo "Civic Ledger" ;;
+    setup) echo "Where do you live" ;;
+    myhome) echo "Alerts for your home" ;;
+    tab:living) echo "Explore Bay County" ;;
+    tab:governments) echo "Officials, leaders and candidates" ;;
+    tab:money) echo "Your money" ;;
+    gov:county) echo "Bay County, FL" ;;
+    person) echo "Clair Pease" ;;
+    record:contract) echo "Contract" ;;
+    restaurants|restaurants:*) echo "Restaurant, owner or street" ;;
+    beaches) echo "Today at the beach" ;;
+    events) echo "Events in Bay County" ;;
+    tax) echo "Tax Dollars" ;;
+    tab:meetings) echo "Meetings All" ;;
+  esac
+}
+
 ci_device() {
   local pattern=${1:-"iPhone [0-9]+ Pro"}
   local name="CI ${RUNNER_NAME:-local}${1:+ $1}"
@@ -84,6 +103,11 @@ ci_capture() {
     if [ "$same" -ge 2 ] || [ "$waited" -ge "$max" ]; then
       status=0
       "$CI_SCREENSHOT_CHECK" "$current" "$expected" "$mode" || status=$?
+      # Without a destination label, a changing screen at the deadline
+      # may still be showing a loading spinner.
+      if [ "$status" -eq 0 ] && [ "$mode" = away-from-home ] && [ "$same" -lt 2 ]; then
+        status=11
+      fi
       # An old screen can hold still while its destination is loading.
       if [ "$status" -ne 11 ] || [ "$waited" -ge "$max" ]; then return "$status"; fi
       same=0
