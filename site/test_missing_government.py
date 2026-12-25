@@ -59,9 +59,11 @@ class RoleWithoutGovernment(unittest.TestCase):
 
     def test_the_people_directory_does_not_guess_a_government(self):
         role = {'role': '2027 candidate: Panama City / Mayor of Lynn Haven', 'source': 'finance_2026'}
-        person = {'id': 'test-person', 'name': 'Test Person', 'gov_ids': [], 'roles': [role]}
-        with mock.patch.dict(EG.build().ents, {'person:test-person': {'subtitle': EG.person_title(person)}}):
-            self.assertEqual(people_pages.directory_order([person])['test-person'][0], '')
+        director = {'role': 'Director', 'gov_id': 'cw', 'source': 'salaries'}
+        for gov_ids, roles, expected in (([], [role], ''), (['cw'], [role, director], 'cw')):
+            person = {'id': 'test-person', 'name': 'Test Person', 'gov_ids': gov_ids, 'roles': roles}
+            with self.subTest(expected=expected), mock.patch.dict(EG.build().ents, {'person:test-person': {'subtitle': EG.person_title(person)}}):
+                self.assertEqual(people_pages.directory_order([person])['test-person'][0], expected)
 
 
 class FemaMoney(unittest.TestCase):
