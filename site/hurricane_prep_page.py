@@ -135,6 +135,8 @@ def hurricane_prep_page(out_dir=None):
     claims = sum(r['c'] for r in rows if r['p'] == 'n')
     money = lambda v: f'${v / 1e6:.0f}M' if v >= 1e7 else f'${v / 1e6:.1f}M' if v >= 1e6 else f'${v / 1e3:.0f}K'
     years = sorted({r['y'] for r in rows})
+    storms = [name for _, name in sorted({(r['y'], r['e']) for r in rows if r['p'] == 'f'})]
+    storms = ' and '.join(filter(None, [', '.join(storms[:-1]), *storms[-1:]]))
 
     drows = ''.join(f'''<tr><td class="d">{_when(d["declared"])}</td><td><a href="{e(d["source_url"])}" target="_blank" rel="noopener">{e(d["title"])}</a></td><td>{e(d["kind"])}</td>
   <td class="num">{e(d["disaster_number"])}</td><td>{'<span class="hp-yes">Yes</span>' if d["individual_aid"] else 'No'}</td><td>{'<span class="hp-yes">Yes</span>' if d["public_aid"] else 'No'}</td></tr>''' for d in D)
@@ -167,7 +169,7 @@ def hurricane_prep_page(out_dir=None):
     <div class="hp-tip" id="hpTip" hidden></div>
     <details class="tbl-toggle"><summary>Table: every ZIP code</summary><div class="tablewrap"><table class="tx-table hp-tbl"><thead><tr><th>ZIP</th><th>Area</th><th class="num">Households applied</th><th class="num">FEMA housing aid</th><th class="num">Flood claims</th><th class="num">Flood insurance paid</th><th class="num">Total</th></tr></thead>
       <tbody id="hpTbody"></tbody></table></div></details>
-    <p class="note">FEMA housing aid is the Individuals and Households Program for major disasters that opened it (Hurricane Michael and Hurricane Sally since 2016): dollars approved for repairs, replacement and rent, for owners and renters added together. Flood insurance is building, contents and code-compliance payments on claims for properties in Bay County, by the year of the flood. Some ZIP codes cross the county line; only Bay County applicants and properties are counted. Money to governments (public assistance) isn't in these figures; for that, see <a href="/public-money/hurricane-michael">where the Hurricane Michael money went</a>.</p></section>
+    <p class="note">FEMA housing aid is the Individuals and Households Program for major disasters that opened it{f" ({e(storms)} since 2016)" if storms else ""}: dollars approved for repairs, replacement and rent, for owners and renters added together. Flood insurance is building, contents and code-compliance payments on claims for properties in Bay County, by the year of the flood. Some ZIP codes cross the county line; only Bay County applicants and properties are counted. Money to governments (public assistance) isn't in these figures; for that, see <a href="/public-money/hurricane-michael">where the Hurricane Michael money went</a>.</p></section>
 
   <section class="tx-sec"><div class="sec-hd"><h2 id="declarations" data-tile="Declarations">Disaster declarations</h2><span class="muted">{len(D)} since 2016, {n_major} major disasters</span></div>
     <details class="tbl-toggle" open><summary>{len(D)} declarations</summary><div class="tablewrap"><table class="tx-table hp-tbl" data-tt-year="off"><thead><tr><th>Declared</th><th>Event</th><th>Kind</th><th class="num">FEMA number</th><th>Aid to households</th><th>Aid to governments</th></tr></thead>

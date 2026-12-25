@@ -8,6 +8,8 @@ sys.path.insert(0, os.path.join(HERE, '..', 'data', 'emergency'))
 import entity_graph as EG  # noqa: E402
 import correlations  # noqa: E402
 import fetch_fema  # noqa: E402
+import hurricane_prep_page  # noqa: E402
+import page_datasets  # noqa: E402
 import people_pages  # noqa: E402
 
 gov = lambda office: EG.ids.gov_id(office, contains=True)
@@ -108,6 +110,15 @@ class FemaMoney(unittest.TestCase):
                     finally:
                         self.assertEqual(self.read(folder), before)
                     self.assertEqual(os.listdir(os.path.join(folder, 'bay')), ['rebuild.json'])
+
+    def test_the_page_note_names_every_storm_with_housing_aid(self):
+        row = lambda year, event, program: {'zip': '32401', 'area_name': 'Panama City', 'program': program, 'event': event, 'year': year, 'count': 1, 'amount_paid': 1.0}
+        rows = [row(2026, 'Hurricane Isaias', 'FEMA housing aid (owners)'), row(2020, 'Hurricane Sally', 'FEMA housing aid (renters)'),
+                row(2018, 'Hurricane Michael', 'FEMA housing aid (owners)'), row(2018, 'Hurricane Michael', 'FEMA housing aid (renters)'),
+                row(2024, 'Hurricane Helene', 'Flood insurance claims')]
+        with mock.patch.object(page_datasets, 'rebuild_money', lambda: rows):
+            page = hurricane_prep_page.hurricane_prep_page()
+        self.assertIn('opened it (Hurricane Michael, Hurricane Sally and Hurricane Isaias since 2016): dollars', page)
 
 
 if __name__ == '__main__':
