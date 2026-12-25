@@ -91,9 +91,21 @@ jobs:
               home) expected="Civic Ledger"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure own ;;
               home:*) expected="Civic Ledger"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen YES -tenure "${s#home:}" ;;
               setup) expected="Where do you live"; xcrun simctl launch "$DEV" me.baycounty.app -setupSeen NO ;;
-              *) xcrun simctl launch "$DEV" me.baycounty.app -screen "${s//_/ }" "$@" ;;
+              *)
+                case "$s" in
+                  tab:living|explore) expected="Explore Bay County" ;;
+                  tab:governments|tab:decides) expected="Officials, leaders and candidates" ;;
+                  tab:money) expected="Your money" ;;
+                  gov:county) expected="Bay County, FL" ;;
+                  person) expected="Clair Pease" ;;
+                  record:contract) expected="Contract" ;;
+                  restaurants|restaurants:*) expected="Restaurant, owner or street" ;;
+                  myhome) expected="Alerts for your home" ;;
+                esac
+                xcrun simctl launch "$DEV" me.baycounty.app -screen "${s//_/ }" "$@"
+                ;;
             esac
-            CI_SHOT_MIN=6 ci_shot "$DEV" "shots/$n.png" "$expected"
+            CI_SHOT_MIN=6 CI_SHOT_MAX=30 ci_shot "$DEV" "shots/$n.png" "$expected"
           }
           name() { echo "$1" | tr ':' '_'; }
           xcrun simctl ui "$DEV" appearance light
@@ -158,7 +170,7 @@ jobs:
           for mode in light dark; do
             xcrun simctl ui "$DEV" appearance "$mode"
             shot "owner-overview_$mode" "Staff in 9 governments" -screen overview
-            shot "owner-flags_$mode" "Flags to answer" -screen flags
+            shot "owner-flags_$mode" "Flags to answer Open" -screen flags
             shot "owner-flag_$mode" "Where it comes from" -screen flag
             shot "city-home_$mode" "Notices you posted" -asStaff -screen home
             shot "city-alerts_$mode" "Hwy 390 closed at the bridge" -asStaff -screen alerts
@@ -171,7 +183,7 @@ jobs:
             shot "city-send-file-preview_$mode" "Rows to publish" -asStaff -screen send-file-preview
             shot "more_$mode" "Open the full workspace" -screen more
             shot "official-board_$mode" "Votes on record" -asOfficial -screen board
-            shot "official-votes_$mode" "Voting record" -asOfficial -screen votes
+            shot "official-votes_$mode" "Latest votes" -asOfficial -screen votes
           done
           xcrun simctl ui "$DEV" appearance light
           shot signin "Email me a code" -screen signin

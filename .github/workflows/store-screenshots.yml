@@ -64,7 +64,7 @@ jobs:
             expected=""
             case "$s" in
               home) expected="Civic Ledger" ;;
-              myhome) expected="Today near 825 Ohio Ave" ;;
+              myhome) expected="Alerts for your home" ;;
               tab:living) expected="Explore Bay County" ;;
               restaurants) expected="Restaurant, owner or street" ;;
               restaurant) expected="Sea Turtle Social" ;;
