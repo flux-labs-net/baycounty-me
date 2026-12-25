@@ -19,16 +19,33 @@ final class HomeTileTests: XCTestCase {
         exploreDock.tap()
         XCTAssertTrue(app.staticTexts["Explore Bay County"].waitForExistence(timeout: 8))
         for c in chips {
-            let button = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", c.label)).firstMatch
-            var tries = 0
-            while !(button.exists && button.isHittable) && tries < 8 { app.swipeUp(); tries += 1 }
-            XCTAssertTrue(button.isHittable, "Chip \(c.label) not found")
+            let button = findExploreChip(c.label, in: app)
+            guard button.exists && button.isHittable else {
+                XCTFail("Chip \(c.label) not found")
+                return
+            }
             button.tap()
             XCTAssertTrue(app.navigationBars[c.title].waitForExistence(timeout: 8),
                           "\(c.label) should open \(c.title)")
             app.navigationBars.buttons.element(boundBy: 0).tap()
             XCTAssertTrue(app.staticTexts["Explore Bay County"].waitForExistence(timeout: 5), "Back from \(c.title) should land on Explore Bay County")
         }
+    }
+
+    private func findExploreChip(_ label: String, in app: XCUIApplication) -> XCUIElement {
+        // Returning from a destination can preserve the Explore scroll position.
+        let header = app.staticTexts["Explore Bay County"]
+        for _ in 0..<8 {
+            if header.exists && header.isHittable { break }
+            app.swipeDown()
+        }
+
+        let chip = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", label)).firstMatch
+        for _ in 0..<8 {
+            if chip.exists && chip.isHittable { break }
+            app.swipeUp()
+        }
+        return chip
     }
 
     func testPlaceSwitcherAndAskDock() {
