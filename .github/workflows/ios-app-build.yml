@@ -40,7 +40,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the selected Xcode
-        run: xcodebuild -version
+        run: |
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
@@ -65,6 +67,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO build | tee staff.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
           grep -q "BUILD SUCCEEDED" staff.log
       - name: Apple Watch app screenshots (made-up demo day), when the watch app changed
+        timeout-minutes: 22
         if: needs.plan.outputs.watch == 'true'
         working-directory: ios
         run: scripts/watch_screenshots.sh watch-shots

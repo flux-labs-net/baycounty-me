@@ -26,7 +26,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the selected Xcode
-        run: xcodebuild -version
+        run: |
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
@@ -43,6 +45,7 @@ jobs:
           for i in 1 2 3 4 5 6 7 8 9 10; do curl -sf -m 5 "$API/downloads/beach-conditions.json" > /dev/null && break; sleep 2; done
           curl -sf -m 5 "$API/downloads/beach-conditions.json" > /dev/null
       - name: Screenshot the store screens
+        timeout-minutes: 22
         working-directory: ios
         run: |
           APP=$(find build/Build/Products -name "BayCountyMe.app" -maxdepth 3 | head -1)
@@ -58,7 +61,12 @@ jobs:
             xcrun simctl terminate "$DEV" me.baycounty.app 2>/dev/null || true
             if [ "$s" = home ]; then xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -setupSeen YES -tenure own
             else xcrun simctl launch "$DEV" me.baycounty.app -apiBase "$API" -screen "$s"; fi
-            ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png"
+            expected=""
+            case "$s" in
+              restaurants) expected="Restaurant inspections" ;;
+              restaurant) expected="Sea Turtle Social" ;;
+            esac
+            CI_SHOT_MIN=15 CI_SHOT_MAX=45 ci_shot "$DEV" "shots/$(echo "$s" | tr ': ' '__').png" "$expected"
           done
       - run: cat demo-server.log | tail -80
         if: always()
@@ -66,6 +74,7 @@ jobs:
         if: always()
         run: '[ -z "$DEV" ] || xcrun simctl shutdown "$DEV" || true'
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: store-ios
           path: ios/shots
@@ -75,6 +84,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: useblacksmith/checkout@v1
+        with:
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -95,6 +106,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: useblacksmith/checkout@v1
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: store-apk

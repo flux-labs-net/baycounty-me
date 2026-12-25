@@ -1,13 +1,20 @@
 # Simulator helpers for the Mac CI jobs. Source it: `. scripts/ci_sim.sh` (from ios/).
 #
-# ci_device [pattern]  prints this runner's own simulator, booted. Each runner on the Mac gets its own
-#                      ("CI <runner name>"), so two runners never boot, shut down or wipe each other's.
+# ci_device [pattern]  prints this job's booted simulator ("CI <runner name>").
 #                      pattern picks the iPhone model (default: the newest "iPhone NN Pro").
-# ci_shot <dev> <png>  saves a screenshot once the screen has stopped changing, instead of a fixed wait:
+# ci_shot <dev> <png> [text]  saves a screenshot once the screen has stopped changing:
 #                      at least CI_SHOT_MIN seconds (default 3), then as soon as the screen has looked the same
 #                      for 2 seconds (three matching pictures 1 second apart), at most CI_SHOT_MAX seconds
-#                      (default 16). Loading spinners and data arriving
-#                      keep it waiting; a finished screen is taken right away.
+#                      (default 16). Retry a blank capture once. If text is given,
+#                      wait for it to appear on the requested screen.
+
+ci_check_xcode() {
+  if [ ! -x "${DEVELOPER_DIR:-}/usr/bin/xcodebuild" ]; then
+    printf '::error::Xcode 26.6 is missing. Update DEVELOPER_DIR in this workflow to an installed Xcode with iOS and watchOS simulators.\n'
+    return 1
+  fi
+  xcodebuild -version
+}
 
 ci_device() {
   local pattern=${1:-"iPhone [0-9]+ Pro"}
@@ -40,16 +47,48 @@ print(t[-1]["identifier"])' "$pattern")
 }
 
 ci_shot() {
-  local dev=$1 out=$2 min=${CI_SHOT_MIN:-3} max=${CI_SHOT_MAX:-16}
-  local prev="$out.prev.png" waited=$min same=0
+  local dev=$1 out=$2 expected=${3:-} min=${CI_SHOT_MIN:-3} max=${CI_SHOT_MAX:-16}
+  local work status=0
+  if [ -z "${CI_SCREENSHOT_CHECK:-}" ]; then
+    local checker_dir
+    checker_dir=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ci-screenshot-check.XXXXXX") || return 1
+    swiftc -O "$(dirname "${BASH_SOURCE[0]}")/check_screenshot.swift" -o "$checker_dir/check" || return 1
+    CI_SCREENSHOT_CHECK="$checker_dir/check"
+  fi
+  work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ci-shot.XXXXXX") || return 1
+  ci_capture "$dev" "$work" "$min" "$max" "$expected" || status=$?
+  if [ "$status" -eq 10 ]; then
+    printf 'Blank screenshot, retrying %s\n' "$out" >&2
+    status=0
+    ci_capture "$dev" "$work" 10 "$max" "$expected" || status=$?
+  fi
+  case "$status" in
+    0) mv -f "$work/current.png" "$out" || status=$? ;;
+    10) printf '::error::Blank screenshot after retry: %s\n' "$out" >&2 ;;
+    11) printf '::error::Screenshot %s did not show "%s"\n' "$out" "$expected" >&2 ;;
+    *) printf '::error::Could not capture or check screenshot: %s\n' "$out" >&2 ;;
+  esac
+  rm -rf "$work"
+  return "$status"
+}
+
+ci_capture() {
+  local dev=$1 work=$2 min=$3 max=$4 expected=$5
+  local current="$work/current.png" prev="$work/previous.png" waited=$min same=0
+  local status
+  rm -f "$current" "$prev"
   sleep "$min"
-  xcrun simctl io "$dev" screenshot "$prev" >/dev/null 2>&1
-  while [ "$waited" -lt "$max" ]; do
+  while :; do
+    xcrun simctl io "$dev" screenshot "$current" >/dev/null || return 2
+    if cmp -s "$current" "$prev"; then same=$((same + 1)); else same=0; fi
+    if [ "$same" -ge 2 ] || [ "$waited" -ge "$max" ]; then
+      status=0
+      "$CI_SCREENSHOT_CHECK" "$current" "$expected" || status=$?
+      # An old screen can hold still while its destination is loading.
+      if [ "$status" -ne 11 ] || [ "$waited" -ge "$max" ]; then return "$status"; fi
+      same=0
+    fi
+    mv -f "$current" "$prev" || return 2
     sleep 1; waited=$((waited + 1))
-    xcrun simctl io "$dev" screenshot "$out" >/dev/null 2>&1
-    if cmp -s "$out" "$prev"; then same=$((same + 1)); else same=0; fi
-    if [ "$same" -ge 2 ]; then rm -f "$prev"; return 0; fi
-    mv -f "$out" "$prev"
   done
-  mv -f "$prev" "$out"
 }

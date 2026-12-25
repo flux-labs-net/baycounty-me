@@ -21,7 +21,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the selected Xcode
-        run: xcodebuild -version
+        run: |
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)

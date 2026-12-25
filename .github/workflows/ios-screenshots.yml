@@ -54,7 +54,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the selected Xcode
-        run: xcodebuild -version
+        run: |
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
@@ -66,6 +68,7 @@ jobs:
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyMe \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot the picked screens, light and dark
+        timeout-minutes: 22
         working-directory: ios
         env:
           LIGHT: ${{ needs.plan.outputs.ios }}
@@ -105,6 +108,7 @@ jobs:
         if: always()
         run: '[ -z "$DEV" ] || xcrun simctl shutdown "$DEV" || true'
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: screenshots
           path: ios/shots
@@ -120,7 +124,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check the selected Xcode
-        run: xcodebuild -version
+        run: |
+          . ios/scripts/ci_sim.sh
+          ci_check_xcode
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Make sure Xcode has the watchOS platform (the iPhone app carries the watch app)
@@ -132,6 +138,7 @@ jobs:
           xcodebuild -project BayCountyMe.xcodeproj -scheme BayCountyStaff -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/derived" CODE_SIGNING_ALLOWED=NO build -quiet
       - name: Screenshot each screen, light and dark
+        timeout-minutes: 22
         working-directory: ios
         run: |
           . scripts/ci_sim.sh
@@ -141,10 +148,16 @@ jobs:
           xcrun simctl install "$DEV" "$APP"
           mkdir -p staff-shots
           shot() {  # name, then launch arguments
-            n=$1; shift
+            local n=$1 expected=""
+            shift
+            case "$n" in
+              city-home_*) expected="Notices you posted" ;;
+              city-send-file_*) expected="What are you sending" ;;
+              owner-flag_*) expected="Where it comes from" ;;
+            esac
             xcrun simctl terminate "$DEV" me.baycounty.staff 2>/dev/null || true
             xcrun simctl launch "$DEV" me.baycounty.staff -demo "$@"
-            CI_SHOT_MIN=2 ci_shot "$DEV" "staff-shots/$n.png"
+            CI_SHOT_MIN=10 CI_SHOT_MAX=24 ci_shot "$DEV" "staff-shots/$n.png" "$expected"
           }
           for mode in light dark; do
             xcrun simctl ui "$DEV" appearance "$mode"
@@ -170,6 +183,7 @@ jobs:
           shot locked -screen locked
           xcrun simctl uninstall "$DEV" me.baycounty.staff || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: staff-screenshots
           path: ios/staff-shots
