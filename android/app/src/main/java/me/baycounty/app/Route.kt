@@ -47,6 +47,7 @@ sealed class Route {
     object Military : Route()
     object Restaurants : Route()
     data class Restaurant(val license: String) : Route()
+    object RestaurantsAbout : Route()
     object MyHome : Route()
     object AccountSettings : Route()
     data class GovBudget(val id: String) : Route()
@@ -54,6 +55,9 @@ sealed class Route {
     object PublicSafety : Route()
     object Overlaps : Route()
     data class TaxBill(val districtID: String? = null) : Route()
+    object MoneyHub : Route()
+    object GovernmentsHub : Route()
+    object RecordsLibrary : Route()
 }
 
 /** Home, Around me (the site's Living here), Money, Government and Ask (search and the question box). */

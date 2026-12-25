@@ -23,8 +23,8 @@ CSS = r"""
 @media (max-width:760px){.ps-ytd td,.ps-ytd th{padding-left:6px;padding-right:6px;font-size:.84rem}}
 .ps-chips{margin-bottom:10px}
 .ps-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.ps-card{padding:20px;border-radius:22px;background:var(--surface);box-shadow:var(--ui-shadow);min-width:0}
-.ps-card h3{margin:0 0 6px;font-size:1.05rem;font-weight:600}
+.ps-card{padding:20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(17,34,54,.04);min-width:0}
+.ps-card h3{margin:0 0 6px;font:700 1.08rem/1.25 var(--f-display);letter-spacing:-.01em}
 .ps-card p{margin:0;font-size:.9rem;line-height:1.5}
 @media (max-width:760px){.ps-two{grid-template-columns:1fr}.ps-tbl .hide-sm{display:none}}
 """

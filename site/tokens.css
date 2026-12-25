@@ -1,30 +1,37 @@
-/* Design tokens: Flux Labs palette (navy, blue, salmon, amber, teal), Poppins + IBM Plex Mono.
+/* Design tokens: Civic Atlas system (sunlit limestone, deep Gulf ink, terracotta, marsh teal; nocturnal slate dark mode).
+   Typography: Source Serif 4 (display), Public Sans (body/UI), IBM Plex Mono (tabular data).
    Light and dark share names; pages use only these variables. */
 :root{
-  --bg:#EEF3FA; --surface:#FFFFFF; --sunken:#F4F8FC; --ink:#161B24; --muted:#5A6372; --faint:#8A93A1; --line:#DCE4EE;
-  --navy:#1E3A76; --blue:#3F6FB0; --salmon:#E5564A; --amber:#FFB84D; --gold:#E8A33D; --teal:#1F8A7A;
-  --accent-ink:#B23A2F;                       /* salmon text that passes 4.5:1 on light grounds */
-  --on-navy:#FFFFFF;                          /* text on a --navy button */
-  --bar:#B9CBE6;                              /* an unselected bar in a chart */
-  --tint-blue:#F4F8FC; --tint-salmon:#FFF1EE; --tint-amber:#FDF5E6; --tint-teal:#E9F5F2;
-  --shadow:0 1px 2px rgba(22,27,36,.04),0 12px 32px rgba(30,58,118,.08);
-  --f-display:"Poppins", "Segoe UI", system-ui, sans-serif;
-  --f-body:"Poppins", "Segoe UI", system-ui, sans-serif;
+  --bg:#F5F2EB; --surface:#FCFBF7; --sunken:#ECE7DC; --ink:#112236; --muted:#52606F; --faint:#7C8895; --line:#DAD4C6;
+  --navy:#112236; --blue:#24527A; --salmon:#BE4334; --amber:#D99126; --gold:#C8841E; --teal:#27675C;
+  --accent-ink:#A63528;                       /* terracotta text passing WCAG AA+ on light grounds */
+  --on-navy:#FCFBF7;                          /* text on a --navy button */
+  --bar:#C9D6D1;                              /* an unselected bar in a chart */
+  --tint-blue:#EAF1F6; --tint-salmon:#FBF0EE; --tint-amber:#FBF4E4; --tint-teal:#E7F2EF;
+  --scope-bg:#112236; --scope-ink:#D4DDE7; --scope-line:rgba(255,255,255,.14);
+  --map-water:#E6EFF2; --map-land:#EFEBE1; --map-stroke:#979080; --map-city:#CBDCD5;
+  --shadow:0 1px 2px rgba(17,34,54,.04),0 12px 28px rgba(17,34,54,.07);
+  --f-display:"Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --f-body:"Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   --f-data:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  --r:14px; --r-lg:20px; color-scheme:light;
-  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235A6372' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --r:12px; --r-lg:18px; color-scheme:light;
+  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2352606F' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#0E131B; --surface:#151C27; --sunken:#1B2431; --ink:#E7ECF3; --muted:#A1AABA; --faint:#768092; --line:#263142;
-  --navy:#9DB8EA; --blue:#7FA6DA; --salmon:#FF8C82; --amber:#FFC36B; --gold:#E8A33D; --teal:#4CC2B2;
-  --accent-ink:#FF8C82; --on-navy:#0E131B; --bar:#34445A;
-  --tint-blue:#18212E; --tint-salmon:#2A1B1D; --tint-amber:#2A2215; --tint-teal:#132723;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 16px 40px rgba(0,0,0,.35); color-scheme:dark;
-  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23A1AABA' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }}
+  --bg:#0B1118; --surface:#111A25; --sunken:#172230; --ink:#EAF0F7; --muted:#93A4B8; --faint:#6B7E94; --line:#1F2D3D;
+  --navy:#38C6B4; --blue:#6BB4E8; --salmon:#F07B6E; --amber:#F5B84D; --gold:#E5A63B; --teal:#38C6B4;
+  --accent-ink:#F07B6E; --on-navy:#081318; --bar:#2B3E52;
+  --tint-blue:#142334; --tint-salmon:#291A1C; --tint-amber:#272013; --tint-teal:#112725;
+  --scope-bg:#070C12; --scope-ink:#B8C7D6; --scope-line:#1B2837;
+  --map-water:#080E15; --map-land:#162230; --map-stroke:#334B63; --map-city:#1F3647;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.42); color-scheme:dark;
+  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2393A4B8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }}
 :root[data-theme="dark"]{
-  --bg:#0E131B; --surface:#151C27; --sunken:#1B2431; --ink:#E7ECF3; --muted:#A1AABA; --faint:#768092; --line:#263142;
-  --navy:#9DB8EA; --blue:#7FA6DA; --salmon:#FF8C82; --amber:#FFC36B; --gold:#E8A33D; --teal:#4CC2B2;
-  --accent-ink:#FF8C82; --on-navy:#0E131B; --bar:#34445A;
-  --tint-blue:#18212E; --tint-salmon:#2A1B1D; --tint-amber:#2A2215; --tint-teal:#132723;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 16px 40px rgba(0,0,0,.35); color-scheme:dark;
-  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23A1AABA' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+  --bg:#0B1118; --surface:#111A25; --sunken:#172230; --ink:#EAF0F7; --muted:#93A4B8; --faint:#6B7E94; --line:#1F2D3D;
+  --navy:#38C6B4; --blue:#6BB4E8; --salmon:#F07B6E; --amber:#F5B84D; --gold:#E5A63B; --teal:#38C6B4;
+  --accent-ink:#F07B6E; --on-navy:#081318; --bar:#2B3E52;
+  --tint-blue:#142334; --tint-salmon:#291A1C; --tint-amber:#272013; --tint-teal:#112725;
+  --scope-bg:#070C12; --scope-ink:#B8C7D6; --scope-line:#1B2837;
+  --map-water:#080E15; --map-land:#162230; --map-stroke:#334B63; --map-city:#1F3647;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.42); color-scheme:dark;
+  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2393A4B8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }

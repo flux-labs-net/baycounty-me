@@ -270,8 +270,10 @@ def gov_page(key):
                                f'<span class="ui-tag">{ico("gavel")}{e(form[:1].upper() + form[1:])}</span>' if form else '',
                                f'<a class="ui-tag" href="{e(off["website"])}" target="_blank" rel="noopener">{ico("globe")}Official website</a>' if off.get('website') else ''])
     import completeness
+    from places_page import city_tier_card
     dc = completeness.by_gov(key)
     tags = completeness.chip(key, dc) + tags if dc else tags
+    city_card = city_tier_card(g)
     return f'''<div class="page tax gov-page ui">
   <header class="ui-hero">
     <div class="ui-id"><span class="ui-badge t-blue">{ico({"County": "county", "Schools": "school"}.get(kind, "city"))}</span>
@@ -280,6 +282,7 @@ def gov_page(key):
   </header>
   <nav class="ui-tiles" aria-label="On this page" data-report="skip">{tiles}</nav>
   <nav class="ui-mini" aria-label="Sections" data-off data-report="skip">{mini}</nav>
+  {city_card}
   {completeness.table(key, dc, p["short"]) if dc else ""}
   <section class="gx-top" aria-labelledby="gxTopH"><h2 class="gx-top-h muted" id="gxTopH">Fiscal year {fy_shown}{f" · {e(period)}" if period else ""}</h2>
   <div class="kpis" id="gxTop">{"".join(kp + static)}</div>{'' if gy else '<p class="muted small">No yearly figures on file for this government yet.</p>'}</section>
@@ -439,13 +442,35 @@ def govs_index():
         cards.append(dir_card(f'/governments/{p["slug"]}', p['short'], ' · '.join(x for x in facts if x), '', completeness.card_chip(p['key'], dc) if dc else kind,
                               av=avatar(p['short'], tone, icon)))
     cards = ''.join(cards)
+    from home import _county_map_svg
+    from place import governments as _place_govs
+    gov_slugs = {g['short']: g['slug'] for g in _place_govs() if g.get('kind') == 'city'}
+    map_svg = _county_map_svg('Panama City', gov_slugs)
+    tot_bud = sum((budget27(p['key']) or (p.get('budget') or {}).get('total') or 0) for p in ps)
+    tot_debt = sum(((p.get('debt') or {}).get('total') or 0) for p in ps)
+    tot_findings = sum(len(((p.get('audits') or [{}])[0]).get('findings') or []) for p in ps)
+    county_pop = next((p.get('population') for p in ps if p['kind'] == 'county' and p.get('population')), None)
     return f'''<div class="page tax">
   <header class="tx-top"><div class="tx-brand"><span class="eyebrow">Governments</span><h1>Bay County's local governments</h1>
     <p class="lede">One page for each government: who runs it, its budget and tax rate, debt, audit findings, votes, contracts and projects. Pick yours, or compare them side by side.</p></div>
     <div class="stamp"><a class="pill" href="/compare">Compare governments</a></div></header>
-  <h2 class="sr">Every local government</h2>
-  <div class="ui-dir ui-dir-govs">{cards}</div>
-  <p class="note">Bay County residents pay the county and school district, and city residents also pay their city. Unincorporated areas are served by the county alone. <a href="/my-address/">Find yours by address</a>.</p>
+  <section class="govs-atlas" aria-label="Bay County jurisdictions overview">
+    <div class="govs-atlas-left">
+      <div class="govs-strip">
+        <div class="govs-scell"><span class="govs-skick">Jurisdictions</span><span class="govs-sval">{len(ps)}</span><span class="govs-ssub">County, schools &amp; 7 cities</span></div>
+        <div class="govs-scell"><span class="govs-skick">Combined Budgets</span><span class="govs-sval">{money(tot_bud)}</span><span class="govs-ssub">Latest adopted budgets on file</span></div>
+        <div class="govs-scell"><span class="govs-skick is-red">Total Debt</span><span class="govs-sval is-red">{money(tot_debt)}</span><span class="govs-ssub">{f"{county_pop:,} county residents" if county_pop else "Latest audited balances"}</span></div>
+        <div class="govs-scell"><span class="govs-skick is-red">Audit Findings</span><span class="govs-sval is-red">{tot_findings}</span><span class="govs-ssub">Latest annual financial audits</span></div>
+      </div>
+      <p class="govs-atlas-note">Bay County residents pay the county and school district, and city residents also pay their city. Unincorporated areas are served by the county alone. <a href="/my-address/">Look up your address →</a> or <a href="/compare">compare all 9 side by side →</a>.</p>
+    </div>
+    <div class="govs-atlas-map">
+      <div class="govs-mhd"><span>Bay County GIS · Municipal Boundaries</span><span class="mono">/fl/bay</span></div>
+      {map_svg}
+    </div>
+  </section>
+  <section class="tx-sec"><div class="sec-hd"><h2 id="all-govs">Every local government</h2><span class="muted">{len(ps)} profiles · budgets, officials, votes &amp; audits</span></div>
+  <div class="ui-dir ui-dir-govs">{cards}</div></section>
 </div>
 <link rel="stylesheet" href="/assets/tax.css">
 <script src="/assets/completeness.js" defer></script>'''

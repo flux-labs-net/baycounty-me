@@ -2554,6 +2554,50 @@
   ],
   "rewrites": [
     {
+      "source": "/fl/bay",
+      "destination": "/"
+    },
+    {
+      "source": "/fl/bay/bay-county",
+      "destination": "/governments/bay-county"
+    },
+    {
+      "source": "/fl/bay/bay-district-schools",
+      "destination": "/governments/bay-district-schools"
+    },
+    {
+      "source": "/fl/bay/panama-city",
+      "destination": "/governments/panama-city"
+    },
+    {
+      "source": "/fl/bay/panama-city-beach",
+      "destination": "/governments/panama-city-beach"
+    },
+    {
+      "source": "/fl/bay/lynn-haven",
+      "destination": "/governments/lynn-haven"
+    },
+    {
+      "source": "/fl/bay/callaway",
+      "destination": "/governments/callaway"
+    },
+    {
+      "source": "/fl/bay/springfield",
+      "destination": "/governments/springfield"
+    },
+    {
+      "source": "/fl/bay/parker",
+      "destination": "/governments/parker"
+    },
+    {
+      "source": "/fl/bay/mexico-beach",
+      "destination": "/governments/mexico-beach"
+    },
+    {
+      "source": "/fl/bay/:path*",
+      "destination": "/:path*"
+    },
+    {
       "source": "/profile/:kind/:id",
       "has": [
         {

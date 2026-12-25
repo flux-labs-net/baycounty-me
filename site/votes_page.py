@@ -185,18 +185,18 @@ def votes_page(out_dir):
     <p class="lede">Budgets, tax rates, big contracts, land deals and borrowing are decided by recorded votes. Here's how each elected official voted on every motion in the official minutes since 2016.</p></div>
     <div class="stamp"><button type="button" class="pdf-btn" id="pdf"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button><span>Minutes {e(span)}<br>Data updated {e(updated)}</span></div></header>
   {city_bar(gk, legacy='g', hide=True)}
+  <div class="ct-strip">
+    <div class="ct-scell"><span class="ct-skick">Votes recorded</span><span class="ct-sval"{per(lambda xs, k: f"{len(xs):,}")}>{len(vs):,}</span><span class="ct-ssub">Each one links to its minutes</span></div>
+    <div class="ct-scell"><span class="ct-skick is-red">Split votes</span><span class="ct-sval is-red"{per(lambda xs, k: sum(1 for v in xs if is_split(v)))}>{len(split)}</span><span class="ct-ssub">Not unanimous</span></div>
+    <div class="ct-scell"><span class="ct-skick">Tax rate votes</span><span class="ct-sval"{per(lambda xs, k: sum(1 for v in xs if v.get("category") == "millage"))}>{sum(1 for v in vs if v.get("category") == "millage")}</span><span class="ct-ssub">Millage adoptions</span></div>
+    <div class="ct-scell"><span class="ct-skick">Boards covered</span><span class="ct-sval"{per(boards)}>{boards(vs, None)}</span><span class="ct-ssub">Every county, city and School Board</span></div>
+  </div>
   <section class="explain"><div class="ex-txt"><span class="eyebrow">The simple version</span><h2>Reading the votes</h2>
     <ol class="ex-steps">
       <li><b>Most votes are unanimous.</b> Many items pass 5-0, often together on a "consent agenda" with no discussion. A unanimous vote still means every member approved it.</li>
       <li><b>Split votes show disagreement.</b> When the tally isn't unanimous, those are the decisions where members saw it differently. They're listed first below.</li>
       <li><b>Absent isn't a no.</b> Members who missed a meeting are shown as absent.</li>
     </ol></div></section>
-  <div class="kpis">
-    <div class="kpi"><span class="eyebrow">Votes recorded</span><span class="v"{per(lambda xs, k: len(xs))}>{len(vs)}</span><span class="s">Each one links to its minutes</span></div>
-    <div class="kpi"><span class="eyebrow">Split votes</span><span class="v"{per(lambda xs, k: sum(1 for v in xs if is_split(v)))}>{len(split)}</span><span class="s">Not unanimous</span></div>
-    <div class="kpi"><span class="eyebrow">Tax rate votes</span><span class="v"{per(lambda xs, k: sum(1 for v in xs if v.get("category") == "millage"))}>{sum(1 for v in vs if v.get("category") == "millage")}</span><span class="s">Millage adoptions</span></div>
-    <div class="kpi"><span class="eyebrow">Boards covered so far</span><span class="v"{per(boards)}>{boards(vs, None)}</span><span class="s">Every county, city and School Board</span></div>
-  </div>
   <section class="tx-sec"><div class="sec-hd"><h2 id="split">Split votes</h2><span class="muted">Most recent first</span></div><ol class="findings" data-tt-list data-city-empty="No split votes recorded for {{city}} yet." aria-label="Split votes">{sp_html}</ol></section>
   <section class="tx-sec"><div class="sec-hd"><h2 id="all">Every recorded vote</h2><span class="muted">Filter by government, member, year or outcome</span></div>
     <div class="vt-filters">

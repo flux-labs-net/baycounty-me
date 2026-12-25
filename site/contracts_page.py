@@ -193,6 +193,12 @@ def contracts_page(out_dir):
     <p class="lede">The big contracts Bay County and its cities approved since October 2022: who won them, how they were awarded, which ones grew, and who the county actually paid the most.</p></div>
     <div class="stamp"><button type="button" class="pdf-btn" id="pdf"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button><span>Agendas Oct 2022 to Oct 2026<br>Data updated Oct 20, 2026</span></div></header>
   {city_bar(gk, hide=True)}
+  <div class="ct-strip">
+    <div class="ct-scell"><span class="ct-skick">Contracts tracked</span><span class="ct-sval"{kpi(lambda c, o, m: len(c))}>{len(cs)}</span><span class="ct-ssub"{kpi(lambda c, o, m: money(sum(x["amount"] for x in c)) + " in awards")}>{money(tot_amt)} in awards</span></div>
+    <div class="ct-scell"><span class="ct-skick">Competitively bid</span><span class="ct-sval"{kpi(lambda c, o, m: f"{bid(c):.0%}")}>{mt["Competitive bid"][1]/tot_amt:.0%}</span><span class="ct-ssub">of award dollars</span></div>
+    <div class="ct-scell"><span class="ct-skick is-red">Change orders</span><span class="ct-sval is-red"{kpi(lambda c, o, m: len(o))}>{len(d["change_orders"])}</span><span class="ct-ssub"{kpi(lambda c, o, m: money(sum(x.get("change_amount") or 0 for x in o)) + " added to contracts")}>{money(cot)} added to contracts</span></div>
+    <div class="ct-scell"><span class="ct-skick is-red">Emergency purchases</span><span class="ct-sval is-red"{kpi(lambda c, o, m: len(m))}>{len(d["emergency_purchases"])}</span><span class="ct-ssub">Approved after the fact</span></div>
+  </div>
   <section class="explain"><div class="ex-txt"><span class="eyebrow">The simple version</span><h2>How a government picks a contractor</h2>
     <ol class="ex-steps">
       <li><b>Big purchases must be bid.</b> Above a dollar limit ($150,000 for the county, $100,000 for Panama City), the government advertises the job and usually takes the lowest qualified bid.</li>
@@ -200,20 +206,14 @@ def contracts_page(out_dir):
       <li><b>Shortcuts exist, with rules.</b> A government can "piggyback" on another government's bid, use a sole source when only one vendor can do it, or buy in an emergency and get approval afterward.</li>
       <li><b>Contracts can grow.</b> A {T('change-order', 'change order')} adds cost or time after signing, and big ones need board approval.</li>
     </ol></div></section>
-  <div class="kpis">
-    <div class="kpi"><span class="eyebrow">Contracts tracked</span><span class="v"{kpi(lambda c, o, m: len(c))}>{len(cs)}</span><span class="s"{kpi(lambda c, o, m: money(sum(x["amount"] for x in c)) + " in awards")}>{money(tot_amt)} in awards</span></div>
-    <div class="kpi"><span class="eyebrow">Competitively bid</span><span class="v"{kpi(lambda c, o, m: f"{bid(c):.0%}")}>{mt["Competitive bid"][1]/tot_amt:.0%}</span><span class="s">of award dollars</span></div>
-    <div class="kpi"><span class="eyebrow">Change orders</span><span class="v"{kpi(lambda c, o, m: len(o))}>{len(d["change_orders"])}</span><span class="s"{kpi(lambda c, o, m: money(sum(x.get("change_amount") or 0 for x in o)) + " added to contracts")}>{money(cot)} added to contracts</span></div>
-    <div class="kpi"><span class="eyebrow">Emergency purchases</span><span class="v"{kpi(lambda c, o, m: len(m))}>{len(d["emergency_purchases"])}</span><span class="s">Approved after the fact</span></div>
-  </div>
-  <section class="tx-sec"><div class="sec-hd"><h2 id="top">Biggest contract winners</h2><span class="muted">Total awards in this list, <span data-city-name="all governments">all governments</span></span></div><div class="hbars"{vbars_by}>{vbars}</div>
+  <section class="tx-sec"><div class="sec-hd"><h2 id="top">Biggest contract winners</h2><span class="muted">Total awards in this list, <span data-city-name="all governments">all governments</span></span></div><div class="ct-panel"><div class="hbars"{vbars_by}>{vbars}</div></div>
     <p class="note">Award amounts as proposed on agendas. Payments to other governments and to insurance pools that governments own (such as FDOT for road work, or the Florida League of Cities and PGIT for insurance) are left out of this ranking. Each company is counted once, however agendas spell its name. Tap a company to see everything on it.</p></section>
   <section class="tx-sec"><div class="sec-hd"><h2 id="company">Look up a company</h2><span class="muted">Every record on this site for one company: contracts, payments, change orders, campaign gifts and votes</span></div>
     <div class="filters-row"><input id="vpQ" list="vpList" type="search" placeholder="Type a company name" aria-label="Company name" autocomplete="off"><datalist id="vpList"></datalist></div>
     <div id="vpCard" class="vp-card" aria-live="polite"><p class="muted">Pick a company, or tap a name in the list above or in the contracts table below.</p></div></section>
   <section class="tx-sec"><div class="sec-hd"><h2 id="paid">Who actually got paid the most</h2><span class="muted">From Bay County's check registers and Lynn Haven's warrant lists</span></div><div data-city-empty="{{city}} doesn't publish a check register online, so there's no payee list for it here. It can be requested.">{regs}</div>
     <p class="note">Cash paid in the period covered, not contract value. Payroll, benefits, transfers to other offices and pass-through payments are left out. Other cities don't publish check registers online; they can be requested.</p></section>
-  <section class="tx-sec"><div class="sec-hd"><h2 id="how">How contracts were awarded</h2><span class="muted">By award dollars</span></div><div class="hbars"{mbars_by}>{mbars}</div>
+  <section class="tx-sec"><div class="sec-hd"><h2 id="how">How contracts were awarded</h2><span class="muted">By award dollars</span></div><div class="ct-panel"><div class="hbars"{mbars_by}>{mbars}</div></div>
     <p class="note">Based on how each agenda item describes the award. "Not stated" means the agenda didn't say.</p></section>
   <section class="tx-sec"><div class="sec-hd"><h2 id="all">Every contract in this list</h2><span class="muted" id="ctCount" aria-live="polite">Loading contracts…</span></div>
     <div class="filters-row"><select id="ctY" aria-label="Year"><option value="">All years</option></select><input id="ctQ" type="search" data-param="q" placeholder="Search vendor or project" aria-label="Search contracts">

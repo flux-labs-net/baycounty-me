@@ -15,6 +15,8 @@ public enum SitePages {
 
     public static let pages: [String: Coverage] = [
         "/": .native("Home"),
+        "/us": .dataset("places-directory"),
+        "/fl": .dataset("places-directory"),
         "/my-address": .native("My Address"),
         "/account": .native("My home: sign in with an emailed code, saved home, near-my-home feed from /api/v1/nearby and settings"),
         "/public-money/cra-spending": .native("CRA Spending"),
@@ -44,7 +46,7 @@ public enum SitePages {
         "/public-safety": .native("Police, fire and the Sheriff (PublicSafetyView): your town, crime over time, crimes solved, cost per resident, officers"),
         "/schools": .native("Public schools (SchoolsView); zoned schools are on My Address"),
         "/utilities": .native("Utilities and trash day (UtilitiesView, from /api/v1/utilities)"),
-        "/restaurants": .native("Restaurant inspections (RestaurantsView): search, latest result and six-visit strip"),
+        "/restaurants": .native("Restaurant inspections (RestaurantsView): one list with search, city, chip counts, week line, closures and openings in the chips; About inspections (RestaurantsAboutView)"),
         "/new-businesses": .dataset("new-businesses"),
         "/this-week": .web("the weekly email's page with its sign-up form; the events, meetings, votes and contracts in it are on native screens"),
         "/military": .native("Military and the bases"),

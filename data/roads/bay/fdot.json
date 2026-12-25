@@ -1,6 +1,6 @@
 {
  "place_id": "fl-bay",
- "fetched": "2026-10-27",
+ "fetched": "2026-12-22",
  "district_site": "https://www.nwflroads.com/",
  "phases": {
   "A": "Administration",
@@ -8,8 +8,10 @@
   "5": "Construction",
   "6": "Construction Support",
   "H": "Emergency Bridge Repair",
+  "K": "Emergency Facilities Repair Replacement",
   "G": "Emergency Road Repair",
   "C": "Environmental",
+  "L": "Maintenance of Traffic",
   "7": "Maintenance",
   "8": "Operations",
   "2": "PD&E",
@@ -502,7 +504,7 @@
    "description_fdot": "SR 388 FROM SR79 TO EAST OF NWF BEACHES INT'L AIRPORT - LAND SCAPING",
    "contract_type": "Maintenance",
    "contract_type_code": "MLC",
-   "status": "Under way",
+   "status": "Complete",
    "active_on_fdot_map": false,
    "contractor": "PINEY GROVE NURSERY AND LANDSCA",
    "amount": 560896.25,
@@ -2409,7 +2411,7 @@
    "description_fdot": "SR 30A (US 98) PC BEACH PKWY FROM MANDY LANETO EAST OF NAUTILUS ST",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Construction complete",
-   "length_miles": 2.12,
+   "length_miles": 0.13,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2426,7 +2428,7 @@
    "description_fdot": "SR 30A (US 98) PC BEACH PKWY FROM MANDY LANETO EAST OF NAUTILUS ST",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Construction complete",
-   "length_miles": 0.13,
+   "length_miles": 2.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2443,7 +2445,7 @@
    "description_fdot": "SR 30A (US98) PC BCH PKWY FROM E OF NAUTILUSST TO E OF R JACKSON BLVD",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 0.15,
+   "length_miles": 1.94,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2477,7 +2479,7 @@
    "description_fdot": "SR 30A (US 98) PC BCH PKWY FROM E OF R JACKSON BLVD TO HATHAWAY BRIDGE",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 4.21,
+   "length_miles": 4.18,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2494,7 +2496,7 @@
    "description_fdot": "SR 30A (US 98) PC BCH PKWY FROM E OF R JACKSON BLVD TO HATHAWAY BRIDGE",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 2.22,
+   "length_miles": 2.24,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2511,7 +2513,7 @@
    "description_fdot": "SR 30A (US 98) PC BCH PKWY FROM E OF R JACKSON BLVD TO HATHAWAY BRIDGE",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 4.19,
+   "length_miles": 4.21,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2528,7 +2530,7 @@
    "description_fdot": "SR 30A (US 98) PC BCH PKWY FROM E OF R JACKSON BLVD TO HATHAWAY BRIDGE",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 2.63,
+   "length_miles": 4.15,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2545,7 +2547,7 @@
    "description_fdot": "SR 30A (US 98) PC BCH PKWY FROM E OF R JACKSON BLVD TO HATHAWAY BRIDGE",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 4.18,
+   "length_miles": 2.15,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2562,7 +2564,7 @@
    "description_fdot": "SR 390 ST ANDREWS FROM SR 368 23RD ST TO E OF CR 2312 BALDWIN ROAD",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Under construction",
-   "length_miles": 3.24,
+   "length_miles": 3.2,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2575,6 +2577,23 @@
    "project_id": "2178752",
    "phase_code": "6",
    "phase": "Construction Support",
+   "description": "SR 390 St Andrews from SR 368 23RD St to E of CR 2312 Baldwin Road",
+   "description_fdot": "SR 390 ST ANDREWS FROM SR 368 23RD ST TO E OF CR 2312 BALDWIN ROAD",
+   "work_type": "Add lanes and reconstruct",
+   "project_status": "Under construction",
+   "length_miles": 3.2,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "2178752",
+   "phase_code": "4",
+   "phase": "Right of Way",
    "description": "SR 390 St Andrews from SR 368 23RD St to E of CR 2312 Baldwin Road",
    "description_fdot": "SR 390 ST ANDREWS FROM SR 368 23RD ST TO E OF CR 2312 BALDWIN ROAD",
    "work_type": "Add lanes and reconstruct",
@@ -2596,7 +2615,7 @@
    "description_fdot": "SR 390 FROM 34TH PLACE TO N OF JENKS AVE LANDSCAPING",
    "work_type": "Landscaping",
    "project_status": "Work in progress",
-   "length_miles": 0.1,
+   "length_miles": 0.22,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2630,7 +2649,7 @@
    "description_fdot": "SR 390 ST ANDREWS BLVD FROM 23RD STREET TO EOF CR 2312 BALDWIN ROAD",
    "work_type": "Landscaping",
    "project_status": "Not started",
-   "length_miles": 0.35,
+   "length_miles": 0.34,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2681,7 +2700,7 @@
    "description_fdot": "SR 75 (US 231) FROMSR 30A (US 98) 15TH ST TO SOUTH OF PIPE LINE RD",
    "work_type": "Right of way for a future project",
    "project_status": "Buying land",
-   "length_miles": 7.46,
+   "length_miles": 6.53,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2698,7 +2717,7 @@
    "description_fdot": "SR 75 (US 231) FROMSR 30A (US 98) 15TH ST TO SR 368 23RD STREET",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Buying land",
-   "length_miles": 2.76,
+   "length_miles": 2.84,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2718,7 +2737,7 @@
    "description_fdot": "SR 75 (US 231) FROMSR 368 23RD STREET TO NORTH OF PIPE LINE ROAD",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Buying land",
-   "length_miles": 4.41,
+   "length_miles": 4.49,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2786,7 +2805,7 @@
    "description_fdot": "SR 20 FROM WASHINGTON COUNTY LINE TO SR 75 (US 231)",
    "work_type": "Project study (PD&E)",
    "project_status": "Design under way",
-   "length_miles": 0.03,
+   "length_miles": 15.52,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2820,7 +2839,7 @@
    "description_fdot": "SR 390 E 14TH STREET FROM SR 77 OHIO AVENUE TO SR 75 (US 231)",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Buying land",
-   "length_miles": 0.74,
+   "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2837,7 +2856,7 @@
    "description_fdot": "SR 390 E 14TH STREET FROM SR 77 OHIO AVENUE TO SR 75 (US 231)",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Buying land",
-   "length_miles": 0.17,
+   "length_miles": 1.18,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2854,7 +2873,7 @@
    "description_fdot": "SR 390 E 14TH STREET FROM SR 77 OHIO AVENUE TO SR 75 (US 231)",
    "work_type": "Add lanes and reconstruct",
    "project_status": "Buying land",
-   "length_miles": 0.23,
+   "length_miles": 0.17,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -2887,7 +2906,7 @@
    "description": "Scott Road Over Econfina Creek Bridge No. 464423",
    "description_fdot": "SCOTT ROAD OVER ECONFINA CREEK BRIDGE NO. 464423",
    "work_type": "Bridge replacement",
-   "project_status": "Bids received",
+   "project_status": "Contract signed",
    "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -2904,7 +2923,7 @@
    "description": "Scott Road Over Econfina Creek Bridge No. 464423",
    "description_fdot": "SCOTT ROAD OVER ECONFINA CREEK BRIDGE NO. 464423",
    "work_type": "Bridge replacement",
-   "project_status": "Bids received",
+   "project_status": "Contract signed",
    "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -2921,7 +2940,7 @@
    "description": "Scott Road Over Econfina Creek Bridge No. 464423",
    "description_fdot": "SCOTT ROAD OVER ECONFINA CREEK BRIDGE NO. 464423",
    "work_type": "Bridge replacement",
-   "project_status": "Bids received",
+   "project_status": "Contract signed",
    "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -2938,7 +2957,7 @@
    "description": "Scott Road Over Econfina Creek Bridge No. 464423",
    "description_fdot": "SCOTT ROAD OVER ECONFINA CREEK BRIDGE NO. 464423",
    "work_type": "Bridge replacement",
-   "project_status": "Bids received",
+   "project_status": "Contract signed",
    "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -2955,7 +2974,7 @@
    "description": "Scott Road Over Econfina Creek Bridge No. 464423",
    "description_fdot": "SCOTT ROAD OVER ECONFINA CREEK BRIDGE NO. 464423",
    "work_type": "Bridge replacement",
-   "project_status": "Bids received",
+   "project_status": "Contract signed",
    "length_miles": 0.12,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -2973,7 +2992,24 @@
    "description_fdot": "SR 30 (US 98) FROM W OF CANAL PKWY TO GULF COUNTY LINE",
    "work_type": "Resurfacing",
    "project_status": "Under construction",
-   "length_miles": 3.01,
+   "length_miles": 0.08,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4316841",
+   "phase_code": "5",
+   "phase": "Construction",
+   "description": "SR 30 (US 98) Elevated Roadway E to W of Tyndall Afb Entrance",
+   "description_fdot": "SR 30 (US 98) ELEVATED ROADWAY E TO W OF TYNDALL AFB ENTRANCE",
+   "work_type": "Interchange: add lanes",
+   "project_status": "Construction complete",
+   "length_miles": 0.13,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3024,7 +3060,7 @@
    "description_fdot": "SR 79 FROM WEST BAYBRIDGE TO WASHINGTON COUNTY LINE",
    "work_type": "Resurfacing",
    "project_status": "Construction complete",
-   "length_miles": 0.05,
+   "length_miles": 8.65,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3160,7 +3196,7 @@
    "description_fdot": "SR 390 OVER MILL BAYOU BRIDGE NO. 460020",
    "work_type": "Bridge replacement",
    "project_status": "Under construction",
-   "length_miles": 0.03,
+   "length_miles": 0.17,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3177,7 +3213,7 @@
    "description_fdot": "SR 390 OVER MILL BAYOU BRIDGE NO. 460020",
    "work_type": "Bridge replacement",
    "project_status": "Under construction",
-   "length_miles": 0.13,
+   "length_miles": 0.03,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3239,6 +3275,24 @@
   },
   {
    "project_id": "4429171",
+   "phase_code": "5",
+   "phase": "Construction",
+   "description": "CR 2302 Bridge Street Over Fanning Bayou Bridge No. 460024",
+   "description_fdot": "CR 2302 BRIDGE STREET OVER FANNING BAYOU BRIDGE NO. 460024",
+   "work_type": "Bridge replacement",
+   "project_status": "Buying land",
+   "length_miles": 0.27,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027,
+    2028
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2028
+  },
+  {
+   "project_id": "4429171",
    "phase_code": "3",
    "phase": "Preliminary Engineering",
    "description": "CR 2302 Bridge Street Over Fanning Bayou Bridge No. 460024",
@@ -3270,23 +3324,6 @@
    ],
    "first_fiscal_year": 2027,
    "last_fiscal_year": 2027
-  },
-  {
-   "project_id": "4429171",
-   "phase_code": "5",
-   "phase": "Construction",
-   "description": "CR 2302 Bridge Street Over Fanning Bayou Bridge No. 460024",
-   "description_fdot": "CR 2302 BRIDGE STREET OVER FANNING BAYOU BRIDGE NO. 460024",
-   "work_type": "Bridge replacement",
-   "project_status": "Buying land",
-   "length_miles": 0.27,
-   "district": "03",
-   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
-   "fiscal_years": [
-    2028
-   ],
-   "first_fiscal_year": 2028,
-   "last_fiscal_year": 2028
   },
   {
    "project_id": "4429171",
@@ -3517,7 +3554,7 @@
    "description_fdot": "SR 30 (US 98) MULTI-USE PATH FROM CROOKED SOUND DRIVE TO CR 386",
    "work_type": "Project study (PD&E)",
    "project_status": "Design under way",
-   "length_miles": 2.64,
+   "length_miles": 1.77,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3534,7 +3571,7 @@
    "description_fdot": "SR 30 (US 98) MULTI-USE PATH FROM CROOKED SOUND DRIVE TO CR 386",
    "work_type": "Bike path or trail",
    "project_status": "Design under way",
-   "length_miles": 2.64,
+   "length_miles": 1.77,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3671,7 +3708,7 @@
    "description_fdot": "SR 20 FROM SR 75 (US 231) TO CALHOUN COUNTY LINE",
    "work_type": "Resurfacing",
    "project_status": "Construction complete",
-   "length_miles": 1.35,
+   "length_miles": 1.02,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3739,7 +3776,7 @@
    "description_fdot": "SR 368 23RD ST FROMSR 390 TO SR 75 (US 231)",
    "work_type": "Resurfacing",
    "project_status": "Under construction",
-   "length_miles": 4.56,
+   "length_miles": 4.55,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3756,7 +3793,7 @@
    "description_fdot": "SR 368 23RD ST FROMSR 390 TO SR 75 (US 231)",
    "work_type": "Resurfacing",
    "project_status": "Under construction",
-   "length_miles": 4.05,
+   "length_miles": 4.55,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3807,7 +3844,7 @@
    "description_fdot": "SR 30 (US 98) TYNDALL PARKWAY FROM TRAM RD TO HICKORY ST",
    "work_type": "Lighting",
    "project_status": "Design under way",
-   "length_miles": 0.63,
+   "length_miles": 0.98,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3857,7 +3894,7 @@
    "description": "SR 75 (US 231) at CR 388 Intersection Improvements",
    "description_fdot": "SR 75 (US 231) AT CR 388 INTERSECTION IMPROVEMENTS",
    "work_type": "Traffic signals",
-   "project_status": "Contract signed",
+   "project_status": "Under construction",
    "length_miles": 0.19,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -3874,7 +3911,7 @@
    "description": "SR 75 (US 231) at CR 388 Intersection Improvements",
    "description_fdot": "SR 75 (US 231) AT CR 388 INTERSECTION IMPROVEMENTS",
    "work_type": "Traffic signals",
-   "project_status": "Contract signed",
+   "project_status": "Under construction",
    "length_miles": 0.19,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -3891,7 +3928,7 @@
    "description": "SR 75 (US 231) at CR 388 Intersection Improvements",
    "description_fdot": "SR 75 (US 231) AT CR 388 INTERSECTION IMPROVEMENTS",
    "work_type": "Traffic signals",
-   "project_status": "Contract signed",
+   "project_status": "Under construction",
    "length_miles": 0.19,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -3908,8 +3945,8 @@
    "description": "SR 75 (US 231) Froms of SR 20 to The Jackson County Line",
    "description_fdot": "SR 75 (US 231) FROMS OF SR 20 TO THE JACKSON COUNTY LINE",
    "work_type": "Resurfacing",
-   "project_status": "Out for bids",
-   "length_miles": 1.17,
+   "project_status": "Awarded",
+   "length_miles": 3.14,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3925,8 +3962,8 @@
    "description": "SR 75 (US 231) Froms of SR 20 to The Jackson County Line",
    "description_fdot": "SR 75 (US 231) FROMS OF SR 20 TO THE JACKSON COUNTY LINE",
    "work_type": "Resurfacing",
-   "project_status": "Out for bids",
-   "length_miles": 2.8,
+   "project_status": "Awarded",
+   "length_miles": 0.02,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -3942,8 +3979,8 @@
    "description": "SR 75 (US 231) Froms of SR 20 to The Jackson County Line",
    "description_fdot": "SR 75 (US 231) FROMS OF SR 20 TO THE JACKSON COUNTY LINE",
    "work_type": "Resurfacing",
-   "project_status": "Out for bids",
-   "length_miles": 3.14,
+   "project_status": "Awarded",
+   "length_miles": 2.67,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4045,7 +4082,7 @@
    "description_fdot": "SR 30 (US 98B) FROMSR 75 (US 231) HARRISON AVE TO N OF DUPONT BRIDGE",
    "work_type": "Resurfacing",
    "project_status": "Design under way",
-   "length_miles": 0.35,
+   "length_miles": 0.19,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4062,7 +4099,7 @@
    "description_fdot": "SR 30 (US 98B) FROMSR 75 (US 231) HARRISON AVE TO N OF DUPONT BRIDGE",
    "work_type": "Resurfacing",
    "project_status": "Design under way",
-   "length_miles": 0.44,
+   "length_miles": 0.16,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4079,7 +4116,7 @@
    "description_fdot": "SR 30 (US 98B) FROMSR 75 (US 231) HARRISON AVE TO N OF DUPONT BRIDGE",
    "work_type": "Resurfacing",
    "project_status": "Design under way",
-   "length_miles": 0.19,
+   "length_miles": 0.11,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4164,7 +4201,7 @@
    "description_fdot": "CR 385 FRANKFORD AVE FROM SR 390 ST ANDREWS BLVD TO PACIFICA LANE",
    "work_type": "Bike path or trail",
    "project_status": "Design under way",
-   "length_miles": 0.56,
+   "length_miles": 1.23,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4181,7 +4218,7 @@
    "description_fdot": "CR 385 FRANKFORD AVE FROM SR 390 ST ANDREWS BLVD TO PACIFICA LANE",
    "work_type": "Bike path or trail",
    "project_status": "Design under way",
-   "length_miles": 0.56,
+   "length_miles": 1.23,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4198,7 +4235,7 @@
    "description_fdot": "CR 385 FRANKFORD AVE FROM SR 390 ST ANDREWS BLVD TO PACIFICA LANE",
    "work_type": "Bike path or trail",
    "project_status": "Design under way",
-   "length_miles": 1.23,
+   "length_miles": 0.56,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4367,7 +4404,7 @@
    "description": "SR 77 Mlk Boulevardfrom SR 30 (US 98B) to Bay Line Railroad",
    "description_fdot": "SR 77 MLK BOULEVARDFROM SR 30 (US 98B) TO BAY LINE RAILROAD",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 1.7,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -4385,7 +4422,7 @@
    "description": "SR 77 Mlk Boulevardfrom SR 30 (US 98B) to Bay Line Railroad",
    "description_fdot": "SR 77 MLK BOULEVARDFROM SR 30 (US 98B) TO BAY LINE RAILROAD",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 1.7,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -4402,7 +4439,7 @@
    "description": "SR 77 Mlk Boulevardfrom SR 30 (US 98B) to Bay Line Railroad",
    "description_fdot": "SR 77 MLK BOULEVARDFROM SR 30 (US 98B) TO BAY LINE RAILROAD",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 1.7,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -4522,7 +4559,7 @@
    "description_fdot": "SR 30A (US 98) PC BEACH PARKWAY FROM MANDY LANE E OF NAUTILIUS ST.",
    "work_type": "Landscaping",
    "project_status": "Not started",
-   "length_miles": 0.18,
+   "length_miles": 0.4,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4539,7 +4576,7 @@
    "description_fdot": "SR 30A (US 98) PC BEACH PARKWAY FROM MANDY LANE E OF NAUTILIUS ST.",
    "work_type": "Landscaping",
    "project_status": "Not started",
-   "length_miles": 1.86,
+   "length_miles": 0.4,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4606,7 +4643,7 @@
    "description": "SR 77 from Bailey Bridge to North of Libertyavenue",
    "description_fdot": "SR 77 FROM BAILEY BRIDGE TO NORTH OF LIBERTYAVENUE",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 0.98,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -4624,7 +4661,7 @@
    "description": "SR 77 from Bailey Bridge to North of Libertyavenue",
    "description_fdot": "SR 77 FROM BAILEY BRIDGE TO NORTH OF LIBERTYAVENUE",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 2.01,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
@@ -4641,8 +4678,8 @@
    "description": "SR 77 from Bailey Bridge to North of Libertyavenue",
    "description_fdot": "SR 77 FROM BAILEY BRIDGE TO NORTH OF LIBERTYAVENUE",
    "work_type": "Resurfacing",
-   "project_status": "Not started",
-   "length_miles": 0.98,
+   "project_status": "Design under way",
+   "length_miles": 0.44,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4659,7 +4696,7 @@
    "description_fdot": "SR 368 23RD STREET FROM REALIGNMENT TO W OF SR 390 BECK AVENUE",
    "work_type": "Resurfacing",
    "project_status": "Design under way",
-   "length_miles": 0.82,
+   "length_miles": 0.77,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4778,7 +4815,7 @@
    "description_fdot": "BAY COUNTY PARK & RIDE LANDSCAPING",
    "work_type": "Landscaping",
    "project_status": "Not started",
-   "length_miles": 0.05,
+   "length_miles": 0.09,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4795,7 +4832,7 @@
    "description_fdot": "BAY COUNTY PARK & RIDE LANDSCAPING",
    "work_type": "Landscaping",
    "project_status": "Not started",
-   "length_miles": 0.05,
+   "length_miles": 0.09,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [
@@ -4828,8 +4865,110 @@
    "description": "SR 77 at CR 388",
    "description_fdot": "SR 77 AT CR 388",
    "work_type": "Traffic signals",
-   "project_status": "Not started",
+   "project_status": "Design under way",
    "length_miles": 0.75,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4589621",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol US 98 Fr SR79 to US231 Route 25 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL US 98 FR SR79 TO US231 ROUTE 25 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 4.31,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4589751",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol SR 79 Route 25 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL SR 79 ROUTE 25 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 5.24,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4589811",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol SR 77 Route 29 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL SR 77 ROUTE 29 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 8.34,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4589981",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol SR 79 Route 25 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL SR 79 ROUTE 25 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 0.59,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4590041",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol SR 388 Don Johnson Mem Hwy Route 25 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL SR 388 DON JOHNSON MEM HWY ROUTE 25 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 7.9,
+   "district": "03",
+   "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
+   "fiscal_years": [
+    2027
+   ],
+   "first_fiscal_year": 2027,
+   "last_fiscal_year": 2027
+  },
+  {
+   "project_id": "4590111",
+   "phase_code": "L",
+   "phase": "Maintenance of Traffic",
+   "description": "Service Patrol SR 79 Route 27 - Hurricane Isaias",
+   "description_fdot": "SERVICE PATROL SR 79 ROUTE 27 - HURRICANE ISAIAS",
+   "work_type": "Emergency operations",
+   "project_status": "Design under way",
+   "length_miles": 8.56,
    "district": "03",
    "source_url": "https://gis.fdot.gov/arcgis/rest/services/Work_Program_Current/MapServer/20",
    "fiscal_years": [

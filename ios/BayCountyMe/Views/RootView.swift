@@ -3,28 +3,57 @@ import BayCountyKit
 
 struct RootView: View {
     @Environment(AppStore.self) private var store
+    @State private var homePath: [Route] = []
+    @State private var explorePath: [Route] = []
+    @State private var searchPath: [Route] = []
+
+    private var showDock: Bool {
+        switch store.tab {
+        case .home: return homePath.isEmpty
+        case .living: return explorePath.isEmpty
+        case .search: return searchPath.isEmpty
+        case .money, .decides: return false
+        }
+    }
 
     var body: some View {
         @Bindable var store = store
-        TabView(selection: $store.tab) {
-            HomeView()
-                .tabItem { Label("Home", systemImage: "house") }
-                .tag(AppStore.Tab.home)
-            LivingHereView()
-                .tabItem { Label("Around me", systemImage: "mappin.and.ellipse") }
-                .tag(AppStore.Tab.living)
-            MoneyView()
-                .tabItem { Label("Money", systemImage: "dollarsign.circle") }
-                .tag(AppStore.Tab.money)
-            GovernmentsView()
-                .tabItem { Label("Government", systemImage: "building.columns") }
-                .tag(AppStore.Tab.decides)
-            NavigationStack {
-                SearchView().withRoutes()
+        ZStack(alignment: .bottom) {
+            Group {
+                switch store.tab {
+                case .home:
+                    HomeView(path: $homePath)
+                case .living:
+                    CivicExploreView(path: $explorePath)
+                case .search:
+                    NavigationStack(path: $searchPath) {
+                        SearchView().withRoutes()
+                    }
+                case .money:
+                    MoneyView()
+                case .decides:
+                    GovernmentsView()
+                }
             }
-            .tabItem { Label("Ask", systemImage: "bubble.left.and.text.bubble.right") }
-            .tag(AppStore.Tab.search)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+
+            if showDock {
+                CivicFloatingDock(selection: $store.tab) { picked in
+                    if picked == store.tab {
+                        switch picked {
+                        case .home: homePath = []
+                        case .living: explorePath = []
+                        case .search: searchPath = []
+                        case .money, .decides: break
+                        }
+                    } else {
+                        store.tab = picked
+                    }
+                }
+                .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
         }
+        .animation(.snappy(duration: 0.22), value: showDock)
         .sheet(item: $store.presentedPage) { page in
             SafariView(url: page.url).ignoresSafeArea()
         }

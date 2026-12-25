@@ -3,6 +3,16 @@ import BayCountyKit
 
 /// The Money tab: the website's Public Money menu, with native screens where the app has them.
 struct MoneyView: View {
+    var body: some View {
+        NavigationStack {
+            MoneyContent()
+                .withRoutes()
+        }
+    }
+}
+
+/// Inner Money screen shared by the Money tab and pushed Explore routes.
+struct MoneyContent: View {
     @Environment(AppStore.self) private var store
 
     private struct Item: Identifiable {
@@ -20,7 +30,7 @@ struct MoneyView: View {
         .init(title: "Utilities & trash day", symbol: "trash", detail: "Who provides what, and your pickup day", route: .utilities()),
         .init(title: "Fees on your tax bill", symbol: "doc.plaintext", detail: "Fire, stormwater and other flat fees", route: .dataset("fees-assessments")),
         .init(title: "Exemptions", symbol: "house", detail: "Homestead, veterans, seniors and more", route: .dataset("property-tax-exemptions")),
-        .init(title: "Amendment 3", symbol: "checklist", detail: "What the ballot amendment would change", route: .amendment3()),
+        .init(title: "Amendment 3", symbol: "checklist", detail: "Passed: the new homestead exemption, and when", route: .amendment3()),
         .init(title: "Tourist tax", symbol: "bed.double", detail: "The 5% bed tax visitors pay", route: .dataset("bed-tax-collections")),
         .init(title: "Tax rates by year", symbol: "chart.line.uptrend.xyaxis", detail: "Every taxing authority, 2020 to 2025", route: .dataset("property-tax-rates")),
     ]
@@ -103,34 +113,31 @@ struct MoneyView: View {
     }
 
     var body: some View {
-        NavigationStack {
-            ScrollViewReader { proxy in
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 22) {
-                        levyCard
-                        ChipRow(chips: MoneySection.allCases.map { (id: $0, label: title($0)) }, selected: picked) { s in
-                            picked = s
-                            withAnimation { proxy.scrollTo(s, anchor: .top) }
-                        }
-                        ForEach(MoneySection.allCases, id: \.self) { s in
-                            section(title(s), items(s)).id(s)
-                        }
-                        CardList {
-                            RouteRow(route: .explore, title: "Every dataset", symbol: "square.grid.2x2")
-                            RowDivider(inset: 50)
-                            WebRow(title: "Sales tax projects map", symbol: "map", url: URL(string: "https://baycounty.me/public-money/sales-tax-projects"))
-                        }
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 22) {
+                    levyCard
+                    ChipRow(chips: MoneySection.allCases.map { (id: $0, label: title($0)) }, selected: picked) { s in
+                        picked = s
+                        withAnimation { proxy.scrollTo(s, anchor: .top) }
                     }
-                    .padding(.horizontal, 16)
-                    .padding(.bottom, 24)
+                    ForEach(MoneySection.allCases, id: \.self) { s in
+                        section(title(s), items(s)).id(s)
+                    }
+                    CardList {
+                        RouteRow(route: .explore, title: "Every dataset", symbol: "square.grid.2x2")
+                        RowDivider(inset: 50)
+                        WebRow(title: "Sales tax projects map", symbol: "map", url: URL(string: "https://baycounty.me/public-money/sales-tax-projects"))
+                    }
                 }
+                .padding(.horizontal, 16)
+                .padding(.bottom, 24)
             }
-            .background(Brand.canvas)
-            .navigationTitle("Your money")
-            .refreshable { await store.loadGovernments() }
-            .task { await store.loadAmendment3() }
-            .withRoutes()
         }
+        .background(Brand.canvas)
+        .navigationTitle("Your money")
+        .refreshable { await store.loadGovernments() }
+        .task { await store.loadAmendment3() }
     }
 
     /// Property tax levied this year across every government, split by who levies it.

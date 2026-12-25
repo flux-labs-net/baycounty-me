@@ -59,12 +59,12 @@ object Amendment3Calculator {
         val today = if (kind == Kind.NON) v to v
         else maxOf(0.0, v - 25_000) to maxOf(0.0, v - minOf(v, 25_000.0) - maxOf(0.0, minOf(v - 50_000, model.second)))
         val rows: List<Triple<String, Double, Double>> = if (kind == Kind.NON) {
-            listOf(Triple("Today", today.first, today.second), Triple("2027 bill", today.first, today.second), Triple("2028 bill and after", today.first, today.second))
+            listOf(Triple("2026 bill (now)", today.first, today.second), Triple("2027 bill", today.first, today.second), Triple("2028 bill and after", today.first, today.second))
         } else {
             val sch = maxOf(0.0, v - 25_000)
             val e27 = if (kind == Kind.NEW) 50_000.0 else 150_000.0
             val e28 = if (kind == Kind.NEW) 51_220.0 else 250_000.0
-            listOf(Triple("Today", today.first, today.second), Triple("2027 bill", sch, maxOf(0.0, v - e27)), Triple("2028 bill and after", sch, maxOf(0.0, v - e28)))
+            listOf(Triple("2026 bill (now)", today.first, today.second), Triple("2027 bill", sch, maxOf(0.0, v - e27)), Triple("2028 bill and after", sch, maxOf(0.0, v - e28)))
         }
         val l = district.total.size - 1
         return rows.map { (label, sch, oth) ->
@@ -79,10 +79,10 @@ object Amendment3Calculator {
     }
 
     fun note(kind: Kind, scenarios: List<Scenario>): String = when (kind) {
-        Kind.NON -> "Amendment 3 doesn't lower this property's taxes directly. It slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%."
+        Kind.NON -> "Amendment 3 doesn't lower this property's taxes directly. Starting in 2027 it slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%."
         Kind.NEW -> "Newer residents get \$50,000 off non-school taxes for their first four years with a homestead, then the larger exemption in year five."
         Kind.HOME -> if (scenarios.size > 2 && scenarios[2].otherTaxable == 0.0)
-            "At this value the home would owe no county, city or special-district property tax, only school tax."
+            "At this value, from the 2028 bill on, the home owes no county, city or special-district property tax, only school tax."
         else "The savings top out once the exemption reaches \$250,000. Above that, every extra dollar of value is taxed as it is today."
     }
 }

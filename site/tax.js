@@ -33,8 +33,16 @@ function bindTips(root, fn) {
 }
 
 /* ---------- calculator ---------- */
-const sel = $('cDist');
+const sel = $('cDist'), pillBox = $('cDistPills'), rangeIn = $('cRange');
 sel.innerHTML = D.districts.map(d => `<option value="${esc(d.id)}">${esc(d.label)} · ${mills(d.total[L])} mills</option>`).join('');
+const SHORT_D = {'Panama City - Downtown DIB': 'Downtown DIB', 'unincorporated': 'Unincorporated', 'unincorporated - beach area': 'Uninc. Beach'};
+if (pillBox) {
+  pillBox.innerHTML = D.districts.map(d => `<button type="button" class="calc-pill" data-dist="${esc(d.id)}">${esc(SHORT_D[d.id] || d.id)}</button>`).join('');
+  pillBox.addEventListener('click', e => {
+    const b = e.target.closest('[data-dist]'); if (!b) return;
+    sel.value = b.dataset.dist; distPicked = true; calc();
+  });
+}
 // distPicked: the reader (or a shared link, or an earlier visit) chose the district; the city bar only fills a default
 let distPicked = false;
 try { const s = localStorage.getItem('taxDist'); if (s && D.districts.some(d => d.id === s)) { sel.value = s; distPicked = true; } } catch (e) {}
@@ -67,6 +75,15 @@ function calc() {
   const dist = D.districts.find(d => d.id === sel.value), v = readVal(), tv = taxable(v, home.checked);
   if (calc.ready) { try { localStorage.setItem('taxDist', dist.id); } catch (e) {} saveUrl(v); }
   const rows = billAt(dist, L, tv).filter(r => r.m > 0), tot = rows.reduce((a, r) => a + r.amt, 0);
+  if (pillBox) pillBox.querySelectorAll('[data-dist]').forEach(b => b.classList.toggle('is-on', b.dataset.dist === dist.id));
+  if (rangeIn) rangeIn.value = Math.min(Math.max(v, +rangeIn.min), +rangeIn.max);
+  if ($('bSave')) {
+    if (home.checked && v > 0) {
+      const noHx = billAt(dist, L, taxable(v, false)).reduce((a, r) => a + r.amt, 0);
+      const saved = Math.max(0, noHx - tot);
+      $('bSave').textContent = saved >= 1 ? `Saves ${usd(saved)} w/ Homestead` : '';
+    } else { $('bSave').textContent = ''; }
+  }
   $('bTotal').textContent = usd(tot);
   $('bSub').textContent = tot ? `about ${usd(tot / 12)} a month · ${mills(dist.total[L])} mills in all` : 'Enter a value to see your estimate';
   const byG = D.groups.map(([g]) => [g, rows.filter(r => r.g === g).reduce((a, r) => a + r.amt, 0)]).filter(([, a]) => a > 0);
@@ -76,7 +93,7 @@ function calc() {
   bindTips(stack, g => { const a = byG.find(x => x[0] === g)[1]; return `<b>${esc(GN[g])}</b><br>${usd(a)} · ${pct(a / tot)} of your bill`; });
   $('bLeg').innerHTML = byG.map(([g, a]) => `<li><i style="background:${col(g)}"></i><span>${esc(GN[g] === 'Your city' ? cityName(dist) : GN[g])}</span><b>${usd(a)}</b><em>${pct(a / tot)}</em></li>`).join('');
   const tb = $('bTable');
-  tb.tBodies[0].innerHTML = billAt(dist, L, tv).map(r => `<tr><th scope="row"><i class="dot" style="background:${col(r.g)}"></i>${esc(r.n)}</th><td class="num">${mills(r.m)}</td><td class="num">${usd(r.base)}</td><td class="num">${usd(r.amt)}</td><td class="num">${tot ? pct(r.amt / tot) : '—'}</td></tr>`).join('')
+  tb.tBodies[0].innerHTML = billAt(dist, L, tv).map(r => `<tr${r.g === 'city' ? ' class="hi"' : ''}><th scope="row"><i class="dot" style="background:${col(r.g)}"></i>${esc(r.n)}</th><td class="num">${mills(r.m)}</td><td class="num">${usd(r.base)}</td><td class="num">${usd(r.amt)}</td><td class="num">${tot ? pct(r.amt / tot) : '—'}</td></tr>`).join('')
     + (dist.id === 'Panama City Beach' || dist.id.startsWith('unincorporated') ? `<tr class="zero"><th scope="row"><i class="dot"></i>${dist.id === 'Panama City Beach' ? 'City of Panama City Beach' : 'No city'}</th><td class="num">0</td><td class="num">—</td><td class="num">$0</td><td class="num">${dist.id === 'Panama City Beach' ? 'No city property tax' : 'County provides fire service'}</td></tr>` : '');
   tb.tFoot.innerHTML = `<tr><th scope="row">Total</th><td class="num">${mills(dist.total[L])}</td><td></td><td class="num">${usd(tot)}</td><td class="num">100%</td></tr>`;
   // same home, each year's rates
@@ -96,6 +113,7 @@ valIn.addEventListener('input', () => {
   calc();
 });
 sel.addEventListener('change', e => { if (e.isTrusted) distPicked = true; calc(); }); home.addEventListener('change', calc);
+if (rangeIn) rangeIn.addEventListener('input', () => { valIn.value = (+rangeIn.value).toLocaleString('en-US'); calc(); });
 calc(); calc.ready = true; // don't add params to a plain visit until someone changes an input
 if (['v', 'd', 'h'].some(k => P0.has(k))) { saveUrl(readVal()); if (!location.hash) $('calc')?.scrollIntoView(); }
 

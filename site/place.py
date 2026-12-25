@@ -19,9 +19,40 @@ DOMAIN = PLACE['domain']                  # https://baycounty.me
 NAME = PLACE['name']                      # Bay County
 LABEL = PLACE['place_label']              # Bay County, Florida
 STATE = PLACE['state_name']               # Florida
+STATE_SLUG = PLACE.get('state_slug') or PLACE.get('state', 'fl').lower()
+COUNTY_SLUG = PLACE.get('county_slug') or PLACE_ID.split('-', 1)[-1]
+SCOPE_PATH = PLACE.get('scope_path') or f'/{STATE_SLUG}/{COUNTY_SLUG}'
+PLATFORM = PLACE.get('platform') or {'name': 'CivicLedger', 'wordmark': ['CivicLedger', '.app'], 'domain': 'https://civicledger.app'}
 EMAIL = PLACE['contact_email']
 OPERATOR = PLACE['operator']
 OFFICIALS = PLACE['officials']
+
+
+def city_scope_path(slug):
+    """Canonical federated path for a municipality inside this county (/fl/bay/<city>)."""
+    return f'{SCOPE_PATH}/{slug}'
+
+
+def all_places():
+    """Load every places/<id>/place.json config on disk, sorted with the active PLACE first.
+    Adding a new county or state is dropping in places/<state>-<county>/place.json."""
+    base = os.path.join(HERE, '..', 'places')
+    out = []
+    if os.path.isdir(base):
+        for entry in sorted(os.listdir(base)):
+            fp = os.path.join(base, entry, 'place.json')
+            if os.path.isfile(fp):
+                cfg = json.load(open(fp))
+                pid = cfg.get('id') or entry
+                st_slug = cfg.get('state_slug') or cfg.get('state', 'fl').lower()
+                co_slug = cfg.get('county_slug') or pid.split('-', 1)[-1]
+                cfg['_state_slug'] = st_slug
+                cfg['_county_slug'] = co_slug
+                cfg['_scope_path'] = cfg.get('scope_path') or f'/{st_slug}/{co_slug}'
+                cfg['_active'] = (pid == PLACE_ID)
+                out.append(cfg)
+    out.sort(key=lambda c: (not c.get('_active'), c.get('state_name', ''), c.get('name', '')))
+    return out
 
 
 def wordmark_html():

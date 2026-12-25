@@ -333,7 +333,7 @@ fun Amendment3Screen(route: Route.Amendment3) {
             }
         }
         item {
-            FormSection("Your bill, before and after", Amendment3Calculator.note(kind, s)) {
+            FormSection("Your bill: 2026, 2027 and 2028", Amendment3Calculator.note(kind, s)) {
                 CardList {
                     s.forEachIndexed { i, sc ->
                         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {

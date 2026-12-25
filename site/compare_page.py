@@ -76,10 +76,19 @@ def compare_page(out_dir):
   <section class="cmp-pick print-hide" aria-label="Choose governments">
     <div class="chips" id="cmpChips" role="group" aria-label="Governments to compare"></div>
     <div class="cmp-opts"><button type="button" class="linkbtn" data-set="cities">All cities</button><button type="button" class="linkbtn" data-set="all">Everything</button><button type="button" class="linkbtn" data-set="none">Clear</button>
-      <label class="chk"><input type="checkbox" id="cmpPer" checked> Per resident where it applies</label></div>
+      <label class="chk"><input type="checkbox" id="cmpPer" checked> Per resident where it applies</label>
+      <button type="button" class="tt-csv" id="cmpCsv">Download CSV</button></div>
   </section>
   <p class="print-meta" id="printMeta"></p>
-  <div class="cmp-grid" id="cmpGrid"></div>
+  <section class="cmp-bench" id="cmpBench" aria-label="Budget per resident vs. debt per resident"></section>
+  <section class="tx-sec" aria-labelledby="ledger-h">
+    <div class="sec-hd"><h2 id="ledger-h">All 9 governments</h2><span class="muted">Click any government to open its full profile</span></div>
+    <div class="tablewrap"><table class="tx-table cmp-ledger" id="cmpLedger"><thead><tr><th scope="col">Government</th><th scope="col" class="num">Population</th><th scope="col" class="num">Budget</th><th scope="col" class="num">Per Resident</th><th scope="col" class="num">Millage</th><th scope="col" class="num">Total Debt</th><th scope="col" class="num">Audit Findings</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="tx-sec" aria-labelledby="metrics-h">
+    <div class="sec-hd"><h2 id="metrics-h">Metric by metric</h2><span class="muted">Ranked for your selected governments</span></div>
+    <div class="cmp-grid" id="cmpGrid"></div>
+  </section>
   ''' + services_section() + '''
   <section class="tx-sec method"><div class="sec-hd"><h2 id="notes">Reading the comparison</h2></div>
     <ul class="plain">

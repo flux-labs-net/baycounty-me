@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-25",
  "fetched": {
-  "pcb-chamber": "2026-12-04T11:24:00+00:00",
+  "pcb-chamber": "2026-12-25T21:59:09+00:00",
   "bay-chamber": null
  },
  "errors": [
@@ -12,96 +12,6 @@
   }
  ],
  "events": [
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27855",
-   "title": "Downtown Christmas Celebration & Holiday Bazaar",
-   "starts": "2026-12-04T00:00:00",
-   "ends": "2026-12-05T23:59:59",
-   "all_day": true,
-   "venue": "Panama City Center for the Arts",
-   "city": "Panama City",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/downtown-christmas-celebration-holiday-bazaar/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:22791",
-   "title": "Powerade Panama City Beach Marathon",
-   "starts": "2026-12-05T00:00:00",
-   "ends": "2026-12-05T23:59:59",
-   "all_day": true,
-   "venue": "Start/Finish Line located at Pier Park",
-   "city": null,
-   "category": "Chamber Events, Community Events",
-   "chamber_event": true,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/panama-city-beach-marathon/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27827",
-   "title": "Breakfast with Santa!",
-   "starts": "2026-12-06T09:00:00",
-   "ends": "2026-12-06T11:00:00",
-   "all_day": false,
-   "venue": "Dave & Buster’s",
-   "city": "Panama City Beach",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/breakfast-with-santa/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27800",
-   "title": "14th Annual Bethlehem Christmas Village",
-   "starts": "2026-12-09T17:30:00",
-   "ends": "2026-12-12T20:30:00",
-   "all_day": false,
-   "venue": "Capt. Anderson’s Marina",
-   "city": "Panama City",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/14th-annual-bethlehem-christmas-village/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:26653",
-   "title": "Annual Christmas Party | After Party",
-   "starts": "2026-12-10T16:30:00",
-   "ends": "2026-12-10T18:30:00",
-   "all_day": false,
-   "venue": "McGuire’s Irish Pub",
-   "city": "Panama City Beach",
-   "category": "Chamber Events",
-   "chamber_event": true,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/business-after-hours-annual-christmas-party-26/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
-  {
-   "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27536",
-   "title": "40th Annual Boat Parade of Lights",
-   "starts": "2026-12-12T17:30:00",
-   "ends": "2026-12-12T19:30:00",
-   "all_day": false,
-   "venue": "Panama City Marina",
-   "city": "Panama City",
-   "category": "Community Events",
-   "chamber_event": false,
-   "cost": null,
-   "url": "https://pcbeach.org/local-event/40th-annual-boat-parade-of-lights/",
-   "source_url": "https://pcbeach.org/local-events/"
-  },
   {
    "chamber_id": "pcb-chamber",
    "event_id": "pcb-chamber:27389",
@@ -115,6 +25,21 @@
    "chamber_event": false,
    "cost": null,
    "url": "https://pcbeach.org/local-event/new-years-eve-beach-ball-drop-2/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:27887",
+   "title": "New Year’s Eve at Dave & Buster’s!",
+   "starts": "2026-12-31T16:00:00",
+   "ends": "2027-01-01T01:00:00",
+   "all_day": false,
+   "venue": "Dave & Buster’s",
+   "city": "Panama City Beach",
+   "category": "Community Events",
+   "chamber_event": false,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/new-years-eve-at-dave-busters/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
@@ -134,8 +59,38 @@
   },
   {
    "chamber_id": "pcb-chamber",
-   "event_id": "pcb-chamber:27370",
-   "title": "Friday at the Beach – January 2026",
+   "event_id": "pcb-chamber:27894",
+   "title": "Rockit Lanes 23rd Annual New Years Eve Rock & Bowl Party",
+   "starts": "2026-12-31T17:00:00",
+   "ends": "2027-01-01T02:00:00",
+   "all_day": false,
+   "venue": "Rock’it Lanes",
+   "city": "Panama City Beach",
+   "category": "Community Events",
+   "chamber_event": false,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/rockit-lanes-23rd-annual-new-years-eve-rock-bowl-party/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:27897",
+   "title": "Tyndall Bridge Food Court Truck New Year’s Eve Bash",
+   "starts": "2026-12-31T17:00:00",
+   "ends": "2026-12-31T21:30:00",
+   "all_day": false,
+   "venue": "Tyndall Bridge Food Truck Court",
+   "city": "Callaway",
+   "category": "Community Events",
+   "chamber_event": false,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/tyndall-bridge-food-court-truck-new-years-eve-bash/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:27876",
+   "title": "Friday at the Beach – January 2027",
    "starts": "2027-01-15T07:30:00",
    "ends": "2027-01-15T09:00:00",
    "all_day": false,
@@ -144,7 +99,7 @@
    "category": "Chamber Events",
    "chamber_event": true,
    "cost": null,
-   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-2027/",
+   "url": "https://pcbeach.org/local-event/friday-at-the-beach-january-27/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
@@ -160,6 +115,21 @@
    "chamber_event": false,
    "cost": null,
    "url": "https://pcbeach.org/local-event/emerald-coast-philharmonic-mahlers-symphony-no-1-titan/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:26494",
+   "title": "Business After Hours – January 2027",
+   "starts": "2027-01-28T16:30:00",
+   "ends": "2027-01-28T18:30:00",
+   "all_day": false,
+   "venue": "Diadem Emerald Coast",
+   "city": "Panama City Beach",
+   "category": "Chamber Events",
+   "chamber_event": true,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/business-after-hours-jan-2027/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {
@@ -340,6 +310,21 @@
    "chamber_event": true,
    "cost": null,
    "url": "https://pcbeach.org/local-event/the-womens-series-66/",
+   "source_url": "https://pcbeach.org/local-events/"
+  },
+  {
+   "chamber_id": "pcb-chamber",
+   "event_id": "pcb-chamber:25244",
+   "title": "Women’s Work-Life Symposium",
+   "starts": "2027-07-23T07:30:00",
+   "ends": "2027-07-23T15:30:00",
+   "all_day": false,
+   "venue": "FSU Holley Academic Center",
+   "city": null,
+   "category": "Chamber Events, Community Events",
+   "chamber_event": true,
+   "cost": null,
+   "url": "https://pcbeach.org/local-event/womens-work-life-symposium-2/",
    "source_url": "https://pcbeach.org/local-events/"
   },
   {

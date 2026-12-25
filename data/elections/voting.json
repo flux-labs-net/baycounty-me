@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T11:25:22+00:00",
+ "as_of": "2026-12-25T22:00:39+00:00",
  "errors": [],
  "finder_url": "https://www.voterfocus.com/PrecinctFinder/addressSearch?county=BAY",
  "directory_url": "https://www.voterfocus.com/PrecinctFinder/precinctDirectory?county=FL-BAY",
@@ -72,17 +72,17 @@
  ],
  "soe_events": [
   {
-   "starts": "2026-11-13T17:01",
+   "starts": "2027-01-11T12:00",
    "all_day": false,
-   "title": "Canvassing Board Meeting to canvass 10 Day Overseas ballots for General Election (F.S. 101.0695(5), File Official Results and conduct Post\u2026",
-   "url": "https://www.bayvotesfl.gov/events/canvassing-board-meeting-3/",
+   "title": "Noon deadline to submit City of Panama City candidate petitions in lieu of qualifying fee.",
+   "url": "https://www.bayvotesfl.gov/events/panama-city-candidate-petition-deadline/",
    "source_url": "https://www.bayvotesfl.gov/elections/events/"
   },
   {
    "starts": "2027-03-06",
    "all_day": true,
    "title": "Deadline to send vote-by-mail ballots for Municipal Super Tuesday to absent and overseas military and overseas civilian voters. Vote by\u2026",
-   "url": "https://www.bayvotesfl.gov/events/panama-city-candidate-petition-deadline/",
+   "url": "https://www.bayvotesfl.gov/events/municipal-candidate-qualifying/",
    "source_url": "https://www.bayvotesfl.gov/elections/events/"
   },
   {
@@ -100,7 +100,7 @@
    "source_url": "https://www.bayvotesfl.gov/elections/events/"
   },
   {
-   "starts": "2027-04-13",
+   "starts": "2027-04-08",
    "all_day": true,
    "title": "Deadline to request a Vote by Mail Ballots for Municipal Super Tuesday.",
    "url": "https://www.bayvotesfl.gov/events/vote-by-mail-request-deadline/",

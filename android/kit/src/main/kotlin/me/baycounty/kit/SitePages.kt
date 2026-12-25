@@ -18,6 +18,8 @@ object SitePages {
 
     val pages: Map<String, Coverage> = mapOf(
         "/" to Coverage.Native("Home"),
+        "/us" to Coverage.Dataset("places-directory"),
+        "/fl" to Coverage.Dataset("places-directory"),
         "/my-address" to Coverage.Native("My Address"),
         "/account" to Coverage.Native("My home: sign in with an emailed code, saved home, near-my-home feed from /api/v1/nearby and settings"),
         "/public-money/cra-spending" to Coverage.Native("CRA Spending"),
@@ -47,7 +49,7 @@ object SitePages {
         "/public-safety" to Coverage.Native("Police, fire and the Sheriff (PublicSafetyScreen): your town, crime over time, crimes solved, cost per resident, officers"),
         "/schools" to Coverage.Native("Public schools (SchoolsScreen); zoned schools are on My Address"),
         "/utilities" to Coverage.Native("Utilities and trash day (UtilitiesScreen, from /api/v1/utilities)"),
-        "/restaurants" to Coverage.Native("Restaurant inspections (RestaurantsScreen): search, latest result and six-visit strip"),
+        "/restaurants" to Coverage.Native("Restaurant inspections (RestaurantsScreen): one list with search, city, chip counts, week line, closures and openings in the chips; About inspections (RestaurantsAboutScreen)"),
         "/new-businesses" to Coverage.Dataset("new-businesses"),
         "/this-week" to Coverage.Web("the weekly email's page with its sign-up form; the events, meetings, votes and contracts in it are on native screens"),
         "/military" to Coverage.Native("Military and the bases"),

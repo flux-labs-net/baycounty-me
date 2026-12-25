@@ -143,6 +143,8 @@ def fetch_zones(conf):
             if a.get('LAST_EDIT_DATE'):
                 d8 = dt.datetime.fromtimestamp(a['LAST_EDIT_DATE'] / 1000, dt.timezone.utc).date().isoformat()
                 z['last_edited'] = max(z['last_edited'] or d8, d8)
+        if not zones:  # the county server answered with no zones (it did on 2026-12-08): keep what's on file
+            raise RuntimeError(f'{level} layer {layer} returned no zones')
         out += sorted(zones.values(), key=lambda z: z['zone_name'])
     return out
 
@@ -222,6 +224,9 @@ def main():
         path = os.path.join(od, 'schools.json')
         try:
             d = fetch_directory(conf, a.latest)
+            had = len(load(path, {}).get('schools') or [])
+            if had and len(d['schools']) < had * 0.5:
+                raise RuntimeError(f"only {len(d['schools'])} schools came back (had {had})")
             d.update({'place_id': a.place, 'fetched': now})
             save(path, d)
             print(f"schools: {len(d['schools'])} in the {d['school_year']} directory")
@@ -233,6 +238,9 @@ def main():
         path = os.path.join(od, 'zones.json')
         try:
             z = fetch_zones(conf)
+            had = len(load(path, {}).get('zones') or [])
+            if had and len(z) < had * 0.5:
+                raise RuntimeError(f'only {len(z)} zones came back (had {had})')
             save(path, {'place_id': a.place, 'fetched': now, 'source_url': conf['zones_service'], 'zones': z}, compact=True)
             print(f'zones: {len(z)}')
         except Exception as e:

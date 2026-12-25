@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-22",
  "source_url": "https://cde.ucr.cjis.gov/",
  "errors": [],
  "state": {
@@ -66,50 +66,50 @@
     "ARS": 6.0
    },
    "2022": {
-    "V": 322.5,
-    "P": 1445.3,
+    "V": 319.9,
+    "P": 1431.1,
     "HOM": 4.9,
-    "RPE": 34.3,
-    "ROB": 44.5,
-    "ASS": 238.8,
-    "BUR": 165.7,
-    "LAR": 1151.7,
-    "MVT": 124.0,
+    "RPE": 34.0,
+    "ROB": 44.0,
+    "ASS": 237.0,
+    "BUR": 163.7,
+    "LAR": 1141.2,
+    "MVT": 122.4,
     "ARS": 3.9
    },
    "2023": {
-    "V": 277.5,
-    "P": 1313.1,
+    "V": 276.3,
+    "P": 1306.8,
     "HOM": 4.3,
-    "RPE": 29.7,
-    "ROB": 38.0,
-    "ASS": 205.5,
-    "BUR": 146.3,
-    "LAR": 1040.6,
-    "MVT": 122.3,
+    "RPE": 29.5,
+    "ROB": 37.8,
+    "ASS": 204.6,
+    "BUR": 145.5,
+    "LAR": 1035.6,
+    "MVT": 121.8,
     "ARS": 3.8
    },
    "2024": {
-    "V": 257.2,
-    "P": 1253.7,
+    "V": 256.6,
+    "P": 1250.3,
     "HOM": 3.6,
     "RPE": 27.1,
-    "ROB": 36.1,
-    "ASS": 190.3,
-    "BUR": 138.0,
-    "LAR": 1009.1,
-    "MVT": 103.1,
+    "ROB": 36.0,
+    "ASS": 189.9,
+    "BUR": 138.2,
+    "LAR": 1005.9,
+    "MVT": 102.8,
     "ARS": 3.5
    },
    "2025": {
-    "V": 247.4,
-    "P": 1072.8,
+    "V": 247.2,
+    "P": 1071.3,
     "HOM": 3.0,
     "RPE": 26.9,
     "ROB": 33.1,
-    "ASS": 184.4,
-    "BUR": 120.2,
-    "LAR": 883.3,
+    "ASS": 184.2,
+    "BUR": 120.0,
+    "LAR": 882.0,
     "MVT": 66.1,
     "ARS": 3.1
    }
@@ -2608,8 +2608,8 @@
      "V": {
       "label": "Violent crime",
       "group": "violent",
-      "count": 131,
-      "cleared": 105,
+      "count": 141,
+      "cleared": 113,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2622,8 +2622,8 @@
        10,
        18,
        10,
-       11,
-       0,
+       12,
+       9,
        null
       ],
       "cleared_by_month": [
@@ -2636,16 +2636,16 @@
        10,
        11,
        7,
-       9,
-       0,
+       11,
+       6,
        null
       ]
      },
      "P": {
       "label": "Property crime",
       "group": "property",
-      "count": 353,
-      "cleared": 219,
+      "count": 382,
+      "cleared": 236,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2658,8 +2658,8 @@
        35,
        30,
        43,
-       23,
-       1,
+       26,
+       27,
        null
       ],
       "cleared_by_month": [
@@ -2671,16 +2671,16 @@
        22,
        27,
        18,
+       21,
        20,
-       19,
-       0,
+       15,
        null
       ]
      },
      "HOM": {
       "label": "Murder",
       "group": "violent",
-      "count": 3,
+      "count": 4,
       "cleared": 3,
       "months": 11,
       "population": 38146,
@@ -2695,7 +2695,7 @@
        0,
        0,
        0,
-       0,
+       1,
        null
       ],
       "cleared_by_month": [
@@ -2716,8 +2716,8 @@
      "RPE": {
       "label": "Rape",
       "group": "violent",
-      "count": 13,
-      "cleared": 6,
+      "count": 14,
+      "cleared": 7,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2730,7 +2730,7 @@
        1,
        1,
        2,
-       0,
+       1,
        0,
        null
       ],
@@ -2744,7 +2744,7 @@
        0,
        1,
        1,
-       0,
+       1,
        0,
        null
       ]
@@ -2752,7 +2752,7 @@
      "ROB": {
       "label": "Robbery",
       "group": "violent",
-      "count": 5,
+      "count": 6,
       "cleared": 6,
       "months": 11,
       "population": 38146,
@@ -2767,7 +2767,7 @@
        0,
        0,
        0,
-       0,
+       1,
        null
       ],
       "cleared_by_month": [
@@ -2788,8 +2788,8 @@
      "ASS": {
       "label": "Aggravated assault",
       "group": "violent",
-      "count": 110,
-      "cleared": 90,
+      "count": 117,
+      "cleared": 97,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2803,7 +2803,7 @@
        17,
        8,
        11,
-       0,
+       7,
        null
       ],
       "cleared_by_month": [
@@ -2816,16 +2816,16 @@
        8,
        10,
        6,
-       9,
-       0,
+       10,
+       6,
        null
       ]
      },
      "BUR": {
       "label": "Burglary",
       "group": "property",
-      "count": 57,
-      "cleared": 34,
+      "count": 62,
+      "cleared": 35,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2839,7 +2839,7 @@
        3,
        5,
        3,
-       0,
+       5,
        null
       ],
       "cleared_by_month": [
@@ -2853,15 +2853,15 @@
        1,
        2,
        2,
-       0,
+       1,
        null
       ]
      },
      "LAR": {
       "label": "Larceny-theft",
       "group": "property",
-      "count": 295,
-      "cleared": 184,
+      "count": 319,
+      "cleared": 200,
       "months": 11,
       "population": 38146,
       "by_month": [
@@ -2874,8 +2874,8 @@
        28,
        27,
        38,
-       20,
-       1,
+       23,
+       22,
        null
       ],
       "cleared_by_month": [
@@ -2887,9 +2887,9 @@
        20,
        20,
        17,
+       19,
        18,
-       17,
-       0,
+       14,
        null
       ]
      },
@@ -4156,7 +4156,7 @@
      "P": {
       "label": "Property crime",
       "group": "property",
-      "count": 157,
+      "count": 158,
       "cleared": 94,
       "months": 12,
       "population": 22866,
@@ -4170,7 +4170,7 @@
        12,
        6,
        10,
-       15,
+       16,
        12,
        14
       ],
@@ -4372,7 +4372,7 @@
      "LAR": {
       "label": "Larceny-theft",
       "group": "property",
-      "count": 139,
+      "count": 140,
       "cleared": 88,
       "months": 12,
       "population": 22866,
@@ -4386,7 +4386,7 @@
        11,
        5,
        9,
-       13,
+       14,
        12,
        14
       ],
@@ -4482,9 +4482,9 @@
      "V": {
       "label": "Violent crime",
       "group": "violent",
-      "count": 23,
-      "cleared": 21,
-      "months": 10,
+      "count": 27,
+      "cleared": 23,
+      "months": 12,
       "population": 22866,
       "by_month": [
        3,
@@ -4497,8 +4497,8 @@
        3,
        0,
        4,
-       null,
-       null
+       4,
+       0
       ],
       "cleared_by_month": [
        1,
@@ -4511,16 +4511,16 @@
        4,
        0,
        3,
-       null,
-       null
+       2,
+       0
       ]
      },
      "P": {
       "label": "Property crime",
       "group": "property",
-      "count": 95,
-      "cleared": 60,
-      "months": 10,
+      "count": 105,
+      "cleared": 67,
+      "months": 12,
       "population": 22866,
       "by_month": [
        11,
@@ -4533,8 +4533,8 @@
        12,
        8,
        8,
-       null,
-       null
+       9,
+       1
       ],
       "cleared_by_month": [
        9,
@@ -4544,11 +4544,11 @@
        5,
        9,
        3,
-       6,
+       7,
        2,
-       6,
-       null,
-       null
+       7,
+       5,
+       0
       ]
      },
      "HOM": {
@@ -4556,7 +4556,7 @@
       "group": "violent",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 12,
       "population": 22866,
       "by_month": [
        0,
@@ -4569,8 +4569,8 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ],
       "cleared_by_month": [
        0,
@@ -4583,16 +4583,16 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ]
      },
      "RPE": {
       "label": "Rape",
       "group": "violent",
-      "count": 4,
+      "count": 5,
       "cleared": 5,
-      "months": 10,
+      "months": 12,
       "population": 22866,
       "by_month": [
        0,
@@ -4605,8 +4605,8 @@
        0,
        0,
        2,
-       null,
-       null
+       1,
+       0
       ],
       "cleared_by_month": [
        0,
@@ -4619,8 +4619,8 @@
        0,
        0,
        2,
-       null,
-       null
+       0,
+       0
       ]
      },
      "ROB": {
@@ -4628,7 +4628,7 @@
       "group": "violent",
       "count": 2,
       "cleared": 2,
-      "months": 10,
+      "months": 12,
       "population": 22866,
       "by_month": [
        0,
@@ -4641,8 +4641,8 @@
        1,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ],
       "cleared_by_month": [
        0,
@@ -4655,16 +4655,16 @@
        1,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ]
      },
      "ASS": {
       "label": "Aggravated assault",
       "group": "violent",
-      "count": 17,
-      "cleared": 14,
-      "months": 10,
+      "count": 20,
+      "cleared": 16,
+      "months": 12,
       "population": 22866,
       "by_month": [
        3,
@@ -4677,8 +4677,8 @@
        2,
        0,
        2,
-       null,
-       null
+       3,
+       0
       ],
       "cleared_by_month": [
        1,
@@ -4691,16 +4691,16 @@
        3,
        0,
        1,
-       null,
-       null
+       2,
+       0
       ]
      },
      "BUR": {
       "label": "Burglary",
       "group": "property",
-      "count": 13,
-      "cleared": 8,
-      "months": 10,
+      "count": 14,
+      "cleared": 9,
+      "months": 12,
       "population": 22866,
       "by_month": [
        2,
@@ -4713,8 +4713,8 @@
        3,
        1,
        0,
-       null,
-       null
+       1,
+       0
       ],
       "cleared_by_month": [
        1,
@@ -4727,16 +4727,16 @@
        1,
        0,
        0,
-       null,
-       null
+       1,
+       0
       ]
      },
      "LAR": {
       "label": "Larceny-theft",
       "group": "property",
-      "count": 82,
-      "cleared": 52,
-      "months": 10,
+      "count": 91,
+      "cleared": 58,
+      "months": 12,
       "population": 22866,
       "by_month": [
        9,
@@ -4749,8 +4749,8 @@
        9,
        7,
        8,
-       null,
-       null
+       8,
+       1
       ],
       "cleared_by_month": [
        8,
@@ -4760,11 +4760,11 @@
        4,
        9,
        3,
-       5,
-       2,
        6,
-       null,
-       null
+       2,
+       7,
+       4,
+       0
       ]
      },
      "MVT": {
@@ -4772,7 +4772,7 @@
       "group": "property",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 12,
       "population": 22866,
       "by_month": [
        0,
@@ -4785,8 +4785,8 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ],
       "cleared_by_month": [
        0,
@@ -4799,8 +4799,8 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ]
      },
      "ARS": {
@@ -4808,7 +4808,7 @@
       "group": "property",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 12,
       "population": 22866,
       "by_month": [
        0,
@@ -4821,8 +4821,8 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ],
       "cleared_by_month": [
        0,
@@ -4835,8 +4835,8 @@
        0,
        0,
        0,
-       null,
-       null
+       0,
+       0
       ]
      }
     }
@@ -7042,13 +7042,13 @@
      "P": {
       "label": "Property crime",
       "group": "property",
-      "count": 62,
+      "count": 63,
       "cleared": 22,
       "months": 12,
       "population": 5036,
       "by_month": [
        5,
-       5,
+       6,
        6,
        2,
        9,
@@ -7258,13 +7258,13 @@
      "LAR": {
       "label": "Larceny-theft",
       "group": "property",
-      "count": 58,
+      "count": 59,
       "cleared": 18,
       "months": 12,
       "population": 5036,
       "by_month": [
        5,
-       5,
+       6,
        6,
        2,
        7,
@@ -7368,9 +7368,9 @@
      "V": {
       "label": "Violent crime",
       "group": "violent",
-      "count": 8,
-      "cleared": 8,
-      "months": 10,
+      "count": 10,
+      "cleared": 9,
+      "months": 11,
       "population": 5036,
       "by_month": [
        2,
@@ -7382,8 +7382,8 @@
        2,
        1,
        0,
-       0,
-       null,
+       1,
+       1,
        null
       ],
       "cleared_by_month": [
@@ -7396,17 +7396,17 @@
        2,
        1,
        0,
+       1,
        0,
-       null,
        null
       ]
      },
      "P": {
       "label": "Property crime",
       "group": "property",
-      "count": 42,
-      "cleared": 10,
-      "months": 10,
+      "count": 45,
+      "cleared": 12,
+      "months": 11,
       "population": 5036,
       "by_month": [
        4,
@@ -7418,8 +7418,8 @@
        9,
        10,
        4,
-       1,
-       null,
+       4,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7432,8 +7432,8 @@
        3,
        1,
        2,
+       2,
        0,
-       null,
        null
       ]
      },
@@ -7442,7 +7442,7 @@
       "group": "violent",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7455,7 +7455,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7469,7 +7469,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ]
      },
@@ -7478,7 +7478,7 @@
       "group": "violent",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7491,7 +7491,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7505,7 +7505,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ]
      },
@@ -7514,7 +7514,7 @@
       "group": "violent",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7527,7 +7527,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7541,16 +7541,16 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ]
      },
      "ASS": {
       "label": "Aggravated assault",
       "group": "violent",
-      "count": 8,
-      "cleared": 8,
-      "months": 10,
+      "count": 10,
+      "cleared": 9,
+      "months": 11,
       "population": 5036,
       "by_month": [
        2,
@@ -7562,8 +7562,8 @@
        2,
        1,
        0,
-       0,
-       null,
+       1,
+       1,
        null
       ],
       "cleared_by_month": [
@@ -7576,17 +7576,17 @@
        2,
        1,
        0,
+       1,
        0,
-       null,
        null
       ]
      },
      "BUR": {
       "label": "Burglary",
       "group": "property",
-      "count": 1,
-      "cleared": 0,
-      "months": 10,
+      "count": 2,
+      "cleared": 1,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7598,8 +7598,8 @@
        1,
        0,
        0,
+       1,
        0,
-       null,
        null
       ],
       "cleared_by_month": [
@@ -7612,17 +7612,17 @@
        0,
        0,
        0,
+       1,
        0,
-       null,
        null
       ]
      },
      "LAR": {
       "label": "Larceny-theft",
       "group": "property",
-      "count": 41,
-      "cleared": 10,
-      "months": 10,
+      "count": 43,
+      "cleared": 11,
+      "months": 11,
       "population": 5036,
       "by_month": [
        4,
@@ -7634,8 +7634,8 @@
        8,
        10,
        4,
-       1,
-       null,
+       3,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7648,8 +7648,8 @@
        3,
        1,
        2,
+       1,
        0,
-       null,
        null
       ]
      },
@@ -7658,7 +7658,7 @@
       "group": "property",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7671,7 +7671,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7685,7 +7685,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ]
      },
@@ -7694,7 +7694,7 @@
       "group": "property",
       "count": 0,
       "cleared": 0,
-      "months": 10,
+      "months": 11,
       "population": 5036,
       "by_month": [
        0,
@@ -7707,7 +7707,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ],
       "cleared_by_month": [
@@ -7721,7 +7721,7 @@
        0,
        0,
        0,
-       null,
+       0,
        null
       ]
      }

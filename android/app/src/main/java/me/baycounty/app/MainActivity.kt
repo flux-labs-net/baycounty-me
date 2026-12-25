@@ -6,23 +6,16 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
@@ -118,34 +111,17 @@ fun AppRoot(store: AppStore, screen: String? = null, nav: Nav = remember { Nav()
         BackHandler(enabled = nav.stack().isNotEmpty() || nav.tab != Tab.HOME) {
             if (!nav.pop()) nav.tab = Tab.HOME
         }
-        Scaffold(
-            containerColor = Brand.canvas,
-            bottomBar = {
-                NavigationBar(containerColor = Brand.surface) {
-                    for (t in tabs) {
-                        NavigationBarItem(
-                            selected = nav.tab == t.tab, onClick = { nav.select(t.tab) },
-                            icon = { Icon(icon(t.symbol), null) }, label = { Text(t.label, style = T.caption2) },
-                            colors = NavigationBarItemDefaults.colors(
-                                selectedIconColor = Brand.navy, selectedTextColor = Brand.navy,
-                                indicatorColor = Brand.navy.copy(alpha = 0.12f),
-                                unselectedIconColor = Brand.secondary, unselectedTextColor = Brand.secondary,
-                            ),
-                        )
-                    }
-                }
-            },
-        ) { pad ->
-            // pad holds the status bar on top and the tab bar below. Padding by both keeps every screen's title bar
-            // below the clock and camera (the top bars then see those insets as already used).
-            Box(Modifier.fillMaxSize().padding(pad).consumeWindowInsets(pad)) {
-                val stack = nav.stack()
-                val top = stack.lastOrNull()
-                val key = "${nav.tab}/${stack.size}/${top?.hashCode() ?: 0}"
-                LaunchedEffect(key) { store.usage.viewed(top?.usageName ?: nav.tab.usageName) }
-                saver.SaveableStateProvider(key) {
-                    if (top == null) TabRoot(nav.tab) else RouteScreen(top)
-                }
+        val top = nav.stack().lastOrNull()
+        val showDock = top == null && (nav.tab == Tab.HOME || nav.tab == Tab.LIVING || nav.tab == Tab.SEARCH)
+        Box(Modifier.fillMaxSize().background(Brand.canvas)) {
+            val stack = nav.stack()
+            val key = "${nav.tab}/${stack.size}/${top?.hashCode() ?: 0}"
+            LaunchedEffect(key) { store.usage.viewed(top?.usageName ?: nav.tab.usageName) }
+            saver.SaveableStateProvider(key) {
+                if (top == null) TabRoot(nav.tab) else RouteScreen(top)
+            }
+            if (showDock) {
+                CivicFloatingDock(selected = nav.tab, onSelect = { nav.select(it) }, modifier = Modifier.align(Alignment.BottomCenter))
             }
         }
         store.presentedTerm?.let { TermSheet(it) { store.presentedTerm = null } }
@@ -155,7 +131,7 @@ fun AppRoot(store: AppStore, screen: String? = null, nav: Nav = remember { Nav()
 @Composable
 private fun TabRoot(tab: Tab) = when (tab) {
     Tab.HOME -> HomeScreen()
-    Tab.LIVING -> LivingHereScreen()
+    Tab.LIVING -> CivicExploreScreen()
     Tab.MONEY -> MoneyScreen()
     Tab.DECIDES -> PlacesScreen()
     Tab.SEARCH -> SearchScreen()
@@ -192,12 +168,16 @@ fun RouteScreen(route: Route) {
         Route.Military -> MilitaryScreen()
         Route.Restaurants -> RestaurantsScreen()
         is Route.Restaurant -> RestaurantDetailScreen(route.license)
+        Route.RestaurantsAbout -> RestaurantsAboutScreen()
         Route.MyHome -> MyHomeScreen()
         Route.AccountSettings -> AccountSettingsScreen()
         Route.Meetings -> MeetingsScreen()
         Route.PublicSafety -> PublicSafetyScreen()
         Route.Overlaps -> OverlapsScreen()
         is Route.TaxBill -> TaxBillScreen(route.districtID)
+        Route.MoneyHub -> MoneyScreen()
+        Route.GovernmentsHub -> PlacesScreen()
+        Route.RecordsLibrary -> PublicRecordsLibraryScreen()
         is Route.BudgetCompare -> BudgetCompareScreen(route.govID)
         is Route.TaxCalculator -> TaxCalculatorScreen(route)
         is Route.GovBudget -> GovBudgetScreen(route.id)
@@ -224,10 +204,13 @@ suspend fun openScreenshotRoute(store: AppStore, nav: Nav, arg: String) {
         "accproject" to Route.AccountabilityProject("pcb-fbr-seg3"), "budget" to Route.BudgetCompare("lh"),
         "craincrement" to Route.CRAIncrement, "chambers" to Route.Chambers, "events" to Route.Events, "beaches" to Route.Beaches, "parks" to Route.Parks, "schools" to Route.Schools, "emergency" to Route.Emergency, "hurricaneprep" to Route.HurricanePrep, "utilities" to Route.Utilities(UTILITIES_SAMPLE), "volunteer" to Route.Volunteer, "military" to Route.Military, "myhome" to Route.MyHome, "pastelections" to Route.Dataset("campaign-history"),
         "roads" to Route.Dataset("road-contracts"), "development" to Route.Dataset("development-projects"),
-        "restaurants" to Route.Restaurants, "restaurant" to Route.Restaurant("1305433"), "newbusinesses" to Route.Dataset("new-businesses"),
-        "publicsafety" to Route.PublicSafety, "overlaps" to Route.Overlaps, "taxbill" to Route.TaxBill(),
+        "restaurants" to Route.Restaurants, "restaurant" to Route.Restaurant("1305433"), "restaurantsabout" to Route.RestaurantsAbout, "newbusinesses" to Route.Dataset("new-businesses"),
+        "publicsafety" to Route.PublicSafety, "overlaps" to Route.Overlaps, "taxbill" to Route.TaxBill(), "recordslibrary" to Route.RecordsLibrary,
     )
+    me.baycounty.app.screens.RestaurantsStart.show = null
     simple[arg]?.let { nav.replace(it); return }
+    // "restaurants:closed" or "restaurants:new" opens the list on that chip
+    if (arg in setOf("restaurants:closed", "restaurants:new")) { me.baycounty.app.screens.RestaurantsStart.show = arg.substringAfter(":"); nav.replace(Route.Restaurants); return }
     if (arg == "setup") { store.previewSetup(); return }
     if (arg == "myhome:settings") { nav.replace(Route.MyHome); nav.push(Route.AccountSettings); return }
     when {

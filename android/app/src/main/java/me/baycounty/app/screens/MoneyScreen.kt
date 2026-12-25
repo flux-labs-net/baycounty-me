@@ -41,7 +41,7 @@ private val moneyItems: Map<MoneySection, List<MoneyItem>> = mapOf(
         MoneyItem("Utilities & trash day", "trash", "Who provides what, and your pickup day", Route.Utilities()),
         MoneyItem("Fees on your tax bill", "doc.plaintext", "Fire, stormwater and other flat fees", Route.Dataset("fees-assessments")),
         MoneyItem("Exemptions", "house", "Homestead, veterans, seniors and more", Route.Dataset("property-tax-exemptions")),
-        MoneyItem("Amendment 3", "checklist", "What the ballot amendment would change", Route.Amendment3()),
+        MoneyItem("Amendment 3", "checklist", "Passed: the new homestead exemption, and when", Route.Amendment3()),
         MoneyItem("Tourist tax", "bed.double", "The 5% bed tax visitors pay", Route.Dataset("bed-tax-collections")),
         MoneyItem("Tax rates by year", "chart.line.uptrend.xyaxis", "Every taxing authority, 2020 to 2025", Route.Dataset("property-tax-rates")),
     ),

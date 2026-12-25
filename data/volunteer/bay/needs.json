@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-25",
  "fetched": {
-  "United Way of Northwest Florida": "2026-12-04T11:28:18+00:00",
-  "Idealist": "2026-12-04T11:29:03+00:00"
+  "United Way of Northwest Florida": "2026-12-25T22:03:30+00:00",
+  "Idealist": "2026-12-25T22:04:18+00:00"
  },
  "errors": [],
  "needs": [
@@ -183,26 +183,26 @@
    "first_seen": "2026-11-24"
   },
   {
-   "need_id": "idealist:2b6773f676924988951576a78da13f42",
+   "need_id": "idealist:e100dc88e0fd4d3280c02ba00a872199",
    "board": "Idealist",
-   "title": "Volunteer for Emerald Coast Hospice",
-   "organization": "Emerald Coast Hospice - Panama City",
+   "title": "Open your door to an exchange student. Gain family for life.",
+   "organization": "AnB Education",
    "organization_board_id": null,
    "cause": null,
    "schedule": "Ongoing",
    "when": null,
    "starts": null,
    "ends": null,
-   "description": "Listen, Read, Sing Hold a hand Make gifts for patients Run Errands or perform light housekeeping Share a gift or baked goods Veteran-to-veteran Support",
+   "description": "Do you want to make a difference in a young person's life while you learn about another culture, create and build friendships and make ever-lasting memories? Do you have a caring heart and extra space in your home? AnB Education is looking for you! Make a difference today and host an international student! All our students need is: A bedroom (can be shared with host sibling) 3 meals a day Transportation to and from school, if there are no school buses provided A welcoming family! All other expenses (activity fees, personal items, etc.) are paid for by the student and their natural parents.…",
    "details": null,
-   "city": "Panama City",
-   "zip": "32405",
+   "city": "Lynn Haven",
+   "zip": null,
    "remote": false,
-   "posted": "2026-10-01",
-   "closes": "2027-03-30",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/2b6773f676924988951576a78da13f42-volunteer-for-emerald-coast-hospice-emerald-coast-hospice-panama-city-panama-city",
+   "posted": "2026-12-16",
+   "closes": "2027-06-14",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/e100dc88e0fd4d3280c02ba00a872199-open-your-door-to-an-exchange-student-gain-family-for-life-anb-education-lynn-haven",
    "source_url": "https://www.idealist.org/en/volunteer-in-panama-city-fl",
-   "first_seen": "2026-10-27"
+   "first_seen": "2026-12-25"
   },
   {
    "need_id": "idealist:98b602b5aaae421b9a5f94c2ca78595e",
@@ -243,7 +243,7 @@
    "zip": "32407",
    "remote": false,
    "posted": "2025-07-16",
-   "closes": "2027-04-18",
+   "closes": "2027-06-07",
    "url": "https://www.idealist.org/en/volunteer-opportunity/c83957ed55ae4337b2e678cc9c8b6c44-32407-stitch-a-memory-bear-create-a-forever-friend-pcb-vitas-healthcare-of-pensacola-panama-city",
    "source_url": "https://www.idealist.org/en/volunteer-in-panama-city-fl",
    "first_seen": "2026-10-27"
@@ -265,7 +265,7 @@
    "zip": "32408",
    "remote": false,
    "posted": "2025-07-16",
-   "closes": "2027-04-18",
+   "closes": "2027-06-06",
    "url": "https://www.idealist.org/en/volunteer-opportunity/6d0ec9add4ef41bf8b164e1c30fbcebd-32408-stitch-a-memory-bear-create-a-forever-friend-pcb-vitas-healthcare-of-pensacola-panama-city",
    "source_url": "https://www.idealist.org/en/volunteer-in-panama-city-fl",
    "first_seen": "2026-10-27"
@@ -399,28 +399,6 @@
    "posted": null,
    "closes": null,
    "url": "https://volunteer.unitedwaynwfl.org/need/detail/?need_id=961019",
-   "source_url": "https://volunteer.unitedwaynwfl.org/need/",
-   "first_seen": "2026-10-27"
-  },
-  {
-   "need_id": "uw:1153070",
-   "board": "United Way of Northwest Florida",
-   "title": "AD Harris Food Pantry",
-   "organization": "Rebuild Bay County, Inc",
-   "organization_board_id": "uw:144784",
-   "cause": "Food Prep",
-   "schedule": "Shifts",
-   "when": "Multiple Shifts Available",
-   "starts": null,
-   "ends": null,
-   "description": "The A.D. Harris Food Pantry provides nutritious food and essential grocery items to individuals and families facing food insecurity. Through regular distributions, food rescue, community partnerships, and volunteer support, the pantry helps ensure that Bay County residents have reliable access to food and other critical resources. Volunteers needed for receiving, stocking and driving (Tues/Fri), and distribution (Tues, Sat).",
-   "details": "Team Size: 2 - 15 members per team; Is Outdoors",
-   "city": "Panama City",
-   "zip": "32401",
-   "remote": false,
-   "posted": null,
-   "closes": null,
-   "url": "https://volunteer.unitedwaynwfl.org/need/detail/?need_id=1153070",
    "source_url": "https://volunteer.unitedwaynwfl.org/need/",
    "first_seen": "2026-10-27"
   },

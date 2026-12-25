@@ -45,7 +45,9 @@ from overlaps_page import overlaps_page, for_page as overlap_sections
 from updates import updates_page, rss, last_updated, nice as nice_date
 import page_dates
 OUT = os.path.join(ROOT, 'public')
-from place import SITE, DOMAIN, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS, wordmark_html, governments as _place_govs
+from place import (SITE, DOMAIN, NAME as PLACE_NAME, STATE as PLACE_STATE, STATE_SLUG, COUNTY_SLUG,
+                   SCOPE_PATH, PLATFORM, LABEL as PLACE_LABEL, EMAIL, OPERATOR, OFFICIALS,
+                   wordmark_html, governments as _place_govs, city_scope_path, all_places as _all_places)
 PREVIEW = {}  # path -> (title, summary) for link previews, filled from og.preview_text()
 from es_pages import ES_ALT, es_date, updated_key as es_updated_key  # Spanish page -> English twin (hreflang, language switch)
 EN_TO_ES = {v: k for k, v in ES_ALT.items()}
@@ -159,6 +161,92 @@ MENU_ACCT = ('<li class="menu-acct"><a href="/account"><span class="st-ic"><span
              '<svg class="acct-chev" width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 2l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>')
 
 
+def scope_bar_html(active):
+    """Persistent /state/county/city scope breadcrumb bar at the top of every page.
+    Mirrors the federated URL path (US / State / County / City) with interactive state/county/city switchers."""
+    import html as _h
+    govs = _place_govs()
+    cities = [g for g in govs if g.get('kind') == 'city']
+    places = _all_places()
+    state_href = f'/{STATE_SLUG}'
+    on_us = active == '/us'
+    on_state = active == state_href
+    cur_city = None
+    if active.startswith('/governments/'):
+        slug = active.split('/governments/', 1)[1].strip('/')
+        cur_city = next((g for g in cities if g['slug'] == slug), None)
+    route = '/us' if on_us else (state_href if on_state else (city_scope_path(cur_city['slug']) if cur_city else SCOPE_PATH))
+    plat = _h.escape(PLATFORM.get('name', 'CivicLedger'))
+
+    if on_us:
+        seen_st = {}
+        for p in places:
+            seen_st.setdefault(p['_state_slug'], p.get('state_name', p['_state_slug'].upper()))
+        st_links = ''.join(
+            f'<li><a href="/{s}"><span>{_h.escape(nm)}</span><code>/{s}</code></a></li>'
+            for s, nm in seen_st.items()
+        )
+        path_html = (
+            f'<a class="sc-seg sc-active" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="sc-seg sc-pick">Choose a state{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Indexed states">'
+            f'<div class="sc-menu-hd"><span>United States · Indexed states</span><a href="/open-data">Open data →</a></div>'
+            f'<ul>{st_links}</ul>'
+            f'</div></details>'
+        )
+    elif on_state:
+        st_counties = [p for p in places if p['_state_slug'] == STATE_SLUG]
+        co_links = ''.join(
+            f'<li><a href="{"/" if p["_active"] else p["_scope_path"]}"><span>{_h.escape(p["name"])}</span><code>{_h.escape(p["_scope_path"])}</code></a></li>'
+            for p in st_counties
+        )
+        path_html = (
+            f'<a class="sc-seg sc-tier-link" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="sc-seg sc-active" href="{state_href}">{_h.escape(PLACE_STATE)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="sc-seg sc-pick">Choose a county{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Counties in {_h.escape(PLACE_STATE)}">'
+            f'<div class="sc-menu-hd"><span>{_h.escape(PLACE_STATE)} · Indexed counties</span><a href="/open-data">Open data →</a></div>'
+            f'<ul>{co_links}</ul>'
+            f'</div></details>'
+        )
+    else:
+        city_links = ''.join(
+            f'<li><a href="/governments/{g["slug"]}"{" aria-current=page" if cur_city and cur_city["slug"] == g["slug"] else ""}>'
+            f'<span>{_h.escape(g["short"])}</span><code>{city_scope_path(g["slug"])}</code></a></li>'
+            for g in cities
+        )
+        city_label = _h.escape(cur_city['short']) if cur_city else ('Elige una ciudad' if active.startswith('/es') else 'Choose a city')
+        city_cls = 'sc-seg sc-active' if cur_city else 'sc-seg sc-pick'
+        county_cls = 'sc-seg' if cur_city else 'sc-seg sc-active'
+        path_html = (
+            f'<a class="sc-seg sc-tier-link sc-tier" href="/us">United States</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="sc-seg sc-tier-link" href="{state_href}">{_h.escape(PLACE_STATE)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<a class="{county_cls}" href="/">{_h.escape(PLACE_NAME)}</a>'
+            f'<span class="sc-slash" aria-hidden="true">/</span>'
+            f'<details class="sc-drop">'
+            f'<summary class="{city_cls}">{city_label}{CHEV}</summary>'
+            f'<div class="sc-menu" role="region" aria-label="Cities in {_h.escape(PLACE_NAME)}">'
+            f'<div class="sc-menu-hd"><span>{_h.escape(PLACE_NAME)} · {len(cities)} cities</span><a href="/governments">All {len(govs)} govs →</a></div>'
+            f'<ul>{city_links}</ul>'
+            f'</div></details>'
+        )
+
+    return f'''<div class="scope-bar" aria-label="Jurisdiction scope"><div class="scope-bar-in">
+  <div class="sc-path">{path_html}</div>
+  <div class="sc-meta">
+    <span class="sc-plat">{plat}</span>
+    <code class="sc-route">{_h.escape(route)}</code>
+  </div>
+</div></div>'''
+
+
 def nav_html(active):
     es = active.startswith('/es')
     items = []
@@ -173,11 +261,14 @@ def nav_html(active):
     # The Spanish pages keep a way back to English; the English pages have no language link for now (Jeremy, 2026-10-24).
     cur = ' aria-current="page"' if active == '/ask' else ''
     ask = '' if es else f'<a class="ask-btn" href="/ask"{cur}>{ASK_ICON}<span>Ask</span></a>'
+    view_btn = '' if es else '<button type="button" class="view-btn" id="viewModeBtn" aria-label="Switch between Simple and Full data view" aria-pressed="false"><span class="vb-s">Simple</span><span class="vb-f">Full</span></button>'
     lang = '<a class="lang-link" href="__LANGHREF__" lang="__LANGCODE__" hreflang="__LANGCODE__">__LANGLABEL__</a>' if es else ''
-    return f'''<header class="site-head"><div class="site-head-in">
+    return f'''{scope_bar_html(active)}
+<header class="site-head"><div class="site-head-in">
   <a class="wordmark" href="{'/es' if es else '/'}" aria-label="{SITE} {'inicio' if es else 'home'}"><span>{wordmark_html()}</span></a>
   <nav aria-label="Main"><ul id="site-menu" class="menu">{"".join(items)}{'' if es else MENU_ACCT}</ul></nav>
   {lang}
+  {view_btn}
   {ask}
   <a class="search-btn" href="/search" aria-label="Search" aria-keyshortcuts="/ Control+K">{SEARCH_ICON}</a>
   {'' if es else ACCOUNT_BTN}
@@ -262,7 +353,19 @@ MENU_JS = '''(() => {
     if (run) run(h);
     return h;
   };
-  const root = document.documentElement, tb = document.getElementById('themeBtn');
+  const root = document.documentElement, tb = document.getElementById('themeBtn'), vb = document.getElementById('viewModeBtn');
+  const setView = v => {
+    const mode = v === 'full' ? 'full' : 'simple';
+    root.setAttribute('data-view', mode);
+    try { localStorage.setItem('bcmView', mode); } catch (e) {}
+    if (vb) { vb.dataset.mode = mode; vb.setAttribute('aria-pressed', mode === 'full' ? 'true' : 'false'); }
+  };
+  setView(root.getAttribute('data-view') || 'simple');
+  if (vb) vb.addEventListener('click', () => setView(root.getAttribute('data-view') === 'full' ? 'simple' : 'full'));
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-set-view]');
+    if (t) { setView(t.getAttribute('data-set-view')); window.scrollTo({top: 0, behavior: 'smooth'}); }
+  });
   const I = window.BCM_I18N || {}, NAMES = I.theme || {system: 'System', light: 'Light', dark: 'Dark'}, NEXT = {system: 'light', light: 'dark', dark: 'system'};
   const current = () => root.getAttribute('data-theme') || 'system';
   const show = m => { tb.dataset.mode = m; tb.querySelector('.theme-lbl').textContent = NAMES[m]; tb.setAttribute('aria-label', (I.themeLabel || 'Theme: ') + (m === 'system' ? I.themeSystem || 'match system' : NAMES[m].toLowerCase()) + (I.themeClick || '. Click to change.')); };
@@ -290,8 +393,11 @@ MENU_JS = '''(() => {
     const l = li.getBoundingClientRect().left, w = m.offsetWidth || Math.min(760, innerWidth - 32);
     m.style.setProperty('--mx', Math.max(16 - l, Math.min(0, innerWidth - 16 - w - l)) + 'px'); };
   document.querySelectorAll('.has-sub').forEach(li => ['mouseenter', 'focusin', 'click'].forEach(ev => li.addEventListener(ev, () => placeMega(li))));
-  document.addEventListener('click', e => { if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false'));
+    if (!e.target.closest('.sc-drop')) document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open'));
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
 })();
 '''
 
@@ -460,14 +566,14 @@ def _layout(title, desc, path, body, extra_head=''):
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{img}">
 <meta name="twitter:image:alt" content="{t}: {SITE}, public records for {PLACE_LABEL}">
-{ld}<meta name="theme-color" content="#1E3A76" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
-<script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
+{ld}<meta name="theme-color" content="#112236" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1118" media="(prefers-color-scheme: dark)">
+<script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var v=localStorage.getItem('bcmView');document.documentElement.setAttribute('data-view',v==='full'?'full':'simple')}}catch(e){{document.documentElement.setAttribute('data-view','simple')}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="alternate" type="application/rss+xml" title="{SITE} updates" href="/updates.xml">
 <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};window.si=window.si||function(){{(window.siq=window.siq||[]).push(arguments)}};</script>
@@ -567,7 +673,34 @@ def cra_page():
                   '<div class="stamp"><button type="button" id="pdf" class="pdf-btn"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12v2h10v-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Export PDF</button><span>Data updated Oct 20, 2026<br>Six CRAs · 11 districts</span></div>')
     from city_filter import city_bar as _city_bar, CRA_CODE as _CRA_CODE
     t = t.replace('</header>\n\n  <div class="kpis" id="kpis"></div>', '</header>\n' + _city_bar(list(_CRA_CODE), legacy='cra cras', label='City', all_label='All six CRAs') + '\n  <p class="print-meta" id="printMeta"></p>\n\n  <div class="kpis" id="kpis"></div>', 1)
-    t = t.replace('</style>', PRINT_CSS + '</style>', 1)
+    t = re.sub(r':root\{.*?:root\[data-theme="dark"\]\{[^}]*\}', (
+        ':root{--water:#E6EFF2;--land:#EFEBE1;--landline:#A7A090;--city:#DFDCD3;--cityline:#FCFBF7;'
+        '--c-pc:#24527A;--c-pcb:#BE4334;--c-lh:#C8841E;--c-cw:#27675C;--c-sf:#6C5B8E;--c-pk:#2D7A8A;'
+        '--good:#27675C;--warn:#C8841E;--none:#7C8895}\n'
+        '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}}\n'
+        ':root[data-theme="dark"]{'
+        '--water:#0D1B28;--land:#162230;--landline:#33485E;--city:#1F2E40;--cityline:#0B1118;'
+        '--c-pc:#6BB4E8;--c-pcb:#F07B6E;--c-lh:#F5B84D;--c-cw:#38C6B4;--c-sf:#A891E0;--c-pk:#7CC7E4;'
+        '--good:#38C6B4;--warn:#F5B84D;--none:#6B7E94}'
+    ), t, count=1, flags=re.S)
+    cra_atlas_css = (
+        '\n/* Civic Atlas override for CRA spending dashboard */\n'
+        '.wrap h1{font-family:var(--f-display);letter-spacing:-.025em;font-weight:700}\n'
+        '.wrap .kpis{gap:0!important;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(17,34,54,.04)}\n'
+        '.wrap .kpis .kpi{border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:18px 20px!important}\n'
+        '.wrap .kpis .kpi:last-child{border-right:0!important}\n'
+        '.wrap .kpis .kpi .l{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}\n'
+        '.wrap .kpis .kpi .v{font-family:var(--f-data);font-weight:700}\n'
+        '.wrap .card,.wrap .panel{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(17,34,54,.04)!important}\n'
+        '.wrap .hd{border-bottom:2px solid var(--ink)!important;padding-bottom:8px!important;margin-bottom:14px!important}\n'
+        '.wrap .hd h2{font-family:var(--f-display)!important;font-weight:700!important}\n'
+        '.wrap table thead th{background:var(--sunken)!important;border-bottom:1.5px solid var(--ink)!important;font-size:.7rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}\n'
+        '@media (max-width:760px){.wrap .kpis .kpi{border-right:0!important;border-bottom:1px solid var(--line)!important}.wrap .kpis .kpi:last-child{border-bottom:0!important}}\n'
+    )
+    t = t.replace('</style>', PRINT_CSS + cra_atlas_css + '</style>', 1)
     t = t.replace('<p class="print-meta" id="printMeta"></p>', '<p class="print-meta" id="printMeta"></p>' + CRA_EXPLAINER, 1)
     t = t.replace('<p class="lede">Every Community Redevelopment Agency in Bay County', '<p class="lede">Every ' + term('cra', 'Community Redevelopment Agency') + ' in Bay County', 1)
     t = t.replace('>Tax increment revenue by fiscal year, each on its own scale.', '>' + term('tif', 'Tax increment') + ' revenue by ' + term('fiscal-year', 'fiscal year') + ', each on its own scale.', 1)
@@ -647,6 +780,7 @@ window.BCReportMeta = () => 'Report: ' + filterSummary();
 
 
 from home import home_page
+from places_page import state_page, national_page
 from gov_pages import gov_page, govs_index
 from compare_page import compare_page
 from opendata import opendata_page
@@ -793,6 +927,8 @@ def privacy_page():
 
 PAGES = [
     ('/', 'Bay County public records, mapped', 'Maps, money and public records for Bay County, Florida, with a source on every figure.', home_page),
+    ('/us', 'United States public records by state and county', 'Federated civic ledger organized by /state/county/city: indexed states, counties, local governments, open datasets and national public sources.', national_page),
+    (f'/{STATE_SLUG}', f'{PLACE_STATE} public records by county', f'Explore indexed {PLACE_STATE} counties and municipalities, property tax ranges, budgets, debt and statewide public data sources.', state_page),
     ('/my-address', 'My Address', 'Look up any Bay County address: property tax estimate, who represents you, zoned schools, flood and evacuation zones, and whether it is in a redevelopment district.', lambda: addr_page(OUT)),
     ('/public-money/cra-spending', 'CRA Spending',
      'Interactive map and ledger of Bay County, Florida\'s six Community Redevelopment Agencies: who was paid, where, and for what.', cra_page),
@@ -800,8 +936,8 @@ PAGES = [
      "How much property tax Bay County and the cities pay to the six Community Redevelopment Agencies each year (seven tax-increment areas), who pays it, what has been paid so far and what it could add up to before each CRA ends, with the method and the missing years.", lambda: cra_increment_page(OUT)),
     ('/public-money/tax-dollars', 'How your tax dollars are allocated',
      'Estimate your Bay County property tax bill and see who gets each slice, plus where the county, schools and every city get their money and what they spend it on.', lambda: tax_page(OUT, gov_panel=False)),
-    ('/public-money/amendment-3', 'Amendment 3: what changes in Bay County',
-     'What Florida\'s 2026 Amendment 3 would do to Bay County property tax bills and local budgets, using the state\'s own estimates. Before-and-after calculator; both sides\' arguments; no position taken.', lambda: amend_page(OUT)),
+    ('/public-money/amendment-3', 'Amendment 3 passed: what changes in Bay County',
+     'Florida voters approved Amendment 3 on Nov 3, 2026. The homestead exemption on county, city and district taxes becomes $150,000 in 2027 and $250,000 in 2028; 2026 bills don\'t change. Your bill before and after, the state\'s estimates for each local budget, and when each change starts.', lambda: amend_page(OUT)),
     ('/public-money/hurricane-michael', 'Where the Hurricane Michael money went', 'FEMA, HUD and state recovery money in Bay County after Hurricane Michael: every FEMA project, household aid by city, Rebuild Florida awards, debris costs and the Lynn Haven case.', lambda: michael_page(OUT)),
     ('/public-money/tourist-tax', 'The bed tax: what visitors pay and where it goes', "Bay County's 5% tourist development tax: ten years of collections by zone, how the pennies are split, what Visit Panama City Beach spends, and who decides.", lambda: bedtax_page(OUT)),
     ('/public-money/sales-tax-projects', 'Half-cent sales taxes: promised vs built', "Every infrastructure sales tax project on Bay County's map with its status, the county's surtax money by year, and the school half-cent.", lambda: surtax_page(OUT)),

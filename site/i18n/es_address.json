@@ -69,8 +69,8 @@
    "<h3>Cálculo aproximado del impuesto a la propiedad</h3>"
   ],
   [
-   "<h3>If Amendment 3 passes</h3>",
-   "<h3>Si se aprueba la Enmienda 3 (Amendment 3)</h3>"
+   "<h3>Amendment 3: starts with 2027 bills</h3>",
+   "<h3>Enmienda 3 (Amendment 3): empieza con las facturas de 2027</h3>"
   ],
   [
    "<h3>Zoned public schools</h3>",
@@ -119,12 +119,12 @@
    "'<p>Esta dirección <b>no está dentro de un distrito de una CRA</b>, así que todo su impuesto a la propiedad de la ciudad y del condado va a los presupuestos normales de esos gobiernos.</p><p class=\"small\"><a href=\"/public-money/cra-spending\">Vea las CRA del Condado de Bay →</a></p>'"
   ],
   [
-   "<p class=\"muted small\">Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here would collect less; see the state's estimates. <a href=\"/public-money/amendment-3\">Amendment 3 →</a></p>`",
-   "<p class=\"muted small\">Supone que las tasas no cambian y que el dueño ya era residente de Florida antes de 2027. Los gobiernos locales de aquí recaudarían menos; vea los cálculos del estado. <a href=\"/public-money/amendment-3\">Enmienda 3 →</a></p>`"
+   "<p class=\"muted small\">2026 bills don't change. Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here will collect less; see the state's estimates. <a href=\"/public-money/amendment-3\">Amendment 3 →</a></p>`",
+   "<p class=\"muted small\">Las facturas de 2026 no cambian. Supone que las tasas no cambian y que el dueño ya era residente de Florida antes de 2027. Los gobiernos locales de aquí recaudarán menos; vea los cálculos del estado. <a href=\"/public-money/amendment-3\">Enmienda 3 →</a></p>`"
   ],
   [
-   "`<p>This property has no homestead exemption, so Amendment 3 wouldn't lower its tax bill directly. It would limit how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${",
-   "`<p>Esta propiedad no tiene exención de homestead, así que la Enmienda 3 no bajaría directamente su factura de impuestos. Limitaría qué tan rápido puede subir su valor gravado a <b>5% al año en vez de 10%</b> para los impuestos no escolares.${"
+   "`<p>This property has no homestead exemption, so Amendment 3 doesn't lower its tax bill directly. Starting in 2027 it limits how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${",
+   "`<p>Esta propiedad no tiene exención de homestead, así que la Enmienda 3 no baja directamente su factura de impuestos. A partir de 2027 limita qué tan rápido puede subir su valor gravado a <b>5% al año en vez de 10%</b> para los impuestos no escolares.${"
   ],
   [
    "<p class=\"small muted\">Building permits aren't published as open data. Search them on <a href=\"https://portal.baycountyfl.gov/Permit/Locator\" target=\"_blank\" rel=\"noopener\">Bay County's permit portal</a>",
@@ -139,8 +139,8 @@
    "`<i class=\"sw city\"></i> límites de la ciudad <i class=\"sw cra\"></i> distritos de CRA · ${local ? 'unas 3 millas de ancho' : 'todo el Condado de Bay <span class=\"sw cty\"></span> límite del condado'}`"
   ],
   [
-   "`<p>With the full $250,000 homestead exemption on today's value and rates, this home's county, city and district taxes would drop by about <b>${usd(save)} a year</b>${",
-   "`<p>Con la exención de homestead completa de $250,000, según el valor y las tasas de hoy, los impuestos del condado, de la ciudad y de los distritos de esta vivienda bajarían unos <b>${usd(save)} al año</b>${"
+   "`<p>On today's value and rates, this home's county, city and district taxes drop by about <b>${usd(save27)}</b> on the 2027 bill and <b>${usd(save)} a year</b> from the 2028 bill on${",
+   "`<p>Según el valor y las tasas de hoy, los impuestos del condado, de la ciudad y de los distritos de esta vivienda bajan unos <b>${usd(save27)}</b> en la factura de 2027 y <b>${usd(save)} al año</b> desde la factura de 2028${"
   ],
   [
    "<p class=\"muted\">No parcel record came back for this address, so there's no value to estimate from. <a href=\"/public-money/tax-dollars\">Use the calculator →</a></p>",
@@ -363,8 +363,8 @@
    "'<b>Zona D</b> · riesgo de inundación no determinado'"
   ],
   [
-   "', to zero; it would still pay school tax'",
-   "', hasta cero; aún pagaría el impuesto escolar'"
+   "', to zero; it still pays school tax'",
+   "', hasta cero; aún paga el impuesto escolar'"
   ],
   [
    "'<p class=\"small muted\">None nearby.</p>'",

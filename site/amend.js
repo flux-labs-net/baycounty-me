@@ -34,10 +34,10 @@ function saveUrl(v) {
 // taxable values per scenario: [label, school, non-school]
 function scenarios(v, k) {
   const today = k === 'non' ? [v, v] : [Math.max(0, v - 25000), Math.max(0, v - Math.min(v, 25000) - Math.max(0, Math.min(v - 50000, D.second)))];
-  if (k === 'non') return [['Today', ...today], ['2027 bill', ...today], ['2028 bill and after', ...today]];
+  if (k === 'non') return [['2026 bill (now)', ...today], ['2027 bill', ...today], ['2028 bill and after', ...today]];
   const sch = Math.max(0, v - 25000);
   const e27 = k === 'new' ? 50000 : 150000, e28 = k === 'new' ? 51220 : 250000;
-  return [['Today', ...today], ['2027 bill', sch, Math.max(0, v - e27)], ['2028 bill and after', sch, Math.max(0, v - e28)]];
+  return [['2026 bill (now)', ...today], ['2027 bill', sch, Math.max(0, v - e27)], ['2028 bill and after', sch, Math.max(0, v - e28)]];
 }
 function bill(dist, sc) {
   return dist.stack.map(id => { const a = D.auth[id], m = a.m[L] || 0, base = a.school ? sc[1] : sc[2]; return {id, n: a.n, g: a.g, school: a.school, m, amt: base / 1000 * m}; }).filter(r => r.m > 0);
@@ -61,10 +61,10 @@ function calc() {
   }).join('') + `<ul class="leg mini"><li><i style="background:var(--s2)"></i><span>County, city and districts</span></li><li><i style="background:var(--s1)"></i><span>Schools</span></li></ul>`;
   bindTips($('cmp'), i => `<b>${scs[i][0]}</b><br>Schools: ${usd(schoolT[i])} (taxed on ${usd(scs[i][1])})<br>Everything else: ${usd(tots[i] - schoolT[i])} (taxed on ${usd(scs[i][2])})`);
   $('cmpNote').innerHTML = k === 'non'
-    ? 'Amendment 3 doesn\'t lower this property\'s taxes directly. It slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%.'
+    ? 'Amendment 3 doesn\'t lower this property\'s taxes directly. Starting in 2027 it slows how fast the taxed value can rise: at most 5% a year instead of 10% for non-school taxes. That only matters if the market value is rising faster than 5%.'
     : k === 'new'
       ? 'Newer residents get $50,000 off non-school taxes for their first four years with a homestead, then the larger exemption in year five.'
-      : (scs[2][2] === 0 ? 'At this value the home would owe <b>no county, city or special-district property tax</b>, only school tax.' : 'The savings top out once the exemption reaches $250,000. Above that, every extra dollar of value is taxed as it is today.');
+      : (scs[2][2] === 0 ? 'At this value, from the 2028 bill on, the home owes <b>no county, city or special-district property tax</b>, only school tax.' : 'The savings top out once the exemption reaches $250,000. Above that, every extra dollar of value is taxed as it is today.');
   const t = $('cmpTable');
   t.innerHTML = `<thead><tr><th scope="col">Who gets it</th><th scope="col" class="num">Rate</th>${scs.map(s => `<th scope="col" class="num">${s[0]}</th>`).join('')}</tr></thead><tbody>` +
     bills[0].map((r, ri) => `<tr><th scope="row"><i class="dot" style="background:${col(r.g)}"></i>${esc(r.n)}</th><td class="num">${String(+r.m.toFixed(4))}</td>${bills.map(b => `<td class="num">${usd(b[ri].amt)}</td>`).join('')}</tr>`).join('') +

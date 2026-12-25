@@ -203,6 +203,17 @@ inp.addEventListener('keydown', e => {
 });
 list.addEventListener('mousedown', e => { const li = e.target.closest('li[data-i]'); if (li) { e.preventDefault(); pick(items[+li.dataset.i]); } });
 document.addEventListener('click', e => { if (!e.target.closest('.ac')) hideList(); });
+document.querySelectorAll('[data-sample-addr]').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const raw = btn.dataset.sampleAddr || '';
+    inp.value = title(raw);
+    const fields = {outFields: 'ADDRESS,UNIT,CMNTY,ZIP,RENUM', returnGeometry: 'true', outSR: 4326, resultRecordCount: 1};
+    try {
+      const f = await q('Admin_A12/MapServer/3', {where: `ADDRESS = '${clean(raw)}'`, ...fields});
+      if (f[0]) pick(f[0]); else suggest();
+    } catch (e) { suggest(); }
+  });
+});
 
 function pick(f) {
   hideList();
@@ -219,7 +230,9 @@ async function load(f) {
   $('err').hidden = true; $('out').hidden = false;
   $('aTitle').textContent = title(a.ADDRESS) + (a.UNIT ? ' #' + a.UNIT : '');
   $('aSub').textContent = `${a.CMNTY || ''}, FL ${a.ZIP || ''} · Loading…`;
-  document.querySelectorAll('.addr-grid .card > :not(h3)').forEach(el => { if (el.id !== 'map') el.innerHTML = '<p class="muted small">Loading…</p>'; });
+  document.querySelectorAll('.addr-grid .card > :not(h3)').forEach(el => { if (el.id !== 'map' && !el.classList.contains('a-map-hd')) el.innerHTML = '<p class="muted small">Loading…</p>'; });
+  if ($('aBadges')) $('aBadges').innerHTML = '';
+  if ($('mapCoords') && pt) $('mapCoords').textContent = `${pt.y.toFixed(4)}°N, ${Math.abs(pt.x).toFixed(4)}°W`;
   const parcelP = a.RENUM ? q('Admin_A12/MapServer/6', {where: `A1RENUM='${String(a.RENUM).replace(/'/g, '')}'`}).then(x => x[0]?.attributes || null).catch(() => null)
                           : atPoint('Admin_A12/MapServer/6', pt).then(x => x?.[0] || null);
   const near = (layer) => q(`Admin_A12/MapServer/${layer}`, {geometry: JSON.stringify({x: pt.x, y: pt.y, spatialReference: {wkid: 4326}}), geometryType: 'esriGeometryPoint', inSR: 4326, distance: 10, units: 'esriSRUnit_StatuteMile', returnGeometry: 'true', outSR: 4326})
@@ -244,6 +257,7 @@ async function load(f) {
   renderCra(cra);
   renderSafe(flood, evac, mosq, tdc, fire, lib, park);
   renderGovLinks(govKey);
+  renderSummary(parcel, cityName, cra, comm, flood, evac, es, ms, hs, fire);
   if (window.BCUtil) BCUtil.card($('utilBody'), {lat: pt.y, lon: pt.x}).then(() => { const m = document.createElement('p'); m.className = 'muted small'; m.innerHTML = '<a href="/utilities?a=' + encodeURIComponent(a.ADDRESS) + '">Full utilities page →</a>'; $('utilBody').append(m); });
   loadDev(pt, cityName);
   loadNear(pt, govKey);
@@ -272,6 +286,44 @@ function govRecordLinks(k) {
 function renderGovLinks(k) {
   const keys = [...new Set([k, 'county', 'schools'])];
   $('govBody').innerHTML = `<dl class="kv">${keys.map(govRecordLinks).join('')}</dl><p class="muted small">${esc(X.govNote)}</p>`;
+}
+function renderSummary(parcel, cityName, cra, comm, flood, evac, es, ms, hs, fire) {
+  const badges = [];
+  badges.push(`<span class="addr-badge is-primary">${esc(cityName ? 'City of ' + cityName : 'Unincorporated Bay County')}</span>`);
+  if (comm?.[0]?.NAME) badges.push(`<span class="addr-badge is-teal">${esc(comm[0].NAME)}</span>`);
+  if (evac?.[0]?.EZONE) badges.push(`<span class="addr-badge">Evac Zone ${esc(evac[0].EZONE)}</span>`);
+  if (flood?.zone?.FLD_ZONE) badges.push(`<span class="addr-badge">Flood Zone ${esc(flood.zone.FLD_ZONE)}</span>`);
+  if (cra?.[0]?.CRA) badges.push(`<span class="addr-badge is-red">Inside ${esc(cra[0].CRA)}</span>`);
+  if ($('aBadges')) $('aBadges').innerHTML = badges.join('');
+
+  if ($('asTax')) {
+    if (parcel) {
+      const {d} = distFor(parcel, cityName), t = taxParts(parcel);
+      const tot = d.stack.reduce((s, aid) => { const a = D.auth[aid]; return s + ((a.school ? t.school : t.non) / 1000 * a.m); }, 0);
+      $('asTax').textContent = usd(tot) + '/yr';
+      $('asTaxSub').textContent = `${t.hx ? 'With homestead' : 'No homestead'} · ${+d.total.toFixed(4)} mills`;
+    } else {
+      $('asTax').textContent = 'n/a';
+      $('asTaxSub').textContent = 'No parcel record';
+    }
+  }
+  if ($('asSch')) {
+    const short = z => (z?.[0]?.NAME || '').replace(/\s+(Elementary|Middle|High|School).*$/i, '').trim();
+    const list = [short(es), short(ms), short(hs)].filter(Boolean);
+    const grades = [es, ms, hs].map(x => { const z = x?.[0]?.NAME; return z ? (D.schools || {})[z.replace(/\s+/g, ' ').trim()]?.g : null; }).filter(Boolean);
+    $('asSch').textContent = list.length ? list.join(' · ') : 'See details';
+    $('asSchSub').textContent = grades.length ? `FLDOE Grades: ${grades.join(' · ')}` : 'Bay District Schools';
+  }
+  if ($('asSafe')) {
+    const fz = flood?.zone?.FLD_ZONE ? `Flood ${flood.zone.FLD_ZONE}` : 'Flood n/a';
+    const ez = evac?.[0]?.EZONE ? `Evac ${evac[0].EZONE}` : 'No evac zone';
+    $('asSafe').textContent = `${fz} · ${ez}`;
+    $('asSafeSub').textContent = flood?.zone?.SFHA_TF === 'T' ? 'FEMA high-risk flood area' : 'FEMA NFHL · Bay County GIS';
+  }
+  if ($('asCra')) {
+    $('asCra').textContent = cra?.[0]?.CRA ? cra[0].CRA : 'Not in a CRA';
+    $('asCraSub').textContent = fire ? `Fire: ${fire.NAME || 'Station'} (${fire.d.toFixed(1)} mi)` : 'Regular tax distribution';
+  }
 }
 
 /* Public money near the address: CRA ledger rows within half a mile and sales tax projects within a mile.
@@ -482,12 +534,14 @@ renderTax = function (p, cityName) { // eslint-disable-line no-func-assign
   const nonM = d.stack.filter(a => !D.auth[a].school).reduce((s, a) => s + D.auth[a].m, 0);
   const try3 = `<p class="small"><a href="${esc(whatIf('/public-money/amendment-3', p, id, t))}">${esc(X.whatifA3)}</a></p>`;
   if (!t.hx) {
-    el.innerHTML = `<p>This property has no homestead exemption, so Amendment 3 wouldn't lower its tax bill directly. It would limit how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${t.assessed < t.just ? ` Its value is already capped ${usd(t.just - t.assessed)} below market.` : ''}</p><p class="small"><a href="/public-money/amendment-3">What Amendment 3 does →</a></p>` + try3;
+    el.innerHTML = `<p>This property has no homestead exemption, so Amendment 3 doesn't lower its tax bill directly. Starting in 2027 it limits how fast its taxed value can rise to <b>5% a year instead of 10%</b> for non-school taxes.${t.assessed < t.just ? ` Its value is already capped ${usd(t.just - t.assessed)} below market.` : ''}</p><p class="small"><a href="/public-money/amendment-3">What Amendment 3 does →</a></p>` + try3;
     return;
   }
-  const after = Math.max(0, t.assessed - 250000 - t.other), save = (t.non - after) / 1000 * nonM;
-  el.innerHTML = `<p>With the full $250,000 homestead exemption on today's value and rates, this home's county, city and district taxes would drop by about <b>${usd(save)} a year</b>${after === 0 ? ', to zero; it would still pay school tax' : ''}.</p>
-    <p class="muted small">Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here would collect less; see the state's estimates. <a href="/public-money/amendment-3">Amendment 3 →</a></p>` + try3;
+  // 2027 bills: $150,000 off non-school taxes; 2028 bills on: $250,000 (data: homestead-exemption-schedule)
+  const after27 = Math.max(0, t.assessed - 150000 - t.other), save27 = Math.max(0, (t.non - after27) / 1000 * nonM);
+  const after = Math.max(0, t.assessed - 250000 - t.other), save = Math.max(0, (t.non - after) / 1000 * nonM);
+  el.innerHTML = `<p>On today's value and rates, this home's county, city and district taxes drop by about <b>${usd(save27)}</b> on the 2027 bill and <b>${usd(save)} a year</b> from the 2028 bill on${after === 0 ? ', to zero; it still pays school tax' : ''}.</p>
+    <p class="muted small">2026 bills don't change. Assumes rates stay the same and the owner was a Florida resident before 2027. Local governments here will collect less; see the state's estimates. <a href="/public-money/amendment-3">Amendment 3 →</a></p>` + try3;
 };
 
 /* ---------- map ---------- */

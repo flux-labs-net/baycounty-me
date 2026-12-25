@@ -246,6 +246,10 @@ def add_graph_links(G, business):
                 G.link(eid, gid, 'agenda', it.get('amount') if isinstance(it.get('amount'), (int, float)) else None, it['date'],
                        (it.get('title') or '')[:160], it.get('url'), key=it.get('kind') or '')
     for r in development_matches(G, business):
+        if not r.get('gov_id'):
+            from entity_graph import no_gov
+            no_gov(r['project'], r.get('project_id'), 'development-projects')
+            continue
         G.link(r['company_id'], 'gov:' + r['gov_id'], 'project', None, r.get('applied_date') or r.get('approved_date'),
                r['project'] + (f" ({r['status'].lower()})" if r.get('status') else ''), r.get('source_page') or r.get('source_url'), key=r['project_id'])
 

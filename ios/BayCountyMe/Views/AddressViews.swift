@@ -328,12 +328,12 @@ struct AddressReportView: View {
     @ViewBuilder private func amendmentSection(_ r: AddressReport, _ m: AddressModel) -> some View {
         if let p = r.parcel, let e = r.taxEstimate(m) {
             let t = AddressReport.taxParts(parcel: p, exemptions: r.exemptions, second2026: m.second2026)
-            Section("If Amendment 3 passes") {
+            Section("Amendment 3: starts with 2027 bills") {
                 if let s = r.amendment3Savings(m) {
-                    Text("With the full $250,000 homestead exemption on today's value and rates, this home's county, city and district taxes would drop by about **\(Format.money(s.savings)) a year**\(s.toZero ? ", to zero; it would still pay school tax" : "").")
-                    Text("Assumes rates stay the same and the owner was a Florida resident before 2027.").font(.caption).foregroundStyle(.secondary)
+                    Text("On today's value and rates, this home's county, city and district taxes drop by about **\(Format.money(s.savings2027))** on the 2027 bill and **\(Format.money(s.savings)) a year** from the 2028 bill on\(s.toZero ? ", to zero; it still pays school tax" : "").")
+                    Text("2026 bills don't change. Assumes rates stay the same and the owner was a Florida resident before 2027.").font(.caption).foregroundStyle(.secondary)
                 } else {
-                    Text("This property has no homestead exemption, so Amendment 3 wouldn't lower its tax bill directly. It would limit how fast its taxed value can rise to **5% a year instead of 10%** for non-school taxes.\(t.assessed < t.just ? " Its value is already capped \(Format.money(t.just - t.assessed)) below market." : "")")
+                    Text("This property has no homestead exemption, so Amendment 3 doesn't lower its tax bill directly. Starting in 2027 it limits how fast its taxed value can rise to **5% a year instead of 10%** for non-school taxes.\(t.assessed < t.just ? " Its value is already capped \(Format.money(t.just - t.assessed)) below market." : "")")
                 }
                 NavigationLink(value: Route.amendment3(districtID: e.districtID, value: t.assessed, homestead: t.homestead)) { Text("Try your own numbers") }
             }

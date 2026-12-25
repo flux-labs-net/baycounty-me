@@ -72,11 +72,15 @@ enum Route: Hashable {
     case military
     case restaurants
     case restaurant(String)
+    case restaurantsAbout
     case myHome
     case meetings
     case publicSafety
     case overlaps
     case taxBill(districtID: String? = nil)
+    case moneyHub
+    case governmentsHub
+    case recordsLibrary
 
     /// The screen's name in the anonymous usage counts (AppUsage): the case name, plus the list or government for
     /// those two, and the list a record came from. Never a person, address, search or record id.
@@ -143,10 +147,14 @@ extension View {
                 case .military: MilitaryView()
                 case .restaurants: RestaurantsView()
                 case .restaurant(let lic): RestaurantDetailView(license: lic)
+                case .restaurantsAbout: RestaurantsAboutView()
                 case .myHome: MyHomeView()
                 case .publicSafety: PublicSafetyView()
                 case .overlaps: OverlapsView()
                 case .taxBill(let d): TaxBillView(districtID: d)
+                case .moneyHub: MoneyContent()
+                case .governmentsHub: GovernmentsContent()
+                case .recordsLibrary: PublicRecordsLibraryView()
                 }
             }
             .pageBackground()

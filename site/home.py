@@ -55,7 +55,7 @@ def topics(s):
         ('/public-money/fees-and-bills', 'Fees & Bills', 'Fees on your tax bill, and water and garbage', 'Fire, stormwater and other flat fees, plus a typical monthly utility bill in each city.', '$28.1M', 'in flat fees on FY2026 tax bills'),
         ('/people', 'Officials', 'Officials and pay', 'Every official and candidate, the five county officers, and what top officials are paid.', '5', 'independently elected county officers'),
         ('/public-money/contracts', 'Contracts', 'Who gets the contracts', 'Major contracts since 2022: winners, how they were awarded, change orders and who the county paid most.', str(s['ct_n']), 'contracts tracked'),
-        ('/public-money/amendment-3', 'Amendment 3', 'What changes if it passes', 'The property tax amendment on the November ballot: your bill before and after, and the state\'s estimates.', M(s['a3']), 'less for Bay governments in FY2029 (state est.)'),
+        ('/public-money/amendment-3', 'Amendment 3', 'Passed: what changes, and when', 'The bigger homestead exemption starts with 2027 tax bills: your bill before and after, and the state\'s estimates.', M(s['a3']), 'less for Bay governments in FY2029 (state est.)'),
     ]
 
 
@@ -111,17 +111,145 @@ def _money(v):
     return f'${round(v):,}'
 
 
-# ---- Home page (2026-11 "Postcard" layout): a photo of the county up top, today's facts, four photo doors, this week,
-# then the money in one band. Photos come from the site-photos dataset (site/site_photos.py) with their credits. ----
+# ---- Home page (2026-12 "Civic Atlas" layout): split masthead with address lookup + auto-generated GIS map from
+# geo/basemap.json, hairline-ruled Today strip, interactive 2026 tax & money ledger, and ruled directory + this week. ----
 
-# the links each homepage door shows first; the rest of its menu section opens under "All N"
-DOOR_PICKS = {'Living here': ['/my-address', '/beaches', '/events'],
-              'Your money': ['/public-money/tax-dollars', '/public-money/fees-and-bills', '/compare'],
-              'Your government': ['/people', '/governments', '/connections'],
-              'Get involved': ['/meetings', '/notices', '/volunteer']}
+# the links each homepage section shows first; the rest of its menu section opens under "All N"
+DOOR_PICKS = {'Living here': ['/my-address', '/utilities', '/schools', '/beaches', '/restaurants', '/emergency'],
+              'Your money': ['/public-money/tax-dollars', '/public-money/fees-and-bills', '/compare', '/public-money/cra-spending', '/public-money/contracts', '/public-money/votes'],
+              'Your government': ['/people', '/governments', '/connections', '/connections/campaign-gifts', '/connections/overlaps', '/elections/results'],
+              'Get involved': ['/meetings', '/notices', '/volunteer', '/alerts', '/records-request', '/this-week']}
 # how the tax-bill sentence names each area ("A $200,000 home in ... pays")
 AREA_IN = {'Panama City - Downtown DIB': 'downtown Panama City', 'unincorporated': 'unincorporated Bay County',
            'unincorporated - beach area': 'the unincorporated beach area'}
+
+
+def _dp_simplify(ring, eps=2.8):
+    """Douglas-Peucker simplification for SVG map paths."""
+    import math
+    if len(ring) <= 3:
+        return ring
+    def dist(p, a, b):
+        if a == b:
+            return math.hypot(p[0] - a[0], p[1] - a[1])
+        t = max(0.0, min(1.0, ((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1])) / ((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2)))
+        return math.hypot(p[0] - (a[0] + t * (b[0] - a[0])), p[1] - (a[1] + t * (b[1] - a[1])))
+    dmax, idx = 0.0, 0
+    for i in range(1, len(ring) - 1):
+        dd = dist(ring[i], ring[0], ring[-1])
+        if dd > dmax:
+            dmax, idx = dd, i
+    if dmax > eps:
+        return _dp_simplify(ring[:idx + 1], eps)[:-1] + _dp_simplify(ring[idx:], eps)
+    return [ring[0], ring[-1]]
+
+
+def _county_map_svg(default_area, gov_slugs):
+    """Build an interactive SVG map of the county and its cities directly from geo/basemap.json.
+    Zero manual artwork: any county with a basemap.json gets an accurate clickable map automatically."""
+    import math
+    bm_path = os.path.join(HERE, '..', 'geo', 'basemap.json')
+    if not os.path.exists(bm_path):
+        return ''
+    bm = json.load(open(bm_path))
+    pts = []
+    def collect(obj):
+        if isinstance(obj, list) and obj and isinstance(obj[0], (int, float)):
+            pts.append(obj)
+        elif isinstance(obj, list):
+            for x in obj:
+                collect(x)
+        elif isinstance(obj, dict):
+            for x in obj.values():
+                collect(x)
+    collect(bm.get('county', []))
+    if not pts:
+        return ''
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    minx, maxx = min(xs) - 0.03, max(xs) + 0.03
+    miny, maxy = min(ys) - 0.03, max(ys) + 0.03
+    mid_lat = (miny + maxy) / 2
+    coslat = math.cos(math.radians(mid_lat))
+    W, H = 360.0, 390.0
+    scale = min(W / ((maxx - minx) * coslat), H / (maxy - miny)) * 0.92
+    ox = (W - (maxx - minx) * coslat * scale) / 2
+    oy = (H - (maxy - miny) * scale) / 2
+
+    def proj(p):
+        return (round(ox + (p[0] - minx) * coslat * scale, 1), round(oy + (maxy - p[1]) * scale, 1))
+
+    def to_path(geom, eps=2.4, min_box=18.0):
+        out = []
+        def walk(g):
+            if not g:
+                return
+            if isinstance(g[0], list) and g[0] and isinstance(g[0][0], (int, float)):
+                pr = [proj(p) for p in g]
+                sr = _dp_simplify(pr, eps)
+                px = [p[0] for p in sr]
+                py = [p[1] for p in sr]
+                if len(sr) >= 3 and (max(px) - min(px)) * (max(py) - min(py)) >= min_box:
+                    out.append('M' + 'L'.join(f'{x},{y}' for x, y in sr) + 'Z')
+            elif isinstance(g[0], list):
+                for sub in g:
+                    walk(sub)
+        walk(geom)
+        return ''.join(out)
+
+    county_d = to_path(bm.get('county', []), eps=1.8, min_box=12.0)
+    # Optional custom label offsets for Bay County cities so zero labels collide
+    LABEL_POS = {
+        'Panama City Beach': ('PCB', -14, 18),
+        'Lynn Haven': ('Lynn Haven', 0, -14),
+        'Panama City': ('Panama City', -24, 16),
+        'Springfield': ('Springfield', 22, -2),
+        'Parker': ('Parker', -10, 14),
+        'Callaway': ('Callaway', 20, 6),
+        'Mexico Beach': ('Mexico Beach', -18, 4),
+    }
+    city_paths = []
+    city_labels = []
+    for cname, geom in (bm.get('cities') or {}).items():
+        d = to_path(geom, eps=2.4, min_box=16.0)
+        if not d:
+            continue
+        cpts = []
+        def colc(g):
+            if isinstance(g, list) and g and isinstance(g[0], (int, float)):
+                cpts.append(proj(g))
+            elif isinstance(g, list):
+                for x in g:
+                    colc(x)
+        colc(geom)
+        cx = round(sum(x for x, _ in cpts) / len(cpts), 1)
+        cy = round(sum(y for _, y in cpts) / len(cpts), 1)
+        short, dx, dy = LABEL_POS.get(cname, (cname, 0, -8))
+        sel = ' is-sel' if cname == default_area else ''
+        slug = gov_slugs.get(cname, '')
+        ea = html.escape(cname, quote=True)
+        city_paths.append(
+            f'<path class="at-city{sel}" data-map-area="{ea}" data-slug="{html.escape(slug, quote=True)}" '
+            f'd="{d}" role="button" tabindex="0" aria-label="Select {ea}"/>'
+        )
+        city_labels.append(
+            f'<g class="at-clbl{sel}" data-map-area="{ea}" data-slug="{html.escape(slug, quote=True)}">'
+            f'<circle cx="{cx}" cy="{cy}" r="3"/>'
+            f'<text x="{round(cx + dx, 1)}" y="{round(cy + dy, 1)}" text-anchor="middle">{html.escape(short)}</text></g>'
+        )
+
+    return (
+        f'<svg class="at-map-svg" viewBox="0 0 {int(W)} {int(H)}" role="img" aria-label="Interactive map of cities">'
+        f'<rect class="at-water" width="{int(W)}" height="{int(H)}" rx="10"/>'
+        f'<g class="at-grid" aria-hidden="true">'
+        f'<line x1="0" y1="95" x2="360" y2="95"/><line x1="0" y1="195" x2="360" y2="195"/><line x1="0" y1="295" x2="360" y2="295"/>'
+        f'<line x1="90" y1="0" x2="90" y2="390"/><line x1="180" y1="0" x2="180" y2="390"/><line x1="270" y1="0" x2="270" y2="390"/>'
+        f'</g>'
+        f'<path class="at-county" d="{county_d}" fill-rule="evenodd"/>'
+        f'{"".join(city_paths)}'
+        f'{"".join(city_labels)}'
+        f'</svg>'
+    )
 
 
 def _img(r, cls='', eager=False, big=False, alt=None):
@@ -142,25 +270,33 @@ def _credit(r, cls='h-pc-credit'):
 
 
 def _doors():
-    """One photo card per menu section (site_menu.menu()), so the homepage and the menu always list the same pages.
-    The election-season section isn't a card: it's on the Today strip while it lasts."""
+    """Ruled index columns for each menu section (site_menu.menu()), so the homepage and menu stay in sync."""
     from site_menu import menu, links
-    from site_photos import photo, credit_html
     out = []
+    idx = 0
     for m in menu():
         if m.get('footer') or m.get('season'):
             continue
+        idx += 1
         ls = links(m)
-        picks = [l for h in DOOR_PICKS.get(m['label'], []) for l in ls if l['href'] == h] or ls[:3]
-        rest = [l for l in ls if l not in picks]
-        start = (m.get('start') or {}).get('href') or ls[0]['href']
-        ph = photo('door:' + m['label'])
-        img = (f'<a class="h-pc-dimg" href="{start}" tabindex="-1" aria-hidden="true">{_img(ph, alt="")}</a>'
-               f'<p class="h-pc-dcred">{credit_html(ph)}</p>') if ph else ''
+        start_item = m.get('start') or ls[0]
+        picks = [l for h in DOOR_PICKS.get(m['label'], []) for l in ls if l['href'] == h and l['href'] != start_item['href']]
+        if not picks:
+            picks = [l for l in ls if l['href'] != start_item['href']][:5]
+        shown_hrefs = {start_item['href']} | {l['href'] for l in picks}
+        rest = [l for l in ls if l['href'] not in shown_hrefs]
         li = lambda l: f'<li><a href="{l["href"]}">{html.escape(l["label"])}</a></li>'
-        more = (f'<details class="h-more"><summary>All {len(ls)}</summary><ul>{"".join(li(l) for l in rest)}</ul></details>' if rest else '')
-        out.append(f'<div class="h-pc-door">{img}<div class="h-pc-dbody"><h3><a href="{start}">{html.escape(m["label"])}</a></h3>'
-                   f'<p>{html.escape(m["question"])}</p><ul class="h-pc-picks">{"".join(li(l) for l in picks)}</ul>{more}</div></div>')
+        more = (f'<details class="h-more"><summary>All {len(ls)} pages</summary><ul>{"".join(li(l) for l in rest)}</ul></details>' if rest else '')
+        out.append(
+            f'<div class="h-at-col">'
+            f'<div class="h-at-col-hd"><h3><a href="{start_item["href"]}">0{idx}. {html.escape(m["label"])}</a></h3>'
+            f'<span class="h-at-cnt">{len(ls)}</span></div>'
+            f'<p class="h-at-col-q">{html.escape(m["question"])}</p>'
+            f'<ul class="h-at-links">'
+            f'<li class="h-at-start"><a href="{start_item["href"]}">Start: {html.escape(start_item["label"])} →</a></li>'
+            f'{"".join(li(l) for l in picks[:4])}'
+            f'</ul>{more}</div>'
+        )
     return ''.join(out)
 
 
@@ -300,33 +436,162 @@ def _week():
   </section>'''
 
 
+def _calm_front(area, val, b, restaurant_count):
+    """Layer 1 + Layer 2 Calm Front Door on `/` (shown when html[data-view='simple'])."""
+    from civic_icons import civic_svg
+    from page_datasets import beach_conditions, emergency_notices
+    from place import NAME, STATE
+    fc = sorted((r for r in beach_conditions() if r['kind'] == 'forecast'), key=lambda r: r['sort_order'])
+    now = fc[0] if fc else {}
+    flag = now.get('flag_color') or 'Green'
+    water = (now.get('water_temperature') or '66 degrees').replace(' degrees', '°F')
+    risk = now.get('rip_current_risk') or 'Low'
+    act = [n for n in emergency_notices() if n.get('status') == 'active' and not n.get('same_as')]
+    alert_text = f'{len(act)} active notice{"s" if len(act) != 1 else ""}' if act else 'zero active alerts'
+    today_href = '/emergency' if act else '/beaches'
+    est = _money(area['t'] * val / 1000)
+
+    return f'''<div class="h-calm-front">
+  <section class="h-cl-hero" aria-labelledby="hCalmTitle">
+    <p class="h-cl-eyebrow">{html.escape(NAME.upper())}, {html.escape(STATE.upper())} · PUBLIC RECORDS IN PLAIN ENGLISH</p>
+    <h1 id="hCalmTitle">Plain answers about your street, <em class="hl">your taxes, and your town.</em></h1>
+    <p class="h-cl-sub">Start with your address or ask a question. We keep all 160 raw datasets out of your way until you want them.</p>
+    <form class="h-cl-search" id="hCalmForm" action="/my-address/" method="get" role="search">
+      <label class="sr" for="hqCalm">Enter your address or ask a question</label>
+      <span class="h-cl-sico">{civic_svg('search', 18)}</span>
+      <input id="hqCalm" name="q" type="search" placeholder='Enter your {html.escape(NAME)} address, or ask "Why did my tax bill change?"' autocomplete="street-address">
+      <button type="submit">Look up →</button>
+    </form>
+    <div class="h-cl-qpills">
+      <a class="h-cl-qpill" href="/beaches">{civic_svg('beach', 16)}<span>Beach flag today</span></a>
+      <a class="h-cl-qpill" href="/utilities">{civic_svg('home', 16)}<span>Trash pickup day</span></a>
+      <a class="h-cl-qpill" href="/restaurants">{civic_svg('dining', 16)}<span>Restaurant check</span></a>
+      <a class="h-cl-qpill" href="/meetings">{civic_svg('events', 16)}<span>Meetings this week</span></a>
+    </div>
+  </section>
+
+  <section class="h-cl-grid" aria-label="Everyday guides">
+    <a class="h-cl-card is-lead" href="{today_href}">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-teal">1 · RIGHT NOW</span>
+        <span class="h-cl-cbadge">{civic_svg('beach', 20)}</span>
+      </div>
+      <h2>Today in {html.escape(NAME)}</h2>
+      <p>{html.escape(flag)} beach flag ({html.escape(water)} water, {html.escape(risk.lower())} rip risk), {html.escape(alert_text)}, and upcoming local meetings.</p>
+    </a>
+
+    <a class="h-cl-card" href="/public-money/tax-dollars">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-accent">2 · TAXES &amp; BILLS</span>
+        <span class="h-cl-cbadge">{civic_svg('tax', 20)}</span>
+      </div>
+      <h2>Your Property Tax ({est} / yr)</h2>
+      <p>Interactive home-value slider for a {_money(val)} home in {html.escape(area['n'])}, cents-per-dollar breakdown &amp; rate history.</p>
+    </a>
+
+    <a class="h-cl-card" href="/restaurants">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-amber">3 · OUT &amp; ABOUT</span>
+        <span class="h-cl-cbadge">{civic_svg('dining', 20)}</span>
+      </div>
+      <h2>Restaurants, Beaches &amp; Parks</h2>
+      <p>Check {restaurant_count:,} state kitchen inspections before going out, plus beach access points, water quality and weekend events.</p>
+    </a>
+
+    <a class="h-cl-card" href="/governments">
+      <div class="h-cl-chd">
+        <span class="h-cl-ckick is-blue">4 · YOUR TOWN</span>
+        <span class="h-cl-cbadge">{civic_svg('town', 20)}</span>
+      </div>
+      <h2>Schools, Utilities &amp; Officials</h2>
+      <p>Zoned public schools, utility &amp; trash providers, who sits on your commission, and how to watch the next meeting.</p>
+    </a>
+  </section>
+
+  <section class="h-cl-vault" aria-label="Public Records Research Library">
+    <div class="h-cl-vleft">
+      <span class="h-cl-vico">{civic_svg('library', 24, cls='on-ink')}</span>
+      <div>
+        <p class="h-cl-vkick">LAYER 3 · JOURNALISTS, RESEARCHERS &amp; POWER USERS</p>
+        <h2>Need raw public records? Open the Research Library.</h2>
+        <p class="h-cl-vsub">All datasets, audit findings, CRA tax increment, Money Map, donor overlaps and bulk CSV downloads.</p>
+      </div>
+    </div>
+    <div class="h-cl-vacts">
+      <a class="h-cl-vcta" href="/open-data">Browse datasets →</a>
+      <button type="button" class="h-cl-vswitch" data-set-view="full">Full Atlas view</button>
+    </div>
+  </section>
+</div>'''
+
+
 def home_page():
     s = stats()
-    from place import NAME
-    from site_photos import photo
+    from place import NAME, STATE, SCOPE_PATH, governments, city_scope_path
     from ui import ico
     b = bill_data()
     bd = budget_data()
+    govs = governments()
+    cities = [g for g in govs if g.get('kind') == 'city']
+    gov_slugs = {g['short']: g['slug'] for g in cities}
     area = next(a for a in b['areas'] if a['id'] == b['area'])
     val = b['value']
+    try:
+        restaurant_count = len(_j('restaurants.json').get('restaurants') or []) or 1445
+    except Exception:
+        restaurant_count = 1445
+    calm_html = _calm_front(area, val, b, restaurant_count)
     today, amap = _today()
-    hero = photo('hero')
-    money = photo('money')
-    data = json.dumps({'area': b['area'], 'value': val, 'areas': [{'id': a['id'], 'p': AREA_IN.get(a['id'], a['n']), 't': a['t']} for a in b['areas']]},
-                      separators=(',', ':'))
-    hero_img = _img(hero, 'h-pc-himg', eager=True, big=True) if hero else ''
-    money_img = _img(money, 'h-pc-mimg', big=True, alt='') if money else ''
-    return f'''<div class="page home h-home h-pc">
+    map_svg = _county_map_svg(area['id'], gov_slugs)
+    data = json.dumps({
+        'area': b['area'],
+        'value': val,
+        'scope': SCOPE_PATH,
+        'areas': [
+            {'id': a['id'], 'n': a['n'], 'p': AREA_IN.get(a['id'], a['n']), 't': a['t'], 'slug': gov_slugs.get(a['id'], '')}
+            for a in b['areas']
+        ]
+    }, separators=(',', ':'))
+
+    city_chips = ''.join(
+        f'<a class="h-at-chip" href="/governments/{g["slug"]}">{html.escape(g["short"])}</a>'
+        for g in cities
+    )
+    tax_pills = ''.join(
+        f'<button type="button" class="h-at-pill{" is-on" if a["id"] == area["id"] else ""}" data-tax-area="{html.escape(a["id"], quote=True)}">{html.escape(a["n"])}</button>'
+        for a in b['areas'] if a['id'] != 'unincorporated - beach area'
+    )
+    # Initial district benchmark bars (updated dynamically by home.js when area or slider changes)
+    max_m = max(a['t'] for a in b['areas']) or 1
+    bench_ids = [area['id'], 'unincorporated', 'Panama City', 'Panama City Beach']
+    seen_b = []
+    for bid in bench_ids:
+        a_obj = next((x for x in b['areas'] if x['id'] == bid), None)
+        if a_obj and a_obj['id'] not in [x['id'] for x in seen_b]:
+            seen_b.append(a_obj)
+    bars_html = ''.join(
+        f'<div class="h-at-brow{" is-sel" if x["id"] == area["id"] else ""}" data-bar-area="{html.escape(x["id"], quote=True)}">'
+        f'<span class="h-at-blbl">{html.escape(x["n"])}</span>'
+        f'<span class="h-at-btrack"><span class="h-at-bfill" style="width:{round(x["t"] / max_m * 100, 1)}%"></span></span>'
+        f'<span class="h-at-bval">{_money(x["t"] * val / 1000)}</span></div>'
+        for x in seen_b
+    )
+    sel_slug = gov_slugs.get(area['id'], '')
+    sel_href = f'/governments/{sel_slug}' if sel_slug else '/governments'
+    sel_route = city_scope_path(sel_slug) if sel_slug else SCOPE_PATH
+
+    return f'''<div class="page home h-home h-atlas">
+{calm_html}
+<div class="h-full-atlas">
   {_election_banner()}
-  <section class="h-pc-hero{'' if hero else ' nophoto'}" aria-labelledby="h1">
-    {hero_img}
-    <div class="h-pc-hin">
-      <p class="h-pc-kick">{html.escape(NAME)}, Florida</p>
-      <h1 id="h1">Everything about {html.escape(NAME)}, <span class="hl">in plain view.</span></h1>
-      <p class="h-pc-sub">Beaches and storms, trash day and schools, your tax bill and who decides how it's spent. Every figure links to its source.</p>
+  <section class="h-at-hero" aria-labelledby="h1">
+    <div class="h-at-hleft">
+      <p class="h-at-kick">{html.escape(NAME)}, {html.escape(STATE)} · {len(govs)} Local Governments</p>
+      <h1 id="h1">Everything about {html.escape(NAME)}, <em class="hl">in plain view.</em></h1>
+      <p class="h-at-sub">Look up any address to see your property tax bill, trash day, zoned schools, evacuation zone and who votes on public spending. Every figure links to its source.</p>
       <form class="h-addr" action="/my-address/" method="get" role="search">
         <label class="sr" for="hq">Your address</label>
-        <input id="hq" name="q" type="search" placeholder="Enter your address" autocomplete="street-address">
+        <input id="hq" name="q" type="search" placeholder="Enter your {html.escape(NAME)} address" autocomplete="street-address">
         <button type="submit">Look up</button>
       </form>
       <p class="h-addr-note" id="hAddrNote">One page for your address: tax bill, trash day, schools, evacuation zone and who represents you.</p>
@@ -334,40 +599,86 @@ def home_page():
         <a class="h-mine-main" id="hMineLink" href="/my-address/">{ico('home', 'blue')}<span class="h-mine-t"><span class="h-mine-k">Your home</span><b id="hMineAddr"></b><span id="hMineSub"></span></span><span class="h-mine-go">Open<span class="ico i-arrow" aria-hidden="true"></span></span></a>
         <p class="h-mine-more"><a href="/account">My home: what's happening nearby</a><button type="button" id="hMineOther">Look up another address</button></p>
       </div>
+      <div class="h-at-cities" aria-label="Cities in {html.escape(NAME)}">
+        <span class="h-at-clabel">Cities:</span>{city_chips}
+      </div>
     </div>
-    {_credit(hero) if hero else ''}
+
+    <div class="h-at-map">
+      <div class="h-at-mhd">
+        <div>
+          <span class="h-at-mkick">Interactive County Map</span>
+          <strong class="h-at-mtitle" id="hMapCity">{html.escape(area['n'])}</strong>
+        </div>
+        <div class="h-at-mrate">
+          <b id="hMapMill">{area['t']:.2f} mills</b>
+          <span id="hMapTax">{_money(area['t'] * val / 1000)} / yr</span>
+        </div>
+      </div>
+      <div class="h-at-mwrap">{map_svg}</div>
+      <div class="h-at-mft">
+        <span class="h-at-mhint">Click any city on the map</span>
+        <a id="hMapGo" href="{sel_href}">Open <span class="h-at-route">{html.escape(sel_route)}</span><span class="h-at-rname">{html.escape(area['n']) if sel_slug else 'all governments'}</span> →</a>
+      </div>
+    </div>
   </section>
 
-  <section class="h-pc-today" aria-labelledby="htd">
+  <section class="h-at-today" aria-labelledby="htd">
     <h2 class="sr" id="htd">Today in {html.escape(NAME)}</h2>
     <div class="h-today">{today}</div>
     {amap}
   </section>
 
-  <section class="h-pc-sec" aria-labelledby="hdoors">
-    <div class="h-sec-hd"><div><h2 id="hdoors" class="h-pc-h2">Find your way around</h2><p class="h-pc-lede">Four doors into everything on the site.</p></div></div>
-    <div class="h-pc-doors">{_doors()}</div>
-  </section>
-
-  {_week()}
-
-  <section class="h-pc-money{'' if money else ' nophoto'}" aria-labelledby="hmoneyband">
-    {money_img}
-    <div class="h-pc-min">
-      <div class="h-pc-mlead">
-        <p class="h-pc-kick">Your money</p>
-        <h2 id="hmoneyband">A <span id="hTeaseVal">{_money(val)}</span> home in <span id="hTeaseArea">{html.escape(AREA_IN.get(area['id'], area['n']))}</span> pays <span class="hl" id="hTeaseAmt">{_money(area['t'] * val / 1000)}</span> a year.</h2>
-        <p>Tax year {b['year']}, before exemptions. Pick where you live and your home's value to see each line of the bill, and how it compares across the county.</p>
-        <a class="h-pc-cta" href="/public-money/tax-dollars">Open your tax bill →</a>
+  <section class="h-at-money" aria-labelledby="hmoneyband">
+    <div class="h-at-mleft">
+      <p class="h-at-kick is-accent">Your money · Tax year {b['year']}</p>
+      <h2 id="hmoneyband">A <span class="h-at-num" id="hTeaseVal">{_money(val)}</span> home in <span class="h-at-area" id="hTeaseArea">{html.escape(AREA_IN.get(area['id'], area['n']))}</span> pays <span class="h-at-amt" id="hTeaseAmt">{_money(area['t'] * val / 1000)}</span> a year.</h2>
+      <p class="h-at-mlede">Before homestead or veteran exemptions. Pick an area or adjust home value to compare districts across {html.escape(NAME)}.</p>
+      <div class="h-at-pills" role="group" aria-label="Choose a taxing area">{tax_pills}</div>
+      <div class="h-at-calc">
+        <div class="h-at-slider-row">
+          <label for="hValRange">Assessed home value</label>
+          <input id="hValRange" type="range" min="100000" max="750000" step="25000" value="{val}" aria-label="Assessed home value">
+          <span class="h-at-rval" id="hValReadout">{_money(val)}</span>
+        </div>
+        <div class="h-at-bars" id="hTaxBars">{bars_html}</div>
       </div>
-      <div class="h-pc-stats">
-        <a href="/compare#services"><b>{M(bd['total27'])}</b><span>Adopted FY2027 budgets, {bd['n27']} of {bd['n_all']} governments</span><i>Spending →</i></a>
-        <a href="/compare#m-debt"><b>{M(s['debt'])}</b><span>Owed by the county, cities, schools and authorities, latest audits</span><i>Debt →</i></a>
-        <a href="/compare#m-findings"><b>{s['findings']}</b><span>Findings in the latest audits, {s['repeats']} of them repeats</span><i>Audits →</i></a>
-      </div>
+      <a class="h-at-cta" href="/public-money/tax-dollars">Open full tax bill breakdown →</a>
     </div>
-    {_credit(money, 'h-pc-credit h-pc-mcred') if money else ''}
+
+    <div class="h-at-ledger">
+      <a class="h-at-lrow" href="/compare#services">
+        <span><small>Adopted FY2027 budgets</small><span>{bd['n27']} of {bd['n_all']} {html.escape(NAME)} governments reported</span></span>
+        <b>{M(bd['total27'])}</b>
+      </a>
+      <a class="h-at-lrow" href="/compare#m-debt">
+        <span><small>Total public debt</small><span>Owed by the county, cities, schools and authorities, latest audits</span></span>
+        <b>{M(s['debt'])}</b>
+      </a>
+      <a class="h-at-lrow is-alert" href="/compare#m-findings">
+        <span><small>Latest audit findings</small><span>{s['repeats']} of {s['findings']} are repeat findings from prior audits</span></span>
+        <b>{s['findings']}</b>
+      </a>
+      <a class="h-at-lfoot" href="/compare">
+        <span>Compare budgets, taxes, debt and audits per resident</span>
+        <b>Compare all {bd['n_all']} →</b>
+      </a>
+    </div>
   </section>
+
+  <section class="h-at-dirweek" aria-labelledby="hdoors">
+    <div class="h-at-index">
+      <div class="h-at-sechd">
+        <h2 id="hdoors">Index to public records</h2>
+        <span>Every figure linked to its source</span>
+      </div>
+      <div class="h-at-cols">{_doors()}</div>
+    </div>
+    <div class="h-at-weekwrap">
+      {_week()}
+    </div>
+  </section>
+</div>
 </div>
 <script type="application/json" id="homeData">{data}</script>
 <script src="/assets/home.js" defer></script>'''

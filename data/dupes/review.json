@@ -1,31 +1,4 @@
 {
  "about": "Posts that may be the same thing listed twice, for /admin > Name matches. Written by site/repeats.py; see data/dupes.py.",
- "pairs": [
-  {
-   "a": {
-    "key": "job:5a14ad608008",
-    "names": [
-     "Wastewater Plant Operators (Licensed C, B, or A)"
-    ],
-    "source": "City of Lynn Haven",
-    "posted": "2026-11-28",
-    "url": "https://jobs.keldair.com/cityoflynnhaven/jobs/103061/wastewater-plant-operators-%28licensed-c-b-or-a%29",
-    "text": null
-   },
-   "b": {
-    "key": "job:6b322c74405f",
-    "names": [
-     "Water Plant Operators (Licensed C, B or A) (Copy)"
-    ],
-    "source": "City of Lynn Haven",
-    "posted": "2026-12-01",
-    "url": "https://jobs.keldair.com/cityoflynnhaven/jobs/103566/water-plant-operators-%28licensed-c-b-or-a%29-%28copy%29",
-    "text": null
-   },
-   "title": 0.63,
-   "body": null,
-   "feed": "jobs",
-   "feed_label": "Job opening"
-  }
- ]
+ "pairs": []
 }

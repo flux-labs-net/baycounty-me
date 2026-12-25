@@ -143,7 +143,19 @@ window.BC = Object.assign(window.BC || {}, window.BCNames);
     if (run) run(h);
     return h;
   };
-  const root = document.documentElement, tb = document.getElementById('themeBtn');
+  const root = document.documentElement, tb = document.getElementById('themeBtn'), vb = document.getElementById('viewModeBtn');
+  const setView = v => {
+    const mode = v === 'full' ? 'full' : 'simple';
+    root.setAttribute('data-view', mode);
+    try { localStorage.setItem('bcmView', mode); } catch (e) {}
+    if (vb) { vb.dataset.mode = mode; vb.setAttribute('aria-pressed', mode === 'full' ? 'true' : 'false'); }
+  };
+  setView(root.getAttribute('data-view') || 'simple');
+  if (vb) vb.addEventListener('click', () => setView(root.getAttribute('data-view') === 'full' ? 'simple' : 'full'));
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-set-view]');
+    if (t) { setView(t.getAttribute('data-set-view')); window.scrollTo({top: 0, behavior: 'smooth'}); }
+  });
   const I = window.BCM_I18N || {}, NAMES = I.theme || {system: 'System', light: 'Light', dark: 'Dark'}, NEXT = {system: 'light', light: 'dark', dark: 'system'};
   const current = () => root.getAttribute('data-theme') || 'system';
   const show = m => { tb.dataset.mode = m; tb.querySelector('.theme-lbl').textContent = NAMES[m]; tb.setAttribute('aria-label', (I.themeLabel || 'Theme: ') + (m === 'system' ? I.themeSystem || 'match system' : NAMES[m].toLowerCase()) + (I.themeClick || '. Click to change.')); };
@@ -171,8 +183,11 @@ window.BC = Object.assign(window.BC || {}, window.BCNames);
     const l = li.getBoundingClientRect().left, w = m.offsetWidth || Math.min(760, innerWidth - 32);
     m.style.setProperty('--mx', Math.max(16 - l, Math.min(0, innerWidth - 16 - w - l)) + 'px'); };
   document.querySelectorAll('.has-sub').forEach(li => ['mouseenter', 'focusin', 'click'].forEach(ev => li.addEventListener(ev, () => placeMega(li))));
-  document.addEventListener('click', e => { if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.has-sub, .menu-btn')) document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false'));
+    if (!e.target.closest('.sc-drop')) document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open'));
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.sub-toggle').forEach(x => x.setAttribute('aria-expanded', 'false')); document.querySelectorAll('.sc-drop[open]').forEach(x => x.removeAttribute('open')); if (menu.classList.contains('open')) { setMenu(false); btn.focus(); } } });
 })();
 // Site search: one engine (window.BCSearch) used by the /search page and the full-screen search dialog that the
 // header's search icon opens on every page. The index comes in pieces: core.json (pages, sections, glossary) first,
