@@ -9,15 +9,14 @@ struct BriefView: View {
         NavigationStack {
             Group {
                 if let b = model.brief {
-                    if Self.screen == "faces" { FacesPreview(brief: b) } else { list(b) }
+                    if Self.screen == "faces" { FacesPreview(brief: b) }
+                    // Screenshots: `-screen alerts` draws the alert list in place (a pushed screen never opened on CI).
+                    else if Self.screen == "alerts" { AlertsView(brief: b) }
+                    else { list(b) }
                 } else { ProgressView() }
             }
-            .navigationTitle("BayCounty.me")
+            .navigationTitle(Self.screen == "alerts" ? (model.brief?.alertTitle ?? "Civic Ledger") : "Civic Ledger")
             .containerBackground(WatchStyle.deep.gradient, for: .navigation)
-            .onChange(of: model.brief != nil) { _, loaded in
-                // Screenshots: `-screen alerts` opens the alert list once the brief is in.
-                if loaded, Self.screen == "alerts" { showAlerts = true }
-            }
             .navigationDestination(isPresented: $showAlerts) {
                 if let b = model.brief { AlertsView(brief: b) }
             }
@@ -26,7 +25,7 @@ struct BriefView: View {
 
     @State private var showAlerts = false
 
-    /// Screenshots: `-screen alerts` opens the alert list, `-screen faces` draws the complications.
+    /// Screenshots: `-screen alerts` draws the alert list, `-screen faces` draws the complications.
     static var screen: String? {
         let a = ProcessInfo.processInfo.arguments
         guard let i = a.firstIndex(of: "-screen"), i + 1 < a.count else { return nil }
