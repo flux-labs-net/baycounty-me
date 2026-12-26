@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-25",
- "fetched": "2026-12-25T16:59:09-0500",
+ "as_of": "2026-12-26",
+ "fetched": "2026-12-26T06:16:12-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,40 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "panama-city:7746:2026-12-23",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Christmas Holiday",
-   "starts": "2026-12-23T14:00:00",
-   "ends": "2026-12-25T17:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7746",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
-   "event_id": "bay-county:1617:2026-12-25",
-   "source_id": "bay-county",
-   "source": "Bay County",
-   "gov": "county",
-   "town": "Bay County",
-   "title": "Christmas Day - County Offices will be closed.",
-   "starts": "2026-12-25T08:00:00",
-   "ends": "2026-12-25T17:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.baycountyfl.gov/Calendar.aspx?EID=1617",
-   "source_url": "https://www.baycountyfl.gov/Calendar.aspx",
-   "recurring": false
-  },
   {
    "event_id": "mexico-beach:10001866-1798272000-1798286400:2026-12-26",
    "source_id": "mexico-beach",
@@ -734,6 +700,40 @@
    "recurring": true
   },
   {
+   "event_id": "panama-city:7752:2027-01-09",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Town Hall",
+   "starts": "2027-01-09T08:00:00",
+   "ends": "2027-01-09T10:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7752",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
+   "event_id": "panama-city:7741:2027-01-09",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Polar Plunge 2027",
+   "starts": "2027-01-09T09:00:00",
+   "ends": "2027-01-09T12:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7741",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24231:2027-01-09",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -766,6 +766,23 @@
    "url": "https://www.nwrls.com/event/saturday-programs-ages-6-12-2/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "panama-city:7845:2027-01-09",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "M3: Mind, Movement, and Music",
+   "starts": "2027-01-09T13:00:00",
+   "ends": "2027-01-09T14:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7845",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
   },
   {
    "event_id": "library:24103:2027-01-09",
@@ -1479,7 +1496,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/teen-game-night-ages-13-18/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24420:2027-01-28",
@@ -2634,6 +2651,40 @@
    "category": "Library",
    "cost": null,
    "url": "https://www.nwrls.com/event/photography-club-adults-4/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24774:2027-02-24",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City Beach",
+   "title": "PCB Library Bingo",
+   "starts": "2027-02-24T11:00:00",
+   "ends": "2027-02-24T12:00:00",
+   "all_day": false,
+   "venue": "Panama City Beach Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/pcb-library-bingo-3/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24101:2027-02-24",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Panama City",
+   "title": "Teen Game Night (Ages 13 – 18)",
+   "starts": "2027-02-24T16:30:00",
+   "ends": "2027-02-24T18:30:00",
+   "all_day": false,
+   "venue": "Bay County Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/teen-game-night-ages-13-18-3/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
   }

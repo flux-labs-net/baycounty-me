@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-25T15:53:57-06:00",
+  "generated": "2026-12-26T05:10:43-06:00",
   "window": {
-    "from": "2026-12-25",
-    "to": "2027-02-23"
+    "from": "2026-12-26",
+    "to": "2027-02-24"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -18,11 +18,11 @@
       "schedule_source_url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "sources": {
         "PrimeGov": "ok (26 records)",
-        "calendar (iCal cat 38)": "ok (24 records)"
+        "calendar (iCal cat 38)": "error: HTTPError: HTTP Error 500: Internal Server Error"
       },
       "coverage": {
         "agenda_feed": 0,
-        "calendar": 4,
+        "calendar": 0,
         "expected": 0
       }
     },
@@ -629,18 +629,6 @@
       "detail_url": "https://www.springfieldfl.net/community/meeting/commission-meeting-76"
     },
     {
-      "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
-      "start": "2027-01-05T09:00:00-06:00",
-      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1713"
-    },
-    {
       "board": "lh-planning",
       "title": "Planning Commission",
       "start": "2027-01-05T17:30:00-06:00",
@@ -802,18 +790,6 @@
       "detail_url": "https://www.springfieldfl.net/community/meeting/commission-workshop-50"
     },
     {
-      "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
-      "start": "2027-01-20T09:00:00-06:00",
-      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1714"
-    },
-    {
       "board": "lh",
       "title": "City Commission Meeting",
       "start": "2027-01-26T17:30:00-06:00",
@@ -873,18 +849,6 @@
       "source": "Springfield:https://www.springfieldfl.net/meetings",
       "status": "posted",
       "detail_url": "https://www.springfieldfl.net/community/meeting/commission-meeting-78"
-    },
-    {
-      "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
-      "start": "2027-02-02T09:00:00-06:00",
-      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1715"
     },
     {
       "board": "lh-planning",
@@ -1019,18 +983,6 @@
       "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7657"
     },
     {
-      "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
-      "start": "2027-02-17T09:00:00-06:00",
-      "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
-      "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1716"
-    },
-    {
       "board": "lh",
       "title": "City Commission Meeting",
       "start": "2027-02-23T17:30:00-06:00",
@@ -1067,7 +1019,14 @@
       "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7811"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "board": "county",
+      "source": "calendar (iCal cat 38)",
+      "url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    }
+  ],
   "notes": [
     "status=posted: listed by an official agenda system or the board's own meetings page (agenda_url is set once an agenda is published); status=calendar: posted on the government's website calendar, agenda not yet linked; expected=true: generated from the regular schedule, not an official posting - confirm before relying on it.",
     "Each board also includes its most recent past meeting, flagged past=true."

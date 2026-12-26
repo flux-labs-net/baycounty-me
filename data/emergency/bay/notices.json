@@ -1,7 +1,135 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "notices": [
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.3bb523ab50bbf912152253864443b78623b0d197.002.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Freeze Warning issued December 26 at 1:53AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Sub-freezing temperatures as low as 29. * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties. * WHEN...Until 9 AM EST /8 AM CST/ this morning. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+   "instruction": "Take steps now to protect tender plants from the cold.",
+   "severity": "severe",
+   "event": "Freeze Warning",
+   "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+   "zones": null,
+   "issued": "2026-12-26T06:53:00.000Z",
+   "starts": "2026-12-26T06:53:00.000Z",
+   "ends": "2026-12-26T14:00:00.000Z",
+   "updated": "2026-12-26T06:53:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3bb523ab50bbf912152253864443b78623b0d197.002.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-26T06:55:01.062594+00:00",
+   "last_seen": "2026-12-26T11:17:33.313Z",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.002.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.3bb523ab50bbf912152253864443b78623b0d197.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Freeze Warning issued December 26 at 1:53AM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Sub-freezing temperatures as low as 24. * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central and southwest Georgia. * WHEN...Until 9 AM EST /8 AM CST/ this morning. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+   "instruction": "Take steps now to protect tender plants from the cold. To prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
+   "severity": "severe",
+   "event": "Freeze Warning",
+   "area": "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Northern Liberty; Southern Liberty; Quitman; Clay; Randolph; Calhoun; Terrell; Dougherty; Lee; Worth; Turner; Tift; Ben Hill; Irwin; Early; Miller;…",
+   "zones": null,
+   "issued": "2026-12-26T06:53:00.000Z",
+   "starts": "2026-12-26T06:53:00.000Z",
+   "ends": "2026-12-26T14:00:00.000Z",
+   "updated": "2026-12-26T06:53:00.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3bb523ab50bbf912152253864443b78623b0d197.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-26T06:55:01.062594+00:00",
+   "last_seen": "2026-12-26T11:17:33.313Z",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.001.1"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.001.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Freeze Warning issued December 25 at 9:15PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Sub-freezing temperatures as low as 24 expected. * WHERE...Portions of southeast Alabama, Big Bend and Panhandle Florida, and south central and southwest Georgia. * WHEN...Until 9 AM EST /8 AM CST/ Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+   "instruction": "Take steps now to protect tender plants from the cold.",
+   "severity": "severe",
+   "event": "Freeze Warning",
+   "area": "Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Jackson; Inland Bay; Calhoun; Inland Gulf; Inland Franklin; Gadsden; Leon; Inland Jefferson; Madison; Inland Wakulla; Inland Taylor; Lafayette; Inland Dixie; Northern Liberty; Southern Liberty; Quitman; Clay; Randolph; Calhoun; Terrell; Dougherty; Lee; Worth; Turner; Tift; Ben Hill; Irwin; Early; Miller;…",
+   "zones": null,
+   "issued": "2026-12-26T02:15:00.000Z",
+   "starts": "2026-12-26T04:00:00.000Z",
+   "ends": "2026-12-26T14:00:00.000Z",
+   "updated": "2026-12-26T02:15:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.001.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-26T02:20:01.227578+00:00",
+   "last_seen": "2026-12-26T06:50:01.126263+00:00",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.001.2"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
+  {
+   "notice_id": "nws:urn:oid:2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.002.1",
+   "place_id": "fl-bay",
+   "kind": "weather",
+   "source": "National Weather Service Tallahassee",
+   "source_type": "nws",
+   "gov_id": null,
+   "title": "Freeze Warning issued December 25 at 9:15PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+   "summary": "* WHAT...Sub-freezing temperatures as low as 28 expected. * WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal Jefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South Walton Counties. * WHEN...Until 9 AM EST /8 AM CST/ Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+   "instruction": "Take steps now to protect tender plants from the cold.",
+   "severity": "severe",
+   "event": "Freeze Warning",
+   "area": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin; Coastal Jefferson; Coastal Wakulla; Coastal Taylor; Coastal Dixie",
+   "zones": null,
+   "issued": "2026-12-26T02:15:00.000Z",
+   "starts": "2026-12-26T04:00:00.000Z",
+   "ends": "2026-12-26T14:00:00.000Z",
+   "updated": "2026-12-26T02:15:00.000Z",
+   "status": "ended",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.002.1",
+   "source_url": "https://www.weather.gov/tae/",
+   "first_seen": "2026-12-26T02:20:01.227578+00:00",
+   "last_seen": "2026-12-26T06:50:01.126263+00:00",
+   "geometry": null,
+   "refs": [
+    "nws:urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.2"
+   ],
+   "threat": 1,
+   "threat_why": ""
+  },
   {
    "notice_id": "nws:urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.2",
    "place_id": "fl-bay",
@@ -20,13 +148,13 @@
    "starts": "2026-12-26T04:00:00.000Z",
    "ends": "2026-12-26T14:00:00.000Z",
    "updated": "2026-12-25T18:59:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.2",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-25T19:05:01.001057+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T02:15:00.955452+00:00",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -55,7 +183,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-25T19:05:01.001057+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -84,7 +212,7 @@
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-25T19:05:01.001057+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -107,13 +235,13 @@
    "starts": "2026-12-26T04:00:00.000Z",
    "ends": "2026-12-26T14:00:00.000Z",
    "updated": "2026-12-25T18:59:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.001.2",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-25T19:05:01.001057+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T02:15:00.955452+00:00",
    "geometry": null,
    "threat": 1,
    "threat_why": ""
@@ -136,13 +264,13 @@
    "starts": "2026-12-25T07:10:00.000Z",
    "ends": "2026-12-26T03:00:00.000Z",
    "updated": "2026-12-25T07:10:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ebceffe331e146f8d405b6eac0c9fe734dc6eaf4.001.1",
    "source_url": "https://www.weather.gov/tae/",
    "first_seen": "2026-12-25T07:15:00.953088+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T03:00:01.008013+00:00",
    "geometry": null,
    "refs": [
     "nws:urn:oid:2.49.0.1.840.0.39112ac92b20690f553dbb78c783da09a37e41e5.001.1",
@@ -1245,7 +1373,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?AID=375",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-23T14:40:01.08761+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -1272,7 +1400,7 @@
    "url": "https://www.cityoflynnhaven.gov/m/newsflash/home/detail/376",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-23T18:35:01.042911+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -1299,7 +1427,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "first_seen": "2026-10-27T20:41:37.771Z",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -1439,13 +1567,13 @@
    "starts": null,
    "ends": null,
    "updated": "2026-12-23T14:24:55.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://cityofcallaway.com/m/NewsFlash/home/detail/2185",
    "source_url": "https://www.cityofcallaway.com/AlertCenter.aspx",
    "first_seen": "2026-12-23T14:25:01.07586+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-25T23:05:01.154311+00:00",
    "geometry": null
   },
   {
@@ -2159,7 +2287,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -2620,7 +2748,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -7623,7 +7751,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -7650,7 +7778,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   },
   {
@@ -7677,7 +7805,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-25T22:00:34.316Z",
+   "last_seen": "2026-12-26T11:17:33.313Z",
    "geometry": null
   }
  ]
