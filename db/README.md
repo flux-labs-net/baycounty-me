@@ -124,4 +124,5 @@ Where each secret lives. Values are never committed.
 | `DIGEST_REVIEWER`, `DIGEST_AUTOSEND`, `ALERTS_AUTOSEND` | Vercel env | weekly digest and alert sending |
 
 `load.py` refuses a sync that would empty a dataset, or drop more than 60% of a dataset with 100+ rows, and logs it
-as failed. If the drop is real, run the Sync database workflow by hand and put the dataset id in its `allow_shrink` box.
+as failed. The only exception is an empty `weekly-roundup` list. The last event can pass before the week ends,
+so the sync clears the previous edition. Large nonempty drops still fail. If the drop is real, run the Sync database workflow by hand and put the dataset id in its `allow_shrink` box.
