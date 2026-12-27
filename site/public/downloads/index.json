@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8962,7 +8962,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 155,
+   "rows": 157,
    "columns": [
     {
      "name": "place_id",
@@ -9051,6 +9051,7 @@
       "Captain Anderson’s Event Center",
       "Dave & Buster’s",
       "Diadem Emerald Coast",
+      "Edgewater Beach & Golf Resort",
       "Historic St. Andrews",
       "Lyndell Conference Center",
       "Mexico Beach Boat Ramp",
@@ -9635,7 +9636,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -9659,7 +9660,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-26T09:05:00+00:00"
+      "2026-12-27T08:56:00+00:00"
      ]
     },
     {
@@ -9667,7 +9668,8 @@
      "type": "string",
      "values": [
       "Monday",
-      "Sunday",
+      "Rip Current Statement",
+      "Thursday",
       "Today",
       "Tuesday",
       "Wednesday"
@@ -9700,6 +9702,7 @@
      "type": "string",
      "values": [
       "High",
+      "Low",
       "Moderate"
      ]
     },
@@ -9707,9 +9710,9 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 1 foot",
       "Around 2 feet",
-      "around 2 feet"
+      "Around 3 feet",
+      "around 1 foot"
      ]
     },
     {
@@ -9723,38 +9726,37 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "60 degrees"
+      "61 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly sunny. Showers likely",
-      "Sunny until 3 PM, then partly sunny"
+      "Partly sunny until 10 AM, then sunny",
+      "Partly sunny until 2 PM, then sunny"
      ]
     },
     {
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the mid 50s",
-      "In the mid 60s"
+      "In the lower 60s",
+      "In the upper 50s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "East winds 10 to 15 mph",
-      "Southeast winds around 15 mph, becoming"
+      "North winds 10 to 15 mph",
+      "Southeast winds around 20 mph, becoming"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "6:36 AM",
       "6:37 AM"
      ]
     },
@@ -9762,7 +9764,6 @@
      "name": "sunset",
      "type": "string",
      "values": [
-      "4:49 PM",
       "4:50 PM"
      ]
     },
@@ -9771,14 +9772,15 @@
      "type": "string",
      "values": [
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "Gentle to moderate northeast to east winds today will not be enough to boost the risk of rip currents. Then on Sunday in advance of a cold front later in the day, a time of southwesterly onshore winds will temporarily boost the rip current risk. From Sunday night onward through Wednesday, northerly offshore winds will preclude the risk of rip currents.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Moderate rip current risk*. Mostly sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
-      "Moderate rip current risk*. Sunny. Highs in the upper 50s. Northwest winds around 10 mph.",
-      "Moderate rip current risk*. Surf height around 2 feet. Sunny. Highs in the upper 50s. North winds around 10 mph.",
+      "Low rip current risk*. Sunny. Highs in the lower 60s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs around 60. Northwest winds around 10 mph.",
       "Moderate surf and/or currents. Use caution.",
-      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
+      "Rip Current Statement issued December 27 at 3:28AM EST until December 27 at 11:00PM EST by NWS Tallahassee FL",
+      "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County).",
+      "Winds today will clock around from easterly through southerly and finally westerly behind a midday cold frontal passage. This will push enough surf onto all beaches for a high risk of rip currents. Behind the front, west to northwest winds will make Bay and Gulf County beaches the last to ease off the high risk designation on Monday afternoon. From Tuesday through Thursday, light and gentle northeasterly breezes will set up glassy nearshore waters and a low risk of rip currents."
      ]
     },
     {
@@ -9788,12 +9790,16 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-27T09:00:00-05:00"
      ]
     },
     {
      "name": "ends",
-     "type": "string"
+     "type": "string",
+     "values": [
+      "2026-12-27T23:00:00-05:00"
+     ]
     },
     {
      "name": "sort_order",
@@ -9803,11 +9809,12 @@
      "name": "source_url",
      "type": "string",
      "values": [
+      "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11e2c6e00d848cf3abfd4a479c1f7acc892ee293.001.1",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/1f5dce60-f118-445a-a470-6f11868a4db5",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/f96ea4eb-0464-4d03-a984-aa2933a1b4aa",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -9815,6 +9822,7 @@
      "name": "kind",
      "type": "string",
      "values": [
+      "alert",
       "flag",
       "forecast",
       "legend"
@@ -12464,7 +12472,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-26"
+      "2026-12-27"
      ]
     },
     {
@@ -12613,7 +12621,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 269,
+   "rows": 273,
    "columns": [
     {
      "name": "notice_id",
@@ -14012,7 +14020,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 90,
+   "rows": 89,
    "columns": [
     {
      "name": "place_id",
@@ -14109,9 +14117,10 @@
       "2026-09-30",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-26",
+      "2026-11-27",
       "2026-12-03",
       "2026-12-05",
+      "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
@@ -14121,7 +14130,6 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-18",
-      "2026-12-19",
       "2026-12-20",
       "2026-12-23"
      ]
@@ -14255,7 +14263,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-26"
+      "2026-12-27"
      ]
     }
    ],
@@ -15790,153 +15798,8 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 1,
-   "columns": [
-    {
-     "name": "place_id",
-     "type": "string"
-    },
-    {
-     "name": "week_of",
-     "type": "string"
-    },
-    {
-     "name": "section",
-     "type": "string"
-    },
-    {
-     "name": "rank",
-     "type": "number"
-    },
-    {
-     "name": "featured",
-     "type": "boolean"
-    },
-    {
-     "name": "record_id",
-     "type": "string"
-    },
-    {
-     "name": "title",
-     "type": "string"
-    },
-    {
-     "name": "summary",
-     "type": "string"
-    },
-    {
-     "name": "date",
-     "type": "string"
-    },
-    {
-     "name": "starts",
-     "type": "string"
-    },
-    {
-     "name": "ends",
-     "type": "string"
-    },
-    {
-     "name": "all_day",
-     "type": "boolean"
-    },
-    {
-     "name": "gov_id",
-     "type": "string"
-    },
-    {
-     "name": "government",
-     "type": "string"
-    },
-    {
-     "name": "board",
-     "type": "string"
-    },
-    {
-     "name": "town",
-     "type": "string"
-    },
-    {
-     "name": "venue",
-     "type": "string"
-    },
-    {
-     "name": "category",
-     "type": "string"
-    },
-    {
-     "name": "recurring",
-     "type": "boolean"
-    },
-    {
-     "name": "agenda_posted",
-     "type": "string"
-    },
-    {
-     "name": "amount",
-     "type": "string"
-    },
-    {
-     "name": "new_total",
-     "type": "string"
-    },
-    {
-     "name": "method",
-     "type": "string"
-    },
-    {
-     "name": "outcome",
-     "type": "string"
-    },
-    {
-     "name": "tally",
-     "type": "string"
-    },
-    {
-     "name": "split",
-     "type": "string"
-    },
-    {
-     "name": "voted_no",
-     "type": "string"
-    },
-    {
-     "name": "people",
-     "type": "string"
-    },
-    {
-     "name": "vendor",
-     "type": "string"
-    },
-    {
-     "name": "vendor_entity_id",
-     "type": "string"
-    },
-    {
-     "name": "vendor_url",
-     "type": "string"
-    },
-    {
-     "name": "url",
-     "type": "string"
-    },
-    {
-     "name": "page_url",
-     "type": "string"
-    },
-    {
-     "name": "source",
-     "type": "string"
-    },
-    {
-     "name": "source_url",
-     "type": "string"
-    },
-    {
-     "name": "first_seen",
-     "type": "string"
-    }
-   ],
+   "rows": 0,
+   "columns": [],
    "json": "/downloads/weekly-roundup.json",
    "csv": "/downloads/weekly-roundup.csv",
    "api": "/api/v1/datasets/weekly-roundup"
@@ -17462,7 +17325,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-26"
+      "2026-12-27"
      ]
     },
     {
@@ -20457,7 +20320,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-26"
+      "2026-12-27"
      ]
     },
     {
@@ -20679,7 +20542,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-26"
+      "2026-12-27"
      ]
     },
     {
@@ -21051,7 +20914,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 44,
+   "rows": 49,
    "columns": [
     {
      "name": "board",
@@ -21083,6 +20946,7 @@
       "12/22/26 Special Commission Meeting",
       "12/8/26 CRA Meetings",
       "BOCC Regular Meeting",
+      "Bay County Board of County Commissioners Meeting",
       "CRA Board Meeting",
       "City Commission Meeting",
       "City Commission Virtual Workshop",
@@ -21116,6 +20980,7 @@
       "Callaway Arts & Conference Center - 500 Callaway Park Way Callaway FL 32404",
       "City Council Chambers, City Hall, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
       "City Hall Council Chambers, 17007 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "Government Center - 840 W. 11th st. Panama City FL 32401",
       "Live Stream on City website - https://www.panamacity.gov/369/Live-Stream - Panama City FL 32402",
       "Parker City Hall, 1001 West Park Street, Parker, FL 32404 (city contact address; confirm venue on agenda)",
       "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
@@ -21168,6 +21033,7 @@
       "Springfield:https://www.springfieldfl.net/meetings/recent",
       "Thrillshare:https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31249/cms/events",
       "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar",
+      "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "calendar:https://www.cityofcallaway.com/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "calendar:https://www.panamacity.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
       "schedule:pattern observed in posted agendas (no published schedule found)",
