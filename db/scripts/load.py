@@ -217,8 +217,7 @@ def load_dataset(conn, d, aliases, sha):
             g = gov_key(r, aliases)
             batch.append([adapt(r.get(n), cols[n]) for n in names] + [g, 'site_build', run, h])
             added.append((h, g, r))
-        # A source that failed and wrote an empty or cut-off file would otherwise wipe the live table. Refuse a load
-        # that empties a dataset, or drops more than 60% of a large one, unless ALLOW_SHRINK names it (comma list).
+        # A failed source can publish an empty or truncated file. Check before deleting any site-built rows.
         allowed = d['id'] in (os.environ.get('ALLOW_SHRINK') or '').split(',')
         # The last upcoming event can expire before Monday. Only a published empty edition may clear the roundup.
         empty_edition = d['id'] == 'weekly-roundup' and rows == []

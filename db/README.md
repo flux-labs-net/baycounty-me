@@ -123,6 +123,8 @@ Where each secret lives. Values are never committed.
 | `RESEND_WEBHOOK_SECRET` | Vercel env | verifies the Resend inbound webhook |
 | `DIGEST_REVIEWER`, `DIGEST_AUTOSEND`, `ALERTS_AUTOSEND` | Vercel env | weekly digest and alert sending |
 
-`load.py` refuses a sync that would empty a dataset, or drop more than 60% of a dataset with 100+ rows, and logs it
-as failed. The only exception is an empty `weekly-roundup` list. The last event can pass before the week ends,
-so the sync clears the previous edition. Large nonempty drops still fail. If the drop is real, run the Sync database workflow by hand and put the dataset id in its `allow_shrink` box.
+`load.py` rejects a sync that would remove all `site_build` rows from a dataset and logs the failure.
+For datasets with at least 100 `site_build` rows, it also rejects drops greater than 60%.
+The last event can pass before the week ends, so an explicit empty JSON list (`[]`) for
+`weekly-roundup` clears the previous edition's `site_build` rows. A nonempty roundup still follows the 60% rule.
+If a rejected drop is real, run the Sync database workflow by hand and put the dataset id in its `allow_shrink` box.
