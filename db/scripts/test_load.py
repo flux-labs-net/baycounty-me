@@ -31,6 +31,14 @@ class ShrinkTest(unittest.TestCase):
         self.assertEqual(self.conn.execute('select origin from weekly_roundup').fetchall(), [('manual',)])
         self.assertEqual(self.sync('weekly-roundup', [{'title': 'Monday meeting'}]), (1, 0, 1, 0))
 
+    def test_empty_object_and_string_preserve_roundup(self):
+        for rows in ({}, ''):
+            with self.subTest(rows=rows):
+                self.sync('weekly-roundup', [{'title': 'Saturday market'}])
+                with self.assertRaisesRegex(load.SchemaGap, 'shrank from 1 to 0'):
+                    self.sync('weekly-roundup', rows)
+                self.assertEqual(self.conn.execute('select title from weekly_roundup').fetchall(), [('Saturday market',)])
+
     def test_empty_source_still_fails(self):
         self.sync('community-events', [{'title': 'Market'}])
         with self.assertRaisesRegex(load.SchemaGap, 'shrank from 1 to 0'):
