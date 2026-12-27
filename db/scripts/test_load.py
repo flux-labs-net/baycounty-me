@@ -19,15 +19,17 @@ class ShrinkTest(unittest.TestCase):
         self.folder = self.enterContext(tempfile.TemporaryDirectory())
         self.enterContext(patch.object(load, 'PUB', self.folder))
 
-    def sync(self, dataset, rows):
+    def sync(self, dataset, rows, *, columns=None):
         Path(self.folder, 'rows.json').write_text(json.dumps(rows))
-        spec = dict(id=dataset, json='/rows.json', columns=[{'name': 'title'}], title='Test', description='')
+        if columns is None:
+            columns = [{'name': 'title'}]
+        spec = dict(id=dataset, json='/rows.json', columns=columns, title='Test', description='')
         return load.load_dataset(self.conn, spec, {}, 'test')
 
     def test_last_event_expires_and_next_edition_loads(self):
         self.sync('weekly-roundup', [{'title': 'Saturday market'}])
         self.conn.execute("insert into weekly_roundup (origin, record_hash) values ('manual', 'keep')")
-        self.assertEqual(self.sync('weekly-roundup', []), (0, 1, 0, 0))
+        self.assertEqual(self.sync('weekly-roundup', [], columns=[]), (0, 1, 0, 0))
         self.assertEqual(self.conn.execute('select origin from weekly_roundup').fetchall(), [('manual',)])
         self.assertEqual(self.sync('weekly-roundup', [{'title': 'Monday meeting'}]), (1, 0, 1, 0))
 
