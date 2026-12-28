@@ -1,33 +1,20 @@
 {
- "fetched_at": "2026-12-27T11:17:01+00:00",
- "issued": "2026-12-27T08:56:00+00:00",
- "product_url": "https://api.weather.gov/products/1f5dce60-f118-445a-a470-6f11868a4db5",
+ "fetched_at": "2026-12-28T11:17:26+00:00",
+ "issued": "2026-12-28T09:06:00+00:00",
+ "product_url": "https://api.weather.gov/products/4d15f0ff-2c60-4e57-8348-68ec4ed136b9",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "Winds today will clock around from easterly through southerly and finally westerly behind a midday cold frontal passage. This will push enough surf onto all beaches for a high risk of rip currents. Behind the front, west to northwest winds will make Bay and Gulf County beaches the last to ease off the high risk designation on Monday afternoon. From Tuesday through Thursday, light and gentle northeasterly breezes will set up glassy nearshore waters and a low risk of rip currents.",
+ "outlook": "Following strong northwest breezes on Sunday evening, a lingering high risk of rip currents will exit on west-facing Gulf County beaches until the risk can ease this afternoon. After that, northerly to northeasterly offshore winds will prevail through New Years Day, keeping the rip current risk fairly low.",
  "periods": [
   {
    "period": "Today",
-   "rip_current_risk": "High",
-   "surf_height": "Around 3 feet",
+   "rip_current_risk": "Moderate",
+   "surf_height": "Around 2 feet",
    "uv_index": "Moderate",
    "water_temperature": "61 degrees",
-   "weather": "Partly sunny until 2 PM, then sunny",
-   "high_temperature": "In the lower 60s",
-   "winds": "Southeast winds around 20 mph, becoming",
-   "sunrise": "6:37 AM",
-   "sunset": "4:50 PM",
-   "summary": null
-  },
-  {
-   "period": "Monday",
-   "rip_current_risk": "High",
-   "surf_height": "Around 2 feet",
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": "Partly sunny until 10 AM, then sunny",
+   "weather": "Mostly sunny",
    "high_temperature": "In the upper 50s",
    "winds": "North winds 10 to 15 mph",
    "sunrise": "6:37 AM",
@@ -37,6 +24,19 @@
   {
    "period": "Tuesday",
    "rip_current_risk": "Moderate",
+   "surf_height": "Around 1 foot",
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": "Sunny",
+   "high_temperature": "In the upper 50s",
+   "winds": "Northwest winds 10 to 15 mph",
+   "sunrise": "6:38 AM",
+   "sunset": "4:51 PM",
+   "summary": null
+  },
+  {
+   "period": "Wednesday",
+   "rip_current_risk": "Moderate",
    "surf_height": "around 1 foot",
    "uv_index": null,
    "water_temperature": null,
@@ -45,20 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs around 60. Northwest winds around 10 mph."
-  },
-  {
-   "period": "Wednesday",
-   "rip_current_risk": "Moderate",
-   "surf_height": null,
-   "uv_index": null,
-   "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "Moderate rip current risk*. Sunny. Highs in the upper 50s. Northeast winds around 10 mph."
+   "summary": "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 50s. Northeast winds around 10 mph."
   },
   {
    "period": "Thursday",
@@ -71,18 +58,23 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "Low rip current risk*. Sunny. Highs in the lower 60s. Northeast winds around 10 mph."
-  }
- ],
- "alerts": [
+   "summary": "Low rip current risk*. Sunny. Highs around 60. Northeast winds around 5 mph."
+  },
   {
-   "event": "Rip Current Statement",
-   "headline": "Rip Current Statement issued December 27 at 3:28AM EST until December 27 at 11:00PM EST by NWS Tallahassee FL",
-   "starts": "2026-12-27T09:00:00-05:00",
-   "ends": "2026-12-27T23:00:00-05:00",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11e2c6e00d848cf3abfd4a479c1f7acc892ee293.001.1"
+   "period": "New Years Day",
+   "rip_current_risk": "Moderate",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "Moderate rip current risk*. Sunny. Highs in the lower 60s. Northeast winds around 5 mph."
   }
  ],
+ "alerts": [],
  "flag_history": [
   {
    "date": "2026-10-27",
