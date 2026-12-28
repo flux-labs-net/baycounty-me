@@ -181,7 +181,8 @@ def adapt(v, typ):
 
 def load_dataset(conn, d, aliases, sha):
     table = d['id'].replace('-', '_')
-    rows = json.load(open(os.path.join(PUB, d['json'].lstrip('/'))))
+    with open(os.path.join(PUB, d['json'].lstrip('/'))) as f:
+        rows = json.load(f)
     with conn.transaction():
         cur = conn.cursor()
         cols = table_columns(cur, table)
@@ -216,10 +217,11 @@ def load_dataset(conn, d, aliases, sha):
             g = gov_key(r, aliases)
             batch.append([adapt(r.get(n), cols[n]) for n in names] + [g, 'site_build', run, h])
             added.append((h, g, r))
-        # A source that failed and wrote an empty or cut-off file would otherwise wipe the live table. Refuse a load
-        # that empties a dataset, or drops more than 60% of a large one, unless ALLOW_SHRINK names it (comma list).
+        # A failed source can publish an empty or truncated file. Check before deleting any site-built rows.
         allowed = d['id'] in (os.environ.get('ALLOW_SHRINK') or '').split(',')
-        if old and not allowed and (not seen or (len(old) >= 100 and len(seen) < 0.4 * len(old))):
+        # The last upcoming event can expire before Monday. Only a published empty edition may clear the roundup.
+        empty_edition = d['id'] == 'weekly-roundup' and rows == []
+        if old and not allowed and not empty_edition and (not seen or (len(old) >= 100 and len(seen) < 0.4 * len(old))):
             raise SchemaGap(f'Dataset "{d["id"]}" shrank from {len(old)} to {len(seen)} rows; kept the old rows. '
                             f'If that is right, run the sync with ALLOW_SHRINK={d["id"]}.')
         cur.execute(f"delete from {table} where origin = 'site_build' and not (record_hash = any(%s::text[]))", (list(seen),))

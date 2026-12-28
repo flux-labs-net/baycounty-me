@@ -56,3 +56,7 @@ jobs:
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:5432/migrationtest
         run: python db/scripts/check_migrations.py
+      - name: Check dataset shrink protection
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/migrationtest
+        run: python db/scripts/test_load.py
