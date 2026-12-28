@@ -499,6 +499,7 @@ Sources, method and corrections
 - [Mary Coburn: votes, campaign money and connections](https://baycounty.me/people/mary-coburn): Mary Coburn in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
 - [Melba Covey: votes, campaign money and connections](https://baycounty.me/people/melba-covey): Melba Covey in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
 - [Mell Smigielski: votes, campaign money and connections](https://baycounty.me/people/mell-smigielski): Mell Smigielski in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
+- [Micah Henderson: votes, campaign money and connections](https://baycounty.me/people/micah-henderson): Micah Henderson in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
 - [Michael DeLonjay: votes, campaign money and connections](https://baycounty.me/people/michael-delonjay): Michael DeLonjay in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
 - [Michael Fuller: votes, campaign money and connections](https://baycounty.me/people/michael-fuller): Michael Fuller in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
 - [Michael Jarman: votes, campaign money and connections](https://baycounty.me/people/michael-jarman): Michael Jarman in Bay County public records: where they serve, campaign gifts from businesses and groups, recorded votes, votes on donors' contracts and connections.
@@ -2377,7 +2378,7 @@ CSV: https://baycounty.me/downloads/vendors-directory.csv · JSON: https://bayco
 
 ### People (people-directory)
 Elected officials, department leaders and 2026 candidates named in BayCounty.me records, with their roles. sort_order is the People page's order: by the government they are listed under (primary_gov_id), then title (title_rank 0 mayor, chair or elected officer to 8 past candidate, named in title_group), then last name. status is current (in office, on staff or on the 2026 ballot) or past (former officials and past candidates).
-Rows: 321. Columns: person_id, name, district, gov_ids, roles, primary_gov_id, title_rank, title_group, status, sort_order, gov_id
+Rows: 322. Columns: person_id, name, district, gov_ids, roles, primary_gov_id, title_rank, title_group, status, sort_order, gov_id
 CSV: https://baycounty.me/downloads/people-directory.csv · JSON: https://baycounty.me/downloads/people-directory.json
 
 ### Glossary (glossary-terms)
@@ -2457,12 +2458,12 @@ CSV: https://baycounty.me/downloads/owner-gifts.csv · JSON: https://baycounty.m
 
 ### Profiles: people, companies and organizations (entity-profiles)
 Every company, elected official, candidate, nonprofit, nonprofit board member, registered business, committee and government named in BayCounty.me records, one row each, with its profile page and how many documented connections it has. entity_id (kind:key) joins entity-connections. Board members are named as their nonprofits' public filings list them; individual campaign donors are included only when they run a registered business (owner-gifts).
-Rows: 16,724. Columns: entity_id, kind, kind_label, name, subtitle, page_url, aliases, connections, amount_received, amount_given, gov_id, county, source_url
+Rows: 16,725. Columns: entity_id, kind, kind_label, name, subtitle, page_url, aliases, connections, amount_received, amount_given, gov_id, county, source_url
 CSV: https://baycounty.me/downloads/entity-profiles.csv · JSON: https://baycounty.me/downloads/entity-profiles.json
 
 ### Connections between people, companies and organizations (entity-connections)
 Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.
-Rows: 22,875. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
+Rows: 22,876. Columns: link_id, from_id, from_name, from_kind, from_url, to_id, to_name, to_kind, to_url, relation, relation_label, amount, records, first_date, last_date, detail, source_url, county, gov_id
 CSV: https://baycounty.me/downloads/entity-connections.csv · JSON: https://baycounty.me/downloads/entity-connections.json
 
 ### Officeholders by year (officeholder-terms)
@@ -2532,7 +2533,7 @@ CSV: https://baycounty.me/downloads/chamber-events.csv · JSON: https://baycount
 
 ### Community events (community-events)
 What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 163. Columns: place_id, event_id, source_id, source, gov, town, title, starts, ends, all_day, venue, category, recurring, cost, url, source_url, same_as, first_posted, gov_id
+Rows: 164. Columns: place_id, event_id, source_id, source, gov, town, title, starts, ends, all_day, venue, category, recurring, cost, url, source_url, same_as, first_posted, gov_id
 CSV: https://baycounty.me/downloads/community-events.csv · JSON: https://baycounty.me/downloads/community-events.json
 
 ### Beach access points (beach-access)
@@ -2697,7 +2698,7 @@ CSV: https://baycounty.me/downloads/voting-locations.csv · JSON: https://baycou
 
 ### Public notices (public-notices)
 Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.
-Rows: 207. Columns: place_id, notice_id, published, gov_id, agency, kind, kind_label, title, event_date, notice_type, text, pdf_url, publication, source_url, same_as, first_posted, reference, emails, phones, links
+Rows: 208. Columns: place_id, notice_id, published, gov_id, agency, kind, kind_label, title, event_date, notice_type, text, pdf_url, publication, source_url, same_as, first_posted, reference, emails, phones, links
 CSV: https://baycounty.me/downloads/public-notices.csv · JSON: https://baycounty.me/downloads/public-notices.json
 
 ### Government job openings (job-openings)
@@ -2757,7 +2758,7 @@ CSV: https://baycounty.me/downloads/new-businesses.csv · JSON: https://baycount
 
 ### This week in Bay County (weekly-roundup)
 This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.
-Rows: 34. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
+Rows: 35. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
 CSV: https://baycounty.me/downloads/weekly-roundup.csv · JSON: https://baycounty.me/downloads/weekly-roundup.json
 
 ### Military installations (military-installations)
@@ -2842,7 +2843,7 @@ CSV: https://baycounty.me/downloads/development-companies.csv · JSON: https://b
 
 ### Bids from notice to award (bid-trail)
 Each bid or proposal request in the public notices, followed by its bid number to the recorded votes and contract records (awards, change orders, emergency purchases) at the same government that carry the same number: one row per step (stage notice, vote, award, change order), oldest notice last.
-Rows: 27. Columns: place_id, notice_id, reference, gov_id, agency, published, due_date, notice_title, notice_url, stage, date, what, vendor, vendor_id, amount, outcome, source_url
+Rows: 28. Columns: place_id, notice_id, reference, gov_id, agency, published, due_date, notice_title, notice_url, stage, date, what, vendor, vendor_id, amount, outcome, source_url
 CSV: https://baycounty.me/downloads/bid-trail.csv · JSON: https://baycounty.me/downloads/bid-trail.json
 
 ### Companies paid by one government that share an officer (shared-owner-vendors)

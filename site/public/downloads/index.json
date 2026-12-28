@@ -3563,7 +3563,7 @@
    "id": "people-directory",
    "title": "People",
    "description": "Elected officials, department leaders and 2026 candidates named in BayCounty.me records, with their roles. sort_order is the People page's order: by the government they are listed under (primary_gov_id), then title (title_rank 0 mayor, chair or elected officer to 8 past candidate, named in title_group), then last name. status is current (in office, on staff or on the 2026 ballot) or past (former officials and past candidates).",
-   "rows": 321,
+   "rows": 322,
    "columns": [
     {
      "name": "person_id",
@@ -6643,7 +6643,7 @@
    "id": "entity-profiles",
    "title": "Profiles: people, companies and organizations",
    "description": "Every company, elected official, candidate, nonprofit, nonprofit board member, registered business, committee and government named in BayCounty.me records, one row each, with its profile page and how many documented connections it has. entity_id (kind:key) joins entity-connections. Board members are named as their nonprofits' public filings list them; individual campaign donors are included only when they run a registered business (owner-gifts).",
-   "rows": 16724,
+   "rows": 16725,
    "columns": [
     {
      "name": "entity_id",
@@ -6761,7 +6761,7 @@
    "id": "entity-connections",
    "title": "Connections between people, companies and organizations",
    "description": "Every documented connection between two entities in entity-profiles, totalled per pair and kind: a government paid a payee, an organization gave to an official's or candidate's campaign, an official voted on a company's contracts, a person sits on a nonprofit's board or runs a business, a nonprofit gave a grant, two payees share a project. Each row has its source. Individual campaign donors are included only when they run a registered business (owner-gifts); officials' board seats and businesses are added by the API once checked by hand.",
-   "rows": 22875,
+   "rows": 22876,
    "columns": [
     {
      "name": "link_id",
@@ -8962,7 +8962,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 163,
+   "rows": 164,
    "columns": [
     {
      "name": "place_id",
@@ -9661,7 +9661,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-28T09:06:00+00:00"
+      "2026-12-28T16:20:00+00:00"
      ]
     },
     {
@@ -9669,8 +9669,8 @@
      "type": "string",
      "values": [
       "New Years Day",
+      "Rest Of Today",
       "Thursday",
-      "Today",
       "Tuesday",
       "Wednesday"
      ]
@@ -9710,7 +9710,6 @@
      "type": "string",
      "values": [
       "Around 1 foot",
-      "Around 2 feet",
       "around 1 foot"
      ]
     },
@@ -9725,14 +9724,13 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "61 degrees"
+      "60 degrees"
      ]
     },
     {
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly sunny",
       "Sunny"
      ]
     },
@@ -9747,7 +9745,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds 10 to 15 mph",
+      "North winds around 10 mph",
       "Northwest winds 10 to 15 mph"
      ]
     },
@@ -9755,16 +9753,16 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "6:37 AM",
-      "6:38 AM"
+      "7:37 AM",
+      "7:38 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "4:50 PM",
-      "4:51 PM"
+      "5:50 PM",
+      "5:51 PM"
      ]
     },
     {
@@ -9805,7 +9803,7 @@
      "type": "string",
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/4d15f0ff-2c60-4e57-8348-68ec4ed136b9",
+      "https://api.weather.gov/products/32d9475f-02dc-4783-88a0-9aaf4f5ea685",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
@@ -13743,7 +13741,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 207,
+   "rows": 208,
    "columns": [
     {
      "name": "place_id",
@@ -15759,7 +15757,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 34,
+   "rows": 35,
    "columns": [
     {
      "name": "place_id",
@@ -15921,6 +15919,7 @@
       "Bay County",
       "Callaway",
       "Lynn Haven",
+      "Mexico Beach",
       "Panama City",
       "Panama City Beach"
      ]
@@ -16039,6 +16038,7 @@
       "Bay County",
       "City of Callaway",
       "City of Panama City",
+      "Mexico Beach (visitor events)",
       "Northwest Regional Library System",
       "Panama City Beach Chamber"
      ]
@@ -16055,6 +16055,7 @@
       "https://pcbeach.org/local-events/",
       "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.cityofcallaway.com/Calendar.aspx",
+      "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
       "https://www.panamacity.gov/Calendar.aspx"
      ]
@@ -18395,7 +18396,7 @@
    "id": "bid-trail",
    "title": "Bids from notice to award",
    "description": "Each bid or proposal request in the public notices, followed by its bid number to the recorded votes and contract records (awards, change orders, emergency purchases) at the same government that carry the same number: one row per step (stage notice, vote, award, change order), oldest notice last.",
-   "rows": 27,
+   "rows": 28,
    "columns": [
     {
      "name": "place_id",
@@ -18426,6 +18427,7 @@
       "ITB 27-02",
       "ITB 27-04",
       "ITB 27-08",
+      "ITB 27-09",
       "Project 414877",
       "RFP 26.27-1",
       "RFP 27-05",
@@ -18477,7 +18479,8 @@
       "2026-11-30",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-28"
      ]
     },
     {
@@ -18503,6 +18506,7 @@
       "2026-12-16",
       "2026-12-17",
       "2027-01-04",
+      "2027-01-05",
       "2027-01-27"
      ]
     },
@@ -18517,6 +18521,7 @@
       "ITB 27-02: Parks and Recreation Grounds Maintenance Service",
       "ITB 27-04: FY27 Annual Resurfacing Phase 1 (Local Roads)",
       "ITB 27-08: Military Point Advanced Wastewater Treatment Facility Class V Group 9 Well Construction",
+      "ITB 27-09: Pipeline Rd",
       "Invitation to Bid 27-01: PANAMA CITY PORT AUTHORITY DUNNAGE LUMBER UNIT PRICE CONTRACT Notice",
       "Invitation to Bid ITB 26.27-4 Bailey Bridge Rehabilitation",
       "Invitation to Bid PCB27-02 Citywide Automated Fleet Washing Services",
@@ -18572,7 +18577,8 @@
       "2026-11-30",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-28"
      ]
     },
     {

@@ -142,7 +142,7 @@
    "url": "https://www.cityoflynnhaven.gov/m/newsflash/home/detail/377",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-26T17:50:01.114299+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -169,7 +169,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "first_seen": "2026-12-26T17:40:00.907633+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -1570,13 +1570,13 @@
    "starts": null,
    "ends": null,
    "updated": "2026-12-23T18:33:55.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?AID=375",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-23T14:40:01.08761+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T16:55:01.420803+00:00",
    "geometry": null
   },
   {
@@ -1630,7 +1630,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "first_seen": "2026-10-27T20:41:37.771Z",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -1651,13 +1651,13 @@
    "starts": null,
    "ends": "2027-01-02T18:20:00.000Z",
    "updated": "2026-12-23T18:20:00.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=376",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=376",
    "first_seen": "2026-12-23T18:25:01.621485+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T12:50:01.950998+00:00",
    "geometry": null
   },
   {
@@ -2491,7 +2491,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -2952,7 +2952,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -7955,7 +7955,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -7982,7 +7982,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   },
   {
@@ -8009,7 +8009,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-28T11:17:41.552Z",
+   "last_seen": "2026-12-28T21:40:02.478Z",
    "geometry": null
   }
  ]

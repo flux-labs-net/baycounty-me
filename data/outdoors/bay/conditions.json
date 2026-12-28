@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-28T11:17:26+00:00",
- "issued": "2026-12-28T09:06:00+00:00",
- "product_url": "https://api.weather.gov/products/4d15f0ff-2c60-4e57-8348-68ec4ed136b9",
+ "fetched_at": "2026-12-28T21:39:49+00:00",
+ "issued": "2026-12-28T16:20:00+00:00",
+ "product_url": "https://api.weather.gov/products/32d9475f-02dc-4783-88a0-9aaf4f5ea685",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
@@ -9,16 +9,16 @@
  "outlook": "Following strong northwest breezes on Sunday evening, a lingering high risk of rip currents will exit on west-facing Gulf County beaches until the risk can ease this afternoon. After that, northerly to northeasterly offshore winds will prevail through New Years Day, keeping the rip current risk fairly low.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "Moderate",
-   "surf_height": "Around 2 feet",
+   "surf_height": "Around 1 foot",
    "uv_index": "Moderate",
-   "water_temperature": "61 degrees",
-   "weather": "Mostly sunny",
+   "water_temperature": "60 degrees",
+   "weather": "Sunny",
    "high_temperature": "In the upper 50s",
-   "winds": "North winds 10 to 15 mph",
-   "sunrise": "6:37 AM",
-   "sunset": "4:50 PM",
+   "winds": "North winds around 10 mph",
+   "sunrise": "7:37 AM",
+   "sunset": "5:50 PM",
    "summary": null
   },
   {
@@ -30,8 +30,8 @@
    "weather": "Sunny",
    "high_temperature": "In the upper 50s",
    "winds": "Northwest winds 10 to 15 mph",
-   "sunrise": "6:38 AM",
-   "sunset": "4:51 PM",
+   "sunrise": "7:38 AM",
+   "sunset": "5:51 PM",
    "summary": null
   },
   {

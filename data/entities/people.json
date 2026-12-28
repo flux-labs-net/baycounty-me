@@ -1,6 +1,6 @@
 {
  "about": "Elected officials, department leaders, 2026 local candidates and local candidates since 2016 named in the site's datasets, one id per person. Names are matched on first and last name with common nicknames (Doug = Douglas, Chris = Christopher, Dave = David ...), ignoring middle initials, titles and notes in parentheses; \"(D2)\" style suffixes become the district field. People who appear under more than one government are listed in multi_government for checking. No other people are included.",
- "count": 321,
+ "count": 322,
  "people": [
   {
    "id": "adrian-welle",
@@ -6473,6 +6473,24 @@
      "seat": "City Administrator",
      "years": "since 2025",
      "source": "officeholders"
+    }
+   ]
+  },
+  {
+   "id": "micah-henderson",
+   "name": "Micah Henderson",
+   "aliases": [
+    "Micah Henderson"
+   ],
+   "district": null,
+   "gov_ids": [
+    "lh"
+   ],
+   "roles": [
+    {
+     "role": "2027 candidate: Lynn Haven Commissioner Seat 4",
+     "gov_id": "lh",
+     "source": "finance_2026"
     }
    ]
   },

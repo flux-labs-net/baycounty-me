@@ -5194,7 +5194,7 @@ gov:cw,gov,Government,Callaway,City,/governments/callaway,,74,,19615972.29,cw,ba
 gov:destination_pc,gov,Government,Destination Panama City,Tourism agency,/profile/gov/destination_pc,,174,,4471596.43,destination_pc,bay,
 gov:fdot,gov,Government,Florida Department of Transportation,State agency: state highways and bridges,/profile/gov/fdot,,33,,,,bay,https://www.fdot.gov/
 gov:lake_powell_cdd,gov,Government,Lake Powell CDD,Special district,/profile/gov/lake_powell_cdd,,21,,,lake_powell_cdd,bay,
-gov:lh,gov,Government,Lynn Haven,City,/governments/lynn-haven,,145,,70032287.37,lh,bay,
+gov:lh,gov,Government,Lynn Haven,City,/governments/lynn-haven,,146,,70032287.37,lh,bay,
 gov:mb,gov,Government,Mexico Beach,City,/governments/mexico-beach,,88,132438.9,17922207.87,mb,bay,
 gov:mb_cdc,gov,Government,Mexico Beach CDC,Tourism agency,/profile/gov/mb_cdc,,72,,2071159.31,mb_cdc,bay,
 gov:nwfwmd,gov,Government,Water Management District,Special district,/profile/gov/nwfwmd,,0,,,nwfwmd,bay,
@@ -16004,6 +16004,7 @@ person:mary-blackburn,person,Former official,Mary Blackburn,"Former council memb
 person:mary-coburn,person,Elected official,Mary Coburn,"Council Member, Ward 3, Panama City Beach · running again in 2026",/people/mary-coburn,,73,5326.0,,pcb,bay,
 person:melba-covey,person,Former official,Melba Covey,"Former city commissioner, Ward 1, Callaway",/people/melba-covey,,11,,,cw,bay,
 person:mell-smigielski,person,Department leader,Mell Smigielski,"City Administrator, Mexico Beach",/people/mell-smigielski,,1,,,mb,bay,
+person:micah-henderson,person,Candidate,Micah Henderson,"2027 candidate for Commissioner Seat 4, Lynn Haven",/people/micah-henderson,,1,,,lh,bay,
 person:michael-delonjay,person,Past candidate,Michael DeLonjay,"Ran for Parker Council, Seats 1 and 3 in 2017",/people/michael-delonjay,,1,,,parker,bay,
 person:michael-fuller,person,Department leader,Michael Fuller,"Director, Development Services, Panama City",/people/michael-fuller,,2,,,cw,bay,
 person:michael-jarman,person,Elected official,Michael Jarman,"Vice Mayor, Ward 4, Panama City Beach",/people/michael-jarman,,98,14917.5,,pcb,bay,
