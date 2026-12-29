@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-28",
- "fetched": "2026-12-28T16:38:40-0500",
+ "as_of": "2026-12-29",
+ "fetched": "2026-12-29T06:16:19-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,40 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "panama-city:7353:2026-12-28",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Jiu Jitsu For Mind, Body & Soul w/ Cameron",
-   "starts": "2026-12-28T16:00:00",
-   "ends": "2026-12-28T17:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7353",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6947:2026-12-28",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Zumba",
-   "starts": "2026-12-28T17:30:00",
-   "ends": "2026-12-28T18:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6947",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
   {
    "event_id": "library:24431:2026-12-29",
    "source_id": "library",
@@ -170,7 +136,7 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7354",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
+   "recurring": false
   },
   {
    "event_id": "panama-city:6716:2026-12-30",
@@ -853,6 +819,40 @@
    "recurring": true
   },
   {
+   "event_id": "panama-city:7823:2027-01-12",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "City Commission Meeting",
+   "starts": "2027-01-12T08:00:00",
+   "ends": "2027-01-12T12:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7823",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
+   "event_id": "panama-city:7754:2027-01-12",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Stretching for Seniors",
+   "starts": "2027-01-12T09:00:00",
+   "ends": "2027-06-15T10:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7754",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24012:2027-01-12",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -887,6 +887,23 @@
    "recurring": true
   },
   {
+   "event_id": "panama-city:7849:2027-01-12",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Panama City Community Fund, Inc. Board Meeting",
+   "starts": "2027-01-12T10:00:00",
+   "ends": "2027-01-12T10:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7849",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24247:2027-01-12",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -918,6 +935,23 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/mahjong-meetup-adults-6/",
    "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "panama-city:7000:2027-01-12",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Knifty Crafters",
+   "starts": "2027-01-12T13:30:00",
+   "ends": "2027-01-12T15:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7000",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
    "recurring": true
   },
   {
@@ -970,6 +1004,40 @@
    "url": "https://www.nwrls.com/event/art-club-ages-12-17-2/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "lynn-haven:1334:2027-01-12",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "CRA Board Meeting",
+   "starts": "2027-01-12T17:15:00",
+   "ends": "2027-01-12T17:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1334",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
+   "event_id": "lynn-haven:1215:2027-01-12",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "City Commission Meeting",
+   "starts": "2027-01-12T17:30:00",
+   "ends": "2027-01-12T19:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1215",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
+   "recurring": false
   },
   {
    "event_id": "library:24121:2027-01-13",
@@ -1683,7 +1751,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/book-club/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24259:2027-01-30",
@@ -1700,7 +1768,7 @@
    "cost": null,
    "url": "https://www.nwrls.com/event/adult-crafts/",
    "source_url": "https://www.nwrls.com/events",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24146:2027-02-01",
@@ -2838,6 +2906,57 @@
    "category": "Library",
    "cost": "Free",
    "url": "https://www.nwrls.com/event/crafternoon-the-library-3/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "mexico-beach:10001870-1803715200-1803729600:2027-02-27",
+   "source_id": "mexico-beach",
+   "source": "Mexico Beach (visitor events)",
+   "gov": null,
+   "town": "Mexico Beach",
+   "title": "Farmers & Craft Market",
+   "starts": "2027-02-27T08:00:00",
+   "ends": "2027-02-27T12:00:00",
+   "all_day": false,
+   "venue": "Parker Park",
+   "category": "Community",
+   "cost": null,
+   "url": "https://mexicobeach.com/event/farmers-market/2027-02-27/",
+   "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24256:2027-02-27",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Parker",
+   "title": "Book Club",
+   "starts": "2027-02-27T11:00:00",
+   "ends": "2027-02-27T12:00:00",
+   "all_day": false,
+   "venue": "Parker Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/book-club-2/",
+   "source_url": "https://www.nwrls.com/events",
+   "recurring": true
+  },
+  {
+   "event_id": "library:24262:2027-02-27",
+   "source_id": "library",
+   "source": "Northwest Regional Library System",
+   "gov": null,
+   "town": "Parker",
+   "title": "Adult Crafts",
+   "starts": "2027-02-27T12:30:00",
+   "ends": "2027-02-27T13:30:00",
+   "all_day": false,
+   "venue": "Parker Public Library",
+   "category": "Library",
+   "cost": null,
+   "url": "https://www.nwrls.com/event/adult-crafts-2/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
   }

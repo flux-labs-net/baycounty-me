@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8962,7 +8962,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 164,
+   "rows": 171,
    "columns": [
     {
      "name": "place_id",
@@ -8983,6 +8983,7 @@
       "callaway",
       "destination-pc",
       "library",
+      "lynn-haven",
       "mexico-beach",
       "panama-city",
       "pcb-chamber"
@@ -8994,6 +8995,7 @@
      "values": [
       "Bay County",
       "City of Callaway",
+      "City of Lynn Haven",
       "City of Panama City",
       "Destination Panama City",
       "Mexico Beach (visitor events)",
@@ -9007,6 +9009,7 @@
      "values": [
       "county",
       "cw",
+      "lh",
       "pc"
      ]
     },
@@ -9103,6 +9106,7 @@
       "https://pcbeach.org/local-events/",
       "https://www.baycountyfl.gov/Calendar.aspx",
       "https://www.cityofcallaway.com/Calendar.aspx",
+      "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "https://www.destinationpanamacity.com/events/",
       "https://www.mexicobeach.com/events/",
       "https://www.nwrls.com/events",
@@ -9123,6 +9127,7 @@
      "values": [
       "county",
       "cw",
+      "lh",
       "pc"
      ]
     }
@@ -9661,7 +9666,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-28T16:20:00+00:00"
+      "2026-12-29T09:15:00+00:00"
      ]
     },
     {
@@ -9669,9 +9674,9 @@
      "type": "string",
      "values": [
       "New Years Day",
-      "Rest Of Today",
+      "Saturday",
       "Thursday",
-      "Tuesday",
+      "Today",
       "Wednesday"
      ]
     },
@@ -9709,8 +9714,8 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 1 foot",
-      "around 1 foot"
+      "1 foot or less",
+      "Around 1 foot"
      ]
     },
     {
@@ -9731,6 +9736,7 @@
      "name": "weather",
      "type": "string",
      "values": [
+      "Partly sunny until 1 PM, then sunny",
       "Sunny"
      ]
     },
@@ -9745,7 +9751,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds around 10 mph",
+      "Northeast winds around 10 mph",
       "Northwest winds 10 to 15 mph"
      ]
     },
@@ -9753,16 +9759,15 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:37 AM",
-      "7:38 AM"
+      "6:38 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:50 PM",
-      "5:51 PM"
+      "4:51 PM",
+      "4:52 PM"
      ]
     },
     {
@@ -9770,12 +9775,12 @@
      "type": "string",
      "values": [
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "Following strong northwest breezes on Sunday evening, a lingering high risk of rip currents will exit on west-facing Gulf County beaches until the risk can ease this afternoon. After that, northerly to northeasterly offshore winds will prevail through New Years Day, keeping the rip current risk fairly low.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Low rip current risk*. Sunny. Highs around 60. Northeast winds around 5 mph.",
-      "Moderate rip current risk*. Sunny. Highs in the lower 60s. Northeast winds around 5 mph.",
-      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Light to moderate offshore winds will prevail through Friday, followed by a turn to light onshore winds on Saturday. These conditions will keep the nearshore waves fairly flat, and it will keep the risk of rip currents either low or moderate.",
+      "Low rip current risk*. Sunny. Highs in the lower 60s. East winds around 5 mph.",
+      "Low rip current risk*. Surf height 1 foot or less. Sunny. Highs in the upper 50s. Northeast winds around 10 mph.",
+      "Moderate rip current risk*. Sunny. Highs in the mid 60s. West winds around 5 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
@@ -9803,7 +9808,7 @@
      "type": "string",
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
-      "https://api.weather.gov/products/32d9475f-02dc-4783-88a0-9aaf4f5ea685",
+      "https://api.weather.gov/products/45657f88-dc21-4b35-850c-f9362212e0d2",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
@@ -12463,7 +12468,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-28"
+      "2026-12-29"
      ]
     },
     {
@@ -13741,7 +13746,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 208,
+   "rows": 209,
    "columns": [
     {
      "name": "place_id",
@@ -13979,7 +13984,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 88,
+   "rows": 87,
    "columns": [
     {
      "name": "place_id",
@@ -14076,7 +14081,7 @@
       "2026-09-30",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-28",
+      "2026-11-29",
       "2026-12-03",
       "2026-12-05",
       "2026-12-07",
@@ -14089,7 +14094,7 @@
       "2026-12-16",
       "2026-12-18",
       "2026-12-20",
-      "2026-12-21",
+      "2026-12-22",
       "2026-12-23"
      ]
     },
@@ -14222,7 +14227,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-28"
+      "2026-12-29"
      ]
     }
    ],
@@ -15757,7 +15762,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 35,
+   "rows": 33,
    "columns": [
     {
      "name": "place_id",
@@ -15832,7 +15837,6 @@
       "2026-11-13",
       "2026-11-20",
       "2026-12-08",
-      "2026-12-28",
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
@@ -15843,8 +15847,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-28T16:00:00",
-      "2026-12-28T17:30:00",
       "2026-12-29T12:00:00",
       "2026-12-29T13:30:00",
       "2026-12-29T16:00:00",
@@ -15863,8 +15865,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-28T17:00:00",
-      "2026-12-28T18:30:00",
       "2026-12-29T15:00:00",
       "2026-12-29T15:30:00",
       "2026-12-29T20:00:00",
@@ -17593,7 +17593,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-28"
+      "2026-12-29"
      ]
     },
     {
@@ -20593,7 +20593,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-28"
+      "2026-12-29"
      ]
     },
     {
@@ -20815,7 +20815,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-28"
+      "2026-12-29"
      ]
     },
     {
