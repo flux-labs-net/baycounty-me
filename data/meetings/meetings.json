@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T05:10:44-06:00",
+  "generated": "2026-12-30T05:10:46-06:00",
   "window": {
-    "from": "2026-12-29",
-    "to": "2027-02-27"
+    "from": "2026-12-30",
+    "to": "2027-02-28"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -410,7 +410,7 @@
     {
       "board": "mb-planning",
       "title": "Planning and Zoning Meeting",
-      "start": "2026-10-05T18:00:00-05:00",
+      "start": "2026-10-05",
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "agenda_url": "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Agenda.pdf",
       "packet_url": "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
@@ -570,7 +570,7 @@
     {
       "board": "mb",
       "title": "City Council Meeting",
-      "start": "2026-12-15T09:00:00-06:00",
+      "start": "2026-12-15",
       "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
       "agenda_url": "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Agenda.pdf",
       "packet_url": "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",

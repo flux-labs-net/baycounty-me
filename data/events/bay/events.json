@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-29",
- "fetched": "2026-12-29T06:16:19-0500",
+ "as_of": "2026-12-30",
+ "fetched": "2026-12-30T06:16:04-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,57 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "library:24431:2026-12-29",
-   "source_id": "library",
-   "source": "Northwest Regional Library System",
-   "gov": null,
-   "town": "Panama City Beach",
-   "title": "Mahjong Meetup (Adults)",
-   "starts": "2026-12-29T12:00:00",
-   "ends": "2026-12-29T15:00:00",
-   "all_day": false,
-   "venue": "Panama City Beach Public Library",
-   "category": "Library",
-   "cost": null,
-   "url": "https://www.nwrls.com/event/mahjong-meetup-adults-4/",
-   "source_url": "https://www.nwrls.com/events",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6998:2026-12-29",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Knifty Crafters",
-   "starts": "2026-12-29T13:30:00",
-   "ends": "2026-12-29T15:30:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6998",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
-  {
-   "event_id": "panama-city:6370:2026-12-29",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "55+ Club",
-   "starts": "2026-12-29T16:00:00",
-   "ends": "2026-12-29T20:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6370",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
   {
    "event_id": "panama-city:7504:2026-12-30",
    "source_id": "panama-city",
@@ -561,7 +510,7 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=7159",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "panama-city:6717:2027-01-06",
@@ -836,23 +785,6 @@
    "recurring": false
   },
   {
-   "event_id": "panama-city:7754:2027-01-12",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "Stretching for Seniors",
-   "starts": "2027-01-12T09:00:00",
-   "ends": "2027-06-15T10:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7754",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
    "event_id": "library:24012:2027-01-12",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -1040,6 +972,57 @@
    "recurring": false
   },
   {
+   "event_id": "panama-city:7160:2027-01-13",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "Help Me Grow - Playgroups",
+   "starts": "2027-01-13T10:30:00",
+   "ends": "2027-01-13T11:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7160",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": true
+  },
+  {
+   "event_id": "panama-city:7756:2027-01-13",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "F.L.O.W. Bus (Free Library on Wheels)",
+   "starts": "2027-01-13T11:30:00",
+   "ends": "2027-01-13T13:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7756",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
+   "event_id": "panama-city:4190:2027-01-13",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "PC Senior Arts",
+   "starts": "2027-01-13T13:00:00",
+   "ends": "2027-01-13T15:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=4190",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24121:2027-01-13",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -1055,6 +1038,23 @@
    "url": "https://www.nwrls.com/event/youth-dungeons-dragons-ages-8-12-2/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "lynn-haven:1335:2027-01-13",
+   "source_id": "lynn-haven",
+   "source": "City of Lynn Haven",
+   "gov": "lh",
+   "town": "Lynn Haven",
+   "title": "Charter Review Advisory Board Meeting",
+   "starts": "2027-01-13T17:30:00",
+   "ends": "2027-01-13T19:30:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.cityoflynnhaven.gov/Calendar.aspx?EID=1335",
+   "source_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
+   "recurring": false
   },
   {
    "event_id": "library:24417:2027-01-14",

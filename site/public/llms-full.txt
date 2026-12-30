@@ -1264,6 +1264,7 @@ Sources, method and corrections
 - [Gary's Oyster Shack: restaurant inspections](https://baycounty.me/restaurants/garys-oyster-shack-1305804)
 - [Gelato Love: restaurant inspections](https://baycounty.me/restaurants/gelato-love-1350279)
 - [Gene's Oyster Bar: restaurant inspections](https://baycounty.me/restaurants/genes-oyster-bar-1303414)
+- [German Grill and Bekery: restaurant inspections](https://baycounty.me/restaurants/german-grill-and-bekery-1350522)
 - [Getchewabox: restaurant inspections](https://baycounty.me/restaurants/getchewabox-1306052)
 - [Ginny's Aliby: restaurant inspections](https://baycounty.me/restaurants/ginnys-aliby-1302857)
 - [Glenwood Mobile Market C/O Memphis Style Barbecue: restaurant inspections](https://baycounty.me/restaurants/glenwood-mobile-market-c-o-memphis-style-barbecue-1303430)
@@ -2658,7 +2659,7 @@ CSV: https://baycounty.me/downloads/emergency-resources.csv · JSON: https://bay
 
 ### Emergency notices archive (emergency-notices)
 Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 276. Columns: notice_id, place_id, kind, source, source_type, gov_id, title, summary, instruction, severity, event, area, zones, issued, starts, ends, updated, status, full_closure, roadway, first_seen, last_seen, url, source_url, same_as, first_posted
+Rows: 277. Columns: notice_id, place_id, kind, source, source_type, gov_id, title, summary, instruction, severity, event, area, zones, issued, starts, ends, updated, status, full_closure, roadway, first_seen, last_seen, url, source_url, same_as, first_posted
 CSV: https://baycounty.me/downloads/emergency-notices.csv · JSON: https://baycounty.me/downloads/emergency-notices.json
 
 ### Hurricane prep steps (hurricane-prep)
@@ -2703,7 +2704,7 @@ CSV: https://baycounty.me/downloads/public-notices.csv · JSON: https://baycount
 
 ### Government job openings (job-openings)
 Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.
-Rows: 87. Columns: place_id, job_id, board, gov_id, employer, title, department, job_type, pay, posted, closes, ref, url, first_seen, source_url, same_as, first_posted
+Rows: 90. Columns: place_id, job_id, board, gov_id, employer, title, department, job_type, pay, posted, closes, ref, url, first_seen, source_url, same_as, first_posted
 CSV: https://baycounty.me/downloads/job-openings.csv · JSON: https://baycounty.me/downloads/job-openings.json
 
 ### Government job boards (job-boards)
@@ -2733,17 +2734,17 @@ CSV: https://baycounty.me/downloads/trash-holidays.csv · JSON: https://baycount
 
 ### Restaurants and food service (restaurants)
 One row per restaurant, food truck, caterer or other food service license in the county: today's state license list plus every license inspected since 2016 that is no longer listed (licensed_now false). Name, kind, license holder (licensee, linked to its profile through licensee_entity_id when it matches a company or Sunbiz filing; a person is named only when their name and the license address match an officer, manager or registered agent of a registered business), location (city and ZIP only for food trucks, caterers and event vendors, whose license address can be a home), seats, when it opened (its first licensing inspection), and its inspection record: the latest result, the latest routine inspection, inspections and high-priority violations in the last 12 months, emergency closures, the results of the last six inspections (recent_results, newest first), the latest emergency closure's reopening date (last_closure_reopened, blank while it has no passing reopening visit), high-priority count and violation items, a plain-language summary of its record (summary, the same words its page and the apps show) and its page on the site (page_url). From the Florida DBPR Division of Hotels and Restaurants.
-Rows: 1,448. Columns: place_id, license_number, license_type, kind, business_name, licensee, licensee_entity_id, address, city, zip, seats, licensed_now, license_expires, risk_level, opened, first_inspection, last_inspection, last_result, last_result_level, last_high_priority, last_routine_date, last_routine_violations, last_routine_high_priority, inspections, inspections_last_year, high_priority_last_year, closures, last_closure, recent_results, page_url, last_closure_reopened, last_closure_high_priority, last_closure_items, summary, source_url, gov_id
+Rows: 1,449. Columns: place_id, license_number, license_type, kind, business_name, licensee, licensee_entity_id, address, city, zip, seats, licensed_now, license_expires, risk_level, opened, first_inspection, last_inspection, last_result, last_result_level, last_high_priority, last_routine_date, last_routine_violations, last_routine_high_priority, inspections, inspections_last_year, high_priority_last_year, closures, last_closure, recent_results, page_url, last_closure_reopened, last_closure_high_priority, last_closure_items, summary, source_url, gov_id
 CSV: https://baycounty.me/downloads/restaurants.csv · JSON: https://baycounty.me/downloads/restaurants.json
 
 ### Restaurant inspections (restaurant-inspections)
 Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.
-Rows: 17,427. Columns: place_id, visit_id, license_number, business_name, city, date, inspection_type, visit_number, disposition, result, result_level, high_priority, intermediate, basic, total_violations, violation_codes, violation_items, source_url, gov_id
+Rows: 17,435. Columns: place_id, visit_id, license_number, business_name, city, date, inspection_type, visit_number, disposition, result, result_level, high_priority, intermediate, basic, total_violations, violation_codes, violation_items, source_url, gov_id
 CSV: https://baycounty.me/downloads/restaurant-inspections.csv · JSON: https://baycounty.me/downloads/restaurant-inspections.json
 
 ### Restaurant inspections by week (restaurant-weeks)
 Food safety inspections in the county in 7-day weeks counted back from the newest inspection on file (weeks_ago 0 is the latest week), since 2016: inspections, places inspected, follow-ups set (a warning or a recommended fine), emergency closures, and first routine inspections and how many met standards. The last 52 rows are the last 12 months. From the Florida DBPR Division of Hotels and Restaurants.
-Rows: 573. Columns: place_id, week_start, week_end, weeks_ago, inspections, places, follow_ups, closures, routine_inspections, routine_met, source_url, gov_id
+Rows: 574. Columns: place_id, week_start, week_end, weeks_ago, inspections, places, follow_ups, closures, routine_inspections, routine_met, source_url, gov_id
 CSV: https://baycounty.me/downloads/restaurant-weeks.csv · JSON: https://baycounty.me/downloads/restaurant-weeks.json
 
 ### Most common restaurant violations (restaurant-problems)
@@ -2758,7 +2759,7 @@ CSV: https://baycounty.me/downloads/new-businesses.csv · JSON: https://baycount
 
 ### This week in Bay County (weekly-roundup)
 This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.
-Rows: 33. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
+Rows: 30. Columns: place_id, week_of, section, rank, featured, record_id, title, summary, date, starts, ends, all_day, gov_id, government, board, town, venue, category, recurring, agenda_posted, amount, new_total, method, outcome, tally, split, voted_no, people, vendor, vendor_entity_id, vendor_url, url, page_url, source, source_url, first_seen
 CSV: https://baycounty.me/downloads/weekly-roundup.csv · JSON: https://baycounty.me/downloads/weekly-roundup.json
 
 ### Military installations (military-installations)
