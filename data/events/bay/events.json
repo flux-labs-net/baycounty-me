@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
- "as_of": "2026-12-30",
- "fetched": "2026-12-30T21:30:07-0500",
+ "as_of": "2026-12-31",
+ "fetched": "2026-12-31T06:15:52-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -53,23 +53,6 @@
   "parker": "HTTPError: HTTP Error 404: Not Found"
  },
  "events": [
-  {
-   "event_id": "panama-city:6716:2026-12-30",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "PC Art Club",
-   "starts": "2026-12-30T18:00:00",
-   "ends": "2026-12-30T21:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6716",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
-  },
   {
    "event_id": "pcb-chamber:27389",
    "source_id": "pcb-chamber",
@@ -493,7 +476,7 @@
    "cost": null,
    "url": "https://www.panamacity.gov/Calendar.aspx?EID=6717",
    "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": true
+   "recurring": false
   },
   {
    "event_id": "library:24165:2027-01-07",
@@ -1074,6 +1057,23 @@
    "recurring": true
   },
   {
+   "event_id": "bay-county:1760:2027-01-14",
+   "source_id": "bay-county",
+   "source": "Bay County",
+   "gov": "county",
+   "town": "Bay County",
+   "title": "Code Enforcement Magistrate Hearings",
+   "starts": "2027-01-14T13:00:00",
+   "ends": "2027-01-14T15:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Public meeting",
+   "cost": null,
+   "url": "https://www.baycountyfl.gov/Calendar.aspx?EID=1760",
+   "source_url": "https://www.baycountyfl.gov/Calendar.aspx",
+   "recurring": false
+  },
+  {
    "event_id": "library:24424:2027-01-14",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -1106,6 +1106,23 @@
    "url": "https://www.nwrls.com/event/youth-writing-group-ages-6-12-2/",
    "source_url": "https://www.nwrls.com/events",
    "recurring": true
+  },
+  {
+   "event_id": "panama-city:7758:2027-01-14",
+   "source_id": "panama-city",
+   "source": "City of Panama City",
+   "gov": "pc",
+   "town": "Panama City",
+   "title": "MLK x FSU Ascent – Bottle Rocket",
+   "starts": "2027-01-14T17:00:00",
+   "ends": "2027-01-14T19:00:00",
+   "all_day": false,
+   "venue": null,
+   "category": "Community",
+   "cost": null,
+   "url": "https://www.panamacity.gov/Calendar.aspx?EID=7758",
+   "source_url": "https://www.panamacity.gov/Calendar.aspx",
+   "recurring": false
   },
   {
    "event_id": "pcb-chamber:27876",

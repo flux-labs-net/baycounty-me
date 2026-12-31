@@ -8965,7 +8965,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 171,
+   "rows": 172,
    "columns": [
     {
      "name": "place_id",
@@ -9670,18 +9670,19 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-30T17:20:00+00:00"
+      "2026-12-30T17:20:00+00:00",
+      "2026-12-31T09:38:00+00:00"
      ]
     },
     {
      "name": "period",
      "type": "string",
      "values": [
+      "Monday",
       "New Years Day",
-      "Rest Of Today",
       "Saturday",
       "Sunday",
-      "Thursday"
+      "Today"
      ]
     },
     {
@@ -9710,6 +9711,7 @@
      "name": "rip_current_risk",
      "type": "string",
      "values": [
+      "High",
       "Low",
       "Moderate"
      ]
@@ -9718,8 +9720,8 @@
      "name": "surf_height",
      "type": "string",
      "values": [
-      "Around 1 foot",
-      "around 1 foot"
+      "1 foot or less",
+      "Around 1 foot"
      ]
     },
     {
@@ -9747,15 +9749,14 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 60s",
-      "In the upper 50s"
+      "In the lower 60s"
      ]
     },
     {
      "name": "winds",
      "type": "string",
      "values": [
-      "North winds around 10 mph",
+      "East winds 5 to 10 mph",
       "Northeast winds 5 to 10 mph"
      ]
     },
@@ -9763,14 +9764,15 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:38 AM"
+      "6:38 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:52 PM"
+      "4:52 PM",
+      "4:53 PM"
      ]
     },
     {
@@ -9778,12 +9780,12 @@
      "type": "string",
      "values": [
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "Gentle breezes will prevail on the Gulf waters through Saturday, keeping surf heights at 1 foot or less and holding rip current risk in the low to moderate category. Southeast winds will start to increase on Sunday, bringing an initial increase in rip risk to the southeast- facing beaches of Franklin County.",
+      "High rip current risk*. Mostly cloudy. Showers likely and a chance of thunderstorms. Highs in the mid 60s. Breezy. Southeast winds around 25 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
+      "Low rip current risk*. Surf height 1 foot or less. Sunny. Highs in the mid 60s. Southeast winds around 5 mph.",
+      "Low to moderate rip current risk will prevail through the day on Sunday, due to a high pressure center directly over the northeast Gulf on Friday and Saturday leading to light and variable winds. Southeast winds will increase late Sunday and become strong over the waters on Monday, bringing a high risk of rip currents to most beaches.",
       "Moderate rip current risk*. Mostly sunny. Highs in the mid 60s. East winds around 15 mph.",
-      "Moderate rip current risk*. Sunny. Highs in the mid 60s. Southeast winds around 5 mph.",
-      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the lower 60s. East winds around 5 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
@@ -9815,6 +9817,7 @@
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
+      "https://api.weather.gov/products/d1f218f5-187b-4317-8ddf-b0641219da9e",
       "https://api.weather.gov/products/ee230f43-9be0-47db-868d-5da47290d474",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
@@ -12472,7 +12475,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-30"
+      "2026-12-31"
      ]
     },
     {
@@ -14091,6 +14094,7 @@
       "2026-12-03",
       "2026-12-05",
       "2026-12-07",
+      "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
@@ -14102,7 +14106,7 @@
       "2026-12-20",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-30"
+      "2026-12-29"
      ]
     },
     {
@@ -15771,7 +15775,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 28,
+   "rows": 27,
    "columns": [
     {
      "name": "place_id",
@@ -15846,7 +15850,6 @@
       "2026-11-13",
       "2026-11-20",
       "2026-12-08",
-      "2026-12-30",
       "2026-12-31",
       "2027-01-01"
      ]
@@ -15855,7 +15858,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-30T18:00:00",
       "2026-12-31T00:00:00",
       "2026-12-31T09:00:00",
       "2026-12-31T14:00:00",
@@ -15868,7 +15870,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-30T21:00:00",
       "2026-12-31T13:00:00",
       "2026-12-31T18:30:00",
       "2026-12-31T21:30:00",
@@ -15954,8 +15955,7 @@
      "name": "recurring",
      "type": "boolean",
      "values": [
-      false,
-      true
+      false
      ]
     },
     {
@@ -21183,7 +21183,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 51,
+   "rows": 52,
    "columns": [
     {
      "name": "board",

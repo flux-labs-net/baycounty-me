@@ -1,6 +1,6 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "notices": [
   {
    "notice_id": "alert:lh:330d10a9a7",
@@ -26,7 +26,7 @@
    "url": "https://www.cityoflynnhaven.gov/m/newsflash/home/detail/380",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-30T19:35:01.091516+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=731",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-29T21:45:01.340302+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -250,7 +250,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "first_seen": "2026-12-26T17:40:00.907633+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -1684,7 +1684,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "first_seen": "2026-10-27T20:41:37.771Z",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -2545,7 +2545,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -3006,7 +3006,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -8009,7 +8009,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -8036,7 +8036,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   },
   {
@@ -8063,7 +8063,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-31T02:31:32.170Z",
+   "last_seen": "2026-12-31T11:17:07.370Z",
    "geometry": null
   }
  ]

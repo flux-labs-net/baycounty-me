@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T20:24:11-06:00",
+  "generated": "2026-12-31T05:10:43-06:00",
   "window": {
-    "from": "2026-12-30",
-    "to": "2027-02-28"
+    "from": "2026-12-31",
+    "to": "2027-03-01"
   },
   "timezone": "America/Chicago",
   "boards": [
@@ -134,7 +134,7 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (22 records)",
+        "CivicClerk": "ok (21 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
@@ -216,7 +216,7 @@
         "Meetings list /meetings/recent": "ok (74 records)"
       },
       "coverage": {
-        "agenda_feed": 4,
+        "agenda_feed": 5,
         "calendar": 0,
         "expected": 0
       }
@@ -308,7 +308,7 @@
       "calendar_url": null,
       "schedule_source_url": "https://www.cityoflynnhaven.gov/300/Planning-Commission",
       "sources": {
-        "CivicClerk": "ok (5 records)"
+        "CivicClerk": "ok (4 records)"
       },
       "coverage": {
         "agenda_feed": 2,
@@ -1101,6 +1101,18 @@
       "source": "schedule:published schedule (pcbfl.gov/185/City-Council); Nov/Dec from the Granicus archive",
       "status": "expected",
       "expected": true
+    },
+    {
+      "board": "sp",
+      "title": "Commission Meeting",
+      "start": "2027-03-01T17:30:00-06:00",
+      "location": "Springfield City Hall Commission Room, 408 School Ave., Springfield, FL",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "Springfield:https://www.springfieldfl.net/meetings",
+      "status": "posted",
+      "detail_url": "https://www.springfieldfl.net/community/meeting/commission-meeting-79"
     }
   ],
   "errors": [],
