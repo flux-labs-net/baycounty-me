@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-31T11:16:55+00:00",
- "issued": "2026-12-31T09:38:00+00:00",
- "product_url": "https://api.weather.gov/products/d1f218f5-187b-4317-8ddf-b0641219da9e",
+ "fetched_at": "2026-12-31T19:51:33+00:00",
+ "issued": "2026-12-31T16:58:00+00:00",
+ "product_url": "https://api.weather.gov/products/59abd0df-5f78-40f9-b26c-0ede0e2235f0",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "Low to moderate rip current risk will prevail through the day on Sunday, due to a high pressure center directly over the northeast Gulf on Friday and Saturday leading to light and variable winds. Southeast winds will increase late Sunday and become strong over the waters on Monday, bringing a high risk of rip currents to most beaches.",
+ "outlook": "Low to moderate rip current risk will prevail through Sunday, due to a high pressure center directly over the northeast Gulf leading to light and variable winds. Southeast winds will increase late Sunday and become strong over the waters on Monday, bringing a high risk of rip currents to most beaches.",
  "periods": [
   {
-   "period": "Today",
+   "period": "Rest Of Today",
    "rip_current_risk": "Low",
    "surf_height": "1 foot or less",
    "uv_index": "Moderate",
-   "water_temperature": "60 degrees",
+   "water_temperature": "61 degrees",
    "weather": "Sunny",
    "high_temperature": "In the lower 60s",
    "winds": "Northeast winds 5 to 10 mph",
-   "sunrise": "6:38 AM",
-   "sunset": "4:52 PM",
+   "sunrise": "7:38 AM",
+   "sunset": "5:52 PM",
    "summary": null
   },
   {
@@ -30,8 +30,8 @@
    "weather": "Sunny",
    "high_temperature": "In the lower 60s",
    "winds": "East winds 5 to 10 mph",
-   "sunrise": "6:38 AM",
-   "sunset": "4:53 PM",
+   "sunrise": "7:38 AM",
+   "sunset": "5:53 PM",
    "summary": null
   },
   {

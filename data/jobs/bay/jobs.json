@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T11:17:41.485Z",
+ "as_of": "2026-12-31T19:52:27.668Z",
  "boards": [
   {
    "key": "county",
@@ -9,7 +9,7 @@
    "read": true,
    "note": null,
    "error": null,
-   "count": 11
+   "count": 13
   },
   {
    "key": "schools",
@@ -29,7 +29,7 @@
    "read": true,
    "note": null,
    "error": null,
-   "count": 18
+   "count": 19
   },
   {
    "key": "lh",
@@ -103,6 +103,34 @@
   }
  ],
  "jobs": [
+  {
+   "board": "county",
+   "gov_id": "county",
+   "employer": "Bay County",
+   "title": "Instrumentation & Electrical Tech II",
+   "department": "WTP - Operations",
+   "job_type": "Full time",
+   "pay": null,
+   "posted": "2026-12-31",
+   "closes": null,
+   "ref": "JR100096",
+   "url": "https://baycountyfl.wd12.myworkdayjobs.com/en-US/Bay_County_External_Career_Site/job/WTP---Operations/Instrumentation---Electrical-Tech--II_JR100096",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "board": "county",
+   "gov_id": "county",
+   "employer": "Bay County",
+   "title": "Water Treatment Plant Operator",
+   "department": "WTP - Operations",
+   "job_type": "Full time",
+   "pay": null,
+   "posted": "2026-12-31",
+   "closes": null,
+   "ref": "JR100095",
+   "url": "https://baycountyfl.wd12.myworkdayjobs.com/en-US/Bay_County_External_Career_Site/job/WTP---Operations/Water-Treatment-Plant-Operator_JR100095",
+   "first_seen": "2026-12-31"
+  },
   {
    "board": "county",
    "gov_id": "county",
@@ -1180,6 +1208,20 @@
    "ref": "5528380",
    "url": "https://www.governmentjobs.com/careers/pcgov/jobs/5528380/mechanic-iii",
    "first_seen": "2026-10-27"
+  },
+  {
+   "board": "pc",
+   "gov_id": "pc",
+   "employer": "City of Panama City",
+   "title": "Police Officer I",
+   "department": "Police",
+   "job_type": "Full- Time",
+   "pay": "$51,958.40 Annually",
+   "posted": "2026-12-01",
+   "closes": null,
+   "ref": "5373941",
+   "url": "https://www.governmentjobs.com/careers/pcgov/jobs/5373941/police-officer-i",
+   "first_seen": "2026-12-31"
   },
   {
    "board": "pc",

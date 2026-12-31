@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T05:10:43-06:00",
+  "generated": "2026-12-31T13:45:18-06:00",
   "window": {
     "from": "2026-12-31",
     "to": "2027-03-01"
@@ -17,12 +17,12 @@
       "calendar_url": "https://www.baycountyfl.gov/Calendar.aspx",
       "schedule_source_url": "https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
       "sources": {
-        "PrimeGov": "ok (26 records)",
+        "PrimeGov": "ok (27 records)",
         "calendar (iCal cat 38)": "ok (24 records)"
       },
       "coverage": {
-        "agenda_feed": 0,
-        "calendar": 4,
+        "agenda_feed": 1,
+        "calendar": 3,
         "expected": 0
       }
     },
@@ -641,15 +641,64 @@
     },
     {
       "board": "county",
-      "title": "Bay County Board of County Commissioners Meeting",
+      "title": "BOCC Regular Meeting",
       "start": "2027-01-05T09:00:00-06:00",
       "location": "Government Center - 840 W. 11th st. Panama City FL 32401",
-      "agenda_url": null,
-      "packet_url": null,
+      "agenda_url": "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1989",
+      "packet_url": "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1989&compileOutputType=1",
       "minutes_url": null,
-      "source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
-      "status": "calendar",
-      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1713"
+      "source": "PrimeGov:https://baycountyfl.primegov.com/public/portal",
+      "status": "posted",
+      "detail_url": "https://www.baycountyfl.gov/calendar.aspx?EID=1713",
+      "calendar_source": "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+      "items": [
+        {
+          "title": "State of Florida Funding Agreement for Hurricane Isaias - Execute the federally funded subaward and grant agreement for Hurricane Isaias with the State of Florida Division of Emergency Management.",
+          "amount": null
+        },
+        {
+          "title": "Standby Audit Services - Award contracts with the qualified consultants for contract 27-03 standby audit services.",
+          "amount": null
+        },
+        {
+          "title": "Transit Corridor Development Program Grant - Adopt the attached resolution and execute the Transit Corridor Development Program Grant Agreement with the Florida Department of Transportation in the amount of $440,000.",
+          "amount": "$440,000"
+        },
+        {
+          "title": "Emergency Management Performance Grant Agreement - Approve the FY 26/27 Emergency Management Performance Grant.",
+          "amount": null
+        },
+        {
+          "title": "Justice Assistance Grant- Countywide FY 25 Allocation Approval - Approve the submittal of allocations for the administration of the Edward Byrne Memorial Justice Grant-Countywide (JAG-C) program funds.",
+          "amount": null
+        },
+        {
+          "title": "Elections Equipment Purchase - Approve the sole source purchase of elections equipment totaling $1,064,538.00 from Election Systems and Software, LLC, and send a letter to the Division of Elections certifying the purchase.",
+          "amount": "$1,064,538.00"
+        },
+        {
+          "title": "FY27 Annual Resurfacing Phase 1 Contract Award - Award contract 27-04 FY27 Annual Resurfacing Phase 1 to Roberts and Roberts Inc., in the amount of $740,570.14.",
+          "amount": "$740,570.14"
+        }
+      ],
+      "agenda_items": [
+        "Revenues and Expenditures and Inventory Deletions - Acknowledge receipt of the reports and approve inventory deletions.",
+        "State of Florida Funding Agreement for Hurricane Isaias - Execute the federally funded subaward and grant agreement for Hurricane Isaias with the State of Florida Division of Emergency Management.",
+        "Standby Audit Services - Award contracts with the qualified consultants for contract 27-03 standby audit services.",
+        "Transit Corridor Development Program Grant - Adopt the attached resolution and execute the Transit Corridor Development Program Grant Agreement with the Florida Department of Transportation in the amount of $440,000.",
+        "Behavioral Health Transportation Plan Update - Approve the updated Designated Receiving System Plan and Behavioral Health Transportation Plan.",
+        "Temporary EMS Housing with the City of Lynn Haven - Approve the Emergency Services agreement for temporary housing and parking with the City of Lynn Haven.",
+        "Emergency Management Performance Grant Agreement - Approve the FY 26/27 Emergency Management Performance Grant.",
+        "Justice Assistance Grant- Countywide FY 25 Allocation Approval - Approve the submittal of allocations for the administration of the Edward Byrne Memorial Justice Grant-Countywide (JAG-C) program funds.",
+        "Memorandum of Agreement with Florida Commerce - Approve the attached memorandum of agreement with the Florida Department of Commerce for the re-designation of the Northwest Rural Area of Opportunity for a term set to expire July 8, 2030.",
+        "Elections Equipment Purchase - Approve the sole source purchase of elections equipment totaling $1,064,538.00 from Election Systems and Software, LLC, and send a letter to the Division of Elections certifying the purchase.",
+        "Utility Services Additional Staff - Approve one additional staffing position for Utility Services for FY27.",
+        "FY27 Annual Resurfacing Phase 1 Contract Award - Award contract 27-04 FY27 Annual Resurfacing Phase 1 to Roberts and Roberts Inc., in the amount of $740,570.14.",
+        "FDOT Funding Agreement for CR 2321 Resurfacing Phase 2 - Approve the funding agreement and resolution with the Florida Department of Transportation for the resurfacing of CR 2321 Phase 2 from Hwy 77 to Deer Point Dam Bridge.",
+        "Kratom Ban Ordinance - Hold a public hearing and adopt the attached ordinance prohibiting kratom and kratom products in Bay County.",
+        "Electric Bike Restrictions Ordinance - Hold a public hearing and adopt the attached ordinance regulating use of electric bikes.",
+        "Revisions to Chapter 7 and Chapter 17 of the BOCC Code of Ordinances - Hold a public hearing and adopt the ordinance revisions to Section 7-35 of Chapter 7 and Section 17-1 (4) (6) (2) (16) and 17-2.1 of Chapter 17 of the Bay County Code of Ordinances."
+      ]
     },
     {
       "board": "lh-planning",

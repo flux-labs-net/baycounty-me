@@ -1,7 +1,7 @@
 {
  "place_id": "fl-bay",
  "as_of": "2026-12-31",
- "fetched": "2026-12-31T06:15:52-0500",
+ "fetched": "2026-12-31T14:50:34-0500",
  "sources": [
   {
    "id": "bay-county",
@@ -71,23 +71,6 @@
    "recurring": false
   },
   {
-   "event_id": "panama-city:6526:2026-12-31",
-   "source_id": "panama-city",
-   "source": "City of Panama City",
-   "gov": "pc",
-   "town": "Panama City",
-   "title": "PC Senior Living",
-   "starts": "2026-12-31T09:00:00",
-   "ends": "2026-12-31T13:00:00",
-   "all_day": false,
-   "venue": null,
-   "category": "Community",
-   "cost": null,
-   "url": "https://www.panamacity.gov/Calendar.aspx?EID=6526",
-   "source_url": "https://www.panamacity.gov/Calendar.aspx",
-   "recurring": false
-  },
-  {
    "event_id": "panama-city:7747:2026-12-31",
    "source_id": "panama-city",
    "source": "City of Panama City",
@@ -148,7 +131,7 @@
    "starts": "2026-12-31T17:00:00",
    "ends": "2027-01-01T01:00:00",
    "all_day": false,
-   "venue": null,
+   "venue": "Florida",
    "category": "Community",
    "cost": null,
    "url": "https://mexicobeach.com/event/new-years-eve-trolley/",
@@ -1938,7 +1921,7 @@
    "cost": null,
    "url": "https://mexicobeach.com/event/winter-weekly-beach-clean-up/2027-02-04/",
    "source_url": "https://www.mexicobeach.com/events/",
-   "recurring": false
+   "recurring": true
   },
   {
    "event_id": "library:24163:2027-02-04",
@@ -1997,7 +1980,7 @@
    "source": "Mexico Beach (visitor events)",
    "gov": null,
    "town": "Mexico Beach",
-   "title": "Winter Resident's Coffee & Donuts",
+   "title": "Winter Visitors Coffee & Donuts",
    "starts": "2027-02-05T08:00:00",
    "ends": "2027-02-05T09:30:00",
    "all_day": false,
@@ -2281,6 +2264,23 @@
    "recurring": true
   },
   {
+   "event_id": "mexico-beach:10002102-1802332800-1802358000:2027-02-11",
+   "source_id": "mexico-beach",
+   "source": "Mexico Beach (visitor events)",
+   "gov": null,
+   "town": "Mexico Beach",
+   "title": "Winter Weekly Beach Clean Up",
+   "starts": "2027-02-11T08:00:00",
+   "ends": "2027-02-11T15:00:00",
+   "all_day": false,
+   "venue": "Mexico Beach Welcome Center",
+   "category": "Community",
+   "cost": null,
+   "url": "https://mexicobeach.com/event/winter-weekly-beach-clean-up/2027-02-11/",
+   "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
    "event_id": "library:24786:2027-02-11",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -2354,7 +2354,7 @@
    "source": "Mexico Beach (visitor events)",
    "gov": null,
    "town": "Mexico Beach",
-   "title": "Winter Resident's Coffee & Donuts",
+   "title": "Winter Visitors Coffee & Donuts",
    "starts": "2027-02-12T08:00:00",
    "ends": "2027-02-12T09:30:00",
    "all_day": false,
@@ -2519,6 +2519,23 @@
    "recurring": true
   },
   {
+   "event_id": "mexico-beach:10002103-1802937600-1802962800:2027-02-18",
+   "source_id": "mexico-beach",
+   "source": "Mexico Beach (visitor events)",
+   "gov": null,
+   "town": "Mexico Beach",
+   "title": "Winter Weekly Beach Clean Up",
+   "starts": "2027-02-18T08:00:00",
+   "ends": "2027-02-18T15:00:00",
+   "all_day": false,
+   "venue": "Mexico Beach Welcome Center",
+   "category": "Community",
+   "cost": null,
+   "url": "https://mexicobeach.com/event/winter-weekly-beach-clean-up/2027-02-18/",
+   "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
    "event_id": "library:24784:2027-02-18",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -2592,7 +2609,7 @@
    "source": "Mexico Beach (visitor events)",
    "gov": null,
    "town": "Mexico Beach",
-   "title": "Winter Resident's Coffee & Donuts",
+   "title": "Winter Visitors Coffee & Donuts",
    "starts": "2027-02-19T08:00:00",
    "ends": "2027-02-19T09:30:00",
    "all_day": false,
@@ -2808,6 +2825,23 @@
    "recurring": true
   },
   {
+   "event_id": "mexico-beach:10002104-1803542400-1803567600:2027-02-25",
+   "source_id": "mexico-beach",
+   "source": "Mexico Beach (visitor events)",
+   "gov": null,
+   "town": "Mexico Beach",
+   "title": "Winter Weekly Beach Clean Up",
+   "starts": "2027-02-25T08:00:00",
+   "ends": "2027-02-25T15:00:00",
+   "all_day": false,
+   "venue": "Mexico Beach Welcome Center",
+   "category": "Community",
+   "cost": null,
+   "url": "https://mexicobeach.com/event/winter-weekly-beach-clean-up/2027-02-25/",
+   "source_url": "https://www.mexicobeach.com/events/",
+   "recurring": true
+  },
+  {
    "event_id": "library:24780:2027-02-25",
    "source_id": "library",
    "source": "Northwest Regional Library System",
@@ -2864,7 +2898,7 @@
    "source": "Mexico Beach (visitor events)",
    "gov": null,
    "town": "Mexico Beach",
-   "title": "Winter Resident's Coffee & Donuts",
+   "title": "Winter Visitors Coffee & Donuts",
    "starts": "2027-02-26T08:00:00",
    "ends": "2027-02-26T09:30:00",
    "all_day": false,

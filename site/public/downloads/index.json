@@ -8965,7 +8965,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 172,
+   "rows": 174,
    "columns": [
     {
      "name": "place_id",
@@ -9059,6 +9059,7 @@
       "Diadem Emerald Coast",
       "Edgewater Beach & Golf Resort",
       "Firefly",
+      "Florida",
       "Historic St. Andrews",
       "Lyndell Conference Center",
       "Mexico Beach Boat Ramp",
@@ -9671,7 +9672,7 @@
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
       "2026-12-30T17:20:00+00:00",
-      "2026-12-31T09:38:00+00:00"
+      "2026-12-31T16:58:00+00:00"
      ]
     },
     {
@@ -9680,9 +9681,9 @@
      "values": [
       "Monday",
       "New Years Day",
+      "Rest Of Today",
       "Saturday",
-      "Sunday",
-      "Today"
+      "Sunday"
      ]
     },
     {
@@ -9735,7 +9736,7 @@
      "name": "water_temperature",
      "type": "string",
      "values": [
-      "60 degrees"
+      "61 degrees"
      ]
     },
     {
@@ -9764,15 +9765,15 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "6:38 AM"
+      "7:38 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "4:52 PM",
-      "4:53 PM"
+      "5:52 PM",
+      "5:53 PM"
      ]
     },
     {
@@ -9784,7 +9785,7 @@
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
       "Low rip current risk*. Surf height 1 foot or less. Sunny. Highs in the mid 60s. Southeast winds around 5 mph.",
-      "Low to moderate rip current risk will prevail through the day on Sunday, due to a high pressure center directly over the northeast Gulf on Friday and Saturday leading to light and variable winds. Southeast winds will increase late Sunday and become strong over the waters on Monday, bringing a high risk of rip currents to most beaches.",
+      "Low to moderate rip current risk will prevail through Sunday, due to a high pressure center directly over the northeast Gulf leading to light and variable winds. Southeast winds will increase late Sunday and become strong over the waters on Monday, bringing a high risk of rip currents to most beaches.",
       "Moderate rip current risk*. Mostly sunny. Highs in the mid 60s. East winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
@@ -9815,9 +9816,9 @@
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
+      "https://api.weather.gov/products/59abd0df-5f78-40f9-b26c-0ede0e2235f0",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
-      "https://api.weather.gov/products/d1f218f5-187b-4317-8ddf-b0641219da9e",
       "https://api.weather.gov/products/ee230f43-9be0-47db-868d-5da47290d474",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
@@ -13755,7 +13756,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 210,
+   "rows": 211,
    "columns": [
     {
      "name": "place_id",
@@ -13869,6 +13870,7 @@
      "values": [
       "pn:592cfc86f14e",
       "pn:5cb38a6ba13e",
+      "pn:5fe4601dde0a",
       "pn:790b0e1e3c16",
       "pn:8b900805578b",
       "pn:91c2fdb7224f",
@@ -13906,6 +13908,7 @@
       "2026-11-23",
       "2026-11-25",
       "2026-12-10",
+      "2026-12-23",
       "2026-12-25"
      ]
     },
@@ -13993,7 +13996,7 @@
    "id": "job-openings",
    "title": "Government job openings",
    "description": "Open jobs posted by Bay County, Bay District Schools, the cities and the airport on their own job boards, read daily: title, department, job type, pay where posted, posting and closing dates and the link to apply. Jobs whose closing date has passed are left out. first_seen is the first day the job was on file. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 90,
+   "rows": 93,
    "columns": [
     {
      "name": "place_id",
@@ -14077,7 +14080,8 @@
       "$40,643.20 Annually",
       "$42,286.40 Annually",
       "$43,950.40 Annually",
-      "$48,526.40 Annually"
+      "$48,526.40 Annually",
+      "$51,958.40 Annually"
      ]
     },
     {
@@ -14106,7 +14110,8 @@
       "2026-12-20",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-31"
      ]
     },
     {
@@ -15364,7 +15369,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17442,
+   "rows": 17444,
    "columns": [
     {
      "name": "place_id",
@@ -15638,14 +15643,14 @@
      "name": "period_start",
      "type": "string",
      "values": [
-      "2025-12-31"
+      "2026-01-01"
      ]
     },
     {
      "name": "period_end",
      "type": "string",
      "values": [
-      "2026-12-29"
+      "2026-12-30"
      ]
     },
     {
@@ -15775,7 +15780,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 27,
+   "rows": 26,
    "columns": [
     {
      "name": "place_id",
@@ -15859,7 +15864,6 @@
      "type": "string",
      "values": [
       "2026-12-31T00:00:00",
-      "2026-12-31T09:00:00",
       "2026-12-31T14:00:00",
       "2026-12-31T16:00:00",
       "2026-12-31T17:00:00",
@@ -15870,7 +15874,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-31T13:00:00",
       "2026-12-31T18:30:00",
       "2026-12-31T21:30:00",
       "2026-12-31T23:59:59",
@@ -15929,6 +15932,7 @@
      "type": "string",
      "values": [
       "Dave & Buster’s",
+      "Florida",
       "Panama Country Club",
       "Pier Park",
       "Rock’it Lanes",
@@ -18110,7 +18114,7 @@
    "id": "agenda-parties",
    "title": "Companies and organizations on agendas",
    "description": "One row per company, organization or government named on a board's agenda (agenda items read from the published agenda packets), linked to its profile where the name matches, with any campaign gifts from it (or from the owners who run it) to people who serve that government (gave_to_members, gave_to). rezoning is true for rezoning and land-use items.",
-   "rows": 714,
+   "rows": 722,
    "columns": [
     {
      "name": "place_id",
@@ -21266,6 +21270,7 @@
      "type": "string",
      "values": [
       "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962",
+      "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1989",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3191,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3199,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3229,plainText=false)",
@@ -21280,6 +21285,7 @@
      "type": "string",
      "values": [
       "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1962&compileOutputType=1",
+      "https://baycountyfl.primegov.com/Public/CompiledDocument?meetingTemplateId=1989&compileOutputType=1",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3192,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3230,plainText=false)",
@@ -21356,17 +21362,18 @@
      "type": "array"
     },
     {
+     "name": "calendar_source",
+     "type": "string",
+     "values": [
+      "calendar:https://www.baycountyfl.gov/common/modules/iCalendar/iCalendar.aspx?catID=38&feed=calendar",
+      "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+     ]
+    },
+    {
      "name": "expected",
      "type": "boolean",
      "values": [
       true
-     ]
-    },
-    {
-     "name": "calendar_source",
-     "type": "string",
-     "values": [
-      "calendar:https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
      ]
     }
    ],
