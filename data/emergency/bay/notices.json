@@ -3,30 +3,57 @@
  "checked": "2026-12-30",
  "notices": [
   {
+   "notice_id": "alert:lh:330d10a9a7",
+   "place_id": "fl-bay",
+   "kind": "road",
+   "source": "City of Lynn Haven",
+   "source_type": "alert-center",
+   "gov_id": "lh",
+   "title": "Holiday Hours & Trash Collection",
+   "summary": "View City Hall holiday closures and adjusted trash collection schedules.",
+   "instruction": null,
+   "severity": "minor",
+   "event": null,
+   "area": null,
+   "zones": null,
+   "issued": "2026-12-30T19:30:36.000Z",
+   "starts": null,
+   "ends": null,
+   "updated": "2026-12-30T19:30:36.000Z",
+   "status": "active",
+   "full_closure": null,
+   "roadway": null,
+   "url": "https://www.cityoflynnhaven.gov/m/newsflash/home/detail/380",
+   "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
+   "first_seen": "2026-12-30T19:35:01.091516+00:00",
+   "last_seen": "2026-12-31T02:31:32.170Z",
+   "geometry": null
+  },
+  {
    "notice_id": "alert:pc:731",
    "place_id": "fl-bay",
    "kind": "boil-water",
    "source": "City of Panama City",
    "source_type": "alert-center",
    "gov_id": "pc",
-   "title": "Precautionary Boil Water Notice for Jenks Ave businesses between 19th Street & Doctor's Dr",
-   "summary": "Due to emergency water main work, on Tuesday December 29th, 2026 a loss of water pressure was experienced. Therefore, a precautionary boil water notice has been issued for this area.",
+   "title": "CANCELLED: Precautionary Boil Water Notice for Jenks Ave businesses between 19th Street & Doctor's Dr Updated on 2026-12-30",
+   "summary": "CANCELLED: Due to emergency water main work, on Tuesday December 29th, 2026 a loss of water pressure was experienced. Therefore, a precautionary boil water notice has been issued for this area. Update: The Jenks Ave Precautionary Boil Water Notice has been cancelled.",
    "instruction": null,
    "severity": "moderate",
    "event": null,
    "area": null,
    "zones": null,
-   "issued": "2026-12-29T21:41:00.000Z",
+   "issued": "2026-12-30T16:04:49.000Z",
    "starts": null,
    "ends": null,
-   "updated": "2026-12-29T21:41:00.000Z",
-   "status": "active",
+   "updated": "2026-12-30T16:04:49.000Z",
+   "status": "lifted",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=731",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-29T21:45:01.340302+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -47,13 +74,13 @@
    "starts": null,
    "ends": null,
    "updated": "2026-12-29T20:41:46.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?AID=375",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-23T14:40:01.08761+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-30T19:30:01.339385+00:00",
    "geometry": null
   },
   {
@@ -223,7 +250,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "first_seen": "2026-12-26T17:40:00.907633+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -1657,7 +1684,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "first_seen": "2026-10-27T20:41:37.771Z",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -2518,7 +2545,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -2979,7 +3006,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -7982,7 +8009,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -8009,7 +8036,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   },
   {
@@ -8036,7 +8063,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2026-12-30T11:17:20.156Z",
+   "last_seen": "2026-12-31T02:31:32.170Z",
    "geometry": null
   }
  ]

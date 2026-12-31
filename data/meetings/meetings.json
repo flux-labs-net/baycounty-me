@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T05:10:46-06:00",
+  "generated": "2026-12-30T20:24:11-06:00",
   "window": {
     "from": "2026-12-30",
     "to": "2027-02-28"
@@ -134,11 +134,11 @@
       "calendar_url": "https://www.cityoflynnhaven.gov/Calendar.aspx",
       "schedule_source_url": "https://www.cityoflynnhaven.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
       "sources": {
-        "CivicClerk": "ok (21 records)",
+        "CivicClerk": "ok (22 records)",
         "calendar (iCal cat 14)": "ok (2 records)"
       },
       "coverage": {
-        "agenda_feed": 5,
+        "agenda_feed": 6,
         "calendar": 0,
         "expected": 0
       }
@@ -384,10 +384,10 @@
       "calendar_url": null,
       "schedule_source_url": "https://mexicobeachfl.gov/uploads/2025/12/2026-Planning-Zoning-Schedule.pdf",
       "sources": {
-        "Council Meetings page": "ok (29 records)"
+        "Council Meetings page": "ok (30 records)"
       },
       "coverage": {
-        "agenda_feed": 0,
+        "agenda_feed": 1,
         "calendar": 0,
         "expected": 0
       }
@@ -617,6 +617,17 @@
       ]
     },
     {
+      "board": "mb-planning",
+      "title": "Planning and Zoning Meeting",
+      "start": "2027-01-04",
+      "location": "Venue not stated on the council meetings page; City of Mexico Beach offices: 201 Paradise Path, Mexico Beach, FL 32456",
+      "agenda_url": null,
+      "packet_url": "https://mexicobeachfl.gov/uploads/2026/12/January-4-2027-PZ-Packet.pdf",
+      "minutes_url": null,
+      "source": "MexicoBeach:https://mexicobeachfl.gov/government/council-meetings/",
+      "status": "posted"
+    },
+    {
       "board": "sp",
       "title": "Commission Meeting",
       "start": "2027-01-04T17:30:00-06:00",
@@ -676,6 +687,19 @@
       "source": "calendar:https://www.panamacity.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar",
       "status": "calendar",
       "detail_url": "https://www.panamacity.gov/calendar.aspx?EID=7549"
+    },
+    {
+      "board": "lh",
+      "title": "01/12/27 Workshop - Legal Services RFP",
+      "start": "2027-01-12T15:30:00-06:00",
+      "location": "825 Ohio Avenue, Lynn Haven",
+      "agenda_url": null,
+      "packet_url": null,
+      "minutes_url": null,
+      "source": "CivicClerk:https://lynnhavenfl.portal.civicclerk.com",
+      "status": "posted",
+      "detail_url": "https://lynnhavenfl.portal.civicclerk.com/event/5186/files",
+      "items": []
     },
     {
       "board": "lh",

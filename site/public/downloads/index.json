@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8716,7 +8716,7 @@
    "id": "chamber-events",
    "title": "Chambers of commerce: events and programs",
    "description": "Upcoming events from each chamber's public calendar (kind event: title, start and end in local time, venue and city, category, the event's own link) and each chamber's yearly and monthly signature programs (kind program: schedule and what it is). chamber_event is false for community events a chamber lists on its calendar. Refreshed daily where the calendar has a public feed.",
-   "rows": 39,
+   "rows": 40,
    "columns": [
     {
      "name": "place_id",
@@ -8809,6 +8809,7 @@
       "2026-12-31T17:00:00",
       "2027-01-15T07:30:00",
       "2027-01-23T19:00:00",
+      "2027-01-26T17:30:00",
       "2027-01-28T16:30:00",
       "2027-01-29T00:00:00",
       "2027-02-20T16:00:00",
@@ -8837,6 +8838,7 @@
       "2027-01-01T02:00:00",
       "2027-01-15T09:00:00",
       "2027-01-23T21:00:00",
+      "2027-01-26T19:00:00",
       "2027-01-28T18:30:00",
       "2027-01-30T23:59:59",
       "2027-02-20T20:00:00",
@@ -8873,6 +8875,7 @@
       "Edgewater Beach & Golf Resort",
       "Embassy Suites Panama City Beach, VUE55 (Rooftop)",
       "FSU Holley Academic Center",
+      "Firefly",
       "Frank Brown Park",
       "Gulf Coast State College",
       "Historic St. Andrews",
@@ -9055,6 +9058,7 @@
       "Dave & Buster’s",
       "Diadem Emerald Coast",
       "Edgewater Beach & Golf Resort",
+      "Firefly",
       "Historic St. Andrews",
       "Lyndell Conference Center",
       "Mexico Beach Boat Ramp",
@@ -9642,7 +9646,7 @@
    "id": "beach-conditions",
    "title": "Beach conditions and flags",
    "description": "From the National Weather Service Tallahassee surf zone forecast for the county's coast: kind forecast is one row per forecast period (rip current risk, surf height, UV index, water temperature, weather, winds, sunrise and sunset), the first carrying the beach flag color the beach officials reported to the weather service; kind alert is an active beach or coastal alert; kind flag is the flag color reported each day since we began recording; kind legend is what each flag color means. Refreshed daily.",
-   "rows": 14,
+   "rows": 15,
    "columns": [
     {
      "name": "place_id",
@@ -9666,7 +9670,7 @@
       "2026-11-17T17:31:00+00:00",
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
-      "2026-12-30T09:38:00+00:00"
+      "2026-12-30T17:20:00+00:00"
      ]
     },
     {
@@ -9674,10 +9678,10 @@
      "type": "string",
      "values": [
       "New Years Day",
+      "Rest Of Today",
       "Saturday",
       "Sunday",
-      "Thursday",
-      "Today"
+      "Thursday"
      ]
     },
     {
@@ -9736,7 +9740,6 @@
      "name": "weather",
      "type": "string",
      "values": [
-      "Mostly cloudy until 11 AM, then sunny",
       "Sunny"
      ]
     },
@@ -9752,7 +9755,7 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "Northeast winds 10 to 15 mph",
+      "North winds around 10 mph",
       "Northeast winds 5 to 10 mph"
      ]
     },
@@ -9760,14 +9763,14 @@
      "name": "sunrise",
      "type": "string",
      "values": [
-      "6:38 AM"
+      "7:38 AM"
      ]
     },
     {
      "name": "sunset",
      "type": "string",
      "values": [
-      "4:52 PM"
+      "5:52 PM"
      ]
     },
     {
@@ -9792,7 +9795,8 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-30"
      ]
     },
     {
@@ -9809,9 +9813,9 @@
      "values": [
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
-      "https://api.weather.gov/products/7fc31f8b-1003-440e-9c55-31afe4484d48",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
+      "https://api.weather.gov/products/ee230f43-9be0-47db-868d-5da47290d474",
       "https://www.pcbfl.gov/174/Beach-Flags"
      ]
     },
@@ -12617,7 +12621,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 277,
+   "rows": 278,
    "columns": [
     {
      "name": "notice_id",
@@ -12801,6 +12805,7 @@
      "values": [
       "alert:county:Activation-Information?activeLiveTab=widgets",
       "alert:lh:144",
+      "alert:lh:330d10a9a7",
       "alert:lh:48c9fa075f",
       "news:pcb:storm"
      ]
@@ -12812,7 +12817,8 @@
       "2026-10-07T17:19:52.000Z",
       "2026-10-08T12:03:43.000Z",
       "2026-10-23T13:42:27.000Z",
-      "2026-12-23T18:20:00.000Z"
+      "2026-12-23T18:20:00.000Z",
+      "2026-12-29T20:41:46.000Z"
      ]
     }
    ],
@@ -13746,7 +13752,7 @@
    "id": "public-notices",
    "title": "Public notices",
    "description": "Legal notices published by local governments and public agencies on the county's public notice website: bid and proposal requests, public hearings and ordinances, public meetings and other notices, with the government that posted it (gov_id, blank for agencies that are not one of the county's local governments), the date it was published, the first date it mentions after that (the meeting, hearing or bid due date) and the full text. Court, foreclosure, tax deed, probate and other private notices on the same site are left out. The site keeps 30 days; notices already on file stay as an archive. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only. The text has a blank line between paragraphs. reference is the bid, RFQ, ordinance or resolution number found in it; emails, phones and links list every email address, phone number and web address in it, separated by semicolons.",
-   "rows": 209,
+   "rows": 210,
    "columns": [
     {
      "name": "place_id",
@@ -13860,7 +13866,6 @@
      "values": [
       "pn:592cfc86f14e",
       "pn:5cb38a6ba13e",
-      "pn:65aaaf11b055",
       "pn:790b0e1e3c16",
       "pn:8b900805578b",
       "pn:91c2fdb7224f",
@@ -13870,6 +13875,7 @@
       "pn:ac9fa459b78a",
       "pn:accece2b1ab5",
       "pn:b2d014910686",
+      "pn:c245ab1f9c34",
       "pn:d5679ca35528",
       "pn:d91e9775060f",
       "pn:e06a9499b3a6",
@@ -14081,22 +14087,22 @@
       "2026-09-30",
       "2026-10-08",
       "2026-10-27",
-      "2026-11-30",
-      "2026-12-02",
+      "2026-12-01",
       "2026-12-03",
       "2026-12-05",
       "2026-12-07",
-      "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
+      "2026-12-17",
       "2026-12-18",
       "2026-12-20",
       "2026-12-23",
-      "2026-12-29"
+      "2026-12-24",
+      "2026-12-30"
      ]
     },
     {
@@ -14136,7 +14142,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-25",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ]
     },
     {
@@ -14229,7 +14236,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2026-12-30"
+      "2026-12-31"
      ]
     }
    ],
@@ -15353,7 +15360,7 @@
    "id": "restaurant-inspections",
    "title": "Restaurant inspections",
    "description": "Every state food safety inspection of a restaurant, food truck, caterer or other food service license in the county since 2016, one row per visit: date, type (routine, complaint, licensing, or a follow-up visit when visit_number is over 1), the state's disposition and what it means in plain words (result, result_level ok, warning, fine or closed), violation counts by priority (high priority violations are the ones most likely to make someone sick), and the violation items cited. From the Florida DBPR Division of Hotels and Restaurants public records, refreshed daily.",
-   "rows": 17435,
+   "rows": 17442,
    "columns": [
     {
      "name": "place_id",
@@ -15627,14 +15634,14 @@
      "name": "period_start",
      "type": "string",
      "values": [
-      "2025-12-30"
+      "2025-12-31"
      ]
     },
     {
      "name": "period_end",
      "type": "string",
      "values": [
-      "2026-12-28"
+      "2026-12-29"
      ]
     },
     {
@@ -15764,7 +15771,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 30,
+   "rows": 28,
    "columns": [
     {
      "name": "place_id",
@@ -15848,8 +15855,6 @@
      "name": "starts",
      "type": "string",
      "values": [
-      "2026-12-30T14:00:00",
-      "2026-12-30T16:00:00",
       "2026-12-30T18:00:00",
       "2026-12-31T00:00:00",
       "2026-12-31T09:00:00",
@@ -15863,7 +15868,6 @@
      "name": "ends",
      "type": "string",
      "values": [
-      "2026-12-30T17:00:00",
       "2026-12-30T21:00:00",
       "2026-12-31T13:00:00",
       "2026-12-31T18:30:00",
@@ -17584,7 +17588,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2026-12-30"
+      "2026-12-31"
      ]
     },
     {
@@ -20584,7 +20588,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-30"
+      "2026-12-31"
      ]
     },
     {
@@ -20640,6 +20644,7 @@
      "name": "next_meeting",
      "type": "string",
      "values": [
+      "2027-01-04",
       "2027-01-05T17:30:00-06:00",
       "2027-01-19T13:30:00-06:00"
      ]
@@ -20806,7 +20811,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2026-12-30"
+      "2026-12-31"
      ]
     },
     {
@@ -21178,7 +21183,7 @@
    "id": "meetings",
    "title": "Upcoming meetings",
    "description": "Scheduled and expected meetings for every board.",
-   "rows": 49,
+   "rows": 51,
    "columns": [
     {
      "name": "board",
@@ -21206,6 +21211,7 @@
      "type": "string",
      "values": [
       "01/12/27 CRA Board Meeting",
+      "01/12/27 Workshop - Legal Services RFP",
       "01/15/27 Budget FY'28 Discussion Workshop",
       "12/22/26 Special Commission Meeting",
       "12/8/26 CRA Meetings",
@@ -21278,7 +21284,8 @@
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3200,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3230,plainText=false)",
       "https://mexicobeachfl.gov/uploads/2026/09/October-5-2026-PZ-Meeting-Agenda-Packet.pdf",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf"
+      "https://mexicobeachfl.gov/uploads/2026/11/December-15-2026-City-Council-Meeting-Packet.pdf",
+      "https://mexicobeachfl.gov/uploads/2026/12/January-4-2027-PZ-Packet.pdf"
      ]
     },
     {

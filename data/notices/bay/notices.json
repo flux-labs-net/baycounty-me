@@ -1,8 +1,23 @@
 {
- "as_of": "2026-12-30T11:18:01.908Z",
+ "as_of": "2026-12-31T02:32:12.317Z",
  "source_url": "https://publicnoticesbaycountyfl.gov/",
  "about": "Government notices from the county public notice website; court, tax deed and private notices left out.",
  "notices": [
+  {
+   "notice_id": "pn:c245ab1f9c34",
+   "published": "2026-12-31",
+   "gov_id": "county",
+   "agency": "Bay County",
+   "kind": "hearing",
+   "kind_label": "Public hearing or ordinance",
+   "title": "Notice of Intent to Seek Legislation",
+   "event_date": null,
+   "notice_type": "Notice of Action ",
+   "text": "NOTICE OF INTENT TO SEEK LEGISLATION Notice is hereby given of intent to apply to the Florida Legislature in the 2027 Regular Session, or any special or extended legislative session, for passage of an act relating to the Panama City-Bay County Airport and Industrial District, Bay County, Florida, an independent special district; codifying, reenacting, amending, and modernizing the charter of the district; continuing the district and its boundaries, which are coterminous with Bay County; providing for the board of directors and the appointment, qualifications, terms, and removal of members appointed by the City of Panama City, Bay County, the City of Panama City Beach, and Walton County; providing and updating district powers, including powers relating to airport operations, property, leases, concessions, economic development, public-private partnerships, air service, security, law enforcement, emergencies, rules and minimum standards, enforcement of district rules, including administrative sanctions and fines, rates, fees, revenues, investments, debt, and bonds; providing procurement, contracting, and construction delivery authority; providing for budget, audit, transparency, ethics, public records, public meetings, sovereign immunity, and tax exemption; prohibiting ad valorem taxation by the district; preserving existing rights and obligations; requiring periodic charter review; repealing chapters 2005-311 and 2010-274, Laws of Florida; providing severability; and providing an effective date.",
+   "pdf_url": null,
+   "publication": "Bay County Publications",
+   "source_url": "https://publicnoticesbaycountyfl.gov/"
+  },
   {
    "notice_id": "pn:969c40907dc1",
    "published": "2026-12-28",
