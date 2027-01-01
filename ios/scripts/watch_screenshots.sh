@@ -31,6 +31,7 @@ shoot() {
 }
 shoot brief "2 active alerts" -demo
 shoot clear "No active alerts" -demo-clear
-shoot alerts "Sample Ave" -demo -screen alerts
+# "notice for" is only in the list (the brief says "Boil-water notice,"); the long title can be cut before "Sample Ave".
+shoot alerts "notice for" -demo -screen alerts
 shoot faces "10:09" -demo -screen faces
 ls -la "$OUT"

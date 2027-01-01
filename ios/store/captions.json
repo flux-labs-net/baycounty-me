@@ -1,65 +1,29 @@
 [
- {
-  "name": "home",
-  "screen": "home",
-  "title": "Your county, every day",
-  "accent": "every day",
-  "sub": "Beach flag, alerts, meetings and trash day on one screen"
- },
- {
-  "name": "myhome",
-  "screen": "myhome",
-  "title": "What's happening near your home",
-  "accent": "near your home",
-  "sub": "Alerts for your street, pickup day, evacuation zone and who represents you"
- },
- {
-  "name": "living",
-  "screen": "tab_living",
-  "title": "Everything about living here",
-  "accent": "living here",
-  "sub": "Beaches, parks, schools, restaurants, jobs and storm prep"
- },
- {
-  "name": "restaurants",
-  "screen": "restaurants",
-  "title": "Check any restaurant",
-  "accent": "any restaurant",
-  "sub": "State inspection results for every place in the county"
- },
- {
-  "name": "restaurant",
-  "screen": "restaurant",
-  "title": "Every visit, plainly explained",
-  "accent": "plainly explained",
-  "sub": "What inspectors found, and whether it was fixed"
- },
- {
-  "name": "beaches",
-  "screen": "beaches",
-  "title": "Today at the beach",
-  "accent": "the beach",
-  "sub": "Flags, rip current risk, surf and water quality"
- },
- {
-  "name": "events",
-  "screen": "events",
-  "title": "Find something to do",
-  "accent": "something to do",
-  "sub": "Events from every town, the library and the chambers"
- },
- {
-  "name": "tax",
-  "screen": "tax",
-  "title": "Your tax bill, slice by slice",
-  "accent": "slice by slice",
-  "sub": "See what schools, the county, your city and each district take"
- },
- {
-  "name": "meetings",
-  "screen": "tab_meetings",
-  "title": "Every meeting, in one place",
-  "accent": "in one place",
-  "sub": "Agendas for every board, and one tap to your calendar"
- }
+ {"name": "home", "screen": "home", "eyebrow": "My Street",
+  "title": "Your street, in plain English", "accent": "plain English",
+  "sub": "Beach flag, alerts, trash day and your tax bill for your address"},
+ {"name": "ask", "screen": "tab_search", "eyebrow": "Ask",
+  "title": "Ask a question, get the record", "accent": "get the record",
+  "sub": "Plain answers about taxes, beaches, meetings and restaurants, with the source"},
+ {"name": "taxbill", "screen": "taxbill", "eyebrow": "Property tax",
+  "title": "See where your tax dollar goes", "accent": "tax dollar",
+  "sub": "Schools, county, city and every district, slice by slice"},
+ {"name": "explore", "screen": "tab_living", "eyebrow": "Explore",
+  "title": "Five simple guides to living here", "accent": "living here",
+  "sub": "Trash and utilities, taxes, beaches and dining, schools, your town"},
+ {"name": "beaches", "screen": "beaches", "eyebrow": "Beaches",
+  "title": "Today at the beach", "accent": "the beach",
+  "sub": "Flags, rip current risk, surf and water quality"},
+ {"name": "restaurant", "screen": "restaurant", "eyebrow": "Dining",
+  "title": "Check a restaurant before you go", "accent": "before you go",
+  "sub": "State inspection results, plainly explained"},
+ {"name": "town", "screen": "gov_lh", "eyebrow": "Your town",
+  "title": "Know who runs your town", "accent": "your town",
+  "sub": "All nine local governments: budgets, tax rates, debt and seats"},
+ {"name": "events", "screen": "events", "eyebrow": "This weekend",
+  "title": "Find something to do", "accent": "something to do",
+  "sub": "Events from every town, the library and the chambers"},
+ {"name": "records", "screen": "recordslibrary", "eyebrow": "Public records", "ios_only": true,
+  "title": "Every record, one tap deeper", "accent": "one tap deeper",
+  "sub": "Budgets, contracts, votes, audits and every dataset, each with its source"}
 ]

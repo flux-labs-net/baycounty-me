@@ -11,7 +11,7 @@ struct BayCountyComplications: Widget {
             ComplicationView(brief: entry.brief)
                 .containerBackground(for: .widget) { Color.clear }
         }
-        .configurationDisplayName("BayCounty.me")
+        .configurationDisplayName("Civic Ledger")
         .description("Active alerts and your trash day.")
         .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline, .accessoryCorner])
     }

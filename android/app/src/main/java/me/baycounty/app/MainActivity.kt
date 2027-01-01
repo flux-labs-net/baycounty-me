@@ -27,8 +27,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // Store screenshots (debug builds only): `--es apiBase http://10.0.2.2:8765` reads made-up demo data instead of the live site.
-        if (BuildConfig.DEBUG) intent?.getStringExtra("apiBase")?.let { AppStore.apiBase = it }
-        val store = (application as? BayCountyApp)?.store ?: AppStore(this)
+        // BayCountyApp builds its store before this runs (it sends the home to the watch), so a demo run gets its own
+        // store pointed at the demo server; without this the screenshots silently showed live data.
+        val demoBase = if (BuildConfig.DEBUG) intent?.getStringExtra("apiBase") else null
+        demoBase?.let { AppStore.apiBase = it }
+        val store = if (demoBase != null) AppStore(this) else (application as? BayCountyApp)?.store ?: AppStore(this)
         // For automated screenshots (see .github/workflows/android.yml): `--es screen <name>` and `--ez dark true`.
         // A tapped notification carries its link: emergency notices open the Emergencies screen, others the page.
         val noticeURL = intent?.getStringExtra("url")

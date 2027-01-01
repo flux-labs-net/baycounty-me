@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The county mark (same outline as the iOS icon), scaled into the adaptive icon's safe zone. -->
+<!-- Civic Ledger monochrome themed adaptive icon inside safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="1024" android:viewportHeight="1024">
     <group android:pivotX="512" android:pivotY="512" android:scaleX="0.62" android:scaleY="0.62">
-        <path android:fillColor="#FFFFFF" android:pathData="M698,170 L793,170 L790,855 L775,838 L760,828 L720,815 L700,815 L680,805 L650,780 L612,735 L605,715 L590,712 L545,690 L505,670 L470,645 L435,610 L400,585 L350,555 L300,525 L230,488 L233,358 L360,303 L696,308 Z" />
-        <path android:fillColor="#FFFFFF" android:fillAlpha="0" android:pathData="M539,604 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+        <path android:fillColor="#FFFFFF" android:pathData="M478,242 L478,348 L452,348 C442,300 412,268 364,268 C294,268 258,332 258,424 C258,522 296,584 366,584 C416,584 446,554 462,504 L486,512 C466,584 418,626 346,626 C236,626 168,546 168,426 C168,304 242,224 352,224 C394,224 428,236 452,248 L466,226 L478,242 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M526,230 L674,230 L674,258 L636,264 L636,592 L714,592 C768,592 796,568 814,500 L842,500 L832,620 L526,620 L526,592 L564,586 L564,264 L526,258 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M202,704 L608,704 A30,30 0 0 1 638,734 A30,30 0 0 1 608,764 L202,764 A30,30 0 0 1 172,734 A30,30 0 0 1 202,704 Z" />
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.65" android:pathData="M698,704 L816,704 A30,30 0 0 1 846,734 A30,30 0 0 1 816,764 L698,764 A30,30 0 0 1 668,734 A30,30 0 0 1 698,704 Z" />
     </group>
 </vector>
