@@ -1,35 +1,22 @@
 {
- "fetched_at": "2027-01-01T11:17:03+00:00",
- "issued": "2027-01-01T08:56:00+00:00",
- "product_url": "https://api.weather.gov/products/1286b3a9-7d2b-48f4-96f4-d6b019610547",
+ "fetched_at": "2027-01-02T11:18:22+00:00",
+ "issued": "2027-01-02T08:47:00+00:00",
+ "product_url": "https://api.weather.gov/products/24c3750a-a0a6-412c-94dd-7a9028eb8a19",
  "zone": "FLZ112",
  "office": "TAE",
  "flag_label": "Bay",
  "flag": null,
- "outlook": "Light to variable winds will make for no higher than a moderate risk of rip currents at all local beaches today and tomorrow. By early next week, the risk may increase to high ahead of an approaching frontal system.",
+ "outlook": "Prevailing surface high pressure fosters no more than a moderate risk of rip currents at all local beaches this weekend. The risk looks to increase early next week as winds strengthen ahead of an approaching frontal system.",
  "periods": [
   {
    "period": "Today",
-   "rip_current_risk": "Moderate",
-   "surf_height": "Around 1 foot",
-   "uv_index": "Moderate",
-   "water_temperature": "63 degrees",
-   "weather": "Sunny",
-   "high_temperature": "In the lower 60s",
-   "winds": "East winds 5 to 10 mph",
-   "sunrise": "7:38 AM",
-   "sunset": "5:53 PM",
-   "summary": null
-  },
-  {
-   "period": "Saturday",
    "rip_current_risk": "Low",
    "surf_height": "1 foot or less",
-   "uv_index": null,
-   "water_temperature": null,
+   "uv_index": "Low",
+   "water_temperature": "63 degrees",
    "weather": "Sunny",
    "high_temperature": "In the mid 60s",
-   "winds": "East winds around 5 mph, becoming south",
+   "winds": "Southeast winds around 5 mph, becoming",
    "sunrise": "7:39 AM",
    "sunset": "5:54 PM",
    "summary": null
@@ -37,20 +24,20 @@
   {
    "period": "Sunday",
    "rip_current_risk": "Moderate",
-   "surf_height": "around 1 foot",
+   "surf_height": "Around 1 foot",
    "uv_index": null,
    "water_temperature": null,
-   "weather": null,
-   "high_temperature": null,
-   "winds": null,
-   "sunrise": null,
-   "sunset": null,
-   "summary": "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the mid 60s. East winds around 15 mph."
+   "weather": "Mostly sunny",
+   "high_temperature": "In the mid 60s",
+   "winds": "East winds 10 to 15 mph",
+   "sunrise": "7:39 AM",
+   "sunset": "5:54 PM",
+   "summary": null
   },
   {
    "period": "Monday",
    "rip_current_risk": "High",
-   "surf_height": null,
+   "surf_height": "around 2 feet",
    "uv_index": null,
    "water_temperature": null,
    "weather": null,
@@ -58,7 +45,7 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Mostly cloudy. A chance of showers. Highs in the mid 60s. East winds around 20 mph."
+   "summary": "High rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the lower 60s. East winds around 20 mph."
   },
   {
    "period": "Tuesday",
@@ -71,7 +58,20 @@
    "winds": null,
    "sunrise": null,
    "sunset": null,
-   "summary": "High rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the mid 60s. East winds around 20 mph."
+   "summary": "High rip current risk*. Partly sunny. A chance of showers. Highs in the lower 60s. East winds around 15 mph."
+  },
+  {
+   "period": "Wednesday",
+   "rip_current_risk": "High",
+   "surf_height": null,
+   "uv_index": null,
+   "water_temperature": null,
+   "weather": null,
+   "high_temperature": null,
+   "winds": null,
+   "sunrise": null,
+   "sunset": null,
+   "summary": "High rip current risk*. Partly sunny. A chance of showers. Highs in the mid 60s. East winds around 10 mph."
   }
  ],
  "alerts": [],

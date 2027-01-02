@@ -1,6 +1,6 @@
 {
  "name": "BayCounty.me open data",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "license": "Public records; free to reuse with credit to BayCounty.me",
  "datasets": [
   {
@@ -8952,7 +8952,7 @@
    "id": "community-events",
    "title": "Community events",
    "description": "What's happening around the county in the next two months, from public calendars: the county and city calendars, the library system, visitor bureaus and the Panama City Beach Chamber. One row per event date: title, start and end in local time, town, venue name, category (Community, Public meeting, Library, Chamber), recurring for programs listed on two or more dates, and the event's own link. Refreshed daily. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 171,
+   "rows": 168,
    "columns": [
     {
      "name": "place_id",
@@ -9654,7 +9654,7 @@
       "2026-11-24T16:19:00+00:00",
       "2026-11-30T16:39:00+00:00",
       "2026-12-30T17:20:00+00:00",
-      "2027-01-01T08:56:00+00:00"
+      "2027-01-02T08:47:00+00:00"
      ]
     },
     {
@@ -9662,10 +9662,10 @@
      "type": "string",
      "values": [
       "Monday",
-      "Saturday",
       "Sunday",
       "Today",
-      "Tuesday"
+      "Tuesday",
+      "Wednesday"
      ]
     },
     {
@@ -9705,14 +9705,14 @@
      "values": [
       "1 foot or less",
       "Around 1 foot",
-      "around 1 foot"
+      "around 2 feet"
      ]
     },
     {
      "name": "uv_index",
      "type": "string",
      "values": [
-      "Moderate"
+      "Low"
      ]
     },
     {
@@ -9726,6 +9726,7 @@
      "name": "weather",
      "type": "string",
      "values": [
+      "Mostly sunny",
       "Sunny"
      ]
     },
@@ -9733,7 +9734,6 @@
      "name": "high_temperature",
      "type": "string",
      "values": [
-      "In the lower 60s",
       "In the mid 60s"
      ]
     },
@@ -9741,15 +9741,14 @@
      "name": "winds",
      "type": "string",
      "values": [
-      "East winds 5 to 10 mph",
-      "East winds around 5 mph, becoming south"
+      "East winds 10 to 15 mph",
+      "Southeast winds around 5 mph, becoming"
      ]
     },
     {
      "name": "sunrise",
      "type": "string",
      "values": [
-      "7:38 AM",
       "7:39 AM"
      ]
     },
@@ -9757,7 +9756,6 @@
      "name": "sunset",
      "type": "string",
      "values": [
-      "5:53 PM",
       "5:54 PM"
      ]
     },
@@ -9766,13 +9764,13 @@
      "type": "string",
      "values": [
       "Calm conditions. Rip currents can still form near piers, jetties and sandbars.",
-      "High rip current risk*. Mostly cloudy. A chance of showers. Highs in the mid 60s. East winds around 20 mph.",
-      "High rip current risk*. Mostly cloudy. Showers likely and a slight chance of thunderstorms. Highs in the mid 60s. East winds around 20 mph.",
+      "High rip current risk*. Partly sunny. A chance of showers. Highs in the lower 60s. East winds around 15 mph.",
+      "High rip current risk*. Partly sunny. A chance of showers. Highs in the mid 60s. East winds around 10 mph.",
+      "High rip current risk*. Surf height around 2 feet. Partly sunny. Highs in the lower 60s. East winds around 20 mph.",
       "High surf and/or strong currents. Experienced swimmers only, and only close to shore.",
       "Jellyfish, stingrays or other marine life seen. Flies with another flag.",
-      "Light to variable winds will make for no higher than a moderate risk of rip currents at all local beaches today and tomorrow. By early next week, the risk may increase to high ahead of an approaching frontal system.",
-      "Moderate rip current risk*. Surf height around 1 foot. Sunny. Highs in the mid 60s. East winds around 15 mph.",
       "Moderate surf and/or currents. Use caution.",
+      "Prevailing surface high pressure fosters no more than a moderate risk of rip currents at all local beaches this weekend. The risk looks to increase early next week as winds strengthen ahead of an approaching frontal system.",
       "Swimming and wading are against the law while double red flags fly (fines apply in Panama City Beach and unincorporated Bay County)."
      ]
     },
@@ -9799,8 +9797,8 @@
      "name": "source_url",
      "type": "string",
      "values": [
-      "https://api.weather.gov/products/1286b3a9-7d2b-48f4-96f4-d6b019610547",
       "https://api.weather.gov/products/1d2175a9-2fbe-4f4b-b3ea-4e25852ce9a8",
+      "https://api.weather.gov/products/24c3750a-a0a6-412c-94dd-7a9028eb8a19",
       "https://api.weather.gov/products/51d344a3-9ee7-46e7-9d03-8ddc4605f6ab",
       "https://api.weather.gov/products/82f24a68-8fe0-4270-8e63-cd5fbcfdf17a",
       "https://api.weather.gov/products/b1ae75ff-ff02-4cfd-9b20-156b1761d4bc",
@@ -12461,7 +12459,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2027-01-01"
+      "2027-01-02"
      ]
     },
     {
@@ -12610,7 +12608,7 @@
    "id": "emergency-notices",
    "title": "Emergency notices archive",
    "description": "Every emergency notice BayCounty.me has recorded for the county, newest first: National Weather Service watches, warnings and advisories, boil-water notices, road closures, water and sewer outages, evacuation orders, shelter openings and storm updates from each government's alert center and news feed, and FL511 state road closures. kind is the topic, status active (live at the last check), ended or lifted. first_seen and last_seen are when BayCounty.me saw it. The live list is /api/v1/emergency. same_as is set on a row that repeats another (the same post listed twice; it names the row kept for it) and first_posted on a kept row that was posted more than once; pages and apps show the kept rows only.",
-   "rows": 280,
+   "rows": 281,
    "columns": [
     {
      "name": "notice_id",
@@ -14079,7 +14077,6 @@
       "2026-09-30",
       "2026-10-08",
       "2026-10-27",
-      "2026-12-02",
       "2026-12-03",
       "2026-12-05",
       "2026-12-07",
@@ -14091,6 +14088,7 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-18",
+      "2026-12-19",
       "2026-12-20",
       "2026-12-23",
       "2026-12-29",
@@ -14228,7 +14226,7 @@
      "name": "checked",
      "type": "string",
      "values": [
-      "2027-01-01"
+      "2027-01-02"
      ]
     }
    ],
@@ -15763,7 +15761,7 @@
    "id": "weekly-roundup",
    "title": "This week in Bay County",
    "description": "This week's edition of the weekly email and the /this-week page, one row per item: events happening this week (one-off events first; repeating programs and meetings left out), public meetings this week, and votes, contracts and change orders that first appeared on BayCounty.me last week (first_seen; minutes come out weeks after a meeting, so date can be earlier). section is event, meeting, vote, contract or change_order; featured marks what the email shows. people lists who voted no, with profile links. Rebuilt every morning.",
-   "rows": 20,
+   "rows": 17,
    "columns": [
     {
      "name": "place_id",
@@ -15783,7 +15781,6 @@
      "name": "section",
      "type": "string",
      "values": [
-      "event",
       "vote"
      ]
     },
@@ -15809,26 +15806,7 @@
     },
     {
      "name": "summary",
-     "type": "string",
-     "values": [
-      "Mr. Cox motioned to adopt Ordinance 905.",
-      "Mr. Cox motioned to approve $25,702 short-term rental and records management software from the $30,000 budget.",
-      "Mr. Cox motioned to award the $32,500 proposal and piggyback documents with Colin Baenziger and Associates.",
-      "Mr. Hamilton motioned to approve the Cafeteria Plan application.",
-      "Mrs. Logan motioned to approve the updated deed that added the restricted uses per St. Joe Company.",
-      "Mrs. Logan motioned to award generator bid in the amount of $79.780.35 to Zabatt Power Systems.",
-      "To appoint Ms. Roman as the new City Clerk-Treasurer pending her employment contract negotiations, with Commissioner Warrick negotiating the contract with the City Clerk-Treasurer.",
-      "To approve first job description with option wording",
-      "To approve of the Consent agenda",
-      "To approve the Development Order application with the conditions listed.",
-      "To approve the Ordinance.",
-      "To approve the consent agenda.",
-      "To approve the resolution.",
-      "To approve the site plan DO application with the conditions and findings of the staff report.",
-      "To approve the site plan with conditions and findings in the staff report.",
-      "To direct city staff to advertise an internal-only hire opening November 16th and closing out November 18th, and to establish a Special Meeting for November 20th to determine hiring.",
-      "To have a brief interview process during this meeting with one applicant present in the chambers at a time. The Commission will ask the applicant any questions, after which the applicant will leave the room and the next applicant will enter the room to answer questions from the commission. Thereafter, that applicant will also leave, and the deliberation process will occur, and the commission will make a decision."
-     ]
+     "type": "string"
     },
     {
      "name": "date",
@@ -15837,32 +15815,20 @@
       "2026-11-10",
       "2026-11-13",
       "2026-11-20",
-      "2026-12-08",
-      "2026-12-31",
-      "2027-01-01"
+      "2026-12-08"
      ]
     },
     {
      "name": "starts",
-     "type": "string",
-     "values": [
-      "2026-12-31T14:00:00",
-      "2027-01-01T08:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "ends",
-     "type": "string",
-     "values": [
-      "2027-01-01T17:00:00"
-     ]
+     "type": "string"
     },
     {
      "name": "all_day",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "gov_id",
@@ -15891,12 +15857,7 @@
     },
     {
      "name": "town",
-     "type": "string",
-     "values": [
-      "Bay County",
-      "Callaway",
-      "Panama City"
-     ]
+     "type": "string"
     },
     {
      "name": "venue",
@@ -15906,7 +15867,6 @@
      "name": "category",
      "type": "string",
      "values": [
-      "Community",
       "appointment",
       "consent agenda",
       "contract",
@@ -15920,10 +15880,7 @@
     },
     {
      "name": "recurring",
-     "type": "boolean",
-     "values": [
-      false
-     ]
+     "type": "string"
     },
     {
      "name": "agenda_posted",
@@ -15991,18 +15948,12 @@
      "name": "page_url",
      "type": "string",
      "values": [
-      "https://baycounty.me/events",
       "https://baycounty.me/public-money/votes"
      ]
     },
     {
      "name": "source",
-     "type": "string",
-     "values": [
-      "Bay County",
-      "City of Callaway",
-      "City of Panama City"
-     ]
+     "type": "string"
     },
     {
      "name": "source_url",
@@ -16012,10 +15963,7 @@
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3222,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3223,plainText=false)",
       "https://lynnhavenfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3226,plainText=false)",
-      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf",
-      "https://www.baycountyfl.gov/Calendar.aspx",
-      "https://www.cityofcallaway.com/Calendar.aspx",
-      "https://www.panamacity.gov/Calendar.aspx"
+      "https://mexicobeachfl.gov/uploads/2026/11/December-8-2026-City-Council-Meeting-Minutes.pdf"
      ]
     },
     {
@@ -17551,7 +17499,7 @@
      "name": "as_of",
      "type": "string",
      "values": [
-      "2027-01-01"
+      "2027-01-02"
      ]
     },
     {
@@ -20551,7 +20499,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2027-01-01"
+      "2027-01-02"
      ]
     },
     {
@@ -20774,7 +20722,7 @@
       "2026-09-14",
       "2026-10-20",
       "2026-11-12",
-      "2027-01-01"
+      "2027-01-02"
      ]
     },
     {

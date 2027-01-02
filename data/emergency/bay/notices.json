@@ -1,7 +1,33 @@
 {
  "_about": "Every emergency notice BayCounty.me has seen for this place: weather alerts, boil-water notices, road closures, utility and storm updates. Written by data/emergency/fetch_emergency.js; the live list is /api/v1/emergency.",
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "notices": [
+  {
+   "notice_id": "fl511:1050749",
+   "place_id": "fl-bay",
+   "kind": "road",
+   "source": "FL511 (Florida Department of Transportation)",
+   "source_type": "fl511",
+   "gov_id": null,
+   "title": "US-231: incident (Northbound)",
+   "summary": "Crash in Bay County on US-231 North, beyond State Road 20 Near Hightower Rd. Right shoulder blocked. Last updated at 07:35 PM.",
+   "instruction": null,
+   "severity": "minor",
+   "event": "Incident",
+   "area": "Right shoulder blocked",
+   "zones": null,
+   "issued": "2027-01-01T19:32",
+   "starts": "2027-01-01T19:32",
+   "ends": null,
+   "updated": "2027-01-01T19:35",
+   "status": "ended",
+   "full_closure": false,
+   "roadway": "US-231",
+   "url": "https://fl511.com/",
+   "source_url": "https://fl511.com/",
+   "first_seen": "2027-01-02T00:40:01.227423+00:00",
+   "last_seen": "2027-01-02T01:00:01.074909+00:00"
+  },
   {
    "notice_id": "alert:pcb:31",
    "place_id": "fl-bay",
@@ -26,7 +52,7 @@
    "url": "https://www.pcbfl.gov/AlertCenter.aspx?AID=31",
    "source_url": "https://www.pcbfl.gov/AlertCenter.aspx",
    "first_seen": "2026-12-31T23:40:01.219883+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -47,13 +73,13 @@
    "starts": null,
    "ends": null,
    "updated": "2026-12-31T22:55:08.000Z",
-   "status": "active",
+   "status": "ended",
    "full_closure": null,
    "roadway": null,
    "url": "https://cityofcallaway.com/m/NewsFlash/home/detail/2186",
    "source_url": "https://www.cityofcallaway.com/AlertCenter.aspx",
    "first_seen": "2027-01-01T06:05:01.083511+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-01T23:00:00.90944+00:00",
    "geometry": null
   },
   {
@@ -80,7 +106,7 @@
    "url": "https://www.cityoflynnhaven.gov/m/newsflash/home/detail/380",
    "source_url": "https://www.cityoflynnhaven.gov/AlertCenter.aspx",
    "first_seen": "2026-12-30T19:35:01.091516+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -304,7 +330,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=377",
    "first_seen": "2026-12-26T17:40:00.907633+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -1738,7 +1764,7 @@
    "url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "source_url": "https://www.cityoflynnhaven.gov/CivicAlerts.aspx?aid=353",
    "first_seen": "2026-10-27T20:41:37.771Z",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -2599,7 +2625,7 @@
    "url": "https://www.panamacity.gov/AlertCenter.aspx?AID=727",
    "source_url": "https://www.panamacity.gov/AlertCenter.aspx",
    "first_seen": "2026-12-14T19:00:01.289711+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -3060,7 +3086,7 @@
    "url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "source_url": "https://www.panamacity.gov/CivicAlerts.aspx?aid=832",
    "first_seen": "2026-12-15T16:10:01.48602+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -8063,7 +8089,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-for-sugar-sands-sunstop-gas-station/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -8090,7 +8116,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-notice-11/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   },
   {
@@ -8117,7 +8143,7 @@
    "url": "https://mexicobeachfl.gov/announcements/precautionary-boil-water-norice/",
    "source_url": "https://mexicobeachfl.gov/government/news/",
    "first_seen": "2026-10-28T21:06:37.512914+00:00",
-   "last_seen": "2027-01-01T11:17:14.829Z",
+   "last_seen": "2027-01-02T11:18:34.307Z",
    "geometry": null
   }
  ]
